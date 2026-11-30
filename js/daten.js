@@ -25,7 +25,7 @@ export function versteckVon(ort) {
   return /ammu-nation/i.test(name) ? 'ammu-nation' : null;
 }
 
-export function pruefeDaten({ karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen }) {
+export function pruefeDaten({ karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, erfolge }) {
   const fehler = [];
   const kapitelOk = (k) => k == null || (Number.isInteger(k) && k >= 1 && k <= 5);
   const ids = new Set();
@@ -104,6 +104,8 @@ export function pruefeDaten({ karte, orte, checkliste, missionen, gtadb, mapheis
       if (e.zeile && !zeilen.has(e.zeile)) fehler.push(`Eintrag ${e.id}: unbekannte Zeile ${e.zeile}`);
     }
   }
+  // Erfolge: ihre Haken liegen wie alle anderen im Durchgang (punkte), die ID darf darum mit nichts zusammenfallen
+  for (const e of erfolge?.erfolge ?? []) neu(e.id, 'Erfolg');
   return fehler;
 }
 
@@ -126,9 +128,9 @@ export async function ladeDaten(basis = './data/') {
     if (!antwort.ok) throw new Error(`${pfad}: ${antwort.status}`);
     return antwort.json();
   };
-  const [karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats] = await Promise.all([holen('karte.json'), holen('orte.json'), holen('checkliste.json'), holen('missionen.json'), holen('gtadb.json'), holen('mapheist.json'), holen('strassen.json'), holen('radio.json'), holen('nachschlagen.json'), holen('fahrzeuge.json'), holen('cheats.json')]);
+  const [karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos] = await Promise.all([holen('karte.json'), holen('orte.json'), holen('checkliste.json'), holen('missionen.json'), holen('gtadb.json'), holen('mapheist.json'), holen('strassen.json'), holen('radio.json'), holen('nachschlagen.json'), holen('fahrzeuge.json'), holen('cheats.json'), holen('erfolge.json'), holen('fotos.json')]);
   orte.kategorien = [...orte.kategorien.filter((k) => k.id !== 'eigen'), ...GTADB_KATEGORIEN, ...orte.kategorien.filter((k) => k.id === 'eigen')];
-  const daten = { karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, community: [...ohneDoppelte(gtadb.orte, orte.orte).map((o) => ({ ...o, quelle: 'gtadb' })), ...ohneDoppelte(mapheist.orte, orte.orte)] };
+  const daten = { karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, community: [...ohneDoppelte(gtadb.orte, orte.orte).map((o) => ({ ...o, quelle: 'gtadb' })), ...ohneDoppelte(mapheist.orte, orte.orte)] };
   const fehler = pruefeDaten(daten);
   if (fehler.length) console.warn('Datenfehler:', fehler);
   return daten;

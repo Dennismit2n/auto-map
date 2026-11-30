@@ -1,7 +1,7 @@
 {
- "stand": "2026-11-27",
- "quelle_de": "Eigene Zusammenfassung aus Guides eine Woche nach Release, Quellen im Nachtrag vom 27.11.2026.",
- "quelle_en": "Own summary from guides one week after release.",
+ "stand": "2026-11-30",
+ "quelle_de": "Eigene Zusammenfassung aus Guides eine Woche nach Release, ergänzt am 30.11.2026; Quellen in den Nachträgen vom 27.11. und 30.11.2026.",
+ "quelle_en": "Own summary from guides one week after release, updated on 30 November 2026.",
  "bereiche": [
   {
    "id": "ausruestung",
@@ -259,10 +259,10 @@
    "bereich": "ausruestung",
    "gruppe": "a-karte",
    "name": "Snap Gun",
-   "text_de": "Mechanischer Dietrich, öffnet verschlossene Türen leise und ohne Alarm, braucht etwas Geduld. Kein Überfall setzt ihn voraus.",
-   "text_en": "A mechanical lockpick that opens locked doors quietly without tripping alarms, though it takes patience. No robbery requires it.",
-   "zusatz_de": "Gibt dir der Schmuckhehler Yasmani, nachdem du einen seiner Juwelier-Jobs erledigt hast. Die Jobs öffnen sich nach der Mission „Boobie Time“ (Kapitel 3).",
-   "zusatz_en": "Given by the jewelry fence Yasmani after you finish one of his Jewelry Jobs, which open after the mission “Boobie Time” (Chapter 3).",
+   "text_de": "Mechanischer Dietrich für verschlossene Gebäudetüren, nicht für Autotüren. Umgeht den Alarm der Tür, schaltet die Anlage aber nicht ab: Eingetretene Türen, eingeschlagene Vitrinen oder das Personal lösen sie trotzdem aus. Kein Überfall setzt ihn voraus.",
+   "text_en": "Mechanical lock pick for locked building doors, not car doors. It bypasses the door alarm but does not switch the system off: kicked doors, smashed display cases or the staff still trigger it. No robbery requires it.",
+   "zusatz_de": "Gibt dir der Schmuckhehler Yasmani nach dem Juwelier-Raub in der Mission „Dubious Provenance“ (Kapitel 3). Seine Juwelier-Jobs öffnen sich nach „Boobie Time“ (Kapitel 3).",
+   "zusatz_en": "Given to you by the jewelry fence Yasmani after the jewelry heist in the mission “Dubious Provenance” (Chapter 3). His jewelry jobs open after “Boobie Time” (Chapter 3).",
    "ab_kapitel": 3,
    "stichworte": "pickpistole schloss knacken lockpick"
   },
@@ -355,8 +355,8 @@
    "bereich": "sammlung",
    "gruppe": "s-kenton",
    "name": "Nuestra Señora del Ocio",
-   "text_de": "10 Golddublonen; die ersten findest du schon in „Island Dreams“, sie zählen mit.",
-   "text_en": "10 gold doubloons; the first ones are found during “Island Dreams” and they count.",
+   "text_de": "Das Wrack aus „Island Dreams“ (Kapitel 1), östlich von Key Lento. 10 Golddublonen räumen es von der Karte. Zählt als Unterwasser-Entdeckung, ist aber vermutlich keines der 7 Kenton-Sets.",
+   "text_en": "The wreck from “Island Dreams” (Chapter 1), east of Key Lento. 10 gold doubloons clear it from the map. It counts as an underwater discovery but is probably not one of the 7 Kenton sets.",
    "anzahl": 10,
    "zeile": "kenton-sets"
   },
@@ -365,8 +365,8 @@
    "bereich": "sammlung",
    "gruppe": "s-kenton",
    "name": "Nuestra Señora de la Ética Laxa",
-   "text_de": "Wrack aus der ersten Runde.",
-   "text_en": "Wreck from the first batch.",
+   "text_de": "Wrack weiter südlich bis südwestlich von Key Lento, Richtung Abismo Key; ein Stück liegt weit weg vom Rumpf. Fundstücke: Ancient Snuff Box, Battered Doubloon, Ceremonial Spoon, Golden Chalice, Golden Pendant.",
+   "text_en": "Wreck further south to southwest of Key Lento, towards Abismo Key; one piece lies far from the hull. Treasures: Ancient Snuff Box, Battered Doubloon, Ceremonial Spoon, Golden Chalice, Golden Pendant.",
    "anzahl": 5,
    "zeile": "kenton-sets"
   },
@@ -375,8 +375,8 @@
    "bereich": "sammlung",
    "gruppe": "s-kenton",
    "name": "Nuestra Señora de la Noche",
-   "text_de": "Wrack aus der ersten Runde.",
-   "text_en": "Wreck from the first batch.",
+   "text_de": "Wrack südöstlich der Südspitze von Key Lento, nah an der Insel. Fundstücke: Antique Candlestick, Dragon Pipe, Ivory Saint, Pewter Gauntlet, Purple Gemstone, Serpentine Statue, Stained Doubloon.",
+   "text_en": "Wreck southeast of the southern tip of Key Lento, close to the island. Treasures: Antique Candlestick, Dragon Pipe, Ivory Saint, Pewter Gauntlet, Purple Gemstone, Serpentine Statue, Stained Doubloon.",
    "anzahl": 7,
    "zeile": "kenton-sets"
   },
@@ -385,8 +385,8 @@
    "bereich": "sammlung",
    "gruppe": "s-kenton",
    "name": "Urca de Cinco Torres",
-   "text_de": "Wrack; die Guides ordnen es der ersten oder zweiten Runde zu. Name nur aus einer Quelle.",
-   "text_en": "Wreck; guides place it in the first or second batch. Name from a single source.",
+   "text_de": "Wrack südlich von Key Lento, direkt neben der Nuestra Señora Lujuriosa: beide in einer Bootsfahrt absuchen. Fundstücke: Ancient Ceremonial Mask, Ceremonial Plate, Golden Glove, Jade-Eye Cup, Rusty Doubloon, Sacred Necklace.",
+   "text_en": "Wreck south of Key Lento, right next to the Nuestra Señora Lujuriosa: search both on one boat trip. Treasures: Ancient Ceremonial Mask, Ceremonial Plate, Golden Glove, Jade-Eye Cup, Rusty Doubloon, Sacred Necklace.",
    "anzahl": 6,
    "zeile": "kenton-sets"
   },
@@ -395,8 +395,8 @@
    "bereich": "sammlung",
    "gruppe": "s-kenton",
    "name": "Nuestra Señora Lujuriosa",
-   "text_de": "Wrack aus der zweiten Runde. Name nur aus einer Quelle.",
-   "text_en": "Wreck from the second batch. Name from a single source.",
+   "text_de": "Wrack südlich von Key Lento, gleich neben der Urca de Cinco Torres. Fundstücke: Ceremonial Bowl, Ceremonial Knife, Golden Llama, Golden Statuette, Jade-Lobe Tankard, Shiny Doubloon.",
+   "text_en": "Wreck south of Key Lento, right next to the Urca de Cinco Torres. Treasures: Ceremonial Bowl, Ceremonial Knife, Golden Llama, Golden Statuette, Jade-Lobe Tankard, Shiny Doubloon.",
    "anzahl": 6,
    "zeile": "kenton-sets"
   },
@@ -405,8 +405,8 @@
    "bereich": "sammlung",
    "gruppe": "s-kenton",
    "name": "Urca de Santa Sierra",
-   "text_de": "Wrack aus der zweiten Runde. Name nur aus einer Quelle.",
-   "text_en": "Wreck from the second batch. Name from a single source.",
+   "text_de": "Wrack, laut einem Guide südlich von Kentons Laden. Fundstücke: Brass Spyglass, Dividing Compass, Ornate Pocket Watch, Santa Sierra Bell, Silver Hip Flask, Worn Doubloon.",
+   "text_en": "Wreck, according to one guide south of Kenton’s shop. Treasures: Brass Spyglass, Dividing Compass, Ornate Pocket Watch, Santa Sierra Bell, Silver Hip Flask, Worn Doubloon.",
    "anzahl": 6,
    "zeile": "kenton-sets"
   },
@@ -415,8 +415,8 @@
    "bereich": "sammlung",
    "gruppe": "s-kenton",
    "name": "Belpoint Strait",
-   "text_de": "Nur bei Push Square als Set genannt, zählt dort nicht als Unterwasser-Entdeckung. Ob es eines der 7 Kenton-Sets ist, ist offen.",
-   "text_en": "Only Push Square lists it as a set, where it does not count as an underwater discovery. Whether it is one of the 7 Kenton sets is unclear.",
+   "text_de": "Vor Belpoint beim Leuchtturm. Zählt nicht als Unterwasser-Entdeckung, ist aber wahrscheinlich eines der 7 Kenton-Sets.",
+   "text_en": "Off Belpoint near the lighthouse. Does not count as an underwater discovery, but is probably one of the 7 Kenton sets.",
    "anzahl": 5,
    "zeile": "kenton-sets"
   },
@@ -425,8 +425,8 @@
    "bereich": "sammlung",
    "gruppe": "s-kenton",
    "name": "Bobcat Dive Site",
-   "text_de": "Nur bei Push Square als Set genannt, zählt dort nicht als Unterwasser-Entdeckung. Ob es eines der 7 Kenton-Sets ist, ist offen.",
-   "text_en": "Only Push Square lists it as a set, where it does not count as an underwater discovery. Whether it is one of the 7 Kenton sets is unclear.",
+   "text_de": "Vor Bobcat Key. Zählt nicht als Unterwasser-Entdeckung, ist aber wahrscheinlich eines der 7 Kenton-Sets.",
+   "text_en": "Off Bobcat Key. Does not count as an underwater discovery, but is probably one of the 7 Kenton sets.",
    "anzahl": 6,
    "zeile": "kenton-sets"
   },
@@ -792,8 +792,8 @@
    "gruppe": null,
    "name": "Renn-Challenges",
    "name_en": "Race Challenges (Trials)",
-   "text_de": "13 Herausforderungen mit Bronze, Silber, Gold: Air Time, Drag, Hill Climb, Dirt Track, Oval und Sumpf im Mud Club, dazu Raceway, Dragway, Speedway, BMX, Radrennen am Mount Kalaga und Motocross. Gold in 10 zählt für 100 %.",
-   "text_en": "13 challenges with bronze, silver and gold: Air Time, Drag, Hill Climb, Dirt Track, Oval and Swamp at the Mud Club, plus Raceway, Dragway, Speedway, BMX, a bike race on Mount Kalaga and Motocross. Gold in 10 counts for 100%.",
+   "text_de": "13 Herausforderungen mit Bronze, Silber, Gold an sieben Orten: sechs im Thrillbilly Mud Club bei Frogswater (Air Time, Drag, Hill Climb, Dirt Track, Oval, Swamp Run), zwei in Gellhorn (Raceway und Dragway), dazu Ambrosia Raceway, Boone Speedway, BMX in Hamlet, Radrennen am Gipfel des Mount Kalaga und Motocross in Waning Sands. Gold in 10 zählt für 100 %. Bei den drei Stunt-Läufen (Air Time, BMX, Motocross) zählt die Punktzahl, nur durchfahren reicht nicht für Gold.",
+   "text_en": "13 challenges with bronze, silver and gold at seven places: six at the Thrillbilly Mud Club near Frogswater (Air Time, Drag, Hill Climb, Dirt Track, Oval, Swamp Run), two at Gellhorn (Raceway and Dragway), plus Ambrosia Raceway, Boone Speedway, BMX in Hamlet, a cycling trial at the top of Mount Kalaga and Motocross in Waning Sands. Gold in 10 counts for 100%. The three stunt runs (Air Time, BMX, Motocross) are scored by points, just riding through is not enough for gold.",
    "zeile": "renn-challenges-gold"
   },
   {
@@ -802,8 +802,8 @@
    "gruppe": null,
    "name": "Schießstand",
    "name_en": "Shooting Range",
-   "text_de": "Zwei eigene Schießstände: Griffin Shooting Range im Nordwesten von Vice City und Rodgers Ranch nordöstlich von Port Gellhorn. Für 5 $ kaufst du beim Personal den Haftungsverzicht, dann öffnen die Challenges. 42 Goldmedaillen zählen für 100 % und geben „The Shootist“; nach der Story schalten Medaillen Cheats frei.",
-   "text_en": "Two dedicated shooting ranges: Griffin Shooting Range in northwest Vice City and Rodgers Ranch northeast of Port Gellhorn. Buy the liability waiver from the staff for $5 and the challenges open up. 42 gold medals count for 100% and give “The Shootist”; after the story, medals unlock cheats.",
+   "text_de": "Zwei eigene Schießstände: Griffin Shooting Range im Nordwesten von Vice City und Rodgers Ranch nordöstlich von Port Gellhorn. Für 5 $ kaufst du beim Personal den Haftungsverzicht, dann öffnen die Challenges. 42 Goldmedaillen zählen für 100 % und geben „The Shootist“; nach der Story schalten Medaillen Cheats frei. Griffin hat 6 Parcours mit je 3 Gold (18), Rodgers Ranch 6 Parcours mit je 4 Gold (24).",
+   "text_en": "Two dedicated shooting ranges: Griffin Shooting Range in northwest Vice City and Rodgers Ranch northeast of Port Gellhorn. Buy the liability waiver from the staff for $5 and the challenges open up. 42 gold medals count for 100% and give “The Shootist”; after the story, medals unlock cheats. Griffin has 6 courses with 3 golds each (18), Rodgers Ranch 6 courses with 4 golds each (24).",
    "zeile": "schiessstand-gold"
   },
   {
@@ -1011,8 +1011,8 @@
    "name": "Cop Car Theft",
    "text_de": "Halte 5 Minuten lang eine Fahndungsstufe, während du ein gestohlenes Polizeifahrzeug fährst.",
    "text_en": "Keep a wanted level for 5 minutes while driving a stolen police vehicle.",
-   "zusatz_de": "Fahr auf breiten Straßen außerhalb der Stadt, dort kommst du leichter durch.",
-   "zusatz_en": "Stick to wide roads outside the city where it is easier to keep moving."
+   "zusatz_de": "Fahr auf breiten Straßen außerhalb der Stadt, dort kommst du leichter durch. Ein Guide verlangt hier Fahndungsstufe 5, die meisten nur irgendeine Fahndung. Prüf den Text im Spiel.",
+   "zusatz_en": "Stick to wide roads outside the city where it is easier to keep moving. One guide asks for wanted level 5 here, most only for any wanted level. Check the in-game text."
   },
   {
    "id": "h-criminal-06",
@@ -1569,8 +1569,8 @@
    "name": "Legendary Hunter",
    "text_de": "Töte alle 8 einzigartigen Tiere.",
    "text_en": "Kill all 8 unique animals.",
-   "zusatz_de": "Vor dem Auslassen prüfen, ob du die Tiere ohnehin für die Jagdaufträge ab Kapitel 2 brauchst.",
-   "zusatz_en": "Before skipping it, check whether the hunting jobs from Chapter 2 need these animals anyway."
+   "zusatz_de": "Vor dem Auslassen prüfen, ob du die Tiere ohnehin für die Jagdaufträge ab Kapitel 2 brauchst. Ein Guide zählt „Legendary Hunter“ zu den zehn Aufgaben, die du auslassen kannst; welche 8 Tiere gemeint sind, nennt bisher keiner.",
+   "zusatz_en": "Before skipping it, check whether the hunting jobs from Chapter 2 need these animals anyway. One guide counts “Legendary Hunter” among the ten tasks you can skip; none has named the 8 animals yet."
   },
   {
    "id": "h-vehicle-01",

@@ -1,6 +1,6 @@
 {
- "hinweis_de": "Die Lagen sind meist ungefähr: Ein Pin ohne den Vermerk „Lage aus gtadb.org“ hängt am nächsten Ortsname der offiziellen Karte, ein exakter Fundort ist das nicht. Stand der Angaben: 26.11.2026, eine Woche nach Release, aus Guides und Wikis zusammengetragen.",
- "hinweis_en": "Most locations are approximate: a pin without the note “Position from gtadb.org” is anchored to the nearest place name on the official map, it is not an exact spot. Facts as of 26 November 2026, one week after release, gathered from guides and wikis.",
+ "hinweis_de": "Die Lagen sind meist ungefähr: Ein Pin ohne den Vermerk „Lage aus gtadb.org“ hängt am nächsten Ortsname der offiziellen Karte, ein exakter Fundort ist das nicht. Stand der Angaben: 29.11.2026, zehn Tage nach Release, aus Guides und Wikis zusammengetragen.",
+ "hinweis_en": "Most locations are approximate: a pin without the note “Position from gtadb.org” is anchored to the nearest place name on the official map, it is not an exact spot. Facts as of 29 November 2026, ten days after release, gathered from guides and wikis.",
  "kategorien": [
   {
    "id": "safehouse",
@@ -65,15 +65,16 @@
    "name": "Starlet Motel",
    "county": "kelly",
    "anker": "Port Gellhorn",
-   "gtadb": "g-l307",
-   "lage_de": "Port Gellhorn",
-   "lage_en": "Port Gellhorn",
+   "gtadb": "g-l304",
+   "gtadb_selbst": true,
+   "lage_de": "Historic Route 628, rund 1 km östlich vom Stadtkern Port Gellhorn",
+   "lage_en": "Historic Route 628, about 1 km east of central Port Gellhorn",
    "text_de": "Motel in Port Gellhorn mit Pool und Rezeption. Nach „Discharge Time“ am Ende von Kapitel 1 wird es dein Unterschlupf für ganz Kapitel 2, nach „Checking Out“ ist es zu. Geldversteck, Kleiderschrank, Bett und Parkplätze, die nicht als Garagenplätze zählen.",
    "text_en": "Motel in Port Gellhorn with a pool and a front office. After “Discharge Time” at the end of chapter 1 it becomes your safehouse for all of chapter 2, after “Checking Out” it is closed. Cash stash, wardrobe, bed and parking spots that do not count as garage spaces.",
    "ab_kapitel": 2,
    "spoiler": false,
-   "x": 554,
-   "y": 738,
+   "x": 549,
+   "y": 741,
    "genau": true
   },
   {
@@ -82,14 +83,17 @@
    "name": "Bayside Safehouse",
    "county": "vicedale",
    "anker": "Bayside",
-   "lage_de": "Bayside, Vice City, Catalan Boulevard / Delphino Circle",
-   "lage_en": "Bayside, Vice City, Catalan Boulevard / Delphino Circle",
+   "gtadb": "g-l475",
+   "gtadb_selbst": true,
+   "lage_de": "Bayside, Vice City: Bayside Apartments, Catalan Boulevard / Delphino Circle",
+   "lage_en": "Bayside, Vice City: Bayside Apartments, Catalan Boulevard / Delphino Circle",
    "text_de": "Apartment 201 in den Vice City Heights Apartments, die Wohnung gehört Boobie Ike. Kommt mit „Welcome to Vice City“ in Kapitel 3, laut gta.wiki ist sie nur in Kapitel 3 nutzbar. Wohnzimmer, Küchenzeile, Bad mit Wanne, Balkon und ein kleiner Parkplatz unter dem Haus. Schlafen heilt dich und überspringt Zeit.",
    "text_en": "Apartment 201 in the Vice City Heights Apartments, owned by Boobie Ike. Unlocked with “Welcome to Vice City” in chapter 3, according to gta.wiki it is only usable in chapter 3. Living room, kitchenette, bathroom with a tub, balcony and a small parking lot under the building. Sleeping heals you and skips time.",
    "ab_kapitel": 3,
    "spoiler": false,
-   "x": 1068,
-   "y": 976
+   "x": 1047,
+   "y": 972,
+   "genau": true
   },
   {
    "id": "safehouse-ocean-beach",
@@ -100,8 +104,8 @@
    "gtadb": "g-l16",
    "lage_de": "Vice Beach (Ocean Beach / Washington Beach)",
    "lage_en": "Vice Beach (Ocean Beach / Washington Beach)",
-   "text_de": "Kommt in Kapitel 4 mit der Mission „Ocean Beach“. Name und genaue Lage sind noch nicht einheitlich: gta.wiki führt Suite 701 im Y Hotel in Washington Beach, GTABase nennt ihn vorläufig Ocean Beach Safehouse. Geldversteck, Kleiderschrank, Bett und Parkplätze, die nicht als Garagenplätze zählen.",
-   "text_en": "Unlocked in chapter 4 with the mission “Ocean Beach”. Name and exact spot are not settled yet: gta.wiki lists Suite 701 in the Y Hotel in Washington Beach, GTABase calls it Ocean Beach Safehouse for now. Cash stash, wardrobe, bed and parking spots that do not count as garage spaces.",
+   "text_de": "Kommt in Kapitel 4 mit der Mission „Ocean Beach“. Name und genaue Lage sind noch nicht einheitlich: gta.wiki führt Suite 701 im Y Hotel in Washington Beach, und auch die Community-Karte von gtadb.org verzeichnet das Hotel als Y Vice City in Washington Beach, nicht in Ocean Beach. Geldversteck, Kleiderschrank, Bett und Parkplätze, die nicht als Garagenplätze zählen.",
+   "text_en": "Unlocked in chapter 4 with the mission “Ocean Beach”. Name and exact spot are not settled yet: gta.wiki lists Suite 701 in the Y Hotel in Washington Beach, and the gtadb.org community map also has the hotel as Y Vice City in Washington Beach, not in Ocean Beach. Cash stash, wardrobe, bed and parking spots that do not count as garage spaces.",
    "ab_kapitel": 4,
    "spoiler": true,
    "x": 1295,
@@ -114,10 +118,10 @@
    "name": "Port Gellhorn Station Garage",
    "county": "kelly",
    "anker": "Port Gellhorn",
-   "lage_de": "Port Gellhorn",
-   "lage_en": "Port Gellhorn",
-   "text_de": "Moses schenkt sie dir per Nachricht kurz nach der Mission „Daily Driver“ in Kapitel 2. Liegt nördlich seiner Werkstatt. 1 Stellplatz, zählt nicht für die Trophäe „Little Boxes“.",
-   "text_en": "Moses gives it to you by text shortly after the mission “Daily Driver” in chapter 2. It lies north of his workshop. 1 space, does not count for the “Little Boxes” trophy.",
+   "lage_de": "Port Gellhorn, nördlich von Moses’ Werkstatt (Watkins Auto Parts) und westlich vom Delights Cabaret",
+   "lage_en": "Port Gellhorn, north of Moses’ shop (Watkins Auto Parts) and west of Delights Cabaret",
+   "text_de": "Moses schenkt sie dir per Nachricht kurz nach der Mission „Daily Driver“ in Kapitel 2. Liegt nördlich seiner Werkstatt. 1 Stellplatz, zählt nicht für die Trophäe „Little Boxes“. Östlich davon liegt das Delights Cabaret.",
+   "text_en": "Moses gives it to you by text shortly after the mission “Daily Driver” in chapter 2. It lies north of his workshop. 1 space, does not count for the “Little Boxes” trophy. Delights Cabaret lies to its east.",
    "ab_kapitel": 2,
    "spoiler": false,
    "x": 400,
@@ -144,8 +148,8 @@
    "name": "NE 15th Street Garage",
    "county": "vicedale",
    "anker": "Stockyard",
-   "lage_de": "Stockyard, Vice City, NE 15th Street",
-   "lage_en": "Stockyard, Vice City, NE 15th Street",
+   "lage_de": "Stockyard, Vice City, NE 15th Street, südlich vom Vice Decor District",
+   "lage_en": "Stockyard, Vice City, NE 15th Street, south of the Vice Decor District",
    "text_de": "Kommt gratis in Kapitel 5 mit der Mission „Operation Savage Glory“. Liegt in Stockyard südlich vom Decor District. 2 Stellplätze.",
    "text_en": "Comes free in chapter 5 with the mission “Operation Savage Glory”. It lies in Stockyard south of the Decor District. 2 spaces.",
    "ab_kapitel": 5,
@@ -160,8 +164,8 @@
    "county": "vicedale",
    "anker": "Tequesta Retreat",
    "gtadb": "g-l130",
-   "lage_de": "Tequesta Retreat, Vice City",
-   "lage_en": "Tequesta Retreat, Vice City",
+   "lage_de": "Tequesta Retreat, Vice City, östlich von Downtown Tequesta, nordwestlich von Gloriana Key",
+   "lage_en": "Tequesta Retreat, Vice City, east of downtown Tequesta, northwest of Gloriana Key",
    "text_de": "Kommt gratis in Kapitel 5 mit „Operation Savage Glory“, östlich von Downtown Tequesta. 3 Stellplätze, die größte Garage. Mit der Ultimate Edition steht hier der ’95 Grotti Cheetah, die Aufgabe dazu erscheint unter Exploration.",
    "text_en": "Comes free in chapter 5 with “Operation Savage Glory”, east of downtown Tequesta. 3 spaces, the biggest garage. With the Ultimate Edition the ’95 Grotti Cheetah waits here, the matching task shows up under Exploration.",
    "ab_kapitel": 5,
@@ -176,8 +180,8 @@
    "name": "Mitchell Auto Center",
    "county": "kelly",
    "anker": "Port Gellhorn",
-   "lage_de": "Kelly County, östlich von Port Gellhorn, Historic Route 628",
-   "lage_en": "Kelly County, east of Port Gellhorn, Historic Route 628",
+   "lage_de": "Mitte von Kelly County, östlich von Port Gellhorn, Historic Route 628",
+   "lage_en": "central Kelly County, east of Port Gellhorn, Historic Route 628",
    "text_de": "Die günstigste Garage: 4.000 $ in der App „Vice City Real Estate“, die nach „Daily Driver“ in Kapitel 2 kommt. Mitten in Kelly County östlich von Port Gellhorn. 1 Stellplatz. Der Preis gilt mit BuckMe Gold (20 % Rabatt auf Garagen), ohne kostet sie 5.000 $.",
    "text_en": "The cheapest garage: $4,000 in the “Vice City Real Estate” app, which arrives after “Daily Driver” in chapter 2. In the middle of Kelly County east of Port Gellhorn. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $5,000.",
    "ab_kapitel": 2,
@@ -191,8 +195,8 @@
    "name": "Persistence Road Garage",
    "county": "leonard",
    "anker": "Belville",
-   "lage_de": "Belville (Westen), Persistence Road",
-   "lage_en": "Belville (west), Persistence Road",
+   "lage_de": "Westen von Belville, Persistence Road, südliches Leonard County nördlich von Vice City",
+   "lage_en": "western Belville, Persistence Road, southern Leonard County north of Vice City",
    "text_de": "Für 7.600 $ in der App „Vice City Real Estate“ ab „Daily Driver“ (Kapitel 2). Im Westen von Belville, nördlich von Vice City. 1 Stellplatz. Der Preis gilt mit BuckMe Gold (20 % Rabatt auf Garagen), ohne kostet sie 9.500 $.",
    "text_en": "For $7,600 in the “Vice City Real Estate” app from “Daily Driver” (chapter 2). In western Belville, north of Vice City. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $9,500.",
    "ab_kapitel": 2,
@@ -251,8 +255,8 @@
    "name": "Vela Rota Drive Garage",
    "county": "mariana",
    "anker": "Capri",
-   "lage_de": "Capri, Vela Rota Drive",
-   "lage_en": "Capri, Vela Rota Drive",
+   "lage_de": "Mitte von Capri, Vela Rota Drive",
+   "lage_en": "central Capri, Vela Rota Drive",
    "text_de": "Für 24.000 $ in der App „Vice City Real Estate“ ab „Daily Driver“ (Kapitel 2). Mitten in Capri. 1 Stellplatz. Der Preis gilt mit BuckMe Gold (20 % Rabatt auf Garagen), ohne kostet sie 30.000 $.",
    "text_en": "For $24,000 in the “Vice City Real Estate” app from “Daily Driver” (chapter 2). In the middle of Capri. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $30,000.",
    "ab_kapitel": 2,
@@ -281,8 +285,8 @@
    "name": "Atlantic Court Garage",
    "county": "vicedale",
    "anker": "Ocean Beach",
-   "lage_de": "Ocean Beach, Vice Beach, Atlantic Court",
-   "lage_en": "Ocean Beach, Vice Beach, Atlantic Court",
+   "lage_de": "Ocean Beach, Vice Beach, Atlantic Court: südlich vom Y Hotel",
+   "lage_en": "Ocean Beach, Vice Beach, Atlantic Court: south of the Y Hotel",
    "text_de": "Die teuerste Garage: 40.000 $ in der App „Vice City Real Estate“ ab „Daily Driver“ (Kapitel 2). In Ocean Beach südlich vom Y Hotel. 1 Stellplatz. Der Preis gilt mit BuckMe Gold (20 % Rabatt auf Garagen), ohne kostet sie 50.000 $.",
    "text_en": "The most expensive garage: $40,000 in the “Vice City Real Estate” app from “Daily Driver” (chapter 2). In Ocean Beach south of the Y Hotel. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $50,000.",
    "ab_kapitel": 2,
@@ -311,8 +315,10 @@
    "name": "Paradise Garage",
    "county": "mariana",
    "anker": "Watson Bay",
-   "lage_de": "Watson Bay (Nordosten), Grassrivers",
-   "lage_en": "Watson Bay (northeast), Grassrivers",
+   "gtadb": "g-l4483",
+   "gtadb_selbst": true,
+   "lage_de": "Watson Bay (Nordosten), Rand der Grassrivers, nordwestlich von Hamlet",
+   "lage_en": "northeastern Watson Bay, edge of the Grassrivers, northwest of Hamlet",
    "text_de": "Extra der Ultimate Edition ab Kapitel 2: Wyman gibt sie dir, der Marker kommt kurz nach „Thrillbillies“. Im Nordosten von Watson Bay am Rand der Grassrivers. 1 Stellplatz mit Waffenspind und Hehler-Ablage, hier steht der ’67 Vapid Dominator Buggy.",
    "text_en": "Ultimate Edition extra from chapter 2: Wyman hands it over, the marker appears shortly after “Thrillbillies”. In northeastern Watson Bay at the edge of the Grassrivers. 1 space with a weapon locker and a stash for stolen goods, the ’67 Vapid Dominator Buggy is parked here.",
    "ab_kapitel": 2,
@@ -327,8 +333,8 @@
    "name": "Shore Court Garage",
    "county": "vicedale",
    "anker": "Ocean Beach",
-   "lage_de": "Ocean Beach, Vice Beach, Shore Drive",
-   "lage_en": "Ocean Beach, Vice Beach, Shore Drive",
+   "lage_de": "Ocean Beach, Vice Beach, Shore Court (Nebenstraße am Shore Drive)",
+   "lage_en": "Ocean Beach, Vice Beach, Shore Court (side street off Shore Drive)",
    "text_de": "Teil des Vintage Vice City Pack (Vorbestellung) ab Kapitel 3: Erst das Einsteigen in den ’55 Vapid Stanier am Ocean View Hotel schaltet sie frei. 1 Stellplatz mit Waffenspind und Ablage für Hehlerware.",
    "text_en": "Part of the Vintage Vice City Pack (pre-order) from chapter 3: it only unlocks once you get into the ’55 Vapid Stanier at the Ocean View Hotel. 1 space with a weapon locker and a stash for stolen goods.",
    "ab_kapitel": 3,
@@ -369,8 +375,8 @@
    "gtadb_selbst": true,
    "lage_de": "Port Gellhorn",
    "lage_en": "Port Gellhorn",
-   "text_de": "Rundstrecke bei Port Gellhorn, freigeschaltet über eine kurze Einführungsmission. Gute Plätze in den Amateur-Rennen „Keep It PG“ öffnen weitere Rennen. 10 Siege hier, im Thrillbilly Mud Club oder auf dem Boone Speedway schalten den Cheat „Repair Vehicle“ frei.",
-   "text_en": "Race track near Port Gellhorn, unlocked through a short introduction mission. Good placings in the amateur “Keep It PG” races open more races. 10 wins here, at the Thrillbilly Mud Club or at Boone Speedway unlock the “Repair Vehicle” cheat.",
+   "text_de": "Rundstrecke bei Port Gellhorn, freigeschaltet über eine kurze Einführungsmission. Gute Plätze in den Amateur-Rennen „Keep It PG“ öffnen weitere Rennen. 10 Siege hier, im Thrillbilly Mud Club oder auf dem Boone Speedway schalten den Cheat „Repair Vehicle“ frei. Der volle Name laut Community-Karte: Gellhorn International Raceway.",
+   "text_en": "Race track near Port Gellhorn, unlocked through a short introduction mission. Good placings in the amateur “Keep It PG” races open more races. 10 wins here, at the Thrillbilly Mud Club or at Boone Speedway unlock the “Repair Vehicle” cheat. Full name per the community map: Gellhorn International Raceway.",
    "ab_kapitel": null,
    "spoiler": false,
    "arten": [
@@ -386,6 +392,8 @@
    "name": "Boone Speedway",
    "county": "vicedale",
    "anker": "Boone Speedway",
+   "gtadb": "g-l1570",
+   "gtadb_selbst": true,
    "lage_de": "Hamlet (Westrand)",
    "lage_en": "Hamlet (western edge)",
    "text_de": "Dirt-Speedway am Westrand von Hamlet, wo die Stadt in die Sümpfe übergeht. Hier laufen Ausscheidungsrennen: Nach jeder Runde fliegt der Langsamste raus. Zählt mit Gellhorn Raceway und Thrillbilly Mud Club für den Cheat „Repair Vehicle“.",
@@ -396,7 +404,7 @@
     "racetrack"
    ],
    "x": 780,
-   "y": 1440,
+   "y": 1439,
    "genau": true
   },
   {
@@ -405,6 +413,8 @@
    "name": "Thrillbilly Mud Club",
    "county": "kelly",
    "anker": "Thrillbilly Mud Club",
+   "gtadb": "g-l512",
+   "gtadb_selbst": true,
    "lage_de": "Kelly County (Inland), Route 32",
    "lage_en": "Kelly County (inland), Route 32",
    "text_de": "Schlammstrecke mit Oval an der Route 32. Billy lädt dich über Wyman ein: nach „Coffee Break“ in Kapitel 2 mit der Mission „Thrillbillies“, für Platz 1 gibt es bis zu 2.500 $. Zählt für den Cheat „Repair Vehicle“.",
@@ -434,7 +444,7 @@
    "spoiler": false,
    "geheim_de": "In der Nähe vibriert der Controller und es piept wie Morsezeichen, die Sterne und Symbole auf Sockel und Pferdeköpfen sind bisher ungelöst.",
    "geheim_en": "Nearby the controller vibrates and something beeps like Morse code, the stars and symbols on the base and horse heads are still unsolved.",
-   "x": 498,
+   "x": 497,
    "y": 531,
    "genau": true
   },
@@ -461,14 +471,16 @@
    "name": "VCIA",
    "county": "vicedale",
    "anker": "VCIA",
-   "lage_de": "Vice-Dale County",
-   "lage_en": "Vice-Dale County",
-   "text_de": "Vice City International Airport, der große Flughafen von Vice-Dale County.",
-   "text_en": "Vice City International Airport, the big airport of Vice-Dale County.",
+   "gtadb": "g-l345",
+   "lage_de": "Westlich von Salton am Westrand von Vice City; VCIA Metro Mover Station in Salton",
+   "lage_en": "west of Salton on the western edge of Vice City; VCIA Metro Mover Station in Salton",
+   "text_de": "Vice City International Airport, der große Flughafen von Vice-Dale County. Auf dem Gelände stehen der Kontrollturm und Hangars von Autograph und Allied Air. Die Stationen mit VCIA im Namen (Metro Mover, Metro und Bahn) liegen laut Community-Karte im Stadtteil Salton östlich des Flughafens.",
+   "text_en": "Vice City International Airport, the big airport of Vice-Dale County. The grounds hold the control tower and hangars of Autograph and Allied Air. According to the community map the stations named after VCIA (Metro Mover, metro and train) are in the Salton district east of the airport.",
    "ab_kapitel": null,
    "spoiler": false,
-   "x": 830,
-   "y": 1184
+   "x": 853,
+   "y": 1175,
+   "genau": true
   },
   {
    "id": "ort-mile-zero-air-station",
@@ -476,8 +488,10 @@
    "name": "Mile Zero Air Station",
    "county": "mariana",
    "anker": "Mile Zero Air Station",
-   "lage_de": "westlich von Key Lento",
-   "lage_en": "west of Key Lento",
+   "gtadb": "g-l354",
+   "gtadb_selbst": true,
+   "lage_de": "Goose Key, westlich von Key Lento",
+   "lage_en": "Goose Key, west of Key Lento",
    "text_de": "Militärbasis westlich von Key Lento mit Jets, Panzern und schweren Hubschraubern. Wer hineinfährt, hat sofort vier Fahndungssterne, dafür ist es einer der wenigen Orte für einen Jet.",
    "text_en": "Military base west of Key Lento with jets, tanks and heavy helicopters. Driving in gets you four wanted stars at once, but it is one of the few places to get a jet.",
    "ab_kapitel": null,
@@ -494,13 +508,12 @@
    "anker": "MacAlister Gold Mine",
    "lage_de": "Bonanza",
    "lage_en": "Bonanza",
-   "text_de": "Goldmine im Gebiet Bonanza im Norden von Leonida, dort liegt auch eine Strecke der Top Fun Drones.",
-   "text_en": "Gold mine in the Bonanza area in the north of Leonida, also home to a Top Fun Drones course.",
+   "text_de": "Goldmine im Gebiet Bonanza im Norden von Leonida, dort liegt auch eine Strecke der Top Fun Drones. Die genaue Stelle ist nicht belegt: Der Pin steht am Namen der Goldmine auf der offiziellen Karte. Die Community-Karte von gtadb.org hat ihren früheren Eintrag für die Goldmine inzwischen in Stone Hills Sawmill umbenannt und führt die Mine nicht mehr eigens.",
+   "text_en": "Gold mine in the Bonanza area in the north of Leonida, also home to a Top Fun Drones course. The exact spot is not confirmed: the pin sits at the gold mine’s name on the official map. The gtadb.org community map has since renamed its former gold mine entry to Stone Hills Sawmill and no longer lists the mine separately.",
    "ab_kapitel": null,
    "spoiler": false,
-   "x": 676,
-   "y": 388,
-   "genau": true
+   "x": 681,
+   "y": 326
   },
   {
    "id": "ort-dawson-dam",
@@ -508,10 +521,12 @@
    "name": "Dawson Dam",
    "county": "lummox",
    "anker": "Tallaloko Lakeside Resort",
+   "gtadb": "g-l1563",
+   "gtadb_selbst": true,
    "lage_de": "East Lummox County",
    "lage_en": "East Lummox County",
-   "text_de": "Staudamm in East Lummox County, zum selben Gebiet gehören Kalaga Reservoir und Lake Tallaloko.",
-   "text_en": "Dam in East Lummox County, Kalaga Reservoir and Lake Tallaloko belong to the same area.",
+   "text_de": "Staudamm in East Lummox County, zum selben Gebiet gehören Kalaga Reservoir und Lake Tallaloko. Gleich daneben, rund 100 m entfernt, verzeichnet die Community-Karte das Kalaga Reservoir.",
+   "text_en": "Dam in East Lummox County, Kalaga Reservoir and Lake Tallaloko belong to the same area. Right next to it, about 100 m away, the community map marks the Kalaga Reservoir.",
    "ab_kapitel": null,
    "spoiler": false,
    "geheim_de": "Am nahen Mount Kalaga liegt ein Meteorit in einem Krater.",
@@ -526,14 +541,17 @@
    "name": "Allied Crystal",
    "county": "kelly",
    "anker": "Allied Crystal",
-   "lage_de": "Ambrosia",
-   "lage_en": "Ambrosia",
+   "gtadb": "g-l399",
+   "gtadb_selbst": true,
+   "lage_de": "Ambrosia (Süden): Zuckermühle mit Silos und Lagerhallen; das Allied Crystal Stadium liegt im Norden der Stadt",
+   "lage_en": "southern Ambrosia: sugar mill with silos and warehouses; Allied Crystal Stadium sits in the north of town",
    "text_de": "Zuckerraffinerie in Ambrosia, Revier einer Biker-Gang und Strecke der Top Fun Drones.",
    "text_en": "Sugar refinery in Ambrosia, turf of a biker gang and a Top Fun Drones course.",
    "ab_kapitel": null,
    "spoiler": false,
-   "x": 811,
-   "y": 763
+   "x": 788,
+   "y": 755,
+   "genau": true
   },
   {
    "id": "ort-lake-leonida",
@@ -541,6 +559,8 @@
    "name": "Lake Leonida",
    "county": "leonard",
    "anker": "Lake Leonida",
+   "gtadb": "g-l1000",
+   "gtadb_selbst": true,
    "lage_de": "North Leonard County",
    "lage_en": "North Leonard County",
    "text_de": "See in North Leonard County, rundherum Farmland. Nördlich davon liegt One-Eyed Willie’s Auto Shop.",
@@ -557,16 +577,18 @@
    "name": "Mount Kalaga National Park",
    "county": "lummox",
    "anker": "Mount Kalaga National Park",
-   "lage_de": "South West Lummox County",
-   "lage_en": "South West Lummox County",
-   "text_de": "Nationalpark rund um den Mount Kalaga, eine der sechs offiziellen Regionen. Jagdrevier auch für legendäre Tiere, den Berg kannst du besteigen.",
-   "text_en": "National park around Mount Kalaga, one of the six official regions. Hunting ground for legendary animals too, and you can climb the mountain.",
+   "gtadb": "g-l3817",
+   "lage_de": "South West Lummox County, Besucherzentrum nordnordöstlich vom Gipfel des Mount Kalaga",
+   "lage_en": "South West Lummox County, visitor center north-northeast of the Mount Kalaga summit",
+   "text_de": "Nationalpark rund um den Mount Kalaga, eine der sechs offiziellen Regionen. Jagdrevier auch für legendäre Tiere, den Berg kannst du besteigen. Im Park liegen das Besucherzentrum und der Laden Killtelligence Provisions.",
+   "text_en": "National park around Mount Kalaga, one of the six official regions. Hunting ground for legendary animals too, and you can climb the mountain. The park holds the visitor center and the Killtelligence Provisions store.",
    "ab_kapitel": null,
    "spoiler": false,
    "geheim_de": "Auf dem Gipfel liegt ein rätselhafter Steinkreis.",
    "geheim_en": "A puzzling stone circle sits on the summit.",
-   "x": 718,
-   "y": 449
+   "x": 766,
+   "y": 398,
+   "genau": true
   },
   {
    "id": "ort-richard-barebone-state-park",
@@ -574,10 +596,10 @@
    "name": "Richard Barebone State Park",
    "county": "leonard",
    "anker": "Richard Barebone State Park",
-   "lage_de": "North Leonard County",
-   "lage_en": "North Leonard County",
-   "text_de": "State Park in North Leonard County, im Nordosten von Leonida.",
-   "text_en": "State park in North Leonard County, in the northeast of Leonida.",
+   "lage_de": "North Leonard County oder Lummox County (Grenzlage)",
+   "lage_en": "North Leonard County or Lummox County (on the border)",
+   "text_de": "State Park im Nordosten von Leonida, an der Grenze von North Leonard County und Lummox County. Zu welchem County er zählt, ist offen: Die bisherigen Angaben nennen North Leonard County, die Community-Karte von gtadb.org nennt Lummox County.",
+   "text_en": "State park in the northeast of Leonida, on the border of North Leonard County and Lummox County. Which county it belongs to is open: earlier reports say North Leonard County, the gtadb.org community map says Lummox County.",
    "ab_kapitel": null,
    "spoiler": false,
    "x": 1085,
@@ -590,14 +612,16 @@
    "name": "Hamlet Correctional Facility",
    "county": "vicedale",
    "anker": "Hamlet Correctional Institution",
-   "lage_de": "Hamlet",
-   "lage_en": "Hamlet",
+   "gtadb": "g-l1129",
+   "lage_de": "Hamlet (Westen), Haupttor an der Ostseite der Anlage",
+   "lage_en": "western Hamlet, main gate on the east side of the compound",
    "text_de": "Das Gefängnis, in dem Lucia sitzt, betrieben vom Leonida Department of Corrections. Liegt in Hamlet südwestlich von Vice City, am Festlandende des Damms zu den Keys; in Kapitel 1 holt Jason sie hier ab.",
    "text_en": "The prison where Lucia is held, run by the Leonida Department of Corrections. It lies in Hamlet southwest of Vice City, at the mainland end of the causeway to the Keys; in chapter 1 Jason picks her up here.",
    "ab_kapitel": 1,
    "spoiler": false,
-   "x": 807,
-   "y": 1403
+   "x": 822,
+   "y": 1396,
+   "genau": true
   },
   {
    "id": "ort-ocean-view-hotel",
@@ -605,8 +629,10 @@
    "name": "Ocean View Hotel",
    "county": "vicedale",
    "anker": "Ocean Beach",
-   "lage_de": "Ocean Beach, Vice Beach",
-   "lage_en": "Ocean Beach, Vice Beach",
+   "gtadb": "g-l36",
+   "gtadb_selbst": true,
+   "lage_de": "Ocean Beach, Vice Beach, Shore Drive",
+   "lage_en": "Ocean Beach, Vice Beach, Shore Drive",
    "text_de": "Kurz nach der Ankunft in Vice City (Kapitel 3) erscheint hier der Marker für den ’55 Vapid Stanier aus dem Vintage Vice City Pack (Vorbestellung). Erst das Einsteigen schaltet die Shore Court Garage und die Outfits frei.",
    "text_en": "Shortly after you arrive in Vice City (chapter 3), the marker for the ’55 Vapid Stanier from the Vintage Vice City Pack (pre-order) appears here. Only getting in unlocks the Shore Court Garage and the outfits.",
    "ab_kapitel": 3,
@@ -614,8 +640,8 @@
    "arten": [
     "hotel"
    ],
-   "x": 1295,
-   "y": 1032,
+   "x": 1294,
+   "y": 1031,
    "genau": true
   },
   {
@@ -643,6 +669,8 @@
    "name": "Rideout Customs",
    "county": "vicedale",
    "anker": "Crosstown",
+   "gtadb": "g-l2375",
+   "gtadb_selbst": true,
    "lage_de": "Crosstown, Vice City",
    "lage_en": "Crosstown, Vice City",
    "text_de": "Mod Shop für Donks, Felgen und Interieurs in Crosstown, nur mit der Ultimate Edition geöffnet, ab Kapitel 1. Im Karten-Index unter Fahrzeuge, Mod Shops.",
@@ -685,6 +713,8 @@
    "name": "Stock 305",
    "county": "vicedale",
    "anker": "Stockyard",
+   "gtadb": "g-l1488",
+   "gtadb_selbst": true,
    "lage_de": "Stockyard, Vice City",
    "lage_en": "Stockyard, Vice City",
    "text_de": "Streetwear-Laden in Stockyard, Extra der Ultimate Edition ab Kapitel 1. Im Karten-Index unter Style, Casual & Street. Drinnen hängt das Poster „Say Sorry, Be Vice“.",
@@ -705,17 +735,20 @@
    "name_en": "Moses (workshop)",
    "county": "kelly",
    "anker": "Port Gellhorn",
-   "lage_de": "Port Gellhorn",
-   "lage_en": "Port Gellhorn",
-   "text_de": "Moses’ Werkstatt in Port Gellhorn, laut zwei Quellen das Geschäft Watkins Auto Parts. Ab der Mission „Moses“ in Kapitel 2 registriert er Autos ohne Tracker als Personal Vehicle (die erste Registrierung ist gratis) und kauft solche Autos an, für rund 1.000 bis 2.000 $ pro Auto.",
-   "text_en": "Moses’ workshop in Port Gellhorn, according to two sources the business Watkins Auto Parts. From the mission “Moses” in chapter 2 he registers cars without a tracker as personal vehicles (the first registration is free) and buys such cars, for around $1,000 to $2,000 each.",
+   "gtadb": "g-l348",
+   "gtadb_selbst": true,
+   "lage_de": "Port Gellhorn, Watkins Auto Parts (mit Pay ’n’ Spray)",
+   "lage_en": "Port Gellhorn, Watkins Auto Parts (with Pay ’n’ Spray)",
+   "text_de": "Moses’ Werkstatt in Port Gellhorn, laut zwei Quellen das Geschäft Watkins Auto Parts. Ab der Mission „Moses“ in Kapitel 2 registriert er Autos ohne Tracker als Personal Vehicle (die erste Registrierung ist gratis) und kauft solche Autos an, für rund 1.000 bis 2.000 $ pro Auto. Die Werkstatt ist zugleich ein Pay ’n’ Spray. Mit der App WAiNK prüfst du vorher, ob ein Auto einen Tracker hat.",
+   "text_en": "Moses’ workshop in Port Gellhorn, according to two sources the business Watkins Auto Parts. From the mission “Moses” in chapter 2 he registers cars without a tracker as personal vehicles (the first registration is free) and buys such cars, for around $1,000 to $2,000 each. The shop doubles as a Pay ’n’ Spray. Use the WAiNK app first to check whether a car has a tracker.",
    "ab_kapitel": 2,
    "spoiler": false,
    "arten": [
     "carshop"
    ],
-   "x": 430,
-   "y": 729
+   "x": 439,
+   "y": 761,
+   "genau": true
   },
   {
    "id": "ort-shitzu-squalo",
@@ -740,8 +773,8 @@
    "anker": "Port Gellhorn",
    "gtadb": "g-l629",
    "gtadb_selbst": true,
-   "lage_de": "Port Gellhorn",
-   "lage_en": "Port Gellhorn",
+   "lage_de": "Port Gellhorn, an der Interstate 404",
+   "lage_en": "Port Gellhorn, on Interstate 404",
    "text_de": "Heruntergekommener Stripclub unter roter Neonschrift in Port Gellhorn, der günstigste der drei Clubs. Mehrere Bühnen, Privattänze, dazu ein Billard-Gegner. Verpasst du ihn bis Ende Kapitel 2, öffnet der Club später wieder.",
    "text_en": "Run-down strip club under a red neon sign in Port Gellhorn, the cheapest of the three clubs. Several stages, private dances and a pool opponent. If you miss him by the end of chapter 2, the club reopens later.",
    "ab_kapitel": null,
@@ -759,10 +792,12 @@
    "name": "NINE1NINE",
    "county": "vicedale",
    "anker": "Crosstown",
-   "lage_de": "Crosstown (Süden), nördlich von Downtown",
-   "lage_en": "Crosstown (south), north of Downtown",
-   "text_de": "Mischung aus Nachtclub und Stripclub mit VIP-Lounges, Privattänze kosten rund 300 $.",
-   "text_en": "Mix of nightclub and strip club with VIP lounges, private dances cost around $300.",
+   "gtadb": "g-l190",
+   "gtadb_selbst": true,
+   "lage_de": "Grenze von Crosstown und Downtown, Vice City",
+   "lage_en": "border of Crosstown and Downtown, Vice City",
+   "text_de": "Mischung aus Nachtclub und Stripclub mit VIP-Lounges, Privattänze kosten rund 300 $. Er liegt an der Grenze zweier Viertel: Guides zählen ihn zu Crosstown, die Community-Karte von gtadb.org zu Downtown.",
+   "text_en": "Mix of nightclub and strip club with VIP lounges, private dances cost around $300. It sits on the border of two districts: guides place it in Crosstown, the gtadb.org community map in Downtown.",
    "ab_kapitel": null,
    "spoiler": false,
    "arten": [
@@ -771,8 +806,8 @@
    ],
    "geheim_de": "Im Waschraum, letzte Kabine, hängt eines der QR-Plakate für „The Final Flush“.",
    "geheim_en": "In the restroom, last stall, hangs one of the QR posters for “The Final Flush”.",
-   "x": 1027,
-   "y": 1049,
+   "x": 1026,
+   "y": 1047,
    "genau": true
   },
   {
@@ -781,8 +816,10 @@
    "name": "Jack of Hearts",
    "county": "vicedale",
    "anker": "Crosstown",
-   "lage_de": "Crosstown (Norden), südlich von La Perle",
-   "lage_en": "Crosstown (north), south of La Perle",
+   "gtadb": "g-l172",
+   "gtadb_selbst": true,
+   "lage_de": "Crosstown (Norden), Mirimar Drive, südlich von La Perle",
+   "lage_en": "northern Crosstown, Mirimar Drive, south of La Perle",
    "text_de": "Boobie Ikes Hip-Hop-Stripclub mit dem Studio von Only Raw Records, der teuerste Club (Privattanz rund 1.000 $). Erster Besuch durch den Hintereingang in „Welcome to Vice City“ (Kapitel 3). Oben im Studioflur hängt ein Plakat für den Podcast „The Sniper of La Perle“.",
    "text_en": "Boobie Ike’s hip-hop strip club with the Only Raw Records studio, the most expensive club (private dance around $1,000). First visit through the back door in “Welcome to Vice City” (chapter 3). Upstairs in the studio corridor hangs a poster for the podcast “The Sniper of La Perle”.",
    "ab_kapitel": 3,
@@ -790,8 +827,9 @@
    "arten": [
     "stripclub"
    ],
-   "x": 1045,
-   "y": 1027
+   "x": 1026,
+   "y": 975,
+   "genau": true
   },
   {
    "id": "ort-king-gator-adventure-golf",
@@ -799,6 +837,8 @@
    "name": "King Gator Adventure Golf",
    "county": "kelly",
    "anker": "Buckskin Swamp",
+   "gtadb": "g-l3785",
+   "gtadb_selbst": true,
    "lage_de": "Buckskin Swamp",
    "lage_en": "Buckskin Swamp",
    "text_de": "Minigolfanlage in Buckskin Swamp, Zugang über den Süden des Gebiets. Hier und in Frontier Adventure Golf laufen die Challenges „Golf Rookie“ und „Golf Pro“; für 100 % brauchst du zwei der drei Minigolfplätze.",
@@ -856,7 +896,7 @@
    "name": "Leaf Links Golf Club",
    "county": "vicedale",
    "anker": "Leaf Links",
-   "gtadb": "g-l431",
+   "gtadb": "g-l533",
    "gtadb_selbst": true,
    "lage_de": "Leaf Links, Vice City",
    "lage_en": "Leaf Links, Vice City",
@@ -867,8 +907,8 @@
    "arten": [
     "golf"
    ],
-   "x": 1168,
-   "y": 863,
+   "x": 1154,
+   "y": 843,
    "genau": true
   },
   {
@@ -895,8 +935,10 @@
    "name": "Skeeter’s",
    "county": "vicedale",
    "anker": "Hamlet",
-   "lage_de": "Hamlet (Süden)",
-   "lage_en": "Hamlet (south)",
+   "gtadb": "g-l4719",
+   "gtadb_selbst": true,
+   "lage_de": "Hamlet (Süden), rund 350 m südlich der Polizeiwache von Hamlet",
+   "lage_en": "southern Hamlet, about 350 m south of the Hamlet police station",
    "text_de": "Bar am Südrand von Hamlet mit einem Billard-Gegner (Spiel für 100 $).",
    "text_en": "Bar on the southern edge of Hamlet with a pool opponent (game for $100).",
    "ab_kapitel": null,
@@ -906,8 +948,9 @@
    ],
    "geheim_de": "Hier hängt einer von Kirks Flyern zur Suche nach dem Skunk Ape.",
    "geheim_en": "One of Kirk’s flyers about the Skunk Ape hunt hangs here.",
-   "x": 800,
-   "y": 1431
+   "x": 831,
+   "y": 1492,
+   "genau": true
   },
   {
    "id": "ort-zotico-s",
@@ -915,6 +958,7 @@
    "name": "Zotico’s",
    "county": "vicedale",
    "anker": "Tisha-Wocka Flea Market",
+   "gtadb": "g-l1006",
    "lage_de": "Balsero (Tisha-Wocka Flea Market)",
    "lage_en": "Balsero (Tisha-Wocka Flea Market)",
    "text_de": "Imbiss am Tisha-Wocka Flea Market in Balsero mit einem Billard-Gegner. Mit Skeeter’s eine der zwei Billard-Stationen in Vice-Dale County, gut für die Challenge „Pool Streak“.",
@@ -924,8 +968,9 @@
    "arten": [
     "restaurant"
    ],
-   "x": 816,
-   "y": 1037
+   "x": 812,
+   "y": 1023,
+   "genau": true
   },
   {
    "id": "ort-the-thirsty-wolf",
@@ -976,8 +1021,8 @@
    "anker": "Key Lento",
    "gtadb": "g-l4395",
    "gtadb_selbst": true,
-   "lage_de": "Key Lento (Süden)",
-   "lage_en": "Key Lento (south)",
+   "lage_de": "Key Lento, ganz im Süden",
+   "lage_en": "Key Lento, at the very southern tip",
    "text_de": "Dein erster Hehler ab „Lab Fees“ in Kapitel 1. Brian nimmt Drogen, Schmuck und markierte Scheine, zahlt aber wenig und später: Du legst die Ware in eine Ablage, das Geld kommt erst in den Briefkasten vor Jasons Haus, später aufs BuckMe-Konto. Nach Kapitel 1 nicht mehr nutzbar.",
    "text_en": "Your first fence from “Lab Fees” in chapter 1. Brian takes drugs, jewelry and marked bills but pays little and late: you leave the goods in a drop box, the money first lands in the mailbox outside Jason’s house, later in the BuckMe account. Not usable after chapter 1.",
    "ab_kapitel": 1,
@@ -996,8 +1041,8 @@
    "name_en": "Donnie’s Trailer (fence)",
    "county": "mariana",
    "anker": "Key Lento",
-   "lage_de": "Key Lento",
-   "lage_en": "Key Lento",
+   "lage_de": "Key Lento (Norden), gegenüber dem Laden Nifty Threads Island Wear",
+   "lage_en": "northern Key Lento, across from the Nifty Threads Island Wear shop",
    "text_de": "Zweiter Hehler in Kapitel 1 ab „Clean Up After Donnie“, zahlt wie Brian wenig und später über eine Ablage. Nach „Swamped“ fällt er weg.",
    "text_en": "Second fence in chapter 1 from “Clean Up After Donnie”, like Brian he pays little and late through a drop box. He is gone after “Swamped”.",
    "ab_kapitel": 1,
@@ -1017,8 +1062,8 @@
    "anker": "Port Gellhorn",
    "gtadb": "g-l3957",
    "gtadb_selbst": true,
-   "lage_de": "Port Gellhorn",
-   "lage_en": "Port Gellhorn",
+   "lage_de": "Port Gellhorn, Dunk’s Trailer",
+   "lage_en": "Port Gellhorn, Dunk’s Trailer",
    "text_de": "Hehler in Port Gellhorn ab „Slam Dunk“ in Kapitel 2. Die Ablage ist der Kofferraum seines Autos, bezahlt wird später. Während der Story zeitweise weg, kommt aber zurück.",
    "text_en": "Fence in Port Gellhorn from “Slam Dunk” in chapter 2. The drop box is the trunk of his car, payment comes later. He is away for part of the story but comes back.",
    "ab_kapitel": 2,
@@ -1037,8 +1082,10 @@
    "name_en": "Tyrone (fence)",
    "county": "vicedale",
    "anker": "La Perle",
-   "lage_de": "La Perle, Vice City",
-   "lage_en": "La Perle, Vice City",
+   "gtadb": "g-l171",
+   "gtadb_selbst": true,
+   "lage_de": "La Perle, Vice City, Wohnhaus nördlich von Crosstown",
+   "lage_en": "La Perle, Vice City, residential building north of Crosstown",
    "text_de": "Hehler in La Perle ab „Here, Kitty Kitty“ in Kapitel 3. Bester Abnehmer für Drogen und zahlt sofort bar.",
    "text_en": "Fence in La Perle from “Here, Kitty Kitty” in chapter 3. Best buyer for drugs and pays cash on the spot.",
    "ab_kapitel": 3,
@@ -1046,8 +1093,9 @@
    "arten": [
     "fence"
    ],
-   "x": 1009,
-   "y": 958
+   "x": 1011,
+   "y": 952,
+   "genau": true
   },
   {
    "id": "ort-yasmani",
@@ -1056,8 +1104,10 @@
    "name_en": "Yasmani (fence)",
    "county": "vicedale",
    "anker": "Little Cuba",
-   "lage_de": "Little Cuba, Vice City",
-   "lage_en": "Little Cuba, Vice City",
+   "gtadb": "g-l3131",
+   "gtadb_selbst": true,
+   "lage_de": "Little Cuba, Vice City: Vape & Smoke Shop",
+   "lage_en": "Little Cuba, Vice City: Vape & Smoke Shop",
    "text_de": "Hehler in Little Cuba ab „Boobie Time“ in Kapitel 3. Bester Abnehmer für Schmuck und markierte Scheine, zahlt sofort. Ab dem Treffen mit ihm kannst du Beute auch aus deiner Garage verkaufen.",
    "text_en": "Fence in Little Cuba from “Boobie Time” in chapter 3. Best buyer for jewelry and marked bills, pays on the spot. After meeting him you can also sell loot from your garage.",
    "ab_kapitel": 3,
@@ -1065,8 +1115,9 @@
    "arten": [
     "fence"
    ],
-   "x": 978,
-   "y": 1104
+   "x": 971,
+   "y": 1088,
+   "genau": true
   },
   {
    "id": "ort-randy",
@@ -1075,17 +1126,20 @@
    "name_en": "Randy (vehicle fence)",
    "county": "vicedale",
    "anker": "Balsero",
-   "lage_de": "Balsero, Vice City",
-   "lage_en": "Balsero, Vice City",
-   "text_de": "Autohändler in Balsero, der als Fahrzeug-Hehler bestimmte teure Autos mit Advanced Tracker ankauft und eine Wunschliste führt. Ab Kapitel 3. Kaufen kannst du dort nichts: Einen normalen Autohandel gibt es im Spiel nicht.",
-   "text_en": "Car dealer in Balsero who acts as a vehicle fence, buying certain high-end cars with an Advanced Tracker and keeping a wish list. From chapter 3. You cannot buy anything there: the game has no regular car dealership.",
+   "gtadb": "g-l3743",
+   "gtadb_selbst": true,
+   "lage_de": "Tisha-Wocka (bei Balsero), Vice City",
+   "lage_en": "Tisha-Wocka (near Balsero), Vice City",
+   "text_de": "Autohändler in Balsero, der als Fahrzeug-Hehler bestimmte teure Autos mit Advanced Tracker ankauft und eine Wunschliste führt. Ab Kapitel 3. Kaufen kannst du dort nichts: Einen normalen Autohandel gibt es im Spiel nicht. Freigeschaltet mit „Clonin’ Keys, Makin’ GS“ in Kapitel 3.",
+   "text_en": "Car dealer in Balsero who acts as a vehicle fence, buying certain high-end cars with an Advanced Tracker and keeping a wish list. From chapter 3. You cannot buy anything there: the game has no regular car dealership. Unlocked with “Clonin’ Keys, Makin’ GS” in chapter 3.",
    "ab_kapitel": 3,
    "spoiler": false,
    "arten": [
     "fence"
    ],
-   "x": 862,
-   "y": 1034
+   "x": 829,
+   "y": 1011,
+   "genau": true
   },
   {
    "id": "ort-key-lento-police-impound",
@@ -1115,8 +1169,8 @@
    "county": "vicedale",
    "anker": "Hamlet",
    "gtadb": "g-l3252",
-   "lage_de": "Hamlet, Penny Bun Street",
-   "lage_en": "Hamlet, Penny Bun Street",
+   "lage_de": "Hamlet, Penny Bun Street (die Community-Karte nennt für die Wache die Route 61)",
+   "lage_en": "Hamlet, Penny Bun Street (the community map gives Route 61 for the station)",
    "text_de": "Abschlepphof neben der Polizeiwache von Hamlet. In Kapitel 1 holen Jason und Cal hier in „Unwanted Attention“ ein Auto für Brian. Rückholung später per Scooter Bros oder gratis über den Zaun, dann mit Fahndungssternen.",
    "text_en": "Impound lot next to the Hamlet police station. In chapter 1 Jason and Cal recover a car for Brian here in “Unwanted Attention”. Later you retrieve cars through Scooter Bros or for free over the fence, with wanted stars.",
    "ab_kapitel": 1,
@@ -1125,7 +1179,7 @@
     "police",
     "parkplatz"
    ],
-   "x": 829,
+   "x": 826,
    "y": 1456,
    "genau": true
   },
@@ -1196,6 +1250,8 @@
    "name": "Electric Fang Tattoo",
    "county": "vicedale",
    "anker": "Stockyard",
+   "gtadb": "g-l1482",
+   "gtadb_selbst": true,
    "lage_de": "Stockyard, Vice City",
    "lage_en": "Stockyard, Vice City",
    "text_de": "Tattoostudio mit über 50 Motiven des Kollektivs FAILE, Extra der Ultimate Edition ab Kapitel 1. Im Karten-Index unter Style, Tattoos.",
@@ -1215,6 +1271,8 @@
    "name": "Sara’s Unisex Salon",
    "county": "vicedale",
    "anker": "Hamlet",
+   "gtadb": "g-l360",
+   "gtadb_selbst": true,
    "lage_de": "Hamlet",
    "lage_en": "Hamlet",
    "text_de": "Friseur mit Signature-Looks, Bärten für Jason sowie Make-up und Nägeln für Lucia, Extra der Ultimate Edition. Im Karten-Index unter Style, Hair & Beauty; ab Kapitel 2 kommen weitere Looks dazu.",
@@ -1234,6 +1292,8 @@
    "name": "Marshland Animal Park",
    "county": "mariana",
    "anker": "Watson Bay",
+   "gtadb": "g-l4596",
+   "gtadb_selbst": true,
    "lage_de": "Watson Bay, nordwestlich von Hamlet",
    "lage_en": "Watson Bay, northwest of Hamlet",
    "text_de": "Tierpark nordwestlich von Hamlet mit exotischen Arten, praktisch für Einträge im Tier-Journal. Auch eine Strecke der Top Fun Drones.",
@@ -1319,14 +1379,16 @@
    "name": "Bigfoot / Skunk Ape",
    "county": "mariana",
    "anker": "Cottonmouth Lake",
+   "gtadb": "g-l3748",
    "lage_de": "Gullet Marsh, Cottonmouth Lake (Grassrivers)",
    "lage_en": "Gullet Marsh, Cottonmouth Lake (Grassrivers)",
    "text_de": "Flyer ab Kapitel 1, etwa bei Skeeter’s in Hamlet, führen zu Kirk. Seine Reihe beginnt mit „Search for the Skunk Ape“ und endet in Kapitel 2 mit „Mr. Mangrove“ (nur Lucia), nur nachts. Belohnung: das Betäubungsgewehr Mister Mangrove Laird 350, dazu 10.000 $, wenn du am Ende auf den Skunk Ape schießt.",
    "text_en": "Flyers from chapter 1, for example at Skeeter’s in Hamlet, lead to Kirk. His chain starts with “Search for the Skunk Ape” and ends in chapter 2 with “Mr. Mangrove” (Lucia only), night only. Reward: the Mister Mangrove Laird 350 tranquilizer rifle, plus $10,000 if you shoot the Skunk Ape at the end.",
    "ab_kapitel": 1,
    "spoiler": true,
-   "x": 736,
-   "y": 1603
+   "x": 741,
+   "y": 1584,
+   "genau": true
   },
   {
    "id": "geheimnis-dexters-apartment",
@@ -1351,10 +1413,10 @@
    "name_en": "Paul Walker’s Eclipse",
    "county": "vicedale",
    "anker": "Vespucci Island",
-   "lage_de": "Vespucci Island (Rialto Islands)",
-   "lage_en": "Vespucci Island (Rialto Islands)",
-   "text_de": "In einer Villa-Garage auf Vespucci Island steht der grüne Maibatsu ’97 Penumbra FF, Brians Auto aus dem ersten Fast & Furious. Garage aufbrechen, Auto kurzschließen und behalten. Im Kofferraum soll manchmal eine Schlange sitzen (Toy Story), das ist nicht gesichert.",
-   "text_en": "A villa garage on Vespucci Island holds the green Maibatsu ’97 Penumbra FF, Brian’s car from the first Fast & Furious. Break into the garage, hotwire the car and keep it. A snake is said to sit in the trunk sometimes (Toy Story), which is not confirmed.",
+   "lage_de": "Vespucci Island in den Rialto Islands, westlich von Vice Beach",
+   "lage_en": "Vespucci Island in the Rialto Islands, west of Vice Beach",
+   "text_de": "In einer Villa-Garage auf Vespucci Island steht der grüne Maibatsu ’97 Penumbra FF, Brians Auto aus dem ersten Fast & Furious. Garage aufbrechen, Auto kurzschließen und behalten. Im Kofferraum soll manchmal eine Schlange sitzen (Toy Story), das ist nicht gesichert. Behalten kannst du ihn, sobald du ab Kapitel 2 Autos registrieren lassen kannst.",
+   "text_en": "A villa garage on Vespucci Island holds the green Maibatsu ’97 Penumbra FF, Brian’s car from the first Fast & Furious. Break into the garage, hotwire the car and keep it. A snake is said to sit in the trunk sometimes (Toy Story), which is not confirmed. You can keep it once registering cars opens up in chapter 2.",
    "ab_kapitel": null,
    "spoiler": true,
    "x": 1153,
@@ -1366,14 +1428,16 @@
    "name": "Lucky Dog",
    "county": "mariana",
    "anker": "Gambit Bay",
+   "gtadb": "g-l3450",
    "lage_de": "Gambit Bay, Key Lento",
    "lage_en": "Gambit Bay, Key Lento",
    "text_de": "Weit hinausschwimmen und warten, bis du Bellen hörst: Ein Hund auf einem Jetski nimmt dich mit auf seine Insel und gräbt eine Geldbörse mit rund 1.200 $ und eine Sonnenbrille aus. Geht jederzeit, am einfachsten in der Gambit Bay.",
    "text_en": "Swim far out and wait until you hear barking: a dog on a jet ski takes you to his island and digs up a wallet with around $1,200 and sunglasses. Possible at any time, easiest in Gambit Bay.",
    "ab_kapitel": null,
    "spoiler": true,
-   "x": 840,
-   "y": 1647
+   "x": 812,
+   "y": 1630,
+   "genau": true
   },
   {
    "id": "geheimnis-red-dead-roman",
@@ -1468,14 +1532,16 @@
    "name_en": "Ghost ship at St. Lucia Lighthouse",
    "county": "leonard",
    "anker": "Little Hardin Island",
+   "gtadb": "g-l3422",
    "lage_de": "Little Hardin Island (Nordseite)",
    "lage_en": "Little Hardin Island (north side)",
    "text_de": "Nachts nach Mitternacht per Boot zum St. Lucia Lighthouse: Mit dem Fernglas siehst du oben zwei Geister streiten. In der Ruine westlich liegt Franks Logbuch am Kamin. Mit der Tauchausrüstung vom Boot am Steg nach Osten in den Nebel, am Wrack liegt das Cursed Knife. Gegen 1:30 Uhr zeigt sich vom Turm aus das Geisterschiff; bei Tagesanbruch ist alles vorbei.",
    "text_en": "At night after midnight take a boat to St. Lucia Lighthouse: through binoculars you see two ghosts arguing at the top. Frank’s logbook lies by the fireplace in the ruin to the west. With the scuba gear from the boat at the dock head east into the fog, the Cursed Knife lies at the wreck. Around 1:30 a.m. the ghost ship shows up from the tower; at dawn it is over.",
    "ab_kapitel": null,
    "spoiler": true,
-   "x": 1149,
-   "y": 499
+   "x": 1163,
+   "y": 452,
+   "genau": true
   },
   {
    "id": "geheimnis-marbelle-hotel",
@@ -1483,14 +1549,17 @@
    "name": "Marbelle Hotel",
    "county": "vicedale",
    "anker": "Crosstown",
+   "gtadb": "g-l1690",
+   "gtadb_selbst": true,
    "lage_de": "Crosstown (Süden), Vice City, NW 8th Street",
    "lage_en": "Crosstown (south), Vice City, NW 8th Street",
    "text_de": "Vernageltes Hotel mit Verkaufsschild nahe NINE1NINE, eine Silent-Hill-Anspielung. Durch die offene Hintertür nach oben, bis sich eine Tür von selbst öffnet: Licht aus, rote Zeichen, Flüstern, danach liegt Vice City im Nebel. Im Tresor im Erdgeschoss liegen Bargeld und die Uhr Crowex Ambassador „Breakfast“.",
    "text_en": "Boarded-up hotel with a for sale sign near NINE1NINE, a Silent Hill reference. Go through the open back door and upstairs until a door opens by itself: lights out, red symbols, whispers, and afterwards Vice City lies in fog. The ground floor safe holds cash and the Crowex Ambassador “Breakfast” watch.",
    "ab_kapitel": null,
    "spoiler": true,
-   "x": 1060,
-   "y": 1027
+   "x": 1029,
+   "y": 1029,
+   "genau": true
   },
   {
    "id": "geheimnis-portal-ins-alte-vice-city",
@@ -1558,7 +1627,7 @@
     "nightclub"
    ],
    "x": 1017,
-   "y": 1050,
+   "y": 1049,
    "genau": true
   },
   {
@@ -1599,6 +1668,8 @@
    "name": "McKittrick Farm",
    "county": "kelly",
    "anker": "Frogswater",
+   "gtadb": "g-l4397",
+   "gtadb_selbst": true,
    "lage_de": "Frogswater",
    "lage_en": "Frogswater",
    "text_de": "Der Flyer „Pilot Wanted“ am Starlet Motel startet in Kapitel 2 Kyles Strangers-&-Freaks-Reihe auf der McKittrick Farm. In „Buddy?“ verwandelt sich Kyle wie der Red Hulk: Verschonst du ihn, entkommt er mit einem Hulk-Sprung, sonst gibt es 5.000 $.",
@@ -1635,8 +1706,8 @@
    "anker": "Port Gellhorn",
    "lage_de": "Bei Port Gellhorn",
    "lage_en": "Near Port Gellhorn",
-   "text_de": "Schießstand mit 6 Parcours. Beim Personal kaufst du für 5 $ den Haftungsverzicht (Waiver Pass), dann öffnen die Challenges. Hier gibt es 24 der 42 Goldmedaillen (je Parcours 4); diese Aufteilung nennt bisher nur eine Quelle. Die genaue Stelle ist nicht belegt: Der Pin steht nur beim Ortsnamen Port Gellhorn, die Anlage liegt laut Guides nordöstlich der Stadt.",
-   "text_en": "Shooting range with 6 courses. Buy the liability waiver (Waiver Pass) from the staff for $5 and the challenges open up. 24 of the 42 gold medals are here (4 per course); only one source gives this split so far. The exact spot is not confirmed: the pin only sits near the place name Port Gellhorn, guides put the range northeast of the town.",
+   "text_de": "Schießstand mit 6 Parcours. Beim Personal kaufst du für 5 $ den Haftungsverzicht (Waiver Pass), dann öffnen die Challenges. Hier gibt es 24 der 42 Goldmedaillen (je Parcours 4); diese Aufteilung nennt bisher nur eine Quelle. Die genaue Stelle ist nicht belegt: Der Pin steht nur beim Ortsnamen Port Gellhorn, die Anlage liegt laut Guides nordöstlich der Stadt. Die Medaillen aller Schießstände schalten Cheats frei: 25 in Bronze oder besser Max Ammo, 25 in Silber oder besser Infinite Ammo, 25 in Gold No Reload.",
+   "text_en": "Shooting range with 6 courses. Buy the liability waiver (Waiver Pass) from the staff for $5 and the challenges open up. 24 of the 42 gold medals are here (4 per course); only one source gives this split so far. The exact spot is not confirmed: the pin only sits near the place name Port Gellhorn, guides put the range northeast of the town. Medals from all ranges unlock cheats: 25 at bronze or better for Max Ammo, 25 at silver or better for Infinite Ammo, 25 at gold for No Reload.",
    "ab_kapitel": null,
    "spoiler": false,
    "arten": [
@@ -1646,7 +1717,7 @@
    "y": 746
   }
  ],
- "stand": "2026-11-26",
+ "stand": "2026-11-29",
  "ketten": [
   {
    "id": "wissen-kleidung",
@@ -1656,8 +1727,8 @@
     "clothes",
     "shoes"
    ],
-   "text_de": "67 Kleidungsläden in fünf Rubriken: Casual & Street 17 (Slinger 6, This / That 4, Mid 3, je einmal Suburban, Urban Legendz, Drip Drops und Stock 305 mit der Ultimate Edition), Sportswear 11 (Alpha Sports 6, Endzone 4, Eris 1), Formal 10 (u. a. Ferruccio Tucci, Nola), Souvenir & Swimwear 24 (vor allem an Küsten und in den Keys, etwa Nifty Threads Island Wear in Key Lento) und Thrift 5. Dazu 17 Schuhläden. Slinger findest du u. a. in Downtown und Southside, Suburban in Downtown, Mid in Ocean Beach. Binco und Ponsonbys aus GTA V gibt es als Laden nicht.",
-   "text_en": "67 clothing stores in five sections: Casual & Street 17 (Slinger 6, This / That 4, Mid 3, one each of Suburban, Urban Legendz, Drip Drops and Stock 305 with the Ultimate Edition), Sportswear 11 (Alpha Sports 6, Endzone 4, Eris 1), Formal 10 (including Ferruccio Tucci, Nola), Souvenir & Swimwear 24 (mostly on the coasts and in the Keys, such as Nifty Threads Island Wear in Key Lento) and Thrift 5. Plus 17 shoe stores. Slinger sits in Downtown and Southside among others, Suburban in Downtown, Mid in Ocean Beach. Binco and Ponsonbys from GTA V do not exist as stores.",
+   "text_de": "67 Kleidungsläden in fünf Rubriken: Casual & Street 17 (darunter Slinger, This / That 4, MID, je einmal Suburban, Urban Legendz, Drip Drops und Stock 305 mit der Ultimate Edition), Sportswear 11 (Alpha Sports 6, Endzone 4, Eris 1), Formal 10 (u. a. Ferruccio Tucci, Nola), Souvenir & Swimwear 24 (vor allem an Küsten und in den Keys, etwa Nifty Threads Island Wear in Key Lento) und Thrift 5. 54 der 67 liegen im Vice-Dale County (vor allem Ocean Beach, Washington Beach, Decor District, Tequesta), 8 in Mariana County (Capri, Key Lento), 4 im Leonard County (Evergreen Mall in Waning Sands, Belville) und einer im Kelly County. Ketten laut gta.wiki: Nola 5 (Capri, zweimal Ocean Beach, Peacock Bay, Decor District), Ferruccio Tucci 5 (Capri, Decor District, Evergreen Mall, zweimal Ocean Beach), Slinger 4 (Downtown mit Western-Einrichtung, Ocean Beach, Peacock Bay, Tequesta) und MID 2 (Evergreen Mall, Sandeep Plaza an der Thompson Avenue in Ocean Beach); die Rubrikenliste eines Guides zählte 6 Slinger und 3 MID. Einzelne Läden, die noch nicht auf der Karte stehen: Slab im Einkaufszentrum Sixth & Harper, Luna in Ocean Beach (Fußgängerzone, neben Void) und in der Evergreen Mall, Brawls in Downtown (East Royale Street), Winfrey Castiglione im Decor District; Suburban liegt in Downtown. Dazu 17 Schuhläden: 12 im Vice-Dale County, je 2 in Mariana County und im Leonard County, einer im Kelly County. Podium Sports steht laut gta.wiki in der Evergreen Mall und in der Gator Plaza (Southside), Toe Shoes im Shoreline Market in Downtown. Einkaufszentren und Ladenzeilen: Evergreen Mall in Waning Sands (viele Marken, auch Fred’s Store und Sessanta Nove), Gator Plaza in Southside (auch Spender’s), Cipher Mall in Rockridge, Sixth & Harper (meist Ocean Beach genannt, eine gta.wiki-Seite sagt Southside), Shoreline Market in Downtown (auch Fred’s Store), Sandeep Plaza an der Thompson Avenue in Ocean Beach, Hamlet Platinum Plaza in Hamlet und die Crossroad Park Minimall in Port Gellhorn. Binco und Ponsonbys aus GTA V gibt es als Laden nicht.",
+   "text_en": "67 clothing stores in five sections: Casual & Street 17 (among them Slinger, This / That 4, MID, one each of Suburban, Urban Legendz, Drip Drops and Stock 305 with the Ultimate Edition), Sportswear 11 (Alpha Sports 6, Endzone 4, Eris 1), Formal 10 (including Ferruccio Tucci, Nola), Souvenir & Swimwear 24 (mostly on the coasts and in the Keys, such as Nifty Threads Island Wear in Key Lento) and Thrift 5. 54 of the 67 are in Vice-Dale County (mostly Ocean Beach, Washington Beach, the Decor District and Tequesta), 8 in Mariana County (Capri, Key Lento), 4 in Leonard County (Evergreen Mall in Waning Sands, Belville) and one in Kelly County. Chains according to gta.wiki: Nola 5 (Capri, two in Ocean Beach, Peacock Bay, Decor District), Ferruccio Tucci 5 (Capri, Decor District, Evergreen Mall, two in Ocean Beach), Slinger 4 (Downtown with a Western-style interior, Ocean Beach, Peacock Bay, Tequesta) and MID 2 (Evergreen Mall, Sandeep Plaza on Thompson Avenue in Ocean Beach); a guide’s section list counted 6 Slinger and 3 MID stores. Single stores that are not on the map yet: Slab in the Sixth & Harper mall, Luna in Ocean Beach (pedestrian street, next to Void) and in Evergreen Mall, Brawls in Downtown (East Royale Street), Winfrey Castiglione in the Decor District; Suburban is in Downtown. Plus 17 shoe stores: 12 in Vice-Dale County, 2 each in Mariana County and Leonard County, one in Kelly County. According to gta.wiki Podium Sports has stores in Evergreen Mall and in Gator Plaza (Southside), and Toe Shoes is in Shoreline Market in Downtown. Malls and strip malls: Evergreen Mall in Waning Sands (many brands, Fred’s Store and Sessanta Nove among them), Gator Plaza in Southside (with Spender’s), Cipher Mall in Rockridge, Sixth & Harper (mostly placed in Ocean Beach, one gta.wiki page says Southside), Shoreline Market in Downtown (also with a Fred’s Store), Sandeep Plaza on Thompson Avenue in Ocean Beach, Hamlet Platinum Plaza in Hamlet and the Crossroad Park Minimall in Port Gellhorn. Binco and Ponsonbys from GTA V do not exist as stores.",
    "ab_kapitel": null
   },
   {
@@ -1670,8 +1741,8 @@
     "cafe",
     "vendor"
    ],
-   "text_de": "21 Fast-Food-Filialen, darunter Pollo Diablo (mit 5 die größte Kette), Taco Bomb (4: Belville, Waning Sands, Gellhorn, West Kalaga), Marbles (4), Peewees (3) und Burger Shot (nur eine). Dazu kommen 87 Cafés und Takeouts (Ketten wie Bean Machine) und 118 Straßenimbisse.",
-   "text_en": "21 fast food outlets, among them Pollo Diablo (the biggest chain with 5), Taco Bomb (4: Belville, Waning Sands, Gellhorn, West Kalaga), Marbles (4), Peewees (3) and Burger Shot (just one). Add 87 cafés and takeouts (chains like Bean Machine) and 118 street food stands.",
+   "text_de": "21 Fast-Food-Filialen, darunter Pollo Diablo (mit 5 die größte Kette: Hamlet, Millport, Ocean Beach, Flughafen VCIA, Waning Sands), Taco Bomb (4: Belville, Waning Sands, Port Gellhorn, West Kalaga im Lummox County), Marbles (4: Ambrosia an der Pine Street, Key Lento an der 24/7-Tankstelle, Salton an der SW 16th Street, westliches Vice-Dale County), Peewees (mindestens 3: Belville, Rockridge, Southside an der Ecke Cicada Avenue und El Joven Boulevard) und Burger Shot (nur eine, in Hamlet an der State Route 61). Chacey’s hat laut gta.wiki 3 Lokale (Sixth & Harper in Ocean Beach, Gator Plaza in Southside, Salton). Bite! (Downtown, Cipher Mall in Rockridge) und Cluckin’ Bell (Vice Beach) kannst du nicht betreten. Weitere Namen aus gta.wiki: Wiener Club (Sixth & Harper, Shoreline Market in Downtown) und Squid Row (Shoreline Market). Dazu kommen 87 Cafés und Takeouts und 118 Straßenimbisse. Café- und Eisketten laut gta.wiki: Mezzasega 6 (Ocean Beach, Decor District, Tequesta, Flughafen VCIA, Capri, Waning Sands), Milk King 6 (dreimal Ocean Beach, Peacock Bay, Evergreen Mall in Waning Sands, Downtown), Alderney Joe’s 3 (Delphino Circle in Bayside, Shoreline Market in Downtown, Evergreen Mall in Waning Sands); Bean Machine steht laut gtadb in Crosstown, Ocean Beach und Washington Beach. Einzelne Cafés: Cool Beans in Belville, Glazin’ Glory in Washington Beach (Ecke SW 4th Street und Vickery Drive), Lickety Split an der Ocean Beach Road neben der Juxta Gallery und Fruitshots am Shore Drive in Ocean Beach.",
+   "text_en": "21 fast food outlets, among them Pollo Diablo (the biggest chain with 5: Hamlet, Millport, Ocean Beach, VCIA airport, Waning Sands), Taco Bomb (4: Belville, Waning Sands, Port Gellhorn, West Kalaga in Lummox County), Marbles (4: Ambrosia on Pine Street, Key Lento at the 24/7 gas station, Salton on SW 16th Street, western Vice-Dale County), Peewees (at least 3: Belville, Rockridge, Southside at the corner of Cicada Avenue and El Joven Boulevard) and Burger Shot (just one, in Hamlet on State Route 61). According to gta.wiki Chacey’s has 3 restaurants (Sixth & Harper in Ocean Beach, Gator Plaza in Southside, Salton). Bite! (Downtown, Cipher Mall in Rockridge) and Cluckin’ Bell (Vice Beach) cannot be entered. More names from gta.wiki: Wiener Club (Sixth & Harper, Shoreline Market in Downtown) and Squid Row (Shoreline Market). Add 87 cafés and takeouts and 118 street food stands. Café and ice cream chains according to gta.wiki: Mezzasega 6 (Ocean Beach, Decor District, Tequesta, VCIA airport, Capri, Waning Sands), Milk King 6 (three in Ocean Beach, Peacock Bay, Evergreen Mall in Waning Sands, Downtown), Alderney Joe’s 3 (Delphino Circle in Bayside, Shoreline Market in Downtown, Evergreen Mall in Waning Sands); according to gtadb Bean Machine has branches in Crosstown, Ocean Beach and Washington Beach. Single cafés: Cool Beans in Belville, Glazin’ Glory in Washington Beach (corner of SW 4th Street and Vickery Drive), Lickety Split on Ocean Beach Road next to Juxta Gallery and Fruitshots on Shore Drive in Ocean Beach.",
    "ab_kapitel": null
   },
   {
@@ -1684,8 +1755,8 @@
     "stripclub",
     "nightclub"
    ],
-   "text_de": "122 Bars, fast alle Einzelläden mit eigenem Namen; Billard gibt es in einigen davon. 14 Spirituosenläden, darunter mehrere Filialen von Uncle Jack’s Liquor (u. a. Tequesta, Bayside, Port Gellhorn) und Three Sheets Liquor in Key Lento. Dazu kommen drei Stripclubs.",
-   "text_en": "122 bars, almost all standalone places with their own name; some have pool tables. 14 liquor stores, including several Uncle Jack’s Liquor branches (Tequesta, Bayside, Port Gellhorn among others) and Three Sheets Liquor in Key Lento. Plus three strip clubs.",
+   "text_de": "Etwa 122 Bars, fast alle Einzelläden mit eigenem Namen; Billard gibt es in einigen davon. Die Zahl ist nicht sicher, weil Strandbars und Theken in Restaurants mal mitzählen und mal nicht; belegt ist nur, dass es über hundert sind. 14 Spirituosenläden: 10 im Vice-Dale County, je 2 in Mariana County und im Kelly County, darunter mehrere Filialen von Uncle Jack’s Liquor (u. a. Tequesta, Bayside, Port Gellhorn) und Three Sheets Liquor in Key Lento. Uncle Jack’s Liquor in Port Gellhorn (Crossroad Park Minimall an der Interstate 404) ist der Laden aus dem ersten Trailer. Dazu kommen vier Clubs, die du frei betreten kannst, auf der Ingame-Karte unter Aktivitäten, Clubs: NINE1NINE an der Grenze von Crosstown und Downtown, The Vault in Downtown, Delights Cabaret an der Interstate 404 in Port Gellhorn und ein vierter, der erst im Lauf der Geschichte öffnet. Drei der vier gelten als Stripclubs. Den Malibu Club in Ocean Beach gibt es als Gebäude; ob du hineinkannst, ist nicht belegt.",
+   "text_en": "About 122 bars, almost all standalone places with their own name; some have pool tables. The number is uncertain because beach bars and restaurant counters are sometimes counted and sometimes not; all that is certain is that there are more than a hundred. 14 liquor stores: 10 in Vice-Dale County, 2 each in Mariana County and Kelly County, including several Uncle Jack’s Liquor branches (Tequesta, Bayside, Port Gellhorn among others) and Three Sheets Liquor in Key Lento. Uncle Jack’s Liquor in Port Gellhorn (Crossroad Park Minimall on Interstate 404) is the store from the first trailer. Plus four clubs you can enter freely, listed on the in-game map under Activities, Clubs: NINE1NINE on the border of Crosstown and Downtown, The Vault in Downtown, Delights Cabaret on Interstate 404 in Port Gellhorn and a fourth that only opens later in the story. Three of the four count as strip clubs. The Malibu Club in Ocean Beach exists as a building; whether you can go inside is not documented.",
    "ab_kapitel": null
   },
   {
@@ -1696,8 +1767,8 @@
     "gas",
     "supermarket"
    ],
-   "text_de": "57 Tankstellen (Marken wie Xero Gas) und 72 Convenience Stores, die bekannteste Kette ist 24/7. Viele davon lassen sich bei Stick-Ups überfallen.",
-   "text_en": "57 gas stations (brands like Xero Gas) and 72 convenience stores, the best known chain is 24/7. Many of them can be robbed in stick-ups.",
+   "text_de": "57 Tankstellen: 26 im Vice-Dale County, 12 im Kelly County, 7 in Mariana County, je 6 im Leonard County und im Lummox County. Marken: Xero Gas (u. a. Ambrosia, Capri, Rockridge, Crosstown, Salton, Southwind), Arrow (Belville, Waning Sands, Key Lento), Limited Gasoline, kurz LTD (Ocean Beach an der Ecke Seaview Boulevard und Thompson Avenue, Capri, Hamlet), Globe Oil (Crosstown, Hamlet) und Alpha (an der Historic Route 628 östlich von Port Gellhorn, Belville). Dazu 72 Convenience Stores, mehr als die Hälfte (37) im Vice-Dale County, die bekannteste Kette ist 24/7. Viele hängen an Tankstellen (Food Mart, 24/7) und lassen sich bei Stick-Ups überfallen. In Key Lento hängt an einer 24/7-Tankstelle ein Marbles.",
+   "text_en": "57 gas stations: 26 in Vice-Dale County, 12 in Kelly County, 7 in Mariana County, 6 each in Leonard County and Lummox County. Brands: Xero Gas (Ambrosia, Capri, Rockridge, Crosstown, Salton and Southwind among others), Arrow (Belville, Waning Sands, Key Lento), Limited Gasoline, LTD for short (Ocean Beach at the corner of Seaview Boulevard and Thompson Avenue, Capri, Hamlet), Globe Oil (Crosstown, Hamlet) and Alpha (on Historic Route 628 east of Port Gellhorn, Belville). Plus 72 convenience stores, more than half of them (37) in Vice-Dale County; the best known chain is 24/7. Many are attached to gas stations (Food Mart, 24/7) and can be robbed in stick-ups. In Key Lento a 24/7 gas station has a Marbles attached.",
    "ab_kapitel": null
   },
   {
@@ -1711,8 +1782,8 @@
     "carwash",
     "parkhaus"
    ],
-   "text_de": "Einen Autohandel zum Kaufen gibt es nicht: Autos stiehlst du und lässt sie ab Kapitel 2 bei Moses registrieren. Fahrzeug-Hehler ist Moses (Port Gellhorn, Autos ohne Tracker), später kommt ein zweiter für teure Autos mit Advanced Tracker dazu. Die App Scooter Bros (ab der Mission „Moses“) bringt registrierte Autos zu dir (rund 100 $), repariert unterwegs und holt Autos aus den vier Abschlepphöfen (rund 550 bis 700 $). 19 Pay ’n’ Spray reparieren, lackieren um und nehmen dem Auto die Fahndung. 14 Mod Shops mit Schwerpunkt: Coastal Auto Care (Retro), Capri Classic (Muscle Cars), Two Wheel Fury Motorsport (Sportmotorräder), Euroform Automotive (Luxus), Vice Auto Customs (Tuner), Lowballers Customs (Lowrider), Vice Vinyl (Folierungen), Stockyard Speedshop (Hot Rods), Whisler Motorsport (Rennwagen), Dirt Merchants (Dirtbikes), Wasteland Off-Road (Offroad), Ledford Motorcycle Workshop (Chopper) sowie Rideout Customs und One-Eyed Willie’s nur mit der Ultimate Edition. Bootsläden sind nicht belegt.",
-   "text_en": "There is no car dealership to buy from: you steal cars and have them registered with Moses from chapter 2. The vehicle fence is Moses (Port Gellhorn, cars without a tracker), later a second one for high-end cars with an Advanced Tracker joins. The Scooter Bros app (from the mission “Moses”) brings registered cars to you (around $100), repairs on the road and gets cars out of the four impound lots (around $550 to $700). 19 Pay ’n’ Spray repair, respray and drop the heat on your car. 14 mod shops with a focus: Coastal Auto Care (retro), Capri Classic (muscle cars), Two Wheel Fury Motorsport (sport bikes), Euroform Automotive (luxury), Vice Auto Customs (tuners), Lowballers Customs (lowriders), Vice Vinyl (wraps), Stockyard Speedshop (hot rods), Whisler Motorsport (race cars), Dirt Merchants (dirt bikes), Wasteland Off-Road (off-road), Ledford Motorcycle Workshop (choppers), plus Rideout Customs and One-Eyed Willie’s with the Ultimate Edition only. Boat shops are not documented.",
+   "text_de": "Einen Autohandel zum Kaufen gibt es nicht: Autos stiehlst du und lässt sie ab Kapitel 2 bei Moses registrieren. Fahrzeug-Hehler ist Moses (Port Gellhorn, Autos ohne Tracker), später kommt ein zweiter für teure Autos mit Advanced Tracker dazu. Autohäuser wie Vapid in Southside stehen als Gebäude auf der Karte, kaufen kannst du dort nichts. Die App Scooter Bros (ab der Mission „Moses“) bringt registrierte Autos zu dir (rund 100 $), repariert unterwegs und holt Autos aus den vier Abschlepphöfen (rund 550 bis 700 $). 19 Pay ’n’ Spray reparieren, lackieren um und nehmen dem Auto die Fahndung: 10 im Vice-Dale County, 4 in Mariana County, je 2 im Kelly County und im Lummox County, einer im Leonard County. Manche Karten zählen Watkins Auto Parts in Port Gellhorn als zwanzigste mit. 14 Mod Shops (7 im Vice-Dale County, 3 im Kelly County, 2 in Mariana County, je einer im Leonard County und im Lummox County) mit Schwerpunkt: Coastal Auto Care (Retro), Capri Classic (Muscle Cars), Two Wheel Fury Motorsport (Sportmotorräder), Euroform Automotive (Luxus), Vice Auto Customs (Tuner), Lowballers Customs (Lowrider), Vice Vinyl (Folierungen), Stockyard Speedshop (Hot Rods), Whisler Motorsport (Rennwagen), Dirt Merchants (Dirtbikes), Wasteland Off-Road (Offroad), Ledford Motorcycle Workshop (Chopper) sowie Rideout Customs in Crosstown und One-Eyed Willie’s im Leonard County nur mit der Ultimate Edition. Etwa 6 Waschanlagen, laut einer Ladenliste alle im Vice-Dale County; die Community-Karte führt allerdings auch eine in Port Gellhorn. Bootsläden sind nicht belegt.",
+   "text_en": "There is no car dealership to buy from: you steal cars and have them registered with Moses from chapter 2. The vehicle fence is Moses (Port Gellhorn, cars without a tracker), later a second one for high-end cars with an Advanced Tracker joins. Dealerships such as Vapid in Southside are on the map as buildings, but you cannot buy anything there. The Scooter Bros app (from the mission “Moses”) brings registered cars to you (around $100), repairs on the road and gets cars out of the four impound lots (around $550 to $700). 19 Pay ’n’ Spray repair, respray and drop the heat on your car: 10 in Vice-Dale County, 4 in Mariana County, 2 each in Kelly County and Lummox County, one in Leonard County. Some maps count Watkins Auto Parts in Port Gellhorn as a twentieth. 14 mod shops (7 in Vice-Dale County, 3 in Kelly County, 2 in Mariana County, one each in Leonard County and Lummox County), each with a focus: Coastal Auto Care (retro), Capri Classic (muscle cars), Two Wheel Fury Motorsport (sport bikes), Euroform Automotive (luxury), Vice Auto Customs (tuners), Lowballers Customs (lowriders), Vice Vinyl (wraps), Stockyard Speedshop (hot rods), Whisler Motorsport (race cars), Dirt Merchants (dirt bikes), Wasteland Off-Road (off-road), Ledford Motorcycle Workshop (choppers), plus Rideout Customs in Crosstown and One-Eyed Willie’s in Leonard County with the Ultimate Edition only. About 6 car washes, all in Vice-Dale County according to one store list; the community map does list one in Port Gellhorn, though. Boat shops are not documented.",
    "ab_kapitel": 2
   },
   {
@@ -1723,9 +1794,85 @@
     "guns",
     "pawn"
    ],
-   "text_de": "24 Ammu-Nation mit vier Sortimentsstufen und Schießständen. Pfandhäuser kaufen Sammelkarten und Beute ab, darunter Pawn & Gun, das auch Waffen verkauft.",
-   "text_en": "24 Ammu-Nation stores with four stock tiers and shooting ranges. Pawn shops buy trading cards and loot, including Pawn & Gun, which also sells weapons.",
+   "text_de": "24 Waffenläden, im Spiel als Ammu-Nation-Händler geführt, aber jeder mit eigenem Namen: 14 im Vice-Dale County, 5 in Mariana County, 3 im Kelly County, je einer im Leonard County und im Lummox County. Jeder Laden hat eine von vier Sortimentsstufen (Limited, Standard, Hunting, Expanded) und mindestens eine eigene Waffenvariante; manche verkaufen Kleidung oder Angelruten oder haben einen Waffenspind. Auf der Karte stehen bisher 21 der 24 mit Namen; es fehlen Chuck’s Tackle & Shot in Key Lento, Quickscope in Downtown und Richardson Hunting Supplies in Mariana County abseits der Orte, weil die Community-Karte sie noch nicht mit Namen führt. Die zwei Schießstände (Griffin Shooting Range, Rodgers Ranch & Shooting Range) sind eigene Orte auf der Karte. Pfandhäuser kaufen Sammelkarten und Beute ab, darunter Pawn & Gun in Crosstown, das auch Waffen verkauft.",
+   "text_en": "24 gun stores, run as Ammu-Nation resellers in the game but each with its own name: 14 in Vice-Dale County, 5 in Mariana County, 3 in Kelly County, one each in Leonard County and Lummox County. Every store has one of four stock tiers (Limited, Standard, Hunting, Expanded) and at least one weapon variant of its own; some also sell clothes or fishing rods or have a weapon locker. So far 21 of the 24 are on the map with their names; missing are Chuck’s Tackle & Shot in Key Lento, Quickscope in Downtown and Richardson Hunting Supplies in Mariana County, away from the towns, because the community map does not list them by name yet. The two shooting ranges (Griffin Shooting Range, Rodgers Ranch & Shooting Range) are separate places on the map. Pawn shops buy trading cards and loot, including Pawn & Gun in Crosstown, which also sells weapons.",
    "ab_kapitel": null
+  },
+  {
+   "id": "wissen-friseure",
+   "name_de": "Friseure und Schönheitssalons",
+   "name_en": "Barbers and beauty salons",
+   "arten": [
+    "hair"
+   ],
+   "text_de": "18 Friseure und Salons (17 und dazu Sara’s Unisex Salon in Hamlet nur mit der Ultimate Edition): 12 im Vice-Dale County, 3 in Mariana County, 2 im Kelly County, einer im Leonard County.",
+   "text_en": "18 barbers and salons (17 plus Sara’s Unisex Salon in Hamlet with the Ultimate Edition only): 12 in Vice-Dale County, 3 in Mariana County, 2 in Kelly County, one in Leonard County.",
+   "ab_kapitel": null
+  },
+  {
+   "id": "wissen-tattoostudios",
+   "name_de": "Tattoostudios",
+   "name_en": "Tattoo studios",
+   "arten": [
+    "tattoos"
+   ],
+   "text_de": "11 Tattoostudios: 8 im Vice-Dale County (mehrere an der Thompson Avenue in Ocean Beach, laut gtadb Ink Again Tattoo Studio, Saint Ink Tattoo Studio und Skin Sin Tattoo), 2 im Kelly County (Port Gellhorn, darunter Freedom Tattoo), einer in Key Lento. Electric Fang Tattoo in Stockyard gibt es nur mit der Ultimate Edition.",
+   "text_en": "11 tattoo studios: 8 in Vice-Dale County (several on Thompson Avenue in Ocean Beach, according to gtadb Ink Again Tattoo Studio, Saint Ink Tattoo Studio and Skin Sin Tattoo), 2 in Kelly County (Port Gellhorn, including Freedom Tattoo), one in Key Lento. Electric Fang Tattoo in Stockyard needs the Ultimate Edition.",
+   "ab_kapitel": null
+  },
+  {
+   "id": "wissen-elektronik",
+   "name_de": "Elektronikläden",
+   "name_en": "Electronics stores",
+   "arten": [
+    "electronics"
+   ],
+   "text_de": "Etwa 15 Elektronikläden: 13 im Vice-Dale County, je einer im Leonard County und im Kelly County. Die Zahl nennt bisher nur eine Quelle. Auf der Karte stehen unter anderem Zeke’s Gadgets in Rockridge und Whiz in der Crossroad Park Minimall in Port Gellhorn.",
+   "text_en": "About 15 electronics stores: 13 in Vice-Dale County, one each in Leonard County and Kelly County. Only one source gives this number so far. The map has Zeke’s Gadgets in Rockridge and Whiz in the Crossroad Park Minimall in Port Gellhorn, among others.",
+   "ab_kapitel": null
+  },
+  {
+   "id": "wissen-pfandhaeuser-smash-n-grab",
+   "name_de": "Pfandhäuser (Smash ’n’ Grab)",
+   "name_en": "Pawn shops (Smash ’n’ Grab)",
+   "arten": [
+    "pawn"
+   ],
+   "text_de": "Pfandhäuser und Juweliere lassen sich als Smash ’n’ Grab ausrauben, zusammen 35 Läden, von denen 34 für 100 % zählen. Pfandhäuser gehen ab der Mission „Coffee Break“ (Kapitel 2), Juweliere kommen später in der Geschichte dazu. Für den Abschluss musst du auch den Tresor im Hinterzimmer leeren. Die Beute verkaufst du bei einem Hehler. Schwerpunkte: Ocean Beach, Downtown, Decor District, Rockridge, Port Gellhorn. Pfandhäuser laut gta.wiki, die noch nicht auf der Karte stehen: Timeless Peculiars in Watson Bay, Hamlet Pawn in Hamlet bei der LTD-Tankstelle, Joyeria Empenos (laut gta.wiki in Southside, die Community-Karte führt den Namen in Rockridge), Ernesto’s Pawn in der Ladenzeile am El Joven Boulevard in Southside, Fast Cash in Little Cuba, Dorado Pawn Shop in Rockridge, Down Town Pawn in Crosstown, Pawn Stash in La Perle und Casa De Empeno an der Thompson Avenue in Ocean Beach. Auf der Karte findest du unter anderem Pawn City in Salton sowie Buck’s Jewelry & Pawn und Avery Pawn in Port Gellhorn.",
+   "text_en": "Pawn shops and jewelers can be robbed as Smash ’n’ Grabs, 35 stores in total, 34 of which count towards 100%. Pawn shops open up after the mission “Coffee Break” (chapter 2), jewelers follow later in the story. To complete one you also have to loot the safe in the back room. You sell the loot to a fence. Hotspots: Ocean Beach, Downtown, the Decor District, Rockridge, Port Gellhorn. Pawn shops according to gta.wiki that are not on the map yet: Timeless Peculiars in Watson Bay, Hamlet Pawn in Hamlet near the LTD gas station, Joyeria Empenos (Southside according to gta.wiki, the community map has the name in Rockridge), Ernesto’s Pawn in the strip mall on El Joven Boulevard in Southside, Fast Cash in Little Cuba, Dorado Pawn Shop in Rockridge, Down Town Pawn in Crosstown, Pawn Stash in La Perle and Casa De Empeno on Thompson Avenue in Ocean Beach. The map has Pawn City in Salton and Buck’s Jewelry & Pawn and Avery Pawn in Port Gellhorn, among others.",
+   "ab_kapitel": 2
+  },
+  {
+   "id": "wissen-juweliere-smash-n-grab",
+   "name_de": "Juweliere (Smash ’n’ Grab)",
+   "name_en": "Jewelers (Smash ’n’ Grab)",
+   "arten": [
+    "jewelry"
+   ],
+   "text_de": "Juweliere kannst du nach den Juwelenaufträgen für Yasmani (Kapitel 3) als Smash ’n’ Grab ausrauben, Pfandhäuser schon ab Kapitel 2; zusammen sind es 35 Läden, 34 zählen für 100 %. Auch hier gehört der Tresor im Hinterzimmer dazu. Juweliere laut gta.wiki, die noch nicht auf der Karte stehen: The Siren’s Chest in Key Lento an der Route 1, Icegem Diamonds & Watches und Richardson Jewelry & Diamonds in Downtown, All That Glitters und Peacock am Shoreline Market, The Jewelry Place und Crown Jewels am Tisha-Wocka Flea Market, Blanc & Giroux, Roval Jewelry (neben Fufu) und Covgari im Decor District, Marshal’s in Washington Beach beim Crystal Beach Club, Legendary Custom Jewelry im Süden von Ocean Beach, Skala und Kowalski in der Evergreen Mall in Waning Sands und Florence & Co. in Ambrosia. Auf der Karte stehen Victoria Lee Jeweler in Capri, Plush in Tequesta, Akoya Jewelers (gtadb schreibt Ayoka) und Rococo Rich in Ocean Beach. Im Decor District sitzen laut gta.wiki außerdem die Marken Aiongold und Crowex.",
+   "text_en": "After Yasmani’s jewelry jobs (chapter 3) you can rob jewelers as Smash ’n’ Grabs, pawn shops already from chapter 2; together there are 35 stores, 34 count towards 100%. Here too the safe in the back room is part of it. Jewelers according to gta.wiki that are not on the map yet: The Siren’s Chest in Key Lento on Route 1, Icegem Diamonds & Watches and Richardson Jewelry & Diamonds in Downtown, All That Glitters and Peacock at Shoreline Market, The Jewelry Place and Crown Jewels at the Tisha-Wocka Flea Market, Blanc & Giroux, Roval Jewelry (next to Fufu) and Covgari in the Decor District, Marshal’s in Washington Beach near the Crystal Beach Club, Legendary Custom Jewelry in the south of Ocean Beach, Skala and Kowalski in Evergreen Mall in Waning Sands and Florence & Co. in Ambrosia. On the map: Victoria Lee Jeweler in Capri, Plush in Tequesta, Akoya Jewelers (gtadb spells it Ayoka) and Rococo Rich in Ocean Beach. According to gta.wiki the brands Aiongold and Crowex also sit in the Decor District.",
+   "ab_kapitel": 3
+  },
+  {
+   "id": "wissen-payday-loans",
+   "name_de": "Payday Loans (Kreditbüros)",
+   "name_en": "Payday Loans (loan offices)",
+   "arten": [],
+   "text_de": "7 Kreditbüros lassen sich ab der Mission „Credit Check“ (Kapitel 3) ausrauben: zwei in Hamlet (Quick Buck bei der LTD-Tankstelle, Payline Loans 247 im Norden nahe dem Ortsschild), je eines in Southside (Payday Loans Store am El Joven Boulevard), Little Cuba (Payday Loans Store), Rockridge (Payday Loans Store neben Zeke’s Gadgets), La Perle (Quick Buck) und Port Gellhorn (Cash Flow in der Crossroad Park Minimall). Alle sieben schalten den Dye Pack Jammer frei und zählen für 100 %.",
+   "text_en": "7 loan offices can be robbed after the mission “Credit Check” (chapter 3): two in Hamlet (Quick Buck near the LTD gas station, Payline Loans 247 in the north near the town sign), one each in Southside (Payday Loans Store on El Joven Boulevard), Little Cuba (Payday Loans Store), Rockridge (Payday Loans Store next to Zeke’s Gadgets), La Perle (Quick Buck) and Port Gellhorn (Cash Flow in the Crossroad Park Minimall). All seven unlock the Dye Pack Jammer and count towards 100%.",
+   "ab_kapitel": 3
+  },
+  {
+   "id": "wissen-clubs",
+   "name_de": "Clubs und Stripclubs",
+   "name_en": "Clubs and strip clubs",
+   "arten": [
+    "stripclub",
+    "nightclub"
+   ],
+   "text_de": "Vier Clubs sind frei zugänglich und stehen auf der Ingame-Karte unter Aktivitäten, Clubs: NINE1NINE (an der Grenze von Crosstown und Downtown) und The Vault in Downtown, Jack of Hearts am Mirimar Drive in Crosstown und Delights Cabaret an der Interstate 404 in Port Gellhorn. Drei davon gelten als Stripclubs (NINE1NINE, Delights, Jack of Hearts); Jack of Hearts öffnet erst im Lauf der Geschichte. Ein fünfter Club, VYB in Ocean Beach, ist nur während einer Mission in Kapitel 4 betretbar. Den Malibu Club in Ocean Beach gibt es als Gebäude; ob du hineinkannst, ist nicht belegt.",
+   "text_en": "Four clubs are open in free roam and listed on the in-game map under Activities, Clubs: NINE1NINE (on the border of Crosstown and Downtown) and The Vault in Downtown, Jack of Hearts on Mirimar Drive in Crosstown and Delights Cabaret on Interstate 404 in Port Gellhorn. Three of them count as strip clubs (NINE1NINE, Delights, Jack of Hearts); Jack of Hearts only opens later in the story. A fifth club, VYB in Ocean Beach, can only be entered during a chapter 4 mission. The Malibu Club in Ocean Beach exists as a building; whether you can go inside is not documented.",
+   "ab_kapitel": 4
   }
  ]
 }

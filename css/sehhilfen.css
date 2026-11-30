@@ -88,8 +88,12 @@
 :root[data-vision="invert"] .fenster, :root[data-vision="invert"] .fenster::backdrop { filter: invert(1); }
 /* Ebenso die Karte im echten Vollbild: der Rahmen dreht wie die Seite, die Karte darin wieder zurück */
 :root[data-vision="invert"] .karte-rahmen:fullscreen { filter: invert(1); }
+/* Erfolge: Die Stufe bleibt in ihrer Metallfarbe (Gold bleibt Gold), sie wird zurückgedreht wie die County-Farbfelder */
+:root[data-vision="invert"] .schildchen.stufe { filter: invert(1); }
+/* Fotos bleiben echt wie die Karte. Im Fenster der Karte sind sie es schon (mit #karte zurückgedreht), im großen Fenster nicht */
+:root[data-vision="invert"] .fenster .foto img { filter: invert(1); }
 @media print {
-  :root[data-vision="invert"], :root[data-vision="invert"] .fenster,
+  :root[data-vision="invert"], :root[data-vision="invert"] .fenster, :root[data-vision="invert"] .schildchen.stufe, :root[data-vision="invert"] .fenster .foto img,
   :root[data-vision="invert"] :is(#karte, .legende, .zeichen:not(#karte *, .legende *), .chip .farbe),
   :root[data-vision="invert"] .art-gruppen-name::before { filter: none; }
 }

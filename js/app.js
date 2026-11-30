@@ -11,6 +11,7 @@ import { t, feld, zahl, sprache, setzeSprache, uebersetzeSeite, sprachen, pinArt
 import { karteAnlegen, strassenZeichnen, pinsZeichnen, punkteZeichnen, punktOeffnen, positionZeigen, popupZeigen, hinfliegen, ganzeKarte, pinOeffnen, stelleMarkieren, markierungWeg, ausschnittZeigen } from './karte.js';
 import { suchen, gruppieren } from './suche.js';
 import { FZ_BEREICHE, fahrzeugListe, fahrzeugKlassen, kapitelText } from './fahrzeuge.js';
+import { ERF_AUSWAHL, erfolgSicht, erfolgListe, erfolgStand, erfolgSuche } from './erfolge.js';
 import { ARTWORTE, KATWORTE, BEREICHWORTE, VERSTECKWORTE } from './suchworte.js';
 import { ARTEN, ART_GRUPPEN, ARTEN_ZU, artenVon, artenAus, artMit, artFarbe, zeichenSvg } from './arten.js';
 import * as sehhilfe from './sehhilfe.js';
@@ -42,6 +43,7 @@ const zustand = {
   setzmodus: false, nachBereich: 'herausforderungen', nachOffen: new Set(), nachMarkiert: null,
   artOffen: null,      // aufgeklappte Gruppen der Arten im Filter
   fz: { bereich: 'alle', klasse: '', sortierung: 'name' },   // Bereich Fahrzeuge in Nachschlagen
+  erf: { auswahl: 'alle', sortierung: 'stufe' }, erfOffen: new Set(),   // Bereich Erfolge: Auswahl und was aufgeklappt ist
   radioOffen: new Set(),
   gesucht: new Set()   // IDs der Orte, die die Suche zuletzt gezeigt hat: bleiben sichtbar, auch wenn ein Filter sie ausblendet
 };
@@ -118,6 +120,8 @@ async function start() {
   if (nachBereiche().some((b) => b.id === nb)) zustand.nachBereich = nb;
   const fz = await speicher.einstellungLesen('fz');
   if (fz) zustand.fz = { ...zustand.fz, ...fz };
+  const erf = await speicher.einstellungLesen('erf');
+  if (erf) zustand.erf = { ...zustand.erf, ...erf };
 
   await zeichenLaden();
   k = await karteAnlegen($('#karte'), zustand.daten.karte, { onKlick: kartenKlick });
@@ -292,28 +296,32 @@ function zeileZeichnen(z, p) {
 // ---------- Nachschlagen ----------
 // Bereiche wie im Ingame-Menü Fortschritt (Ausrüstung, Sammlung, Aktivitäten, Herausforderungen), dazu Fluchtwissen.
 // Abhaken je Durchgang; Spoilerfrei verbirgt Einträge, die erst nach dem eigenen Kapitel kommen.
-// Fahrzeuge und Radio sind eigene Bereiche ohne Haken; ihre Daten stehen in data/fahrzeuge.json und data/radio.json
-const ZUSATZ_BEREICHE = [{ id: 'fahrzeuge', name_de: 'Fahrzeuge', name_en: 'Vehicles' }, { id: 'radio', name_de: 'Radio', name_en: 'Radio' }];
+// Fahrzeuge und Radio sind eigene Bereiche ohne Haken; ihre Daten stehen in data/fahrzeuge.json und data/radio.json.
+// Erfolge (data/erfolge.json) haben Haken je Durchgang wie die Einträge hier.
+const ZUSATZ_BEREICHE = [{ id: 'fahrzeuge', name_de: 'Fahrzeuge', name_en: 'Vehicles' }, { id: 'radio', name_de: 'Radio', name_en: 'Radio' }, { id: 'erfolge', name_de: 'Erfolge', name_en: 'Achievements' }];
 const nachBereiche = () => [...zustand.daten.nachschlagen.bereiche, ...ZUSATZ_BEREICHE];
+// Knopf zur Zeile der 100-%-Liste, zu der ein Eintrag, eine Gruppe oder ein Erfolg gehört
+const zeilenKnopf = (zid) => {
+  const z = zustand.daten.checkliste.gruppen.flatMap((g) => g.zeilen).find((x) => x.id === zid);
+  return z ? knopf(t('nachZeile', { name: feld(z, 'name') }), () => zeileZeigen(zid), 'knopf leise klein') : null;
+};
 function nachschlagenZeichnen() {
   const n = zustand.daten.nachschlagen; const p = aktiv(); const st = stand();
   const bereich = nachBereiche().find((b) => b.id === zustand.nachBereich) ?? n.bereiche[0];
   const zusatzZahl = { fahrzeuge: sichtbareFahrzeuge().length, radio: zustand.daten.radio.sender.length };
+  const erfolge = erfolgStand(zustand.daten.erfolge.erfolge, (id) => istGefunden(p, id));
   $('#nach-bereiche').replaceChildren(...nachBereiche().map((b) => {
-    const s = nachschlagenStand(n, b.id, p);
+    const s = b.id === 'erfolge' ? erfolge : nachschlagenStand(n, b.id, p);
     const anzahl = s.gesamt ? `${s.fertig}/${s.gesamt}` : zusatzZahl[b.id] ? zahl(zusatzZahl[b.id]) : null;
     return chip({ text: feld(b, 'name'), an: b.id === bereich.id, anzahl, fokus: `nach-${b.id}`, onKlick: () => bereichZeigen(b.id) });
   }));
   if (bereich.id === 'fahrzeuge') { $('#nach-inhalt').replaceChildren(...fahrzeugeTeile()); return; }
   if (bereich.id === 'radio') { $('#nach-inhalt').replaceChildren(...radioTeile()); return; }
+  if (bereich.id === 'erfolge') { $('#nach-inhalt').replaceChildren(...erfolgeTeile()); return; }
   const s = nachschlagenStand(n, bereich.id, p); const sicht = nachschlagenSicht(n, bereich.id, zustand.spoilerfrei, st);
   const ohneHaken = new Set(n.gruppen.filter((g) => g.abhaken === false).map((g) => g.id));
   const abhakbar = (e) => bereich.abhaken !== false && e.abhaken !== false && !ohneHaken.has(e.gruppe);
   const zusatzKopf = bereich.id === 'ausruestung' ? t('nachBekommen') : bereich.id === 'herausforderungen' ? t('nachTipp') : null;
-  const zeilenKnopf = (zid) => {
-    const z = zustand.daten.checkliste.gruppen.flatMap((g) => g.zeilen).find((x) => x.id === zid);
-    return z ? knopf(t('nachZeile', { name: feld(z, 'name') }), () => zeileZeigen(zid), 'knopf leise klein') : null;
-  };
   const eintrag = (e) => {
     const an = istGefunden(p, e.id); const name = unterName(e);
     const kopf = abhakbar(e)
@@ -368,6 +376,8 @@ const KLASSE_DE = {
 const klasseName = (k) => (sprache === 'de' ? KLASSE_DE[k] ?? k : k) || '?';
 const fzNameKurz = (f) => (sprache === 'en' && f.name_en ? f.name_en : f.name);
 const fzName = (f) => (f.hersteller ? `${f.hersteller} ${fzNameKurz(f)}` : fzNameKurz(f));
+// Das Vorbild ist deutsch formuliert („2. Generation (2006 bis 2010)“); vorbild_en gibt es nur, wo es anders lautet
+const fzVorbild = (f) => (sprache === 'en' && f.vorbild_en ? f.vorbild_en : f.vorbild);
 const sichtbareFahrzeuge = () => zustand.daten.fahrzeuge.fahrzeuge.filter((f) => !(zustand.spoilerfrei && f.geheim));
 // Tempo in beiden Einheiten, die gewohnte zuerst
 function tempoTeile(f) {
@@ -429,6 +439,7 @@ function fahrzeugeTeile() {
     el('p', { class: 'leise-text', text: t('fzZahl', { n: zahl(liste.length) }) }),
     tabelle,
     feld(d, 'hinweise') ? el('p', { class: 'leise-text', text: feld(d, 'hinweise') }) : null,
+    el('p', { class: 'leise-text', text: t('fzFotos') }),
     el('p', { class: 'leise-text quelle' }, t('fzQuellen', { stand: datum(d.stand) }) + ' ',
       quellenLink(t('fzWikiAutoren'), 'https://gta.wiki/w/Vehicles_in_GTA_VI'), ' (', quellenLink('CC BY-NC-SA 3.0', 'https://creativecommons.org/licenses/by-nc-sa/3.0/'), '). ' + t('fzLizenz'))
   ].filter(Boolean);
@@ -442,13 +453,17 @@ function fahrzeugZeigen(f) {
   const [tHaupt, tNeben] = tempoTeile(f); const [hHaupt, hNeben] = hoeheTeile(f);
   const werte = Object.entries(f.werte ?? {}).filter(([, v]) => v != null);
   const quellen = (f.quellen ?? []).map((id) => d.quellen.find((q) => q.id === id)).filter(Boolean);
+  // Das Foto zeigt das reale Vorbild. Bilder aus dem Spiel zeigt die App nicht, dafür der Link zur Seite auf gta.wiki.
+  const { fotos } = zustand.daten; const wiki = fotos.wiki[f.id];
   fensterZeigen(
     el('h2', { id: 'fenster-titel', text: fzName(f) }),
     el('p', { class: 'leise-text', text: [t('fz_' + f.bereich), klasseName(f.klasse), f.standout ? t('fzStandout') : null].filter(Boolean).join(' · ') }),
+    fotoTeil(fotos.fahrzeuge[f.id], fzVorbild(f), t('fotoVorbildFz')),
+    wiki ? el('p', {}, quellenLink(t('bildAnsehen'), wiki), ' ', el('span', { class: 'leise-text', text: t('bildAnsehenZusatz') })) : null,
     el('dl', { class: 'fz-daten' },
       zeile(t('fzTempo'), f.vmax_kmh == null && f.vmax_mph == null ? t('fzNichtGemessen') : `${tHaupt} (${tNeben})${f.vmax_art ? ` · ${t('fzArt_' + f.vmax_art)}` : ''}`),
       f.bereich === 'luft' ? zeile(t('fzHoehe'), f.hoehe_max_m == null ? t('fzHoeheUnbekannt') : `${hHaupt} (${hNeben})`) : null,
-      zeile(t('fzVorbild'), f.vorbild),
+      zeile(t('fzVorbild'), fzVorbild(f)),
       zeile(t('fzSitze'), f.sitze != null ? zahl(f.sitze) : null),
       zeile(t('fzAntrieb'), f.antrieb),
       zeile(t('fzBewaffnet'), f.bewaffnet == null ? null : t(f.bewaffnet ? 'ja' : 'nein')),
@@ -478,6 +493,79 @@ function radioTeile() {
         ? el('ol', { class: 'radio-titel' }, s.titel.map((ti) => el('li', {}, el('span', { class: 'treffer-name', text: ti[1] }), el('span', { class: 'treffer-zusatz', text: ti[0] }))))
         : el('p', { class: 'leise-text', text: t('radioOhneTitel') })))
   ];
+}
+
+// ---------- Erfolge ----------
+// Die 55 Trophäen zum Nachschlagen und Abhaken je Durchgang (Haken wie alle anderen in punkte). Was Spoilerfrei von einer
+// versteckten Trophäe zeigt, entscheidet erfolgSicht in js/erfolge.js. Die 100-%-Liste hakt hier nichts ab, beides bleibt getrennt.
+// Der deutsche Name steht nur in der deutschen Oberfläche neben dem englischen, und nur, wenn er anders lautet
+const erfolgNameDe = (s) => (sprache === 'de' && s.name_de !== s.name ? s.name_de : null);
+function erfolgeTeile() {
+  const d = zustand.daten.erfolge; const p = aktiv(); const st = stand(); const erf = zustand.erf; const g = d.gesamt;
+  const an = (id) => istGefunden(p, id); const es = erfolgStand(d.erfolge, an);
+  const setze = async (neu) => {
+    const fokus = document.activeElement?.dataset?.fokus;
+    Object.assign(zustand.erf, neu); zustand.nachMarkiert = null; await speicher.einstellungSchreiben('erf', { ...zustand.erf }); nachschlagenZeichnen();
+    if (fokus) document.querySelector(`[data-fokus="${CSS.escape(fokus)}"]`)?.focus();
+  };
+  const merken = (id) => (ev) => { if (ev.target.open) zustand.erfOffen.add(id); else zustand.erfOffen.delete(id); };
+  const sichten = d.erfolge.map((e) => erfolgSicht(e, sprache, zustand.spoilerfrei, st));
+  const zu = sichten.filter((s) => s.zu).length;
+  const schild = (text, klasse = 'ruhig') => el('span', { class: `schildchen ${klasse}`, text });
+  const absatz = (kopf, text) => (text ? el('p', {}, el('strong', { text: `${t(kopf)}: ` }), text) : null);
+  const zeile = (s) => {
+    const fertig = an(s.id); const de = erfolgNameDe(s);
+    const schilder = el('span', { class: 'erf-schilder' },
+      schild(t('erfStufe_' + s.stufe), `stufe stufe-${s.stufe}`),
+      s.zu ? null : schild(`${zahl(s.gamerscore)} G`),
+      s.versteckt ? schild(t('erfVersteckt')) : null,
+      s.verpassbar ? schild(t('erfVerpassbar'), '') : null,          // ohne „ruhig“: fällt in der Farbe der Schildchen auf
+      s.ab_kapitel ? schild(`${t('ab')} ${s.ab_kapitel}`) : null);
+    // zu: weder Name noch Inhalt, und kein Haken, solange Spoilerfrei die Trophäe verbirgt
+    if (s.zu) {
+      return el('li', { class: `eintrag erfolg zu${fertig ? ' abgehakt' : ''}` },
+        el('label', {}, el('input', { type: 'checkbox', checked: fertig, disabled: true }), el('span', { class: 'eintrag-name', text: t('erfZu') }), schilder));
+    }
+    return el('li', { class: `eintrag erfolg${fertig ? ' abgehakt' : ''}${zustand.nachMarkiert === s.id ? ' gefunden' : ''}`, 'data-erfolg': s.id },
+      el('label', {},
+        el('input', { type: 'checkbox', checked: fertig, 'data-fokus': `erf-${s.id}`, onchange: () => abhaken(s.id) }),
+        el('span', { class: 'eintrag-name' }, s.name, de ? ' ' : null, de ? el('span', { class: 'erf-de', text: de }) : null),
+        schilder),
+      el('p', { class: 'leise-text einzug', text: s.bedingung }),
+      el('details', { class: 'unterliste erf-anleitung', open: zustand.erfOffen.has(s.id), ontoggle: merken(s.id) },
+        el('summary', { text: t('erfAnleitung') }),
+        el('p', { text: s.anleitung }),
+        s.schritte.length ? el('ol', {}, s.schritte.map((x) => el('li', { text: x }))) : null,
+        absatz('erfVoraussetzung', s.voraussetzung), absatz('erfOrt', s.ort), absatz('erfAufwand', s.aufwand), absatz('erfFallen', s.fallen),
+        absatz('erfSpoiler', s.spoiler ?? (s.spoilerZu ? t('erfSpoilerZu') : null)),
+        s.zeile ? zeilenKnopf(s.zeile) : null));
+  };
+  const auswahlText = { alle: 'fzAlle', offen: 'offen', verpassbar: 'erfVerpassbar' };
+  return [
+    gurt(`${es.fertig} / ${es.gesamt}`, es.fertig / es.gesamt, t('erfG', { n: zahl(es.g), m: zahl(es.gGesamt) })),
+    el('p', { class: 'leise-text', text: t('erfEinleitung', { n: zahl(g.anzahl), p: g.platin, g: g.gold, s: g.silber, b: g.bronze, v: g.versteckt }) }),
+    el('details', { class: 'unterliste', open: zustand.erfOffen.has('hinweise'), ontoggle: merken('hinweise') },
+      el('summary', { text: t('erfMehr') }), el('p', { class: 'leise-text', text: feld(d, 'hinweise') }), el('p', { class: 'leise-text', text: feld(g, 'hinweis') })),
+    el('div', { class: 'chips', role: 'group', 'aria-label': t('erfAuswahl') }, ERF_AUSWAHL.map((a) => chip({
+      text: t(auswahlText[a]), an: erf.auswahl === a, anzahl: zahl(erfolgListe(sichten, { auswahl: a }, an).length), fokus: `erf-${a}`, onKlick: () => setze({ auswahl: a })
+    }))),
+    el('div', { class: 'reihe fz-wahl' }, el('label', {}, el('span', { class: 'unterkopf', text: t('fzSortierung') }),
+      el('select', { 'data-fokus': 'erf-sort', onchange: (e) => setze({ sortierung: e.target.value }) },
+        new Option(t('erfStufe'), 'stufe', false, erf.sortierung !== 'kapitel'), new Option(t('kapitel'), 'kapitel', false, erf.sortierung === 'kapitel')))),
+    zu ? el('p', { class: 'leise-text', text: t('erfZuHinweis', { n: zahl(zu) }) }) : null,
+    el('ul', { class: 'missionen eintraege erfolge' }, erfolgListe(sichten, erf, an, zustand.nachMarkiert).map(zeile)),
+    el('p', { class: 'leise-text quelle' }, t('erfStand', { stand: datum(d.stand) }) + ' ' + t('quellenKurz') + ': ',
+      ...d.quellen.flatMap((q, i) => [i ? ', ' : '', quellenLink(q.titel, q.url), q.lizenz ? ` (${q.lizenz})` : '']))
+  ].filter(Boolean);
+}
+
+// Einen Erfolg aufschlagen (aus der Suche): Reiter und Bereich öffnen, Anleitung aufklappen, hinrollen, markieren.
+// Eine Auswahl, die ihn ausblendet, bleibt, wie sie ist; der Treffer steht trotzdem in der Liste (erfolgListe, immer).
+async function erfolgZeigen(id) {
+  zustand.tab = 'nachschlagen'; zustand.nachBereich = 'erfolge'; zustand.nachMarkiert = id; zustand.erfOffen.add(id);
+  await speicher.einstellungSchreiben('tab', 'nachschlagen'); await speicher.einstellungSchreiben('nachBereich', 'erfolge');
+  k.karte.closePopup(); allesZeichnen();
+  document.querySelector(`[data-erfolg="${CSS.escape(id)}"]`)?.scrollIntoView({ block: 'start', behavior: ROLLEN });
 }
 
 // ---------- Cheats ----------
@@ -592,7 +680,8 @@ function datenZeichnen() {
       quellenLink('Rockstar Games', zustand.daten.radio.link), ', ' + t('radioAbgleich', { stand: datum(zustand.daten.radio.stand) })),
     el('p', { class: 'leise-text' }, t('kartenbildHinweis') + ' ', quellenLink('gtadb.org', 'https://map.gtadb.org'), ', ', quellenLink('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'), '. ' + t('kartenbildAenderung')),
     el('p', { class: 'leise-text' }, t('mapheistHinweis', { n: zahl(zustand.daten.mapheist.orte.length) }) + ' ', quellenLink('mapheist.com', 'https://mapheist.com/en/data/'), ', ', quellenLink('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'), '. ' + t('mapheistAenderung')),
-    el('p', { class: 'leise-text' }, t('strassenHinweis', { n: zahl(zustand.daten.strassen.strassen.length), m: zahl(zustand.daten.strassen.strassen.filter((s) => !s.ungefaehr).length) }) + ' ', quellenLink('gta.wiki', 'https://gta.wiki/w/List_of_Street_Names'), ', ', quellenLink('CC BY-NC-SA 3.0', 'https://creativecommons.org/licenses/by-nc-sa/3.0/'), '. ' + t('strassenAenderung')));
+    el('p', { class: 'leise-text' }, t('strassenHinweis', { n: zahl(zustand.daten.strassen.strassen.length), m: zahl(zustand.daten.strassen.strassen.filter((s) => !s.ungefaehr).length) }) + ' ', quellenLink('gta.wiki', 'https://gta.wiki/w/List_of_Street_Names'), ', ', quellenLink('CC BY-NC-SA 3.0', 'https://creativecommons.org/licenses/by-nc-sa/3.0/'), '. ' + t('strassenAenderung')),
+    el('p', { class: 'leise-text', text: feld(zustand.daten.fotos, 'hinweis') }));
 }
 
 async function speicherHinweis() {
@@ -609,7 +698,8 @@ function pinPopup(pin, schliessen) {
   const { karte } = zustand.daten; const eigen = pin.kat === 'eigen';
   const teile = [
     el('strong', { class: 'schild popup-titel', text: pin.name }),
-    el('p', { class: 'leise-text', text: `${eigen ? pinArt(pin.art)[sprache] : feld(kategorie(pin.kat), 'name')} · ${county(pin.county)?.name ?? t('ohneCounty')} · ${t('planquadrat')} ${planquadrat(pin.x, pin.y, karte.gitter)}` })
+    el('p', { class: 'leise-text', text: `${eigen ? pinArt(pin.art)[sprache] : feld(kategorie(pin.kat), 'name')} · ${county(pin.county)?.name ?? t('ohneCounty')} · ${t('planquadrat')} ${planquadrat(pin.x, pin.y, karte.gitter)}` }),
+    fotoTeil(zustand.daten.fotos.orte[pin.id], t('fotoAlt', { name: pin.name }), t('fotoVorbildOrt'))
   ];
   if (eigen) { if (pin.notiz) teile.push(el('p', { text: pin.notiz })); }
   else {
@@ -637,6 +727,18 @@ function lageText(o) { return (sprache === 'en' && o.lage_en) ? o.lage_en : (o.l
 const datum = (iso) => new Date(iso).toLocaleDateString(sprache === 'de' ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 const quellenLink = (text, href) => el('a', { href, target: '_blank', rel: 'noopener', text });
 
+// Freies Foto von Wikimedia Commons (data/fotos.json): immer das reale Vorbild, nie ein Bild aus dem Spiel. Urheber und
+// Lizenz stehen am Bild. Lädt es nicht (ohne Netz und noch nie angesehen), verschwindet die ganze Abbildung.
+function fotoTeil(foto, alt, vorbildText) {
+  if (!foto) return null;
+  const frei = /^(public domain|cc0)/i.test(foto.lizenz);
+  const bild = el('figure', { class: 'foto' },
+    el('img', { src: `assets/fotos/${foto.datei}`, width: foto.b, height: foto.h, loading: 'lazy', decoding: 'async', alt, onerror: () => bild.remove() }),
+    el('figcaption', { class: 'leise-text quelle' }, `${vorbildText} ${t('foto')}: ${foto.urheber}, `,
+      frei ? t('fotoFrei') : quellenLink(foto.lizenz, foto.lizenz_url), ', ', quellenLink('Wikimedia Commons', foto.seite), '.'));
+  return bild;
+}
+
 function strasseZeigen(s) {
   const { karte } = zustand.daten;
   const quelle = s.quelle === 'gtawiki'
@@ -661,6 +763,7 @@ function punktPopup(o, schliessen) {
   return el('div', { class: 'popup' },
     el('strong', { class: 'schild popup-titel', text: o.name }),
     el('p', { class: 'leise-text', text: `${feld(kategorie(o.kat), 'name')} · ${county(o.county)?.name ?? t('ohneCounty')} · ${t('planquadrat')} ${planquadrat(o.x, o.y, karte.gitter)}` }),
+    fotoTeil(zustand.daten.fotos.orte[o.id], t('fotoAlt', { name: o.name }), t('fotoVorbildOrt')),
     lageText(o) ? el('p', { text: lageText(o) }) : null,
     o.art?.length ? el('p', { class: 'leise-text', text: artText(o.art) + (o.sicherheit ? ` · ${t('sicher_' + o.sicherheit)}` : '') }) : null,
     o.unsicher ? el('p', { class: 'leise-text', text: t('unsicher') }) : null,
@@ -821,10 +924,12 @@ function suchEintraege() {
   // Fahrzeuge (Name, Hersteller, Klasse, Vorbild) und Cheats (Name, Wirkung); beide öffnen ein Fenster
   const fahrzeuge = sichtbareFahrzeuge().map((f) => ({
     gruppe: 'fahrzeug', art: 'fahrzeug', id: f.id, name: fzName(f), gewicht: 0, fahrzeug: f,
-    zusatz: `${f.name} ${f.name_en ?? ''} ${f.klasse} ${KLASSE_DE[f.klasse] ?? ''} ${f.vorbild ?? ''} ${t('fz_' + f.bereich)} fahrzeug fahrzeuge vehicle vehicles`
+    zusatz: `${f.name} ${f.name_en ?? ''} ${f.klasse} ${KLASSE_DE[f.klasse] ?? ''} ${fzVorbild(f) ?? ''} ${t('fz_' + f.bereich)} fahrzeug fahrzeuge vehicle vehicles`
   }));
   const cheats = zustand.daten.cheats.cheats.map((x) => ({ gruppe: 'cheat', art: 'cheat', id: x.id, name: x.name, gewicht: 1, cheat: x, zusatz: `${x.wirkung_de ?? ''} ${x.wirkung_en ?? ''} cheat cheats code` }));
-  suchIndex = [...pins, ...namen, ...wege, ...gtadb, ...zeilen, ...funk, ...wissen, ...nach, ...fahrzeuge, ...cheats];
+  // Erfolge: Name englisch und deutsch, Bedingung; ohne versteckte Trophäen, die Spoilerfrei noch verbirgt (js/erfolge.js)
+  const erfolge = erfolgSuche(zustand.daten.erfolge.erfolge, sprache, zustand.spoilerfrei, st);
+  suchIndex = [...pins, ...namen, ...wege, ...gtadb, ...zeilen, ...funk, ...wissen, ...nach, ...fahrzeuge, ...cheats, ...erfolge];
   return suchIndex;
 }
 
@@ -845,6 +950,10 @@ function trefferText(e) {
     return [e.name, [t('fz_' + f.bereich), klasseName(f.klasse), tempo].filter(Boolean).join(' · ')];
   }
   if (e.art === 'cheat') return [e.name, `Cheat · ${e.cheat.code ?? t('cheatOhneCode')}`];
+  if (e.art === 'erfolg') {
+    const s = e.erfolg; const bedingung = s.bedingung.length > 70 ? s.bedingung.slice(0, 70).replace(/\s+\S*$/, '') + ' …' : s.bedingung;
+    return [e.name, [`${t('erfStufe_' + s.stufe)}, ${zahl(s.gamerscore)} G`, erfolgNameDe(s), bedingung].filter(Boolean).join(' · ')];
+  }
   if (e.art === 'titel') return [e.sender.titel[e.nr][1], `${e.sender.titel[e.nr][0]} · ${e.sender.name}`];
   if (e.art === 'gtadb') return [e.name, `${e.namenlos ? feld(kategorie(e.kat), 'name') : (e.artText || feld(kategorie(e.kat), 'name'))} · ${e.lage || county(e.county)?.name || t('ohneCounty')} · ${planquadrat(e.x, e.y, gitter)}`];
   return [e.name, `${e.kat === 'eigen' ? t('t_pin') : feld(kategorie(e.kat), 'name')} · ${wo()}`];
@@ -918,6 +1027,7 @@ function trefferAnfliegen(e) {
   if (e.art === 'wissen') { sucheLoesen(); wissenZeigen(e.wissen); return; }
   if (e.art === 'fahrzeug') { sucheLoesen(); fahrzeugZeigen(e.fahrzeug); return; }
   if (e.art === 'cheat') { sucheLoesen(); cheatsZeigen(e.id); return; }
+  if (e.art === 'erfolg') { sucheLoesen(); erfolgZeigen(e.id); return; }
   karteInsBild();
   if (e.art === 'gtadb' || e.art === 'pin') {
     const oeffnen = e.art === 'gtadb' ? punktOeffnen : pinOeffnen;

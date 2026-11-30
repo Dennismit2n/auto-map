@@ -1,7 +1,7 @@
 {
- "stand": "2026-11-28",
- "hinweise_de": "So zeigt das Spiel die Werte: Jede Fahrzeugkarte (WAiNK-Scan, Info beim Fahren, Tuning-Werkstatt) nennt Tempo, Beschleunigung, Handling auf Asphalt, Offroad und Stärke auf einer Skala von 0 bis 10, dazu eine Straßen- und eine Offroad-Wertung. Eine Höchstgeschwindigkeit in km/h zeigt GTA VI nicht, und bis zum 28.11.2026 hat niemand belastbare Messfahrten veröffentlicht. Kursierende km/h- und mph-Zahlen sind Schätzungen oder Werte aus GTA V und stehen deshalb nicht hier. Eine Höhengrenze für Flugzeuge und Hubschrauber ist für GTA VI noch nicht dokumentiert (in GTA V lag sie bei rund 2.470 m), das Spiel zeigt die Höhe beim Fliegen in Fuß. Boote und Luftfahrzeuge haben keine Werte. Die Klassen der Autos sind die des Spiels, die der übrigen Fahrzeuge sind nach Art vergeben. Boote und Luftfahrzeuge kannst du nicht kaufen oder registrieren.",
- "hinweise_en": "How the game shows stats: every vehicle card (WAiNK scan, info while driving, tuning shop) lists speed, acceleration, asphalt handling, off-road and strength on a scale from 0 to 10, plus a road and an off-road rating. GTA VI does not show a top speed in km/h or mph, and as of 28 November 2026 nobody has published reliable speed tests. Circulating km/h and mph figures are estimates or GTA V values, so they are not listed here. An altitude limit for planes and helicopters is not documented for GTA VI yet (in GTA V it was about 2,470 m); the game shows your altitude in feet while flying. Boats and aircraft have no stats. Car classes are the game’s own, the other vehicles are grouped by type. You cannot buy or register boats and aircraft.",
+ "stand": "2026-11-30",
+ "hinweise_de": "So zeigt das Spiel die Werte: Jede Fahrzeugkarte (WAiNK-Scan, Info beim Fahren, Tuning-Werkstatt) nennt Tempo, Beschleunigung, Handling auf Asphalt, Offroad und Stärke auf einer Skala von 0 bis 10, dazu eine Straßen- und eine Offroad-Wertung. Eine Höchstgeschwindigkeit in km/h zeigt GTA VI nicht, und bis zum 29.11.2026 hat niemand belastbare Messfahrten veröffentlicht. Kursierende km/h- und mph-Zahlen sind Schätzungen oder Werte aus GTA V und stehen deshalb nicht hier. Eine Höhengrenze für Flugzeuge und Hubschrauber ist für GTA VI noch nicht dokumentiert (in GTA V lag sie bei rund 2.470 m), das Spiel zeigt die Höhe beim Fliegen in Fuß. Boote und Luftfahrzeuge haben keine Werte. Die Klassen der Autos sind die des Spiels, die der übrigen Fahrzeuge sind nach Art vergeben. Boote und Luftfahrzeuge kannst du nicht kaufen oder registrieren.",
+ "hinweise_en": "How the game shows stats: every vehicle card (WAiNK scan, info while driving, tuning shop) lists speed, acceleration, asphalt handling, off-road and strength on a scale from 0 to 10, plus a road and an off-road rating. GTA VI does not show a top speed in km/h or mph, and as of 29 November 2026 nobody has published reliable speed tests. Circulating km/h and mph figures are estimates or GTA V values, so they are not listed here. An altitude limit for planes and helicopters is not documented for GTA VI yet (in GTA V it was about 2,470 m); the game shows your altitude in feet while flying. Boats and aircraft have no stats. Car classes are the game’s own, the other vehicles are grouped by type. You cannot buy or register boats and aircraft.",
  "quellen": [
   {
    "id": "q1",
@@ -43,12 +43,6 @@
    "id": "q7",
    "titel": "games.gg: GTA 6 Vehicles List (277 Basismodelle, 280 Standouts, Editionsfahrzeuge)",
    "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-vehicles-list",
-   "lizenz": "alle Rechte vorbehalten"
-  },
-  {
-   "id": "q8",
-   "titel": "PowerPyx: GTA 6 All Vehicles (nur Klassen-Summen und allgemeine Fundgebiete übernommen)",
-   "url": "https://www.powerpyx.com/gta-6-all-vehicles-cars",
    "lizenz": "alle Rechte vorbehalten"
   },
   {
@@ -356,6 +350,48 @@
    "titel": "VGC: GTA 6 Gone Fishing Mission Walkthrough (Kapitel 1, nur Suchauszug, Gegenprüfung)",
    "url": "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough",
    "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q60",
+   "titel": "gta.wiki: Missions in GTA VI (Kapitelzuordnung der Hauptmissionen)",
+   "url": "https://gta.wiki/w/Missions_in_GTA_VI",
+   "lizenz": "CC BY-NC-SA 3.0"
+  },
+  {
+   "id": "q61",
+   "titel": "HappyGamer: GTA 6 Fastest Cars, Top 7 Ranked by Speed and Where to Find Them (27.11.2026)",
+   "url": "https://happygamer.com/gta-6-fastest-cars-185964/",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q62",
+   "titel": "GamesFuze: GTA 6 How to Get a Helicopter Early (22.11.2026)",
+   "url": "https://gamesfuze.com/guides/gta-6-how-to-get-a-helicopter-early/",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q63",
+   "titel": "gta.wiki: Ceiling Height Limit (GTA VI: Unknown)",
+   "url": "https://gta.wiki/w/Ceiling_Height_Limit",
+   "lizenz": "CC BY-NC-SA 3.0"
+  },
+  {
+   "id": "q64",
+   "titel": "tracker.gg: GTA 6 Fastest Cars, Top 12 by Speed (26.11.2026, nur Speed-Werte 0 bis 10)",
+   "url": "https://tracker.gg/gta6/articles/gta-6-fastest-cars",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q65",
+   "titel": "GTA Addict: GTA VI fastest cars, no tested top speed yet",
+   "url": "https://gtaaddict.com/gta-6/vehicles/fastest/",
+   "lizenz": "unbekannt"
+  },
+  {
+   "id": "q66",
+   "titel": "Dexerto: GTA 6 Fastest Cars, Tier List (22.11.2026)",
+   "url": "https://www.dexerto.com/wikis/gta-6/fastest-cars/",
+   "lizenz": "alle Rechte vorbehalten"
   }
  ],
  "fahrzeuge": [
@@ -365,7 +401,7 @@
    "hersteller": "Bottcher",
    "bereich": "luft",
    "klasse": "Planes",
-   "vorbild": "angelehnt an Boeing 767",
+   "vorbild": "Boeing 767",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -376,15 +412,16 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Steht am Vice City International Airport; ob du es fliegen kannst, ist nicht sicher",
-   "erhalt_en": "Parked at Vice City International Airport; not certain whether you can fly it",
+   "erhalt_de": "Mehrere stehen geparkt am Vice City International Airport (VCIA), weitere starten und landen dort. Ob du eins fliegen kannst, ist nicht belegt.",
+   "erhalt_en": "Several are parked at Vice City International Airport (VCIA), more take off and land there. Whether you can fly one is not confirmed.",
    "ab_kapitel": null,
    "besonderheit_de": "Neues zweistrahliges Großraum-Verkehrsflugzeug mit vielen Airline-Lackierungen.",
    "besonderheit_en": "New wide-body twinjet airliner with many airline liveries.",
    "quellen": [
     "q35",
     "q37",
-    "q38"
+    "q38",
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -394,7 +431,7 @@
    "hersteller": "Bottcher",
    "bereich": "luft",
    "klasse": "Planes",
-   "vorbild": "angelehnt an Boeing 747-400",
+   "vorbild": "Boeing 747-400",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -423,7 +460,7 @@
    "hersteller": "Lapwing",
    "bereich": "luft",
    "klasse": "Planes",
-   "vorbild": "angelehnt an Air Tractor AT-400",
+   "vorbild": "Air Tractor AT-400",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -453,7 +490,7 @@
    "hersteller": "Blade",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Skater 388 und P360 Powerboat",
+   "vorbild": "Skater 388 / Skater P360",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -513,7 +550,8 @@
    "hersteller": "Obey",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Audi RS5 Coupe (B9)",
+   "vorbild": "Audi RS 5 Coupé, 2. Generation (B9, ab 2017)",
+   "vorbild_en": "Audi RS 5 Coupé, 2nd generation (B9, since 2017)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -559,7 +597,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 1,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -582,7 +620,7 @@
    "hersteller": "Airgator Airboats",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Diamondback Airboats (Work Boat)",
+   "vorbild": "Diamondback Airboats Work Boat",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -604,7 +642,9 @@
     "q40",
     "q41",
     "q42",
-    "q32"
+    "q32",
+    "q9",
+    "q2"
    ],
    "sicherheit": "hoch"
   },
@@ -649,7 +689,13 @@
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
+   "werte": {
+    "tempo": 2.1,
+    "beschleunigung": 1.4,
+    "handling": 2.1,
+    "offroad": 2.5,
+    "staerke": 3
+   },
    "wertung": null,
    "bewaffnet": false,
    "standout": false,
@@ -660,7 +706,8 @@
    "besonderheit_en": null,
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -698,7 +745,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Chevrolet Sonic (hatchback)",
+   "vorbild": "Chevrolet Sonic Schrägheck, 1. Generation (2011 bis 2020)",
+   "vorbild_en": "Chevrolet Sonic hatchback, 1st generation (2011 to 2020)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -718,8 +766,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen.",
-   "erhalt_en": "Steal it from traffic or parking spots.",
+   "erhalt_de": "Im Verkehr oder geparkt stehlen, häufig rund um Key Lento.",
+   "erhalt_en": "Steal it from traffic or parked, common around Key Lento.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -738,7 +786,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Ford Expedition (4th gen)",
+   "vorbild": "Ford Expedition, 4. Generation (ab 2018)",
+   "vorbild_en": "Ford Expedition, 4th generation (since 2018)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -778,7 +827,8 @@
    "hersteller": "Karin",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Toyota RAV4 (5th gen)",
+   "vorbild": "Toyota RAV4, 5. Generation (XA50, ab 2018)",
+   "vorbild_en": "Toyota RAV4, 5th generation (XA50, since 2018)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -823,13 +873,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 6.9,
-    "beschleunigung": 7.9
+    "beschleunigung": 7.9,
+    "handling": 7.9,
+    "offroad": 2.3,
+    "staerke": 4
    },
-   "wertung": null,
+   "wertung": {
+    "strasse": 771,
+    "offroad": 120
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": "Im Straßenverkehr und geparkt, häufig um Port Gellhorn und Ocean Beach.",
@@ -841,9 +897,11 @@
     "q2",
     "q20",
     "q21",
-    "q23"
+    "q23",
+    "q9",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-declasse-ambulance",
@@ -858,21 +916,28 @@
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
+   "werte": {
+    "tempo": 3,
+    "beschleunigung": 2.6,
+    "handling": 2.9,
+    "offroad": 2.9,
+    "staerke": 3
+   },
    "wertung": null,
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": null,
-   "erhalt_en": null,
+   "erhalt_de": "Steht oft vor Kliniken, meist mit passender Lackierung: Hamilton Private Health Clinic (Fast Pass EMS), Vice City Hospital (Vice City Paramedics) und Brooks Healthcare Medical Center. Ein Wagen von Vice-Dale Ambulance steht manchmal bei den Rettungsschwimmer-Hütten in Vice Beach.",
+   "erhalt_en": "Often parked outside hospitals, usually in a matching livery: Hamilton Private Health Clinic (Fast Pass EMS), Vice City Hospital (Vice City Paramedics) and Brooks Healthcare Medical Center. A Vice-Dale Ambulance unit is sometimes found near the lifeguard huts on Vice Beach.",
    "ab_kapitel": null,
    "besonderheit_de": "Klassischer Rettungswagen auf Burrito-Basis.",
    "besonderheit_en": "Classic ambulance on a Burrito base.",
    "quellen": [
     "q1",
     "q2",
-    "q25"
+    "q25",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-interstate-ambulance-lkw",
@@ -887,7 +952,13 @@
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
+   "werte": {
+    "tempo": 2.8,
+    "beschleunigung": 2.3,
+    "handling": 3,
+    "offroad": 2.8,
+    "staerke": 3
+   },
    "wertung": null,
    "bewaffnet": false,
    "standout": false,
@@ -901,9 +972,10 @@
     "q2",
     "q16",
     "q17",
-    "q32"
+    "q32",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-obey-animus",
@@ -911,7 +983,8 @@
    "hersteller": "Obey",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Audi S7 / RS7 (2nd gen)",
+   "vorbild": "Audi S7 / RS 7, 2. Generation (ab 2018)",
+   "vorbild_en": "Audi S7 / RS 7, 2nd generation (since 2018)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -962,8 +1035,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Auf der Militärbasis Mile Zero Air Station stehlen, möglich ab freiem Spiel nach „Gone Fishing“ (Kapitel 1). Bringt sofort hohe Fahndung.",
-   "erhalt_en": "Steal it at Mile Zero Air Station military base, possible once free roam opens after “Gone Fishing” (Chapter 1). Triggers a high wanted level at once.",
+   "erhalt_de": "Auf der Mile Zero Air Station, möglich ab freiem Spiel nach „Gone Fishing“ (Kapitel 1). Beim Stehlen gibt es sofort drei Fahndungssterne.",
+   "erhalt_en": "At Mile Zero Air Station, possible once free roam opens after “Gone Fishing” (Chapter 1). Stealing it gives you a three-star wanted level right away.",
    "ab_kapitel": 1,
    "besonderheit_de": "Schützenpanzer; Diebstahl bringt 3 Sterne.",
    "besonderheit_en": "Armoured personnel carrier; stealing it gives 3 stars.",
@@ -971,7 +1044,7 @@
     "q2",
     "q26"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-bravado-aphid",
@@ -986,8 +1059,17 @@
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 2.1,
+    "beschleunigung": 3.6,
+    "handling": 2.9,
+    "offroad": 6.8,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 308,
+    "offroad": 530
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": null,
@@ -997,7 +1079,8 @@
    "besonderheit_en": "Small new motocross bike, smaller than the Enduro.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -1007,7 +1090,8 @@
    "hersteller": "Übermacht",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "BMW M6 (E63/E64)",
+   "vorbild": "BMW M6, 2. Generation (E63/E64, 2005 bis 2010)",
+   "vorbild_en": "BMW M6, 2nd generation (E63/E64, 2005 to 2010)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1047,7 +1131,8 @@
    "hersteller": "Dundreary",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Lincoln Mark VIII (1993-1996)",
+   "vorbild": "Lincoln Mark VIII (1993 bis 1996)",
+   "vorbild_en": "Lincoln Mark VIII (1993 to 1996)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1087,7 +1172,8 @@
    "hersteller": "Karin",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Toyota Camry (XV30)",
+   "vorbild": "Toyota Camry, 5. Generation (XV30, 2001 bis 2006)",
+   "vorbild_en": "Toyota Camry, 5th generation (XV30, 2001 to 2006)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1172,7 +1258,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 4.7,
@@ -1188,7 +1274,9 @@
    "besonderheit_de": null,
    "besonderheit_en": null,
    "quellen": [
-    "q22"
+    "q22",
+    "q9",
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -1203,10 +1291,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 1,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 3.6,
+    "beschleunigung": 4.7,
+    "handling": 4.8,
+    "offroad": 2.7,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 457,
+    "offroad": 146
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": null,
@@ -1217,9 +1314,11 @@
    "quellen": [
     "q1",
     "q2",
-    "q28"
+    "q28",
+    "q9",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-seashark-azure",
@@ -1227,7 +1326,7 @@
    "hersteller": "Seashark",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Sea-Doo Spark",
+   "vorbild": "Sea-Doo Spark",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1283,7 +1382,8 @@
    "hersteller": "Gallivanter",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Range Rover Sport (L494) / Range Rover Evoque",
+   "vorbild": "Range Rover Sport, 2. Generation (L494) / Range Rover Evoque",
+   "vorbild_en": "Range Rover Sport, 2nd generation (L494) / Range Rover Evoque",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1322,7 +1422,8 @@
    "hersteller": "Gallivanter",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Range Rover (L460)",
+   "vorbild": "Range Rover, 5. Generation (L460, ab 2022)",
+   "vorbild_en": "Range Rover, 5th generation (L460, since 2022)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1401,7 +1502,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Sports",
-   "vorbild": "Dodge Viper (2nd gen)",
+   "vorbild": "Dodge Viper, 2. Generation (1996 bis 2002)",
+   "vorbild_en": "Dodge Viper, 2nd generation (1996 to 2002)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1431,8 +1533,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "hoch"
   },
@@ -1442,7 +1543,7 @@
    "hersteller": "Interstate",
    "bereich": "land",
    "klasse": "Commercial",
-   "vorbild": "International 4700 (2. Generation)",
+   "vorbild": "International 4700",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1500,7 +1601,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Dodge Ram 1500 Quad Cab (3rd/4th gen)",
+   "vorbild": "Dodge Ram 1500 Quad Cab, 3. und 4. Generation",
+   "vorbild_en": "Dodge Ram 1500 Quad Cab, 3rd and 4th generations",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1520,8 +1622,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Parkt auf Plätzen rund um Moses’ Werkstatt in Port Gellhorn.",
-   "erhalt_en": "Steal it from traffic or parking spots, most likely in the countryside.",
+   "erhalt_de": "Parkt auf Plätzen rund um Port Gellhorn.",
+   "erhalt_en": "Parked in lots around Port Gellhorn.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -1530,7 +1632,6 @@
     "q1",
     "q2",
     "q9",
-    "q8",
     "q24",
     "q28"
    ],
@@ -1542,7 +1643,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Ram 1500 (DT)",
+   "vorbild": "Ram 1500, 5. Generation (DT, ab 2019)",
+   "vorbild_en": "Ram 1500, 5th generation (DT, since 2019)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1571,8 +1673,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -1582,7 +1683,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Emergency",
-   "vorbild": "Ram 1500 (5. Generation)",
+   "vorbild": "Ram 1500, 5. Generation (DT, ab 2019)",
+   "vorbild_en": "Ram 1500, 5th generation (DT, since 2019)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1611,7 +1713,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Ram Heavy Duty (5th gen)",
+   "vorbild": "Ram Heavy Duty, 5. Generation (ab 2019)",
+   "vorbild_en": "Ram Heavy Duty, 5th generation (since 2019)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1640,8 +1743,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -1651,7 +1753,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Dodge Ram (2nd gen)",
+   "vorbild": "Dodge Ram, 2. Generation (1994 bis 2002)",
+   "vorbild_en": "Dodge Ram, 2nd generation (1994 to 2002)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1680,8 +1783,7 @@
     "q3",
     "q1",
     "q4",
-    "q2",
-    "q8"
+    "q2"
    ],
    "sicherheit": "hoch"
   },
@@ -1691,7 +1793,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Off-Road",
-   "vorbild": "Dodge Ram (2. Generation)",
+   "vorbild": "Dodge Ram, 2. Generation (1994 bis 2002)",
+   "vorbild_en": "Dodge Ram, 2nd generation (1994 to 2002)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1722,7 +1825,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Emergency",
-   "vorbild": "Dodge Ram (2. Generation)",
+   "vorbild": "Dodge Ram, 2. Generation (1994 bis 2002)",
+   "vorbild_en": "Dodge Ram, 2nd generation (1994 to 2002)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1780,8 +1884,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -1863,7 +1966,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 4.9,
@@ -1885,8 +1988,8 @@
    "besonderheit_en": "Standout variant (Donks) based on the ’81 Walton.",
    "quellen": [
     "q3",
-    "q8",
-    "q7"
+    "q7",
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -1928,7 +2031,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Chevrolet Task Force 3100 (1955-1956)",
+   "vorbild": "Chevrolet Task Force 3100 (1955 bis 1956)",
+   "vorbild_en": "Chevrolet Task Force 3100 (1955 to 1956)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -1999,7 +2103,6 @@
     "q4",
     "q2",
     "q9",
-    "q8",
     "q23",
     "q24"
    ],
@@ -2011,7 +2114,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Dodge Stratus / Chrysler Sebring (2nd gen)",
+   "vorbild": "Dodge Stratus / Chrysler Sebring, 2. Generation (2001 bis 2006)",
+   "vorbild_en": "Dodge Stratus / Chrysler Sebring, 2nd generation (2001 to 2006)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2031,8 +2135,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen.",
-   "erhalt_en": "Steal it from traffic or parking spots.",
+   "erhalt_de": "Im Verkehr oder geparkt stehlen, häufig in Key Lento.",
+   "erhalt_en": "Steal it from traffic or parked, common in Key Lento.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -2057,8 +2161,17 @@
    "hoehe_max_m": null,
    "sitze": 1,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 0.2,
+    "beschleunigung": 0.1,
+    "handling": 0.2,
+    "offroad": 0.7,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 17,
+    "offroad": 31
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": "Unterwegs in Vice Beach und Key Lento, außerdem Cheat nach der Story (5 Shopping-Herausforderungen).",
@@ -2071,9 +2184,10 @@
     "q2",
     "q16",
     "q17",
-    "q32"
+    "q32",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-buckingham-bourbon-windsor-standout",
@@ -2086,7 +2200,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 4,
    "antrieb": null,
    "werte": {
     "tempo": 7.3,
@@ -2108,8 +2222,9 @@
    "besonderheit_en": "Donk based on the Windsor Drop with Strength 4.8, much sturdier than the base car.",
    "quellen": [
     "q3",
-    "q8",
-    "q7"
+    "q7",
+    "q9",
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -2166,7 +2281,13 @@
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
+   "werte": {
+    "tempo": 1.6,
+    "beschleunigung": 1.1,
+    "handling": 1.9,
+    "offroad": 5.4,
+    "staerke": 3.4
+   },
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
@@ -2178,7 +2299,8 @@
    "quellen": [
     "q1",
     "q2",
-    "q18"
+    "q18",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -2225,7 +2347,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Dodge Charger (6th gen)",
+   "vorbild": "Dodge Charger, 6. Generation (LX, 2006 bis 2010)",
+   "vorbild_en": "Dodge Charger, 6th generation (LX, 2006 to 2010)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2265,7 +2388,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Dodge Charger (2015-2023)",
+   "vorbild": "Dodge Charger (2015 bis 2023)",
+   "vorbild_en": "Dodge Charger (2015 to 2023)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2305,7 +2429,7 @@
    "hersteller": "HVY",
    "bereich": "land",
    "klasse": "Industrial",
-   "vorbild": "Caterpillar D9T (Heck)",
+   "vorbild": "Caterpillar D9T",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2340,7 +2464,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 7.6,
@@ -2358,9 +2482,10 @@
    "quellen": [
     "q20",
     "q21",
-    "q22"
+    "q22",
+    "q9"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-declasse-98-burrito",
@@ -2368,7 +2493,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Chevrolet Express (1996-2002)",
+   "vorbild": "Chevrolet Express, 1. Generation (1996 bis 2002)",
+   "vorbild_en": "Chevrolet Express, 1st generation (1996 to 2002)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2414,7 +2540,13 @@
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
+   "werte": {
+    "tempo": 2.1,
+    "beschleunigung": 1.4,
+    "handling": 2.1,
+    "offroad": 2.4,
+    "staerke": 3
+   },
    "wertung": null,
    "bewaffnet": false,
    "standout": false,
@@ -2425,7 +2557,8 @@
    "besonderheit_en": "City bus running on natural gas, model name Buster.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -2463,7 +2596,7 @@
    "hersteller": "Bottcher",
    "bereich": "luft",
    "klasse": "Helicopters",
-   "vorbild": "angelehnt an MH-6/AH-6 Little Bird",
+   "vorbild": "MD Helicopters MH-6 / AH-6 Little Bird",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2497,7 +2630,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -2510,7 +2643,8 @@
    "besonderheit_en": "Golf cart, made by Maibatsu in GTA VI.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -2525,7 +2659,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -2538,7 +2672,8 @@
    "besonderheit_en": "Older 1982 golf cart variant, seen on Vice Beach.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -2548,7 +2683,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Ford F-150 Raptor (2nd gen)",
+   "vorbild": "Ford F-150 Raptor, 2. Generation (2017 bis 2020)",
+   "vorbild_en": "Ford F-150 Raptor, 2nd generation (2017 to 2020)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2577,8 +2713,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -2588,17 +2723,24 @@
    "hersteller": "Nagasaki",
    "bereich": "land",
    "klasse": "Motorcycles",
-   "vorbild": "Ducati 1199, EBR 1190RS",
+   "vorbild": "Ducati 1199 / EBR 1190RS",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
-    "tempo": 6.7
+    "tempo": 6.7,
+    "beschleunigung": 7.7,
+    "handling": 7.6,
+    "offroad": 2.3,
+    "staerke": 4
    },
-   "wertung": null,
+   "wertung": {
+    "strasse": 750,
+    "offroad": 120
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": "Im Straßenverkehr. Zusätzlich als Cheat nach der Story (alle Erkundungs-Herausforderungen).",
@@ -2611,7 +2753,9 @@
     "q16",
     "q17",
     "q20",
-    "q21"
+    "q21",
+    "q9",
+    "q3"
    ],
    "sicherheit": "hoch"
   },
@@ -2650,8 +2794,7 @@
     "q3",
     "q1",
     "q4",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -2661,7 +2804,7 @@
    "hersteller": "Hauners",
    "bereich": "luft",
    "klasse": "Helicopters",
-   "vorbild": "angelehnt an Sikorsky CH-53K King Stallion",
+   "vorbild": "Sikorsky CH-53K King Stallion",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2691,7 +2834,8 @@
    "hersteller": "Albany",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Cadillac Escalade-V (2021-2024)",
+   "vorbild": "Cadillac Escalade-V (2021 bis 2024)",
+   "vorbild_en": "Cadillac Escalade-V (2021 to 2024)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2730,7 +2874,7 @@
    "hersteller": "Calder",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Horizon PC60",
+   "vorbild": "Horizon PC60",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2785,7 +2929,6 @@
    "besonderheit_en": "Standout variant (Lowriders) based on the ’77 Manana.",
    "quellen": [
     "q3",
-    "q8",
     "q7"
    ],
    "sicherheit": "mittel"
@@ -2823,7 +2966,6 @@
    "besonderheit_en": "Donk based on the Toros with better acceleration (7.9) than the base model (7.0).",
    "quellen": [
     "q3",
-    "q8",
     "q7"
    ],
    "sicherheit": "mittel"
@@ -2834,7 +2976,8 @@
    "hersteller": "Dinka",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Honda Accord (10th gen)",
+   "vorbild": "Honda Accord, 10. Generation (2017 bis 2022)",
+   "vorbild_en": "Honda Accord, 10th generation (2017 to 2022)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2915,7 +3058,8 @@
    "hersteller": "Dundreary",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Lincoln Continental (4th gen)",
+   "vorbild": "Lincoln Continental, 4. Generation (1961 bis 1969)",
+   "vorbild_en": "Lincoln Continental, 4th generation (1961 to 1969)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2954,7 +3098,7 @@
    "hersteller": "Clarion",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Cigarette 38' Top Gun",
+   "vorbild": "Cigarette 38 Top Gun",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -2987,10 +3131,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 4.9,
+    "beschleunigung": 5.8,
+    "handling": 5.4,
+    "offroad": 7.7,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 554,
+    "offroad": 726
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": null,
@@ -3000,7 +3153,9 @@
    "besonderheit_en": "Dirt track bike, model year 1972, seen at the Thrillbilly Mud Club.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q9",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -3010,7 +3165,8 @@
    "hersteller": "Pfister",
    "bereich": "land",
    "klasse": "Sports",
-   "vorbild": "Porsche 911 (930), RWB style",
+   "vorbild": "Porsche 911 Turbo (930), Umbau im RWB-Stil",
+   "vorbild_en": "Porsche 911 Turbo (930), RWB-style build",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3040,8 +3196,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -3051,7 +3206,8 @@
    "hersteller": "Pfister",
    "bereich": "land",
    "klasse": "Sports",
-   "vorbild": "Porsche 911 Cabriolet (992)",
+   "vorbild": "Porsche 911 Cabriolet, 8. Generation (992, ab 2019)",
+   "vorbild_en": "Porsche 911 Cabriolet, 8th generation (992, since 2019)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3080,8 +3236,7 @@
     "q3",
     "q1",
     "q4",
-    "q2",
-    "q8"
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -3091,7 +3246,8 @@
    "hersteller": "Dingus",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Militär-RHIB (Naval Special Warfare RHIB)",
+   "vorbild": "Naval Special Warfare RHIB (Militär-Schlauchboot)",
+   "vorbild_en": "Naval Special Warfare RHIB (military inflatable boat)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3150,7 +3306,6 @@
     "q1",
     "q4",
     "q9",
-    "q8",
     "q2"
    ],
    "sicherheit": "mittel"
@@ -3161,7 +3316,8 @@
    "hersteller": "Invetero",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Chevrolet Corvette C2",
+   "vorbild": "Chevrolet Corvette, 2. Generation (C2, 1963 bis 1967)",
+   "vorbild_en": "Chevrolet Corvette, 2nd generation (C2, 1963 to 1967)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3199,7 +3355,8 @@
    "hersteller": "Invetero",
    "bereich": "land",
    "klasse": "Sports",
-   "vorbild": "Chevrolet Corvette C7",
+   "vorbild": "Chevrolet Corvette, 7. Generation (C7, 2014 bis 2019)",
+   "vorbild_en": "Chevrolet Corvette, 7th generation (C7, 2014 to 2019)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3229,8 +3386,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -3240,7 +3396,8 @@
    "hersteller": "Invetero",
    "bereich": "land",
    "klasse": "Sports",
-   "vorbild": "Chevrolet Corvette C8",
+   "vorbild": "Chevrolet Corvette, 8. Generation (C8, ab 2020)",
+   "vorbild_en": "Chevrolet Corvette, 8th generation (C8, since 2020)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3270,8 +3427,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "hoch"
   },
@@ -3309,7 +3465,7 @@
    "hersteller": "Decker",
    "bereich": "luft",
    "klasse": "Helicopters",
-   "vorbild": "angelehnt an Eurocopter EC135",
+   "vorbild": "Eurocopter EC135",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3563,7 +3719,13 @@
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
+   "werte": {
+    "tempo": 2,
+    "beschleunigung": 1.3,
+    "handling": 2.1,
+    "offroad": 2.5,
+    "staerke": 3
+   },
    "wertung": null,
    "bewaffnet": false,
    "standout": false,
@@ -3575,9 +3737,10 @@
    "quellen": [
     "q1",
     "q2",
-    "q28"
+    "q28",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-albany-59-devanity",
@@ -3625,7 +3788,8 @@
    "hersteller": "Schyster",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "AMC Javelin (1971-1974)",
+   "vorbild": "AMC Javelin, 2. Generation (1971 bis 1974)",
+   "vorbild_en": "AMC Javelin, 2nd generation (1971 to 1974)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3664,7 +3828,7 @@
    "hersteller": "Calder",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Azimut 85 (2007)",
+   "vorbild": "Azimut 85 (2007)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3723,7 +3887,7 @@
    "hersteller": "Mammoth",
    "bereich": "luft",
    "klasse": "Planes",
-   "vorbild": "angelehnt an de Havilland Canada DHC-2 Beaver",
+   "vorbild": "de Havilland Canada DHC-2 Beaver",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3755,7 +3919,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Ford Mustang Convertible (1st gen)",
+   "vorbild": "Ford Mustang Convertible, 1. Generation (1964 bis 1973)",
+   "vorbild_en": "Ford Mustang Convertible, 1st generation (1964 to 1973)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3795,7 +3960,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Ford Mustang (5th gen)",
+   "vorbild": "Ford Mustang, 5. Generation (2005 bis 2014)",
+   "vorbild_en": "Ford Mustang, 5th generation (2005 to 2014)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3873,7 +4039,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Off-Road",
-   "vorbild": "Ford Mustang (1967), buggy conversion",
+   "vorbild": "Ford Mustang (1967), Umbau zum Buggy",
+   "vorbild_en": "Ford Mustang (1967), buggy conversion",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3893,8 +4060,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Nur Ultimate Edition: abholbereit ab Kapitel 2 nach dem ersten Besuch im Mud Club; startet die Wyman-Sammlung.",
-   "erhalt_en": "Ultimate Edition only: available from chapter 2 after your first visit to the Mud Club; starts Wyman’s collection.",
+   "erhalt_de": "Nur Ultimate Edition: steht in der Paradise Garage in Watson Bay, abholbereit ab Kapitel 2 nach dem ersten Besuch im Mud Club; damit startet die Wyman-Sammlung.",
+   "erhalt_en": "Ultimate Edition only: waiting at Paradise Garage in Watson Bay, ready from Chapter 2 after your first visit to the Mud Club; it starts the Wyman collection.",
    "ab_kapitel": 2,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -3915,7 +4082,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Ford Mustang Convertible (S550)",
+   "vorbild": "Ford Mustang Convertible, 6. Generation (S550, 2015 bis 2023)",
+   "vorbild_en": "Ford Mustang Convertible, 6th generation (S550, 2015 to 2023)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3935,8 +4103,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen.",
-   "erhalt_en": "Steal it from traffic or parking spots.",
+   "erhalt_de": "Im Verkehr stehlen, taucht vor allem in Key Lento auf.",
+   "erhalt_en": "Steal it from traffic, it mostly shows up in Key Lento.",
    "ab_kapitel": null,
    "besonderheit_de": "Laut Fahrzeugkarte ein Cabrio.",
    "besonderheit_en": "Listed as a convertible on the vehicle card.",
@@ -3947,7 +4115,7 @@
     "q2",
     "q9"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-bravado-dorado",
@@ -3955,7 +4123,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Dodge Durango (1st gen)",
+   "vorbild": "Dodge Durango, 1. Generation (1998 bis 2003)",
+   "vorbild_en": "Dodge Durango, 1st generation (1998 to 2003)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -3975,8 +4144,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen.",
-   "erhalt_en": "Steal it from traffic or parking spots.",
+   "erhalt_de": "Fährt oft auf dem Sunbelt Highway in Key Lento.",
+   "erhalt_en": "Often drives along the Sunbelt Highway in Key Lento.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -3999,12 +4168,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
-    "tempo": 6.3
+    "tempo": 6.3,
+    "beschleunigung": 7.9,
+    "handling": 7.4,
+    "offroad": 2.3,
+    "staerke": 4
    },
-   "wertung": null,
+   "wertung": {
+    "strasse": 744,
+    "offroad": 120
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": null,
@@ -4016,7 +4192,9 @@
     "q1",
     "q2",
     "q20",
-    "q28"
+    "q28",
+    "q9",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -4057,7 +4235,8 @@
    "hersteller": "Benefactor",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Mercedes-Benz G-Class",
+   "vorbild": "Mercedes-Benz G-Klasse",
+   "vorbild_en": "Mercedes-Benz G-Class",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -4125,7 +4304,7 @@
    "hersteller": "Bottcher",
    "bereich": "luft",
    "klasse": "Planes",
-   "vorbild": "angelehnt an Stearman PT-17",
+   "vorbild": "Boeing-Stearman PT-17",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -4226,7 +4405,9 @@
     "q4",
     "q2",
     "q9",
-    "q15"
+    "q15",
+    "q61",
+    "q66"
    ],
    "sicherheit": "hoch"
   },
@@ -4241,7 +4422,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 7.4,
@@ -4259,9 +4440,10 @@
    "quellen": [
     "q20",
     "q21",
-    "q22"
+    "q22",
+    "q9"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-albany-85-emperor",
@@ -4269,7 +4451,8 @@
    "hersteller": "Albany",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Cadillac Sedan de Ville (1977-1980) / Cadillac Brougham",
+   "vorbild": "Cadillac Sedan de Ville (1977 bis 1980) / Cadillac Brougham",
+   "vorbild_en": "Cadillac Sedan de Ville (1977 to 1980) / Cadillac Brougham",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -4313,14 +4496,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 3.9,
     "beschleunigung": 5.7,
-    "handling": 5.2
+    "handling": 5.2,
+    "offroad": 7.6,
+    "staerke": 4
    },
-   "wertung": null,
+   "wertung": {
+    "strasse": 519,
+    "offroad": 706
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": "Ultimate Edition: steht in Kapitel 1 an Jasons Haus in Key Lento bereit (Militärlackierung). Laut einer Quelle nur in Kapitel 1 nutzbar.",
@@ -4333,7 +4521,9 @@
     "q19",
     "q20",
     "q22",
-    "q33"
+    "q33",
+    "q9",
+    "q3"
    ],
    "sicherheit": "hoch"
   },
@@ -4343,12 +4533,13 @@
    "hersteller": "Invetero",
    "bereich": "land",
    "klasse": "Emergency",
-   "vorbild": "Chevrolet Corvette C8 (Polizei)",
+   "vorbild": "Chevrolet Corvette, 8. Generation (C8, ab 2020), Polizeiversion",
+   "vorbild_en": "Chevrolet Corvette, 8th generation (C8, since 2020), police version",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -4362,9 +4553,10 @@
    "quellen": [
     "q1",
     "q2",
-    "q25"
+    "q25",
+    "q9"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-del-perro-erode",
@@ -4405,10 +4597,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 5.7,
+    "beschleunigung": 6.8,
+    "handling": 6.5,
+    "offroad": 3.1,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 649,
+    "offroad": 188
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": null,
@@ -4418,7 +4619,9 @@
    "besonderheit_en": "Scrambler; made by Pegassi in GTA Online.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q9",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -4433,10 +4636,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 1,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 0.7,
+    "beschleunigung": 0.2,
+    "handling": 1.1,
+    "offroad": 1.3,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 69,
+    "offroad": 57
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": null,
@@ -4446,7 +4658,9 @@
    "besonderheit_en": "Electric kick scooter, often parked on sidewalks in Vice City.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q9",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -4461,10 +4675,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 1,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 5.9,
+    "beschleunigung": 7.4,
+    "handling": 6.4,
+    "offroad": 3.3,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 673,
+    "offroad": 210
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": null,
@@ -4474,7 +4697,9 @@
    "besonderheit_en": "Cafe racer; built by Pegassi in GTA Online, now by Übermacht.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q9",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -4484,7 +4709,8 @@
    "hersteller": "Karin",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Lexus GS 300 (1st gen)",
+   "vorbild": "Lexus GS 300, 1. Generation (1993 bis 1997)",
+   "vorbild_en": "Lexus GS 300, 1st generation (1993 to 1997)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -4504,8 +4730,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen.",
-   "erhalt_en": "Steal it from traffic or parking spots.",
+   "erhalt_de": "Im Verkehr stehlen, recht häufig in Key Lento, vor allem auf dem Sunbelt Highway.",
+   "erhalt_en": "Steal it from traffic, fairly common in Key Lento, especially on the Sunbelt Highway.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -4551,7 +4777,8 @@
    "hersteller": "Hulls",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an die Ro-Ro-Barge Breuil/Brion der Werft De Hoop",
+   "vorbild": "Ro-Ro-Barge Breuil / Brion (Werft De Hoop)",
+   "vorbild_en": "Ro-ro barge Breuil / Brion (De Hoop shipyard)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -4579,7 +4806,8 @@
    "hersteller": "Rugger",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Custom Shrimp 82 IQF",
+   "vorbild": "Custom Shrimp 82 IQF (Krabbenkutter)",
+   "vorbild_en": "Custom Shrimp 82 IQF (shrimp trawler)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -4607,7 +4835,8 @@
    "hersteller": "Fathom",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Infiniti G35 Coupe (V35)",
+   "vorbild": "Infiniti G35 Coupé (V35, 2003 bis 2007)",
+   "vorbild_en": "Infiniti G35 Coupé (V35, 2003 to 2007)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -4627,8 +4856,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen.",
-   "erhalt_en": "Steal it from traffic or parking spots.",
+   "erhalt_de": "Im Verkehr oder geparkt stehlen, oft rund um Key Lento.",
+   "erhalt_en": "Steal it from traffic or parked, often around Key Lento.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -4666,8 +4895,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Stehlen, geparkt an Villen in Capri und Peacock Estates.",
-   "erhalt_en": "Steal it, parked at mansions in Capri and Peacock Estates.",
+   "erhalt_de": "Stehlen, geparkt an Villen. Laut einem Guide bekommst du einen an einer gelben Villa in Peacock Estates oder an einer Villeneinfahrt an der Südspitze von Capri, das braucht aber ein Werkzeug, das du erst später in der Story bekommst.",
+   "erhalt_en": "Steal it parked at mansions. According to one guide you can get one at a yellow mansion in Peacock Estates or at a mansion driveway on the southern tip of Capri, but that needs a tool you only get later in the story.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -4678,9 +4907,10 @@
     "q2",
     "q9",
     "q5",
-    "q15"
+    "q15",
+    "q61"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "niedrig"
   },
   {
    "id": "fz-stanley-furrow-tc2350",
@@ -4688,12 +4918,13 @@
    "hersteller": "Stanley",
    "bereich": "land",
    "klasse": "Industrial",
-   "vorbild": "New Holland und John Deere Traktoren",
+   "vorbild": "New Holland / John Deere (Traktoren)",
+   "vorbild_en": "New Holland / John Deere (tractors)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 1,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -4706,9 +4937,10 @@
    "besonderheit_en": null,
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q9"
    ],
-   "sicherheit": "niedrig"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-karin-85-futo",
@@ -4716,7 +4948,8 @@
    "hersteller": "Karin",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Toyota Corolla Levin AE86",
+   "vorbild": "Toyota Corolla Levin (AE86, 1983 bis 1987)",
+   "vorbild_en": "Toyota Corolla Levin (AE86, 1983 to 1987)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -4755,12 +4988,13 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Ford Ranchero GT (5th gen)",
+   "vorbild": "Ford Ranchero GT, 5. Generation (1970 bis 1971)",
+   "vorbild_en": "Ford Ranchero GT, 5th generation (1970 to 1971)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 4.7,
@@ -4785,9 +5019,10 @@
     "q1",
     "q4",
     "q6",
-    "q2"
+    "q2",
+    "q9"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-bravado-69-gauntlet-custom",
@@ -4853,8 +5088,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen.",
-   "erhalt_en": "Steal it from traffic or parking spots.",
+   "erhalt_de": "Im Verkehr oder geparkt stehlen; laut einem Guide bekommst du einen an einem Schrottplatz am Südostrand von Hamlet, das braucht aber ein Werkzeug, das du erst später in der Story bekommst.",
+   "erhalt_en": "Steal it from traffic or parked; according to one guide you can get one at a scrapyard on the southeast edge of Hamlet, but that needs a tool you only get later in the story.",
    "ab_kapitel": null,
    "besonderheit_de": "Höchster Speed-Wert der Klasse Muscle-Cars.",
    "besonderheit_en": "Highest Speed rating among muscle cars.",
@@ -4865,9 +5100,10 @@
     "q2",
     "q9",
     "q15",
-    "q5"
+    "q5",
+    "q61"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "niedrig"
   },
   {
    "id": "fz-bravado-gauntlet-interceptor",
@@ -4875,12 +5111,13 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Emergency",
-   "vorbild": "Dodge Challenger SRT Demon (Polizei)",
+   "vorbild": "Dodge Challenger SRT Demon (2018), Polizeiversion",
+   "vorbild_en": "Dodge Challenger SRT Demon (2018), police version",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -4897,7 +5134,7 @@
     "q25",
     "q28"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-brimstone-golfer",
@@ -4934,7 +5171,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Chevrolet Suburban (10th gen)",
+   "vorbild": "Chevrolet Suburban, 10. Generation (2007 bis 2014)",
+   "vorbild_en": "Chevrolet Suburban, 10th generation (2007 to 2014)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5002,7 +5240,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Chevrolet Suburban (11th gen)",
+   "vorbild": "Chevrolet Suburban, 11. Generation (2015 bis 2020)",
+   "vorbild_en": "Chevrolet Suburban, 11th generation (2015 to 2020)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5041,7 +5280,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Dodge Durango (3rd gen)",
+   "vorbild": "Dodge Durango, 3. Generation (ab 2011)",
+   "vorbild_en": "Dodge Durango, 3rd generation (since 2011)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5080,7 +5320,8 @@
    "hersteller": "BF",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Volkswagen Jetta (6th gen)",
+   "vorbild": "Volkswagen Jetta, 6. Generation (2010 bis 2018)",
+   "vorbild_en": "Volkswagen Jetta, 6th generation (2010 to 2018)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5119,7 +5360,8 @@
    "hersteller": "Willard",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Buick Skylark (1992-1995)",
+   "vorbild": "Buick Skylark (1992 bis 1995)",
+   "vorbild_en": "Buick Skylark (1992 to 1995)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5178,8 +5420,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen; Sportwagen fahren oft rund um Ocean Beach.",
-   "erhalt_en": "Steal it from traffic or parking spots; sports cars often drive around Ocean Beach.",
+   "erhalt_de": "Im Verkehr in Downtown Vice City, nachts häufiger.",
+   "erhalt_en": "In traffic in Downtown Vice City, more common at night.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -5187,8 +5429,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -5198,7 +5439,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Commercial",
-   "vorbild": "Ford F-Series Medium Duty (8. Generation)",
+   "vorbild": "Ford F-Serie Medium Duty, 8. Generation",
+   "vorbild_en": "Ford F-Series Medium Duty, 8th generation",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5233,18 +5475,25 @@
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
+   "werte": {
+    "tempo": 2.1,
+    "beschleunigung": 1.4,
+    "handling": 2.3,
+    "offroad": 2.5,
+    "staerke": 3
+   },
    "wertung": null,
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Häufig auf allen großen Highways, besonders um Key Lento; Militärversion an der Mile Zero Air Station.",
-   "erhalt_en": "Common on all major highways, especially around Key Lento; military version at Mile Zero Air Station.",
+   "erhalt_de": "Auf allen großen Highways, oft mit passendem Auflieger; besonders häufig um Key Lento, im Hafengebiet von Vice City und auf Draper Island. Militärversionen in Coyote-Braun stehen auf und um die Mile Zero Air Station, eine mit Tankauflieger am Wasserflugzeughafen nördlich der Basis.",
+   "erhalt_en": "On every major highway, often towing a matching trailer; especially common around Key Lento, in the Vice City port area and on Draper Island. Coyote brown military versions sit in and around Mile Zero Air Station, one with a tanker trailer at the seaplane port north of the base.",
    "ab_kapitel": null,
    "besonderheit_de": "Sattelzugmaschine, oft mit passendem Auflieger.",
    "besonderheit_en": "Tractor unit, often towing a matching trailer.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -5293,7 +5542,7 @@
    "hersteller": "Rugger",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Steiger Craft 31 Miami",
+   "vorbild": "Steiger Craft 31 Miami",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5366,7 +5615,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -5379,7 +5628,9 @@
    "besonderheit_en": null,
    "quellen": [
     "q21",
-    "q22"
+    "q22",
+    "q9",
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -5389,12 +5640,12 @@
    "hersteller": "Nagasaki",
    "bereich": "land",
    "klasse": "Motorcycles",
-   "vorbild": "Ducati 1199, EBR 1190RS",
+   "vorbild": "Ducati 1199 / EBR 1190RS",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 6.7
@@ -5410,9 +5661,11 @@
    "quellen": [
     "q20",
     "q21",
-    "q22"
+    "q22",
+    "q9",
+    "q2"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-vapid-32-hustler",
@@ -5420,7 +5673,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Ford Coupe (1932/1933)",
+   "vorbild": "Ford Coupé (1932 bis 1933)",
+   "vorbild_en": "Ford Coupé (1932 to 1933)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5489,7 +5743,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Chevrolet Impala (10th gen)",
+   "vorbild": "Chevrolet Impala, 10. Generation (2014 bis 2020)",
+   "vorbild_en": "Chevrolet Impala, 10th generation (2014 to 2020)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5529,7 +5784,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Chevrolet Impala (1980-1985)",
+   "vorbild": "Chevrolet Impala (1980 bis 1985)",
+   "vorbild_en": "Chevrolet Impala (1980 to 1985)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5569,7 +5825,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Chevrolet Impala SS (1995-1996)",
+   "vorbild": "Chevrolet Impala SS (1995 bis 1996)",
+   "vorbild_en": "Chevrolet Impala SS (1995 to 1996)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5637,8 +5894,7 @@
     "q3",
     "q1",
     "q4",
-    "q2",
-    "q8"
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -5648,7 +5904,8 @@
    "hersteller": "BF",
    "bereich": "land",
    "klasse": "Off-Road",
-   "vorbild": "VW Baja Bug",
+   "vorbild": "Volkswagen Käfer, Umbau zum Baja Bug",
+   "vorbild_en": "Volkswagen Beetle, Baja Bug conversion",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5677,8 +5934,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -5688,7 +5944,8 @@
    "hersteller": "Karin",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Infiniti Q45 (3rd gen)",
+   "vorbild": "Infiniti Q45, 3. Generation (2002 bis 2006)",
+   "vorbild_en": "Infiniti Q45, 3rd generation (2002 to 2006)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5785,8 +6042,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "hoch"
   },
@@ -5796,7 +6052,8 @@
    "hersteller": "Osprey",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Motorhomes of the late 1970s (e.g. Fleetwood Pace Arrow)",
+   "vorbild": "Wohnmobile der späten 1970er (etwa Fleetwood Pace Arrow)",
+   "vorbild_en": "Late 1970s motorhomes (such as the Fleetwood Pace Arrow)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5943,7 +6200,8 @@
    "hersteller": "Canis",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Jeep Crew Chief 715 concept (Kaiser Jeep M715)",
+   "vorbild": "Jeep Crew Chief 715 (Konzept, nach Kaiser Jeep M715)",
+   "vorbild_en": "Jeep Crew Chief 715 (concept, after the Kaiser Jeep M715)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -5983,7 +6241,7 @@
    "hersteller": "Crest",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Crescent Kayaks Splashback",
+   "vorbild": "Crescent Kayaks Splashback",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6018,12 +6276,14 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 7.1,
     "beschleunigung": 8.1,
-    "handling": 8.1
+    "handling": 8.1,
+    "offroad": 2.3,
+    "staerke": 4
    },
    "wertung": null,
    "bewaffnet": false,
@@ -6037,9 +6297,11 @@
     "q20",
     "q21",
     "q22",
-    "q18"
+    "q18",
+    "q9",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-reynolds-kit-car",
@@ -6047,7 +6309,8 @@
    "hersteller": "Reynolds",
    "bereich": "land",
    "klasse": "Sports",
-   "vorbild": "Kit cars of the 1950s/60s (similar to Kellison J4)",
+   "vorbild": "Kit Cars der 1950er und 1960er (etwa Kellison J-4)",
+   "vorbild_en": "1950s and 1960s kit cars (such as the Kellison J-4)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6087,7 +6350,7 @@
    "hersteller": "Lure Predator",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Contender 25 Bay",
+   "vorbild": "Contender 25 Bay",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6115,7 +6378,7 @@
    "hersteller": "Lure Predator",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Contender 25T und 24S",
+   "vorbild": "Contender 25T / Contender 24S",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6126,14 +6389,15 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Laut Wiki liegt eins am Steg von Jasons Haus (Kapitel 1); sonst in der Welt nehmen",
-   "erhalt_en": "According to the wiki one is moored at the jetty of Jason’s house (Chapter 1); otherwise take one in the world",
+   "erhalt_de": "Eins liegt am Steg von Jasons Haus in Key Lento, ein weiteres gehört Cal Hampton und liegt an dessen Haus; sonst in der Welt nehmen.",
+   "erhalt_en": "One is docked at the pier of Jason’s house in Key Lento, another belongs to Cal Hampton and is docked at his house; otherwise take one in the world.",
    "ab_kapitel": 1,
    "besonderheit_de": "Stufenrumpf und eingebaute Kühlbox am Heck.",
    "besonderheit_en": "Stepped hull and a built-in cooler at the stern.",
    "quellen": [
     "q35",
-    "q36"
+    "q36",
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -6143,7 +6407,8 @@
    "hersteller": "Dundreary",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Lincoln Navigator (4th gen)",
+   "vorbild": "Lincoln Navigator, 4. Generation (ab 2018)",
+   "vorbild_en": "Lincoln Navigator, 4th generation (since 2018)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6211,7 +6476,8 @@
    "hersteller": "Willard",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Buick Reatta Convertible (1990-1991)",
+   "vorbild": "Buick Reatta Convertible (1990 bis 1991)",
+   "vorbild_en": "Buick Reatta Convertible (1990 to 1991)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6255,12 +6521,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
-    "tempo": 6.4
+    "tempo": 6.4,
+    "beschleunigung": 7.4,
+    "handling": 7.5,
+    "offroad": 2.3,
+    "staerke": 4
    },
-   "wertung": null,
+   "wertung": {
+    "strasse": 726,
+    "offroad": 117
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": null,
@@ -6271,7 +6544,9 @@
    "quellen": [
     "q1",
     "q2",
-    "q20"
+    "q20",
+    "q9",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -6281,7 +6556,8 @@
    "hersteller": "HVY",
    "bereich": "land",
    "klasse": "Industrial",
-   "vorbild": "Yale-Gabelstapler",
+   "vorbild": "Yale (Gabelstapler)",
+   "vorbild_en": "Yale (forklift)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6310,7 +6586,8 @@
    "hersteller": "Walter",
    "bereich": "land",
    "klasse": "Cycles",
-   "vorbild": "Citi Bike Miami (Pedelec)",
+   "vorbild": "Citi Bike Miami (Leih-Pedelec)",
+   "vorbild_en": "Citi Bike Miami (rental e-bike)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6338,7 +6615,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Ford Taurus (2013-2019)",
+   "vorbild": "Ford Taurus (2013 bis 2019)",
+   "vorbild_en": "Ford Taurus (2013 to 2019)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6358,8 +6636,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen.",
-   "erhalt_en": "Steal it from traffic or parking spots.",
+   "erhalt_de": "Im Verkehr stehlen, häufig in Downtown Vice City und rund um den Flughafen VCIA.",
+   "erhalt_en": "Steal it from traffic, common in Downtown Vice City and around VCIA airport.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -6405,7 +6683,7 @@
    "hersteller": "Lapwing",
    "bereich": "luft",
    "klasse": "Planes",
-   "vorbild": "angelehnt an Zivko Edge 540",
+   "vorbild": "Zivko Edge 540",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6437,7 +6715,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Sports",
-   "vorbild": "Shelby Daytona Coupe (1964-1965)",
+   "vorbild": "Shelby Daytona Coupe (1964 bis 1965)",
+   "vorbild_en": "Shelby Daytona Coupe (1964 to 1965)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6477,7 +6756,7 @@
    "hersteller": "Lapwing",
    "bereich": "luft",
    "klasse": "Planes",
-   "vorbild": "angelehnt an Cessna 172 Skyhawk",
+   "vorbild": "Cessna 172 Skyhawk",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6507,7 +6786,8 @@
    "hersteller": "Albany",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Cadillac Eldorado (1967-1970) / Buick LeSabre",
+   "vorbild": "Cadillac Eldorado (1967 bis 1970) / Buick LeSabre",
+   "vorbild_en": "Cadillac Eldorado (1967 to 1970) / Buick LeSabre",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6550,10 +6830,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 3.9,
+    "beschleunigung": 5.8,
+    "handling": 5.2,
+    "offroad": 7.7,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 521,
+    "offroad": 712
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": "Stehlen oder ab Kapitel 2 im Thrillbilly Mud Club mieten.",
@@ -6566,7 +6855,9 @@
     "q2",
     "q20",
     "q21",
-    "q28"
+    "q28",
+    "q9",
+    "q3"
    ],
    "sicherheit": "hoch"
   },
@@ -6632,8 +6923,7 @@
    "quellen": [
     "q3",
     "q1",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -6643,7 +6933,7 @@
    "hersteller": "Buckingham",
    "bereich": "luft",
    "klasse": "Helicopters",
-   "vorbild": "angelehnt an Bell 206L LongRanger und Bell 407",
+   "vorbild": "Bell 206L LongRanger / Bell 407",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6654,8 +6944,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Steht oft am Steg in Southwind; weitere auf Dach-Landeplätzen, etwa am Southside Medical Center",
-   "erhalt_en": "Often parked at the dock in Southwind; others on rooftop helipads, for example at the Southside medical centre",
+   "erhalt_de": "Einer steht meist unbewacht an einem Privatsteg in Southwind, rund 4 km westlich von Jasons Haus in Key Lento über den Sunbelt Highway; du erkennst die Stelle am Parkplatz mit den Schildern von Sherwin Boatworks und Chicki’s Tiki Bar. Weitere stehen auf Dach-Landeplätzen, etwa am Southside Medical Center.",
+   "erhalt_en": "One usually sits unguarded at a private dock in Southwind, about 2.5 miles west of Jason’s house in Key Lento along the Sunbelt Highway; look for the parking lot with Sherwin Boatworks and Chicki’s Tiki Bar signs. Others sit on rooftop helipads, for example at Southside Medical Center.",
    "ab_kapitel": null,
    "besonderheit_de": "Guter früher Hubschrauber zum Erkunden; überarbeitete, längere Kabine.",
    "besonderheit_en": "Good early helicopter for exploring; redesigned, longer cabin.",
@@ -6666,7 +6956,8 @@
     "q39",
     "q45",
     "q46",
-    "q48"
+    "q48",
+    "q62"
    ],
    "sicherheit": "hoch"
   },
@@ -6687,16 +6978,17 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Steht auf Landeplätzen an Kliniken; Fahrbarkeit nicht belegt",
-   "erhalt_en": "Parked on helipads at clinics; drivability not documented",
+   "erhalt_de": "Steht auf dem Landeplatz neben der Hamilton Private Health Clinic am Nordrand von Key Lento; ob du ihn fliegen kannst, ist nicht belegt.",
+   "erhalt_en": "Parked on the helipad next to Hamilton Private Health Clinic on the northern edge of Key Lento; whether you can fly it is not confirmed.",
    "ab_kapitel": null,
    "besonderheit_de": "Rettungsversion des Rettungsdienstes Fast Pass EMS.",
    "besonderheit_en": "Air ambulance version of the Fast Pass EMS service.",
    "quellen": [
     "q1",
-    "q35"
+    "q35",
+    "q2"
    ],
-   "sicherheit": "niedrig"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-jobuilt-mb2-10",
@@ -6776,7 +7068,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 1,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -6788,7 +7080,8 @@
    "besonderheit_de": null,
    "besonderheit_en": null,
    "quellen": [
-    "q22"
+    "q22",
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -6798,7 +7091,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Ford Explorer (5th/6th gen)",
+   "vorbild": "Ford Explorer, 5. und 6. Generation (ab 2011)",
+   "vorbild_en": "Ford Explorer, 5th and 6th generations (since 2011)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6837,7 +7131,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Ford Explorer Sport Trac (2nd gen)",
+   "vorbild": "Ford Explorer Sport Trac, 2. Generation (2007 bis 2010)",
+   "vorbild_en": "Ford Explorer Sport Trac, 2nd generation (2007 to 2010)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6866,8 +7161,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -6877,7 +7171,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Emergency",
-   "vorbild": "Ford Explorer Sport Trac",
+   "vorbild": "Ford Explorer Sport Trac, 2. Generation (2007 bis 2010)",
+   "vorbild_en": "Ford Explorer Sport Trac, 2nd generation (2007 to 2010)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6906,7 +7201,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Ford Explorer (2nd gen)",
+   "vorbild": "Ford Explorer, 2. Generation (1995 bis 2001)",
+   "vorbild_en": "Ford Explorer, 2nd generation (1995 to 2001)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -6986,6 +7282,7 @@
    "bereich": "land",
    "klasse": "Commercial",
    "vorbild": "Mitsubishi Fuso Canter (7. Generation)",
+   "vorbild_en": "Mitsubishi Fuso Canter (7th generation)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7043,8 +7340,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "hoch"
   },
@@ -7054,7 +7350,7 @@
    "hersteller": "Dingus",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Highfield Sport 900",
+   "vorbild": "Highfield Sport 900",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7087,10 +7383,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 4.4,
+    "beschleunigung": 5.9,
+    "handling": 5.8,
+    "offroad": 3,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 560,
+    "offroad": 176
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": "Bei einem von Moses’ Autoaufträgen in Kapitel 2 am Clubhaus in Ambrosia stehlen.",
@@ -7102,7 +7407,9 @@
     "q1",
     "q2",
     "q20",
-    "q21"
+    "q21",
+    "q9",
+    "q3"
    ],
    "sicherheit": "hoch"
   },
@@ -7112,15 +7419,25 @@
    "hersteller": "Nagasaki",
    "bereich": "land",
    "klasse": "Motorcycles",
-   "vorbild": "Yamaha BW’s (Roller)",
+   "vorbild": "Yamaha BW’s (Motorroller)",
+   "vorbild_en": "Yamaha BW’s (scooter)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 2.6,
+    "beschleunigung": 3.5,
+    "handling": 3.6,
+    "offroad": 1.7,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 338,
+    "offroad": 81
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": null,
@@ -7130,7 +7447,9 @@
    "besonderheit_en": "New scooter.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q9",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -7140,7 +7459,7 @@
    "hersteller": "Lapwing",
    "bereich": "luft",
    "klasse": "Planes",
-   "vorbild": "angelehnt an Cessna Citation Longitude und Citation X",
+   "vorbild": "Cessna Citation Longitude / Cessna Citation X",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7200,7 +7519,6 @@
     "q4",
     "q2",
     "q9",
-    "q8",
     "q28"
    ],
    "sicherheit": "mittel"
@@ -7211,7 +7529,7 @@
    "hersteller": "Hauners",
    "bereich": "luft",
    "klasse": "Military",
-   "vorbild": "angelehnt an F-16C Fighting Falcon",
+   "vorbild": "General Dynamics F-16C Fighting Falcon",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7271,7 +7589,8 @@
    "hersteller": "Ascot",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Bentley Continental GT (3rd gen)",
+   "vorbild": "Bentley Continental GT, 3. Generation (ab 2018)",
+   "vorbild_en": "Bentley Continental GT, 3rd generation (since 2018)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7310,7 +7629,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Buick Estate Wagon (1971-1976)",
+   "vorbild": "Buick Estate Wagon (1971 bis 1976)",
+   "vorbild_en": "Buick Estate Wagon (1971 to 1976)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7349,7 +7669,8 @@
    "hersteller": "Mammoth",
    "bereich": "land",
    "klasse": "Military",
-   "vorbild": "Hummer H1 (Umbau)",
+   "vorbild": "Hummer H1, Umbau",
+   "vorbild_en": "Hummer H1, modified",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7417,7 +7738,8 @@
    "hersteller": "Maibatsu",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Mitsubishi Eclipse (2nd gen)",
+   "vorbild": "Mitsubishi Eclipse, 2. Generation (1995 bis 1999)",
+   "vorbild_en": "Mitsubishi Eclipse, 2nd generation (1995 to 1999)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7461,7 +7783,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 4,
    "antrieb": null,
    "werte": {
     "tempo": 4.5,
@@ -7483,8 +7805,9 @@
    "besonderheit_en": "Standout variant (Donks) based on the Stanier G2.",
    "quellen": [
     "q3",
-    "q8",
-    "q7"
+    "q7",
+    "q9",
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -7522,7 +7845,8 @@
    "hersteller": "Imponte",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Pontiac Firebird Trans Am (1977-1978)",
+   "vorbild": "Pontiac Firebird Trans Am (1977 bis 1978)",
+   "vorbild_en": "Pontiac Firebird Trans Am (1977 to 1978)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7542,15 +7866,16 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen.",
-   "erhalt_en": "Steal it from traffic or parking spots.",
-   "ab_kapitel": null,
+   "erhalt_de": "Im Verkehr oder geparkt stehlen. In „Unwanted Attention“ (Kapitel 1) holst du einen roten Phoenix vom Polizei-Abstellplatz in Hamlet.",
+   "erhalt_en": "Steal it from traffic or parked. In “Unwanted Attention” (Chapter 1) you recover a red Phoenix from the police impound in Hamlet.",
+   "ab_kapitel": 1,
    "besonderheit_de": null,
    "besonderheit_en": null,
    "quellen": [
     "q3",
     "q1",
-    "q2"
+    "q2",
+    "q60"
    ],
    "sicherheit": "mittel"
   },
@@ -7626,7 +7951,6 @@
    "besonderheit_en": "Standout variant (Donks) based on the ’72 Tulip.",
    "quellen": [
     "q3",
-    "q8",
     "q7"
    ],
    "sicherheit": "mittel"
@@ -7637,7 +7961,8 @@
    "hersteller": "Schyster",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Chrysler 300 (2nd gen)",
+   "vorbild": "Chrysler 300, 2. Generation (ab 2011)",
+   "vorbild_en": "Chrysler 300, 2nd generation (since 2011)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7706,7 +8031,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Emergency",
-   "vorbild": "Ford Police Interceptor Sedan (Taurus)",
+   "vorbild": "Ford Police Interceptor Sedan (Basis Ford Taurus)",
+   "vorbild_en": "Ford Police Interceptor Sedan (based on the Ford Taurus)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7739,7 +8065,7 @@
    "hersteller": null,
    "bereich": "luft",
    "klasse": "Emergency",
-   "vorbild": "angelehnt an Eurocopter AS350 Écureuil",
+   "vorbild": "Eurocopter AS350 Écureuil",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7806,7 +8132,9 @@
    "werte": {
     "tempo": 2.4,
     "beschleunigung": 2,
-    "handling": 2.8
+    "handling": 2.8,
+    "offroad": 2.6,
+    "staerke": 4.4
    },
    "wertung": null,
    "bewaffnet": false,
@@ -7820,7 +8148,8 @@
     "q1",
     "q2",
     "q25",
-    "q28"
+    "q28",
+    "q3"
    ],
    "sicherheit": "hoch"
   },
@@ -7830,7 +8159,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Emergency",
-   "vorbild": "Ford Crown Victoria Police Interceptor",
+   "vorbild": "Ford Crown Victoria Police Interceptor, 2. Generation (1998 bis 2011)",
+   "vorbild_en": "Ford Crown Victoria Police Interceptor, 2nd generation (1998 to 2011)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7845,8 +8175,8 @@
    "wertung": null,
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Mehrere an der Polizeiwache in Hamlet.",
-   "erhalt_en": "Several at the police station in Hamlet.",
+   "erhalt_de": "Mehrere stehen an der Polizeiwache in Hamlet, zwei weitere an der Feuerwache von Hamlet.",
+   "erhalt_en": "Several are parked at the Hamlet police station, two more at the Hamlet fire station.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -7855,7 +8185,7 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-hulls-pontoon",
@@ -7891,7 +8221,8 @@
    "hersteller": "Albany",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Cadillac Seville (4th gen)",
+   "vorbild": "Cadillac Seville, 4. Generation (1992 bis 1997)",
+   "vorbild_en": "Cadillac Seville, 4th generation (1992 to 1997)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -7937,7 +8268,13 @@
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
+   "werte": {
+    "tempo": 2.5,
+    "beschleunigung": 1.8,
+    "handling": 2.1,
+    "offroad": 2.9,
+    "staerke": 3
+   },
    "wertung": null,
    "bewaffnet": false,
    "standout": false,
@@ -7951,9 +8288,10 @@
     "q2",
     "q16",
     "q17",
-    "q25"
+    "q25",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-taci-ragno",
@@ -7966,10 +8304,19 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 2.6,
+    "beschleunigung": 3.6,
+    "handling": 3.6,
+    "offroad": 1.8,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 344,
+    "offroad": 84
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": null,
@@ -7979,7 +8326,9 @@
    "besonderheit_en": "The name means spider in Italian, a nod to Vespa (wasp).",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q9",
+    "q3"
    ],
    "sicherheit": "mittel"
   },
@@ -8057,7 +8406,6 @@
     "q3",
     "q1",
     "q2",
-    "q8",
     "q24"
    ],
    "sicherheit": "mittel"
@@ -8068,7 +8416,8 @@
    "hersteller": "Karin",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Toyota Hilux (4th gen)",
+   "vorbild": "Toyota Hilux, 4. Generation (1983 bis 1988)",
+   "vorbild_en": "Toyota Hilux, 4th generation (1983 to 1988)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8096,8 +8445,7 @@
    "quellen": [
     "q3",
     "q1",
-    "q2",
-    "q8"
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -8147,7 +8495,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Ford F-Series (6th gen)",
+   "vorbild": "Ford F-Serie, 6. Generation (1973 bis 1979)",
+   "vorbild_en": "Ford F-Series, 6th generation (1973 to 1979)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8167,8 +8516,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Pritschen- und Abschleppversion häufig im ländlichen Leonida; die normale Version nur an wenigen festen Orten.",
-   "erhalt_en": "Steal it from traffic or parking spots, most likely in the countryside.",
+   "erhalt_de": "Pritschen- und Abschleppversion sind auf dem Land häufig, die Pritsche auch in ärmeren Vierteln von Vice City. Die Serienversion steht nur an wenigen Stellen: vor Thorpe’s Adventures am Ende des Stillwater Path (Pelican Valley, Grassrivers), vor dem kleinen Hangar des Ambrosia Aviators Flying Club in Frogswater (Kelly County) oder bei einer Schlägerei vor Gellhorn Outfitters im Westen von Port Gellhorn. Den Abschleppwagen findest du auf einem von zwei Plätzen bei Wyman’s World Auto Salvage im Osten von Capri.",
+   "erhalt_en": "The dropside and tow truck versions are common in the countryside, the dropside also in poorer parts of Vice City. The stock version only appears in a few spots: outside Thorpe’s Adventures at the end of Stillwater Path (Pelican Valley, Grassrivers), in front of the small hangar of Ambrosia Aviators Flying Club in Frogswater (Kelly County), or during a fistfight outside Gellhorn Outfitters in west Port Gellhorn. The tow truck spawns in one of two spots at Wyman’s World Auto Salvage in east Capri.",
    "ab_kapitel": null,
    "besonderheit_de": "Nur die normale Version lässt sich registrieren und tunen.",
    "besonderheit_en": "Only the stock version can be registered and modified.",
@@ -8176,8 +8525,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -8187,7 +8535,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Ford Ranger (T6, 2019-2023)",
+   "vorbild": "Ford Ranger (T6, 2019 bis 2023)",
+   "vorbild_en": "Ford Ranger (T6, 2019 to 2023)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8217,8 +8566,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -8268,8 +8616,8 @@
    "wertung": null,
    "bewaffnet": true,
    "standout": false,
-   "erhalt_de": "Auf der Militärbasis Mile Zero Air Station stehlen (ab freiem Spiel nach „Gone Fishing“, Kapitel 1), außerdem Cheat nach der Story (alle Überlebens-Herausforderungen).",
-   "erhalt_en": "Steal it at Mile Zero Air Station (once free roam opens after “Gone Fishing”, Chapter 1), also a cheat after the story (all survival challenges).",
+   "erhalt_de": "Auf der Mile Zero Air Station, möglich ab freiem Spiel nach „Gone Fishing“ (Kapitel 1); beim Stehlen gibt es sofort drei Fahndungssterne. Bei sechs Sternen stehen Panzer an Straßensperren der NOOSE-Eingreiftruppe und schießen auf dich. Nach der Story auch als Cheat (alle Überlebens-Herausforderungen).",
+   "erhalt_en": "At Mile Zero Air Station, possible once free roam opens after “Gone Fishing” (Chapter 1); stealing one gives you three stars right away. At six stars, tanks appear at NOOSE tactical roadblocks and open fire. After the story also as a cheat (all survival challenges).",
    "ab_kapitel": 1,
    "besonderheit_de": "Kanone und Maschinengewehr; taucht bei 6 Sternen an Straßensperren auf.",
    "besonderheit_en": "Cannon and machine gun; appears at roadblocks at 6 stars.",
@@ -8278,9 +8626,10 @@
     "q16",
     "q17",
     "q26",
-    "q27"
+    "q27",
+    "q60"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-rugger-rhode",
@@ -8288,7 +8637,7 @@
    "hersteller": "Rugger",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Contender 39ST",
+   "vorbild": "Contender 39ST",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8344,7 +8693,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Ford Bronco (1st gen)",
+   "vorbild": "Ford Bronco, 1. Generation (1966 bis 1977)",
+   "vorbild_en": "Ford Bronco, 1st generation (1966 to 1977)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8384,7 +8734,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Ford Bronco pickup concept (Bronco6G)",
+   "vorbild": "Ford Bronco Pickup (Konzept Bronco6G)",
+   "vorbild_en": "Ford Bronco pickup (Bronco6G concept)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8414,8 +8765,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -8508,7 +8858,8 @@
    "hersteller": "Imponte",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Pontiac Firebird / Chevrolet Camaro (3rd gen)",
+   "vorbild": "Pontiac Firebird / Chevrolet Camaro, 3. Generation (1982 bis 1992)",
+   "vorbild_en": "Pontiac Firebird / Chevrolet Camaro, 3rd generation (1982 to 1992)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8546,7 +8897,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Ford E-Series",
+   "vorbild": "Ford E-Serie",
+   "vorbild_en": "Ford E-Series",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8585,7 +8937,7 @@
    "hersteller": "Bombora",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Contender 25 Bay",
+   "vorbild": "Contender 25 Bay",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8618,14 +8970,23 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 3.9,
+    "beschleunigung": 5.9,
+    "handling": 5.2,
+    "offroad": 7.7,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 524,
+    "offroad": 715
+   },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Gelände und Verkehr stehlen, ab Kapitel 2 bei Billy im Thrillbilly Mud Club mieten, außerdem Cheat nach der Story (5 kriminelle Herausforderungen).",
-   "erhalt_en": "Steal it off-road or in traffic, rent it from Billy at the Thrillbilly Mud Club from Chapter 2, also a cheat after the story (5 criminal challenges).",
+   "erhalt_de": "Im Gelände und Verkehr stehlen. Ab Kapitel 2 stehen drei bei Rooster’s Powersport Rentals im Thrillbilly Mud Club zur Miete (250 $). Nach der Story auch als Cheat (5 kriminelle Herausforderungen).",
+   "erhalt_en": "Steal one off-road or from traffic. From Chapter 2, three are available to rent at Rooster’s Powersport Rentals in the Thrillbilly Mud Club ($250). After the story also as a cheat (5 crime challenges).",
    "ab_kapitel": 2,
    "besonderheit_de": "Tempo-Wert umstritten (3,9 bis 4,7 je nach Quelle), Offroad-Wert dagegen sehr hoch.",
    "besonderheit_en": "Speed rating disputed (3.9 to 4.7 depending on source), off-road rating very high.",
@@ -8635,7 +8996,9 @@
     "q17",
     "q20",
     "q21",
-    "q23"
+    "q23",
+    "q3",
+    "q9"
    ],
    "sicherheit": "hoch"
   },
@@ -8645,7 +9008,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Ford Super Duty (3rd gen)",
+   "vorbild": "Ford Super Duty, 3. Generation (2011 bis 2016)",
+   "vorbild_en": "Ford Super Duty, 3rd generation (2011 to 2016)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8674,8 +9038,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -8685,7 +9048,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Ford Super Duty F-450 (4th gen)",
+   "vorbild": "Ford Super Duty F-450, 4. Generation (ab 2017)",
+   "vorbild_en": "Ford Super Duty F-450, 4th generation (since 2017)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8715,7 +9079,6 @@
     "q1",
     "q2",
     "q9",
-    "q8",
     "q24"
    ],
    "sicherheit": "mittel"
@@ -8726,7 +9089,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Off-Road",
-   "vorbild": "Ford Super Duty (4. Generation)",
+   "vorbild": "Ford Super Duty, 4. Generation (ab 2017)",
+   "vorbild_en": "Ford Super Duty, 4th generation (since 2017)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8755,7 +9119,8 @@
    "hersteller": "Benefactor",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Mercedes-Benz C-Class (W205)",
+   "vorbild": "Mercedes-Benz C-Klasse (W205, 2014 bis 2021)",
+   "vorbild_en": "Mercedes-Benz C-Class (W205, 2014 to 2021)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8794,7 +9159,8 @@
    "hersteller": "Benefactor",
    "bereich": "land",
    "klasse": "Sports",
-   "vorbild": "Mercedes-Benz S 65 AMG (W221)",
+   "vorbild": "Mercedes-Benz S 65 AMG (W221, 2006 bis 2013)",
+   "vorbild_en": "Mercedes-Benz S 65 AMG (W221, 2006 to 2013)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8824,8 +9190,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -8835,7 +9200,8 @@
    "hersteller": "Benefactor",
    "bereich": "land",
    "klasse": "Coupes",
-   "vorbild": "Vision Mercedes-Maybach 6 (concept)",
+   "vorbild": "Vision Mercedes-Maybach 6 (Konzept)",
+   "vorbild_en": "Vision Mercedes-Maybach 6 (concept)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8903,7 +9269,7 @@
    "hersteller": "Hulls",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Crusader Boats GFY (2005)",
+   "vorbild": "Crusader Boats GFY (2005)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8914,14 +9280,16 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "In der Welt nehmen; Fundorte nicht belegt",
-   "erhalt_en": "Take one in the world; locations not documented",
-   "ab_kapitel": null,
+   "erhalt_de": "In der Welt nehmen. Kenton Rees nutzt eine mit Island-Dreams-Lackierung für Tauchfahrten, zu sehen ab „Island Dreams“ (Kapitel 1).",
+   "erhalt_en": "Take one in the world. Kenton Rees uses one in Island Dreams livery for dive trips, seen from “Island Dreams” (Chapter 1).",
+   "ab_kapitel": 1,
    "besonderheit_de": "Tauchboot mit Sonnendeck und Tauchplattform am Heck.",
    "besonderheit_en": "Dive boat with a sun deck and a diving platform at the stern.",
    "quellen": [
     "q35",
-    "q36"
+    "q36",
+    "q2",
+    "q60"
    ],
    "sicherheit": "mittel"
   },
@@ -8931,7 +9299,7 @@
    "hersteller": "Nagasaki",
    "bereich": "luft",
    "klasse": "Helicopters",
-   "vorbild": "angelehnt an Schweizer 300",
+   "vorbild": "Schweizer 300",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8964,7 +9332,8 @@
    "hersteller": "Hulls",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an die Wassertaxis von Water Taxi Miami",
+   "vorbild": "Wassertaxis von Water Taxi Miami",
+   "vorbild_en": "Water Taxi Miami boats",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -8997,7 +9366,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 6,
@@ -9019,8 +9388,9 @@
    "besonderheit_en": "Lowrider based on the Picador with Speed 6.0 instead of 5.1 on the base model.",
    "quellen": [
     "q3",
-    "q8",
-    "q7"
+    "q7",
+    "q9",
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -9114,8 +9484,7 @@
     "q3",
     "q1",
     "q4",
-    "q2",
-    "q8"
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -9125,12 +9494,13 @@
    "hersteller": "Nagasaki",
    "bereich": "land",
    "klasse": "Motorcycles",
-   "vorbild": "Yamaha YZF-R1 (Verkleidung), Ducati Panigale V2 (Heck)",
+   "vorbild": "Yamaha YZF-R1 (Verkleidung) / Ducati Panigale V2 (Heck)",
+   "vorbild_en": "Yamaha YZF-R1 (fairing) / Ducati Panigale V2 (tail)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 7.1,
@@ -9150,9 +9520,11 @@
     "q20",
     "q21",
     "q22",
-    "q23"
+    "q23",
+    "q9",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-buckingham-shamal",
@@ -9160,7 +9532,7 @@
    "hersteller": "Buckingham",
    "bereich": "luft",
    "klasse": "Planes",
-   "vorbild": "angelehnt an Learjet 45",
+   "vorbild": "Learjet 45",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9188,7 +9560,7 @@
    "hersteller": "Calder",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Sea Ray 350 Sundancer",
+   "vorbild": "Sea Ray 350 Sundancer",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9216,7 +9588,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Ford Transit (4th gen)",
+   "vorbild": "Ford Transit, 4. Generation (ab 2013)",
+   "vorbild_en": "Ford Transit, 4th generation (since 2013)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9294,7 +9667,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Ford F-Series (2nd gen)",
+   "vorbild": "Ford F-Serie, 2. Generation (1953 bis 1956)",
+   "vorbild_en": "Ford F-Series, 2nd generation (1953 to 1956)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9333,12 +9707,12 @@
    "hersteller": "Nagasaki",
    "bereich": "land",
    "klasse": "Motorcycles",
-   "vorbild": "Ducati 1199, EBR 1190RS",
+   "vorbild": "Ducati 1199 / EBR 1190RS",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 7,
@@ -9356,9 +9730,11 @@
    "quellen": [
     "q20",
     "q21",
-    "q22"
+    "q22",
+    "q9",
+    "q2"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-bravado-sojourn",
@@ -9366,7 +9742,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Dodge Grand Caravan (2011-2020)",
+   "vorbild": "Dodge Grand Caravan (2011 bis 2020)",
+   "vorbild_en": "Dodge Grand Caravan (2011 to 2020)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9405,7 +9782,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Dodge Grand Caravan",
+   "vorbild": "Dodge Grand Caravan (2011 bis 2020)",
+   "vorbild_en": "Dodge Grand Caravan (2011 to 2020)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9438,7 +9816,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -9452,7 +9830,8 @@
    "quellen": [
     "q1",
     "q2",
-    "q20"
+    "q20",
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -9467,7 +9846,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 1,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -9483,7 +9862,7 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "niedrig"
   },
   {
    "id": "fz-vapid-speedo",
@@ -9491,7 +9870,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Chevrolet Express (2003 and later)",
+   "vorbild": "Chevrolet Express, 2. Generation (ab 2003)",
+   "vorbild_en": "Chevrolet Express, 2nd generation (since 2003)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9530,7 +9910,8 @@
    "hersteller": "Benefactor",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Mercedes-Benz Sprinter (2nd gen)",
+   "vorbild": "Mercedes-Benz Sprinter, 2. Generation (2006 bis 2018)",
+   "vorbild_en": "Mercedes-Benz Sprinter, 2nd generation (2006 to 2018)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9599,7 +9980,8 @@
    "hersteller": "Classique",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Oldsmobile 442 (1968-1970)",
+   "vorbild": "Oldsmobile 442 (1968 bis 1970)",
+   "vorbild_en": "Oldsmobile 442 (1968 to 1970)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9657,8 +10039,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Vorbesteller-Bonus (Vintage Vice City Pack): Aufgabe im Erkundungs-Reiter der Karte, laut einem Guide ab Kapitel 3.",
-   "erhalt_en": "Pre-order bonus (Vintage Vice City Pack): task in the map’s Exploration tab, from chapter 3 according to one guide.",
+   "erhalt_de": "Vorbesteller-Bonus (Vintage Vice City Pack): Aufgabe im Erkundungs-Reiter der Karte, laut einem Guide ab Kapitel 3. Abstellen kannst du ihn in der Shore Court Garage am Shore Drive.",
+   "erhalt_en": "Pre-order bonus (Vintage Vice City Pack): a task in the map’s exploration tab, from Chapter 3 according to one guide. You can store it at Shore Court Garage on Shore Drive.",
    "ab_kapitel": 3,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -9679,7 +10061,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Ford Crown Victoria (1st gen)",
+   "vorbild": "Ford Crown Victoria, 1. Generation (1992 bis 1997)",
+   "vorbild_en": "Ford Crown Victoria, 1st generation (1992 to 1997)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9718,7 +10101,8 @@
    "hersteller": "Vapid",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Ford Crown Victoria (2nd gen)",
+   "vorbild": "Ford Crown Victoria, 2. Generation (1998 bis 2011)",
+   "vorbild_en": "Ford Crown Victoria, 2nd generation (1998 to 2011)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9758,14 +10142,21 @@
    "hersteller": "Interstate",
    "bereich": "land",
    "klasse": "Commercial",
-   "vorbild": "International 4700 (Geldtransporter)",
+   "vorbild": "International 4700, Geldtransporter",
+   "vorbild_en": "International 4700, armored truck",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
+   "werte": {
+    "tempo": 2.4,
+    "beschleunigung": 1.4,
+    "handling": 2.9,
+    "offroad": 2.4,
+    "staerke": 4.3
+   },
    "wertung": null,
    "bewaffnet": false,
    "standout": false,
@@ -9777,9 +10168,10 @@
    "quellen": [
     "q1",
     "q2",
-    "q24"
+    "q24",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-interstate-stockade-polizei",
@@ -9814,12 +10206,12 @@
    "hersteller": "Lapwing",
    "bereich": "luft",
    "klasse": "Planes",
-   "vorbild": "angelehnt an de Havilland Canada DHC-6 Twin Otter",
+   "vorbild": "de Havilland Canada DHC-6 Twin Otter",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 4,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -9833,7 +10225,8 @@
    "quellen": [
     "q35",
     "q37",
-    "q38"
+    "q38",
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -9848,7 +10241,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 1,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -9862,9 +10255,10 @@
    "quellen": [
     "q1",
     "q2",
-    "q28"
+    "q28",
+    "q9"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-dinka-sugoi",
@@ -9892,8 +10286,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen.",
-   "erhalt_en": "Steal it from traffic or parking spots.",
+   "erhalt_de": "Im Verkehr stehlen, überall in Vice City häufig.",
+   "erhalt_en": "Steal it from traffic, common all over Vice City.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -9911,7 +10305,8 @@
    "hersteller": "Emperor",
    "bereich": "land",
    "klasse": "Sports",
-   "vorbild": "Lexus IS (1st gen) / Toyota Altezza",
+   "vorbild": "Lexus IS / Toyota Altezza, 1. Generation (1998 bis 2005)",
+   "vorbild_en": "Lexus IS / Toyota Altezza, 1st generation (1998 to 2005)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -9941,8 +10336,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "hoch"
   },
@@ -9952,7 +10346,8 @@
    "hersteller": "Sirius",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Mercury Comet (1960-1961)",
+   "vorbild": "Mercury Comet (1960 bis 1961)",
+   "vorbild_en": "Mercury Comet (1960 to 1961)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10019,7 +10414,6 @@
    "besonderheit_en": "Standout variant (Lowriders) based on the ’85 Emperor.",
    "quellen": [
     "q3",
-    "q8",
     "q7"
    ],
    "sicherheit": "mittel"
@@ -10030,7 +10424,7 @@
    "hersteller": "Buckingham",
    "bereich": "luft",
    "klasse": "Helicopters",
-   "vorbild": "angelehnt an Eurocopter EC145",
+   "vorbild": "Eurocopter EC145",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10088,8 +10482,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -10099,7 +10492,7 @@
    "hersteller": "Buckingham",
    "bereich": "luft",
    "klasse": "Helicopters",
-   "vorbild": "angelehnt an AgustaWestland AW109S Grand",
+   "vorbild": "AgustaWestland AW109S Grand",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10155,7 +10548,8 @@
    "hersteller": "Obey",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Audi RS 3 Sedan (3rd gen)",
+   "vorbild": "Audi RS 3 Limousine, 3. Generation (ab 2017)",
+   "vorbild_en": "Audi RS 3 Sedan, 3rd generation (since 2017)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10194,7 +10588,7 @@
    "hersteller": "Nagasaki",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Yamaha 242 Limited",
+   "vorbild": "Yamaha 242 Limited",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10242,8 +10636,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Im Verkehr oder geparkt stehlen; Sportwagen fahren oft rund um Ocean Beach.",
-   "erhalt_en": "Steal it from traffic or parking spots; sports cars often drive around Ocean Beach.",
+   "erhalt_de": "Im Verkehr oder geparkt stehlen. Laut einem Guide steht einer an einer Hütte am Westufer des Lake Tallaloko oder vor einem Hotel in Vice Beach.",
+   "erhalt_en": "Steal it from traffic or parked. One guide places one by a cabin on the west shore of Lake Tallaloko or outside a hotel on Vice Beach.",
    "ab_kapitel": null,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -10253,9 +10647,9 @@
     "q4",
     "q2",
     "q9",
-    "q8"
+    "q61"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "niedrig"
   },
   {
    "id": "fz-pegassi-tempesta-polizei",
@@ -10263,7 +10657,8 @@
    "hersteller": "Pegassi",
    "bereich": "land",
    "klasse": "Emergency",
-   "vorbild": "Lamborghini Huracán (Polizei)",
+   "vorbild": "Lamborghini Huracán, Polizeiversion",
+   "vorbild_en": "Lamborghini Huracán, police version",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10318,7 +10713,6 @@
    "besonderheit_en": "Standout variant (Lowriders) based on the ’77 Manana.",
    "quellen": [
     "q3",
-    "q8",
     "q7"
    ],
    "sicherheit": "mittel"
@@ -10334,7 +10728,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 1,
    "antrieb": null,
    "werte": null,
    "wertung": null,
@@ -10347,7 +10741,8 @@
    "besonderheit_en": "Depending on the version also made by Maibatsu.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -10362,25 +10757,22 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
-   "werte": {
-    "tempo": 5.6,
-    "beschleunigung": 6.8,
-    "handling": 5.7
-   },
+   "werte": null,
    "wertung": null,
    "bewaffnet": false,
    "standout": true,
    "erhalt_de": null,
    "erhalt_en": null,
    "ab_kapitel": null,
-   "besonderheit_de": "Name nur in einem Ratgeber belegt, der seine Werte von GTABase übernimmt. Das GTA Wiki zeigt ein Bild einer besonderen Esskey-Variante, deren Dateiname eher auf „Southside Thicktires“ deutet.",
-   "besonderheit_en": "Name only found in one guide, which takes its stats from GTABase. The GTA Wiki shows an image of a unique Esskey variant whose file name points to “Southside Thicktires” instead.",
+   "besonderheit_de": "Das GTA Wiki zeigt ein Bild einer besonderen Esskey-Variante, deren Dateiname eher auf „Southside Thicktires“ deutet.",
+   "besonderheit_en": "The GTA Wiki shows an image of a unique Esskey variant whose file name points to “Southside Thicktires” instead.",
    "quellen": [
-    "q22"
+    "q22",
+    "q9"
    ],
-   "sicherheit": "niedrig"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-truffade-thrax",
@@ -10408,8 +10800,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Sehr selten; laut Guides über eine Fahrzeug-Wunschliste (Nebenaufgabe) und nach der Story und allen Shopping-Herausforderungen über das Spawn-Menü.",
-   "erhalt_en": "Very rare; according to guides via a vehicle wishlist side task and, after the story and all Shopping Challenges, via the spawn menu.",
+   "erhalt_de": "Sehr selten. Ein blauer Thrax gehört Andrew Node und steht an seiner Villa auf Starfish Island: du bekommst ihn über eine Nebenaufgabe mit Cal, bei der du Markierungen der „No Flushers“ fotografierst; Registrieren kostet 70.000 $, einen Peilsender hat er nicht. Laut einem Guide auch über eine Fahrzeug-Wunschliste (Nebenaufgabe). Nach der Story und allen Shopping-Herausforderungen über das Spawn-Menü.",
+   "erhalt_en": "Very rare. A blue Thrax belongs to Andrew Node and sits at his mansion on Starfish Island: you get it through a side job with Cal photographing “No Flushers” markings; registering it costs $70,000 and it has no tracker. One guide also lists it on a vehicle wish list (side task). After the story and all shopping challenges via the spawn menu.",
    "ab_kapitel": null,
    "besonderheit_de": "Höchster Speed-Wert und beste Beschleunigung aller Basis-Autos.",
    "besonderheit_en": "Highest Speed and Acceleration rating of all base-model cars.",
@@ -10419,7 +10811,8 @@
     "q10",
     "q2",
     "q9",
-    "q15"
+    "q15",
+    "q61"
    ],
    "sicherheit": "mittel"
   },
@@ -10461,7 +10854,7 @@
    "hersteller": "Calder",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Azimut Atlantis 45",
+   "vorbild": "Azimut Atlantis 45",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10529,7 +10922,8 @@
    "hersteller": "Sirius",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Mercury Cougar (1969-1970)",
+   "vorbild": "Mercury Cougar (1969 bis 1970)",
+   "vorbild_en": "Mercury Cougar (1969 to 1970)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10568,7 +10962,8 @@
    "hersteller": "Willard",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Buick Regal (6th gen)",
+   "vorbild": "Buick Regal, 6. Generation (2017 bis 2020)",
+   "vorbild_en": "Buick Regal, 6th generation (2017 to 2020)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10612,7 +11007,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 4.7,
@@ -10628,7 +11023,8 @@
    "besonderheit_de": null,
    "besonderheit_en": null,
    "quellen": [
-    "q22"
+    "q22",
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -10638,7 +11034,8 @@
    "hersteller": "Willard",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Fleetwood motorhomes",
+   "vorbild": "Fleetwood (Wohnmobile)",
+   "vorbild_en": "Fleetwood (motorhomes)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10715,7 +11112,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Chevrolet Malibu Coupe (1978-1980)",
+   "vorbild": "Chevrolet Malibu Coupé (1978 bis 1980)",
+   "vorbild_en": "Chevrolet Malibu Coupé (1978 to 1980)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10753,7 +11151,8 @@
    "hersteller": "Albany",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Cadillac CTS-V (2016-2019)",
+   "vorbild": "Cadillac CTS-V, 3. Generation (2016 bis 2019)",
+   "vorbild_en": "Cadillac CTS-V, 3rd generation (2016 to 2019)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10793,7 +11192,7 @@
    "hersteller": "Buckingham",
    "bereich": "luft",
    "klasse": "Helicopters",
-   "vorbild": "angelehnt an Bell UH-1Y Venom",
+   "vorbild": "Bell UH-1Y Venom",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10822,7 +11221,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Chevrolet Nova (3rd gen)",
+   "vorbild": "Chevrolet Nova, 3. Generation (1968 bis 1974)",
+   "vorbild_en": "Chevrolet Nova, 3rd generation (1968 to 1974)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -10905,7 +11305,7 @@
    "vmax_mph": null,
    "vmax_art": null,
    "hoehe_max_m": null,
-   "sitze": null,
+   "sitze": 2,
    "antrieb": null,
    "werte": {
     "tempo": 5.7,
@@ -10927,8 +11327,9 @@
    "besonderheit_en": "Standout variant (Lowriders) based on the ’65 Buccaneer.",
    "quellen": [
     "q3",
-    "q8",
-    "q7"
+    "q7",
+    "q9",
+    "q2"
    ],
    "sicherheit": "mittel"
   },
@@ -10996,7 +11397,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Muscle",
-   "vorbild": "Chevrolet Camaro SS Convertible (6th gen)",
+   "vorbild": "Chevrolet Camaro SS Convertible, 6. Generation (ab 2016)",
+   "vorbild_en": "Chevrolet Camaro SS Convertible, 6th generation (since 2016)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11055,8 +11457,8 @@
    },
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Stehlen, unter anderem aus Villen-Einfahrten in Capri; zusätzlich Teil einer Fahrzeug-Wunschliste in Kapitel 3.",
-   "erhalt_en": "Steal it, for example from mansion driveways in Capri; also part of a vehicle wishlist in chapter 3.",
+   "erhalt_de": "Laut einem Guide kannst du den Schlüssel an Villen in Waning Sands, im Nordwesten von Capri oder auf Starfish Island klonen; außerdem Teil einer Fahrzeug-Wunschliste in Kapitel 3.",
+   "erhalt_en": "According to one guide you can clone its key at mansions in Waning Sands, northwest Capri or on Starfish Island; also part of a vehicle wish list in Chapter 3.",
    "ab_kapitel": 3,
    "besonderheit_de": null,
    "besonderheit_en": null,
@@ -11067,9 +11469,10 @@
     "q2",
     "q9",
     "q5",
-    "q15"
+    "q15",
+    "q61"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "niedrig"
   },
   {
    "id": "fz-karin-vivanite",
@@ -11077,7 +11480,8 @@
    "hersteller": "Karin",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Toyota Sienna (4th gen)",
+   "vorbild": "Toyota Sienna, 4. Generation (ab 2021)",
+   "vorbild_en": "Toyota Sienna, 4th generation (since 2021)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11144,7 +11548,7 @@
    "hersteller": "Buckingham",
    "bereich": "luft",
    "klasse": "Helicopters",
-   "vorbild": "angelehnt an Airbus Helicopters H160",
+   "vorbild": "Airbus Helicopters H160",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11200,8 +11604,7 @@
    "besonderheit_en": null,
    "quellen": [
     "q3",
-    "q1",
-    "q8"
+    "q1"
    ],
    "sicherheit": "mittel"
   },
@@ -11212,6 +11615,7 @@
    "bereich": "land",
    "klasse": "Pickups",
    "vorbild": "Chevrolet S-10 (1991 bis 1993)",
+   "vorbild_en": "Chevrolet S-10 (1991 to 1993)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11239,7 +11643,8 @@
    "hersteller": "HVY",
    "bereich": "land",
    "klasse": "Off-Road",
-   "vorbild": "“Mongo” heist truck (Fast Five)",
+   "vorbild": "Filmfahrzeug „Mongo“ aus Fast Five (Militär-Lkw-Umbau)",
+   "vorbild_en": "“Mongo” movie truck from Fast Five (converted military truck)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11268,8 +11673,7 @@
     "q3",
     "q1",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -11319,7 +11723,8 @@
    "hersteller": "Schyster",
    "bereich": "land",
    "klasse": "Sedans",
-   "vorbild": "Chrysler LeBaron Town & Country Wagon (1986-1988)",
+   "vorbild": "Chrysler LeBaron Town & Country Wagon (1986 bis 1988)",
+   "vorbild_en": "Chrysler LeBaron Town & Country Wagon (1986 to 1988)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11358,7 +11763,8 @@
    "hersteller": "Benefactor",
    "bereich": "land",
    "klasse": "SUVs",
-   "vorbild": "Mercedes-Benz GL-Class (X166) / BMW X5 (F15)",
+   "vorbild": "Mercedes-Benz GL-Klasse (X166) / BMW X5 (F15)",
+   "vorbild_en": "Mercedes-Benz GL-Class (X166) / BMW X5 (F15)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11397,7 +11803,7 @@
    "hersteller": "Calder",
    "bereich": "wasser",
    "klasse": "Boats",
-   "vorbild": "angelehnt an Riva 86 Domino",
+   "vorbild": "Riva 86 Domino",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11492,7 +11898,8 @@
    "hersteller": "Declasse",
    "bereich": "land",
    "klasse": "Pickups",
-   "vorbild": "Chevrolet Silverado (1st gen)",
+   "vorbild": "Chevrolet Silverado, 1. Generation (1999 bis 2006)",
+   "vorbild_en": "Chevrolet Silverado, 1st generation (1999 to 2006)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11522,8 +11929,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "mittel"
   },
@@ -11533,7 +11939,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Ford Econoline (2nd gen)",
+   "vorbild": "Ford Econoline, 2. Generation (1968 bis 1974)",
+   "vorbild_en": "Ford Econoline, 2nd generation (1968 to 1974)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11571,7 +11978,8 @@
    "hersteller": "Bravado",
    "bereich": "land",
    "klasse": "Vans",
-   "vorbild": "Dodge Ram Van (2nd gen)",
+   "vorbild": "Dodge Ram Van, 2. Generation (1979 bis 1993)",
+   "vorbild_en": "Dodge Ram Van, 2nd generation (1979 to 1993)",
    "vmax_kmh": null,
    "vmax_mph": null,
    "vmax_art": null,
@@ -11617,8 +12025,17 @@
    "hoehe_max_m": null,
    "sitze": null,
    "antrieb": null,
-   "werte": null,
-   "wertung": null,
+   "werte": {
+    "tempo": 4.4,
+    "beschleunigung": 5.3,
+    "handling": 5.5,
+    "offroad": 2.9,
+    "staerke": 4
+   },
+   "wertung": {
+    "strasse": 526,
+    "offroad": 164
+   },
    "bewaffnet": false,
    "standout": false,
    "erhalt_de": "Unter anderem als Cheat nach der Story (alle kriminellen Herausforderungen).",
@@ -11631,9 +12048,10 @@
     "q2",
     "q16",
     "q17",
-    "q28"
+    "q28",
+    "q3"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "mittel"
   },
   {
    "id": "fz-granforma-zorrusso",
@@ -11671,8 +12089,7 @@
     "q1",
     "q4",
     "q2",
-    "q9",
-    "q8"
+    "q9"
    ],
    "sicherheit": "hoch"
   }

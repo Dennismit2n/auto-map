@@ -1,6 +1,6 @@
 {
- "hinweis_de": "Zahlen und Hinweise stammen aus Guides und Wikis, Stand 26.11.2026 (eine Woche nach Release). Rockstar selbst nennt keine Zahlen. Spoilerfrei zeigt je Zeile nur die Hinweise bis zu deinem Kapitel.",
- "hinweis_en": "Numbers and hints come from guides and wikis, as of 26 November 2026 (one week after release). Rockstar itself publishes no numbers. Spoiler free only shows the hints up to your chapter for each row.",
+ "hinweis_de": "Zahlen und Hinweise stammen aus Guides und Wikis, Stand 30.11.2026. Rockstar selbst nennt keine Zahlen. Spoilerfrei zeigt je Zeile nur die Hinweise bis zu deinem Kapitel.",
+ "hinweis_en": "Numbers and hints come from guides and wikis, as of 30 November 2026. Rockstar itself publishes no numbers. Spoiler free only shows the hints up to your chapter for each row.",
  "gruppen": [
   {
    "id": "story",
@@ -82,8 +82,8 @@
       },
       {
        "ab": 4,
-       "de": "Laut PowerPyx zählen die 8 großen Banken erst mit geleertem Tresor als ganz erledigt, und die Tresore öffnen sich erst mit der optionalen Kapitel-4-Mission „That’s Where The Money Is“. OutputLag nennt nur Schublade und Safe.",
-       "en": "According to PowerPyx the 8 large banks only count as fully completed once the vault is emptied, and the vaults only open with the optional Chapter 4 mission “That’s Where The Money Is”. OutputLag only mentions drawer and safe."
+       "de": "Große Banken haben drei Ziele: Kassenschublade, Safe und Tresor. Laut mehreren Guides gehören alle drei zum Job, die Tresore öffnen sich erst mit der optionalen Kapitel-4-Mission „That’s Where The Money Is… (Wait at the Cafe)“. OutputLag nennt nur Schublade und Safe.",
+       "en": "Large banks have three targets: cash drawer, safe and vault. According to several guides all three belong to the job, and the vaults only open with the optional Chapter 4 mission “That’s Where The Money Is… (Wait at the Cafe)”. OutputLag only mentions drawer and safe."
       }
      ],
      "unterliste": [
@@ -251,8 +251,8 @@
       },
       {
        "ab": 4,
-       "de": "Ab der optionalen Mission „That’s Where The Money Is“ gegen Ende von Kapitel 4. 5 Tresore mit Flucht geben die Trophäe „Maximum Withdrawal“.",
-       "en": "Unlocked by the optional mission “That’s Where The Money Is” near the end of Chapter 4. Robbing 5 vaults and escaping gives the “Maximum Withdrawal” trophy."
+       "de": "Ab der optionalen Mission „That’s Where The Money Is… (Wait at the Cafe)“ gegen Ende von Kapitel 4; danach wiederholbar, auch nach der Story. Der Tresor lässt sich weder knacken noch sprengen: Er geht nur auf, wenn ein Geldtransporter liefert. Folge dem Wachmann durch die offene Tür und heb das Geld von Hand auf, Drüberlaufen reicht nicht. Laut Guides bis zu 205.000 $ pro Tresor. 5 Tresore mit Flucht geben die Trophäe „Maximum Withdrawal“. Stell vorher ein zweites Auto mit Ersatzkleidung in ein Parkhaus und wechsle dort nach dem Raub. Nimm eine Pistole, die du verbergen kannst; eine Langwaffe macht die Wachen sofort misstrauisch. Yasmani verkauft dir für 10.000 $ einen Tipp, wann ein Geldtransporter liefert.",
+       "en": "From the optional mission “That’s Where The Money Is… (Wait at the Cafe)” near the end of Chapter 4; repeatable afterwards, also after the story. The vault cannot be cracked or blown open: it only opens when an armored truck makes a delivery. Follow the guard through the open door and pick up the cash by hand, running over it does not work. According to guides up to $205,000 per vault. 5 vaults with an escape give the “Maximum Withdrawal” trophy. Park a second car with spare clothes in a parking garage beforehand and switch there after the robbery. Take a pistol you can conceal; a longarm makes the guards suspicious right away. Yasmani sells you a tip for $10,000 on when an armored truck makes its delivery."
       }
      ]
     },
@@ -298,63 +298,63 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Kentons Schatzsuche ab „Island Dreams“ (Kapitel 1, Jason). Tauchausrüstung am Boot anlegen, mit dem Metalldetektor suchen, Fundstücke bei Kenton abgeben; das nächste Set kommt per SMS. Kenton zahlt pro Stück (Dublonen rund 400 $) und später einen Bonus pro vollem Set. Alle Wracks liegen im offenen Wasser bei den Keys (Mariana County). Die Kenton-Wracks zählen auch als Unterwasser-Entdeckungen, deshalb lohnen sich alle Sets. Laut einem Guide ruht die Suche nach Kapitel 1 eine Weile. Falle: Kentert das Boot auf dem Rückweg, kann ein Set verloren gehen; vorher speichern. Fortschritt unter Progress > Characters > Kenton Rees.",
-       "en": "Kenton’s treasure hunt from “Island Dreams” (Chapter 1, Jason). Put on the dive gear at the boat, search with the metal detector and hand the finds to Kenton; the next set arrives by text. Kenton pays per item (doubloons about $400) and later a bonus per full set. All wrecks are in open water near the Keys (Mariana County). Kenton’s wrecks also count as underwater discoveries, so all sets are worth doing. According to one guide the hunt pauses for a while after Chapter 1. Trap: if your boat capsizes on the way back, a set can be lost; save first. Progress under Progress > Characters > Kenton Rees."
+       "de": "Kentons Schatzsuche ab „Island Dreams“ (Kapitel 1, Jason). Tauchausrüstung am Boot anlegen, mit dem Metalldetektor suchen, Fundstücke bei Kenton abgeben; das nächste Set kommt per SMS. Kenton zahlt pro Stück (als Beispiel: Dublonen rund 400 $, die Guides nennen verschiedene Beträge) und später einen Bonus pro vollem Set. Alle Wracks liegen im offenen Wasser bei den Keys (Mariana County). Die Kenton-Wracks zählen auch als Unterwasser-Entdeckungen, deshalb lohnen sich alle Sets. Falle: Kentert das Boot auf dem Rückweg, kann ein Set verloren gehen; vorher speichern. Fortschritt unter Progress > Characters > Kenton Rees. Es gibt 8 Tauchplätze, aber 7 Kenton-Sets. Am besten passt: Die 7 Sets sind alle Wracks außer del Ocio (zusammen 41 Fundstücke), del Ocio aus „Island Dreams“ ist ein eigener Fund mit 10 Dublonen. Für die Zeile reichen 5 Sets, für die Unterwasser-Entdeckungen brauchst du trotzdem die sechs zählenden Wracks. Nach Kapitel 1 ist Kenton eine Weile nicht da, laut einem Guide meldet er sich zwischen Kapitel 2 und 3 wieder. Tauchausrüstung legst du bei Island Dreams in Key Lento oder an Bord an; Kentons Boot Huntress liegt vor dem Laden. Du musst nicht alle Stücke eines Wracks auf einmal holen: Teilfunde kannst du verkaufen und später weitersuchen, für ein volles Set zahlt Kenton einen Bonus.",
+       "en": "Kenton’s treasure hunt from “Island Dreams” (Chapter 1, Jason). Put on the dive gear at the boat, search with the metal detector and hand the finds to Kenton; the next set arrives by text. Kenton pays per item (for example doubloons at about $400, guides give different amounts) and later a bonus per full set. All wrecks are in open water near the Keys (Mariana County). Kenton’s wrecks also count as underwater discoveries, so all sets are worth doing. Trap: if your boat capsizes on the way back, a set can be lost; save first. Progress under Progress > Characters > Kenton Rees. There are 8 dive sites but 7 Kenton sets. The best fit: the 7 sets are all wrecks except del Ocio (41 treasures together), and del Ocio from “Island Dreams” is a separate find with 10 doubloons. 5 sets are enough for this row, but the underwater discoveries still need the six counting wrecks. After Chapter 1 Kenton is away for a while; according to one guide he gets back in touch between Chapters 2 and 3. You put on scuba gear at Island Dreams in Key Lento or on board; Kenton’s boat Huntress is moored in front of the shop. You do not have to collect every piece of a wreck at once: you can sell partial finds and come back later, and Kenton pays a bonus for a full set."
       },
       {
        "ab": 4,
-       "de": "Kentons Abschlussauftrag „Maritime Disputes“ folgt auf das letzte Set und ist laut Trophäenliste ein Kapitel-4-Auftrag (versteckte Trophäe „This Was No Boat Accident“). Mehr Bergungen verärgern Sir Todd, dazu gibt es einen optionalen Handlungsstrang.",
-       "en": "Kenton’s final job “Maritime Disputes” follows the last set and is a Chapter 4 job according to the trophy list (hidden trophy “This Was No Boat Accident”). More salvaging angers Sir Todd, which leads to an optional storyline."
+       "de": "Kentons Abschlussauftrag „Maritime Disputes“ folgt auf das letzte Set und ist laut Trophäenliste ein Kapitel-4-Auftrag (versteckte Trophäe „This Was No Boat Accident“). Mehr Bergungen verärgern Sir Todd, dazu gibt es einen optionalen Handlungsstrang. Nach „Maritime Disputes“ (Trophäe „This Was No Boat Accident“) steht dir zusätzlich das Boot Rugger Fortune zur Verfügung.",
+       "en": "Kenton’s final job “Maritime Disputes” follows the last set and is a Chapter 4 job according to the trophy list (hidden trophy “This Was No Boat Accident”). More salvaging angers Sir Todd, which leads to an optional storyline. After “Maritime Disputes” (trophy “This Was No Boat Accident”) the boat Rugger Fortune is also available to you."
       }
      ],
      "unterliste": [
       {
        "name": "Nuestra Señora del Ocio",
        "anzahl": 10,
-       "info_de": "10 Golddublonen; die ersten findest du schon in „Island Dreams“, sie zählen mit.",
-       "info_en": "10 gold doubloons; the first ones are found during “Island Dreams” and they count."
+       "info_de": "Das Wrack aus „Island Dreams“ (Kapitel 1), östlich von Key Lento. 10 Golddublonen räumen es von der Karte. Zählt als Unterwasser-Entdeckung, ist aber vermutlich keines der 7 Kenton-Sets.",
+       "info_en": "The wreck from “Island Dreams” (Chapter 1), east of Key Lento. 10 gold doubloons clear it from the map. It counts as an underwater discovery but is probably not one of the 7 Kenton sets."
       },
       {
        "name": "Nuestra Señora de la Ética Laxa",
        "anzahl": 5,
-       "info_de": "Wrack aus der ersten Runde.",
-       "info_en": "Wreck from the first batch."
+       "info_de": "Wrack mit 5 Fundstücken weiter südlich bis südwestlich von Key Lento, Richtung Abismo Key. Ein Fundstück liegt weit vom Rumpf entfernt im bewachsenen Grund.",
+       "info_en": "Wreck with 5 treasures further south to southwest of Key Lento, towards Abismo Key. One treasure lies far from the hull in the overgrown seabed."
       },
       {
        "name": "Nuestra Señora de la Noche",
        "anzahl": 7,
-       "info_de": "Wrack aus der ersten Runde.",
-       "info_en": "Wreck from the first batch."
+       "info_de": "Wrack mit 7 Fundstücken südöstlich der Südspitze von Key Lento, das nähere der beiden ersten Wracks.",
+       "info_en": "Wreck with 7 treasures southeast of the southern tip of Key Lento, the closer of the first two wrecks."
       },
       {
        "name": "Urca de Cinco Torres",
        "anzahl": 6,
-       "info_de": "Wrack; die Guides ordnen es der ersten oder zweiten Runde zu. Name nur aus einer Quelle.",
-       "info_en": "Wreck; guides place it in the first or second batch. Name from a single source."
+       "info_de": "Wrack mit 6 Fundstücken südlich von Key Lento, direkt neben der Nuestra Señora Lujuriosa: Beide lassen sich in einer Bootsfahrt absuchen.",
+       "info_en": "Wreck with 6 treasures south of Key Lento, right next to the Nuestra Señora Lujuriosa: you can search both on one boat trip."
       },
       {
        "name": "Nuestra Señora Lujuriosa",
        "anzahl": 6,
-       "info_de": "Wrack aus der zweiten Runde. Name nur aus einer Quelle.",
-       "info_en": "Wreck from the second batch. Name from a single source."
+       "info_de": "Wrack mit 6 Fundstücken südlich von Key Lento, gleich neben der Urca de Cinco Torres.",
+       "info_en": "Wreck with 6 treasures south of Key Lento, right next to the Urca de Cinco Torres."
       },
       {
        "name": "Urca de Santa Sierra",
        "anzahl": 6,
-       "info_de": "Wrack aus der zweiten Runde. Name nur aus einer Quelle.",
-       "info_en": "Wreck from the second batch. Name from a single source."
+       "info_de": "Wrack mit 6 Fundstücken, laut einem Guide südlich von Kentons Laden in Key Lento.",
+       "info_en": "Wreck with 6 treasures, according to one guide south of Kenton’s shop in Key Lento."
       },
       {
        "name": "Belpoint Strait",
        "anzahl": 5,
-       "info_de": "Nur bei Push Square als Set genannt, zählt dort nicht als Unterwasser-Entdeckung. Ob es eines der 7 Kenton-Sets ist, ist offen.",
-       "info_en": "Only Push Square lists it as a set, where it does not count as an underwater discovery. Whether it is one of the 7 Kenton sets is unclear."
+       "info_de": "5 Fundstücke, vor Belpoint beim Leuchtturm. Zählt nicht als Unterwasser-Entdeckung. Wahrscheinlich eines der 7 Kenton-Sets (siehe Hinweis zur Zählung).",
+       "info_en": "5 treasures, off Belpoint near the lighthouse. Does not count as an underwater discovery. Probably one of the 7 Kenton sets (see the note on counting)."
       },
       {
        "name": "Bobcat Dive Site",
        "anzahl": 6,
-       "info_de": "Nur bei Push Square als Set genannt, zählt dort nicht als Unterwasser-Entdeckung. Ob es eines der 7 Kenton-Sets ist, ist offen.",
-       "info_en": "Only Push Square lists it as a set, where it does not count as an underwater discovery. Whether it is one of the 7 Kenton sets is unclear."
+       "info_de": "6 Fundstücke, vor Bobcat Key. Zählt nicht als Unterwasser-Entdeckung. Wahrscheinlich eines der 7 Kenton-Sets (siehe Hinweis zur Zählung).",
+       "info_en": "6 treasures, off Bobcat Key. Does not count as an underwater discovery. Probably one of the 7 Kenton sets (see the note on counting)."
       }
      ]
     },
@@ -368,8 +368,13 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "480 Karten in 18 Sets (12 bis 36 Karten). Nur volle Sets zählen; mit den 15 kleinsten Sets brauchst du mindestens 372 Karten. Feste Fundorte drinnen und draußen (Schränke, Tische, Theken, Garagen, Werkzeugkisten), dazu gelbe Wandkästen mit Zufallskarten und glänzende Karten mit wechselnden Orten. Duplikate bringen nichts, lassen sich aber verkaufen. Verkauf im Pfandhaus (rund 20 $ bis über 1.000 $) löscht die Karte nicht aus der Sammlung. Laut Red Bull können zwei Karten nach Kapitel 2 unerreichbar werden. 3 volle Sets geben die Trophäe „Don’t Touch My Deck“, alle 24 Vice City Flamingos den Filter „Bubblegum“.",
-       "en": "480 cards in 18 sets (12 to 36 cards). Only complete sets count; with the 15 smallest sets you need at least 372 cards. Fixed spots indoors and outdoors (cabinets, tables, counters, garages, toolboxes), plus yellow wall boxes with random cards and shiny cards with changing spots. Duplicates add nothing but can be sold. Selling at a pawn shop (about $20 to over $1,000) does not remove the card from the collection. According to Red Bull two cards can become unreachable after Chapter 2. 3 complete sets give the “Don’t Touch My Deck” trophy, all 24 Vice City Flamingos cards unlock the “Bubblegum” filter."
+       "de": "480 Karten in 18 Sets (12 bis 36 Karten). Nur volle Sets zählen; mit den 15 kleinsten Sets brauchst du mindestens 372 Karten. Feste Fundorte drinnen und draußen (Schränke, Tische, Theken, Garagen, Werkzeugkisten), dazu gelbe Wandkästen mit Zufallskarten und glänzende Karten mit wechselnden Orten. Duplikate bringen nichts, lassen sich aber verkaufen. Verkauf im Pfandhaus (rund 20 $ bis über 1.000 $) löscht die Karte nicht aus der Sammlung. 3 volle Sets geben die Trophäe „Don’t Touch My Deck“, alle 24 Vice City Flamingos den Filter „Bubblegum“. Manche Karten gibt es in Bronze, Silber und Gold, andere in Rot, Blau und Lila; laut games.gg zählt jede Farbe als eigener Eintrag. Verkaufspreise grob: Bronze 20 bis 50 $, Silber 100 bis 300 $, Gold 500 bis über 1.000 $. Für „Don’t Touch My Deck“ nimm die drei kleinsten Sets (12, 18 und 24 Karten), das sind nur 54 Karten.",
+       "en": "480 cards in 18 sets (12 to 36 cards). Only complete sets count; with the 15 smallest sets you need at least 372 cards. Fixed spots indoors and outdoors (cabinets, tables, counters, garages, toolboxes), plus yellow wall boxes with random cards and shiny cards with changing spots. Duplicates add nothing but can be sold. Selling at a pawn shop (about $20 to over $1,000) does not remove the card from the collection. 3 complete sets give the “Don’t Touch My Deck” trophy, all 24 Vice City Flamingos cards unlock the “Bubblegum” filter. Some cards come in bronze, silver and gold, others in red, blue and purple; according to games.gg each color counts as its own entry. Rough sale prices: bronze $20 to $50, silver $100 to $300, gold $500 to over $1,000. For “Don’t Touch My Deck” go for the three smallest sets (12, 18 and 24 cards), only 54 cards."
+      },
+      {
+       "ab": 2,
+       "de": "Achtung Kapitel 2: Laut gta.wiki ist die Delights-Karte „Vicki“ in Port Gellhorn nach Kapitel 2 nicht mehr erreichbar, laut games.gg schließen einige Fundorte im Starlet Motel mit dem Ende von Kapitel 2. Hol beides vorher.",
+       "en": "Watch out in Chapter 2: according to gta.wiki the Delights card “Vicki” in Port Gellhorn can no longer be reached after Chapter 2, and according to games.gg some pickup spots at the Starlet Motel close at the end of Chapter 2. Get both before that."
       }
      ],
      "unterliste": [
@@ -494,8 +499,8 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Rund 108 Orte in fünf Kategorien, 100 nötig (die Gesamtzahl ist nicht gesichert, eine Quelle zählt 112). Mit der Handy-App WAiNK zu Fuß scannen (Steuerkreuz hoch halten, dann R1), ab Kapitel 1. Alles liegt draußen, verteilt über Vice City, Vice Beach und die Countys. AHOL-Street-Art und die 1010-Murals scannst du auch, sie zählen aber nicht mit, Fahrzeuge und Magazin-Cover haben eigene Zeilen. 100 Scans geben die Trophäe „You WAiNKer!“. Fortschritt unter Progress > Collections > WAiNK Locations.",
-       "en": "Around 108 locations in five categories, 100 required (the total is not confirmed, one source counts 112). Scan them on foot with the WAiNK phone app (hold d-pad up, then R1), from Chapter 1. Everything is outdoors, spread across Vice City, Vice Beach and the counties. You also scan AHOL street art and the 1010 murals, but they do not count here, and vehicles and magazine covers have their own rows. 100 scans give the “You WAiNKer!” trophy. Progress under Progress > Collections > WAiNK Locations."
+       "de": "Meist werden 108 Orte in fünf Kategorien genannt, einzelne Guides zählen 112; 100 sind nötig, die Gesamtzahl ist nicht gesichert. Mit der Handy-App WAiNK zu Fuß scannen (Steuerkreuz hoch halten, dann R1), ab Kapitel 1. Alles liegt draußen, verteilt über Vice City, Vice Beach und die Countys. AHOL-Street-Art und die 1010-Murals scannst du auch, sie zählen aber nicht mit, Fahrzeuge und Magazin-Cover haben eigene Zeilen. 100 Scans geben die Trophäe „You WAiNKer!“. Fortschritt unter Progress > Collections > WAiNK Locations.",
+       "en": "Most sources give 108 locations in five categories, a few guides count 112; 100 are required and the total is not confirmed. Scan them on foot with the WAiNK phone app (hold d-pad up, then R1), from Chapter 1. Everything is outdoors, spread across Vice City, Vice Beach and the counties. You also scan AHOL street art and the 1010 murals, but they do not count here, and vehicles and magazine covers have their own rows. 100 scans give the “You WAiNKer!” trophy. Progress under Progress > Collections > WAiNK Locations."
       }
      ],
      "unterliste": [
@@ -541,8 +546,8 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Alle 33 nötig. Zählt alles Auffällige am Meeresgrund: Kentons Wracks, Flugzeug-, Boot- und U-Boot-Wracks, Riffe, Tierkadaver, fünf BURG-Forschungsstationen, eine Kraken-Skulptur und mehr. Die Kenton-Wracks liefern nur einen Teil, den Rest findest du frei beim Tauchen. Der Zähler startet mit dem ersten Fund in „Island Dreams“ (Kapitel 1). Die Funde liegen vor allem bei den Keys, dazu vor Leonard und Kelly County und in den Gewässern um Vice City. Fortschritt unter Progress > Collections > Exploration.",
-       "en": "All 33 required. Everything notable on the seabed counts: Kenton’s wrecks, plane, boat and submarine wrecks, reefs, animal carcasses, five BURG research stations, a Kraken sculpture and more. Kenton’s wrecks are only part of it, you find the rest by diving freely. The counter starts with the first find in “Island Dreams” (Chapter 1). Most finds are near the Keys, plus off Leonard and Kelly County and in the waters around Vice City. Progress under Progress > Collections > Exploration."
+       "de": "Alle 33 nötig. Zählt alles Auffällige am Meeresgrund: Kentons Wracks, Flugzeug-, Boot- und U-Boot-Wracks, Riffe, Tierkadaver, fünf BURG-Forschungsstationen, eine Kraken-Skulptur und mehr. Die Kenton-Wracks liefern nur einen Teil, den Rest findest du frei beim Tauchen. Der Zähler startet mit dem ersten Fund in „Island Dreams“ (Kapitel 1). Die Funde liegen vor allem bei den Keys, dazu vor Leonard und Kelly County und in den Gewässern um Vice City. Fortschritt unter Progress > Collections > Exploration. Der Metalldetektor blinkt grün und piept schneller, je näher du kommst; erst bei der Einblendung „Search“ gräbst du. Such jedes Wrack ganz ab, nicht nur die erste Stelle, und prüf unter Progress > Collections, welche Entdeckungen und Kenton-Sets noch fehlen.",
+       "en": "All 33 required. Everything notable on the seabed counts: Kenton’s wrecks, plane, boat and submarine wrecks, reefs, animal carcasses, five BURG research stations, a Kraken sculpture and more. Kenton’s wrecks are only part of it, you find the rest by diving freely. The counter starts with the first find in “Island Dreams” (Chapter 1). Most finds are near the Keys, plus off Leonard and Kelly County and in the waters around Vice City. Progress under Progress > Collections > Exploration. The metal detector flashes green and pings faster the closer you get; only dig when the “Search” prompt appears. Search each wreck completely, not just the first spot, and check under Progress > Collections which discoveries and Kenton sets are still missing."
       }
      ],
      "unterliste": [
@@ -550,8 +555,8 @@
        "name": "Kenton-Wracks",
        "name_en": "Kenton wrecks",
        "anzahl": 6,
-       "info_de": "Laut Push Square zählen 6 Wracks aus Kentons Sets.",
-       "info_en": "According to Push Square, 6 wrecks from Kenton’s sets count."
+       "info_de": "6 Wracks zählen: del Ocio, de la Noche, de la Ética Laxa, Cinco Torres, Lujuriosa und Santa Sierra. Belpoint Strait und Bobcat Dive Site zählen nicht.",
+       "info_en": "6 wrecks count: del Ocio, de la Noche, de la Ética Laxa, Cinco Torres, Lujuriosa and Santa Sierra. Belpoint Strait and Bobcat Dive Site do not count."
       },
       {
        "name": "BURG-Forschungsstationen",
@@ -579,8 +584,8 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "34 insgesamt: 27 Magazine, Bücher und Comics plus 7 Book Swaps, die mitzählen. Duplikate zählen nicht. Sie liegen vor allem in Wohnungen, Motels, einem Fitnessstudio und draußen. Einige hängen an der Story; laut Push Square solltest du manche schon vor dem Ende von Kapitel 1, 2 oder 3 lesen. Fortschritt unter Progress > Collections > Exploration.",
-       "en": "34 in total: 27 magazines, books and comics plus 7 Book Swaps, which count too. Duplicates do not count. They are mostly found in homes, motels, a gym and outdoors. Some are tied to the story; according to Push Square you should read some before the end of Chapter 1, 2 or 3. Progress under Progress > Collections > Exploration."
+       "de": "34 insgesamt: 27 Magazine, Bücher und Comics plus 7 Book Swaps, die mitzählen. Duplikate zählen nicht. Sie liegen vor allem in Wohnungen, Motels, einem Fitnessstudio und draußen. Einige hängen an der Story; laut Push Square solltest du manche schon vor dem Ende von Kapitel 1, 2 oder 3 lesen. Fortschritt unter Progress > Collections > Exploration. Einzelne Fundorte schließen im Lauf der Story, die Titel liegen aber auch noch an anderen Stellen. Das Fortschrittsmenü zeigt nur die Summe, nicht welche Titel du hast: Führ am besten eine eigene Liste.",
+       "en": "34 in total: 27 magazines, books and comics plus 7 Book Swaps, which count too. Duplicates do not count. They are mostly found in homes, motels, a gym and outdoors. Some are tied to the story; according to Push Square you should read some before the end of Chapter 1, 2 or 3. Progress under Progress > Collections > Exploration. Some pickup spots close as the story goes on, but the titles can also be found elsewhere. The progress menu only shows the total, not which titles you have: best keep your own list."
       }
      ],
      "unterliste": [
@@ -609,8 +614,8 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "18 Meditationen an 10 Plätzen. Außenplätze zählen je einmal für Jason und Lucia, der Gipfel-Platz nur einmal (beide meditieren zusammen), dazu Jasons Balkon. Der Balkon-Platz kommt nach „Down to Earth“ und ist nach Kapitel 1 weg: Für 100 % reichen 15, für die Trophäe „Positive Mental Attitude“ nimm ihn besser mit. Plätze in Mariana, Kelly, Lummox und Leonard County. 50 Meditationen schalten den Filter „Fast Forward“ frei.",
-       "en": "18 meditations at 10 spots. Outdoor spots count once each for Jason and Lucia, the summit spot only once (both meditate together), plus Jason’s balcony. The balcony spot comes after “Down to Earth” and is gone after Chapter 1: 15 is enough for 100%, but take it for the “Positive Mental Attitude” trophy. Spots are in Mariana, Kelly, Lummox and Leonard County. 50 meditations unlock the “Fast Forward” filter."
+       "de": "18 Meditationen an 10 Plätzen. Außenplätze zählen je einmal für Jason und Lucia, der Gipfel-Platz nur einmal (beide meditieren zusammen), dazu Jasons Balkon. Der Balkon-Platz kommt nach „Down to Earth“ und ist nach Kapitel 1 weg: Für 100 % reichen 15, für die Trophäe „Positive Mental Attitude“ nennen Guides aber alle 18, nimm ihn darum besser mit. Plätze in Mariana, Kelly, Lummox und Leonard County. 50 Meditationen schalten den Filter „Fast Forward“ frei.",
+       "en": "18 meditations at 10 spots. Outdoor spots count once each for Jason and Lucia, the summit spot only once (both meditate together), plus Jason’s balcony. The balcony spot comes after “Down to Earth” and is gone after Chapter 1: 15 is enough for 100%, but guides cite all 18 for the “Positive Mental Attitude” trophy, so take it. Spots are in Mariana, Kelly, Lummox and Leonard County. 50 meditations unlock the “Fast Forward” filter."
       },
       {
        "ab": 2,
@@ -784,8 +789,8 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "13 Medaillen-Prüfungen, getrennt von den 40 Rennen: Zeitfahren, Stunt-Läufe, ein Bergrennen und ein Sumpflauf, jeweils mit Bronze, Silber und Gold. Gold in 10 davon reicht, drei schwere kannst du auslassen. Die meisten liegen am Thrillbilly Mud Club und in Gellhorn, je eine in Ambrosia, Boone, Hamlet, Kalaga und Waning Sands. Das Symbol erscheint erst in der Nähe, manche brauchen eine Einführung. Fortschritt unter Progress > Activities > Race Challenges.",
-       "en": "13 medal events, separate from the 40 races: time trials, stunt runs, a hill climb and a swamp run, each with bronze, silver and gold. Gold in 10 of them is enough, so you can skip three hard ones. Most are at the Thrillbilly Mud Club and in Gellhorn, one each in Ambrosia, Boone, Hamlet, Kalaga and Waning Sands. The icon only appears when you are close, some need an introduction first. Progress under Progress > Activities > Race Challenges."
+       "de": "13 Medaillen-Prüfungen, getrennt von den 40 Rennen: Zeitfahren, Stunt-Läufe, ein Bergrennen und ein Sumpflauf, jeweils mit Bronze, Silber und Gold. Gold in 10 davon reicht, drei schwere kannst du auslassen. Die meisten liegen am Thrillbilly Mud Club und in Gellhorn, je eine in Ambrosia, Boone, Hamlet, Kalaga und Waning Sands. Das Symbol erscheint erst in der Nähe, manche brauchen eine Einführung. Fortschritt unter Progress > Activities > Race Challenges. Die beiden Gellhorn-Challenges öffnen erst nach Beaus Einführungsrunde (Zeitvorgabe 1:00). Am Boone Speedway kannst du für 400 $ ein passendes Fahrzeug mieten. Bei den Stunt-Läufen zählen nur Punkte, reines Durchfahren reicht nicht für Gold.",
+       "en": "13 medal events, separate from the 40 races: time trials, stunt runs, a hill climb and a swamp run, each with bronze, silver and gold. Gold in 10 of them is enough, so you can skip three hard ones. Most are at the Thrillbilly Mud Club and in Gellhorn, one each in Ambrosia, Boone, Hamlet, Kalaga and Waning Sands. The icon only appears when you are close, some need an introduction first. Progress under Progress > Activities > Race Challenges. The two Gellhorn challenges only open after Beau’s introduction lap (target time 1:00). At Boone Speedway you can rent a suitable vehicle for $400. In the stunt runs only points count, simply riding through is not enough for gold."
       }
      ],
      "unterliste": [
@@ -837,14 +842,14 @@
       {
        "name": "Griffin Shooting Range",
        "anzahl": 18,
-       "info_de": "Vice City, 6 Parcours mit je 3 Gold. Aufteilung der 42 nur aus einer Quelle.",
-       "info_en": "Vice City, 6 courses with 3 golds each. Split of the 42 from a single source."
+       "info_de": "Vice City, 6 Parcours mit je 3 Gold.",
+       "info_en": "Vice City, 6 courses with 3 golds each."
       },
       {
        "name": "Rodgers Ranch & Shooting Range",
        "anzahl": 24,
-       "info_de": "Kelly County, 6 Parcours mit je 4 Gold. Aufteilung der 42 nur aus einer Quelle.",
-       "info_en": "Kelly County, 6 courses with 4 golds each. Split of the 42 from a single source."
+       "info_de": "Kelly County, 6 Parcours mit je 4 Gold.",
+       "info_en": "Kelly County, 6 courses with 4 golds each."
       }
      ]
     },
@@ -964,8 +969,8 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Alle 42 nötig: 14 Top-Fun-Drones-Standorte mit je 3 Zeitrennen. Schlag in den ersten beiden die Par-Zeit, dann öffnet sich das dritte; dort reicht Ankommen. Karte > Activities > Top Fun Drones. Ein Sieg an jedem Standort gibt die Trophäe „Top Fun“.",
-       "en": "All 42 required: 14 Top Fun Drones locations with 3 time trials each. Beat par in the first two to unlock the third; there you only need to finish. Map > Activities > Top Fun Drones. A win at every location gives the “Top Fun” trophy."
+       "de": "Alle 42 nötig: 14 Top-Fun-Drones-Standorte mit je 3 Zeitrennen. Schlag in den ersten beiden die Par-Zeit, dann öffnet sich das dritte; dort reicht Ankommen. Karte > Activities > Top Fun Drones. Deinen Stand siehst du unter Progress > Activities > Top Fun Drones. Für die Trophäe „Top Fun“ reicht ein Sieg an jedem der 14 Standorte, für 100 % brauchst du alle 42 Rennen.",
+       "en": "All 42 required: 14 Top Fun Drones locations with 3 time trials each. Beat par in the first two to unlock the third; there you only need to finish. Map > Activities > Top Fun Drones. You can check your progress under Progress > Activities > Top Fun Drones. For the “Top Fun” trophy one win at each of the 14 locations is enough, for 100% you need all 42 races."
       }
      ]
     },
@@ -1173,5 +1178,5 @@
    ]
   }
  ],
- "stand": "2026-11-26"
+ "stand": "2026-11-30"
 }

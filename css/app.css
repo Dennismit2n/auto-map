@@ -472,3 +472,35 @@ textarea { width: 100%; resize: vertical; }
 .cheat-liste p { margin: 3px 0 0; }
 .cheat-kopf { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; }
 .cheat-code { font: 700 1.15rem/1.3 var(--vc-schrift-text); letter-spacing: .12em; color: var(--vc-akzent-sonne); background: rgba(28, 0, 44, .6); border: 1px solid var(--vc-glas-rand); border-radius: var(--vc-radius-knopf); padding: 2px 8px; white-space: normal; word-spacing: .1em; }
+
+/* Nachschlagen: Erfolge. Kästchen links, Name und Schildchen in einer Zeile; reicht der Platz nicht, rutschen die
+   Schildchen unter den Namen und bleiben eingerückt. Die Stufe ist gefüllt, die übrigen Schildchen haben nur einen Rand. */
+.erfolg { scroll-margin-top: 12px; }
+.erfolge label { position: relative; flex-wrap: wrap; gap: 4px 10px; padding-left: 28px; }
+.erfolge label input { position: absolute; left: 0; top: 6px; margin: 0; }
+.erfolge .eintrag-name { flex: 1 1 13rem; overflow-wrap: anywhere; }
+.erf-de { display: inline-block; font-weight: 400; color: var(--vc-text-leise); }   /* bricht als Ganzes um */
+.erfolg.abgehakt .eintrag-name { color: var(--vc-akzent-tuerkis); }
+.erfolg.zu label { cursor: default; }
+.erfolg.zu .eintrag-name { font-weight: 400; font-style: italic; color: var(--vc-text-leise); }
+.erf-schilder { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding-top: 2px; }
+.erf-schilder .schildchen { white-space: nowrap; }
+.schildchen.ruhig { border-color: var(--vc-glas-rand); color: var(--vc-text-leise); }
+.schildchen.stufe { border-color: var(--stufe); background: var(--stufe); color: var(--vc-grund-nacht); }
+.stufe-platin { --stufe: var(--vc-akzent-himmel); }
+.stufe-gold { --stufe: var(--vc-akzent-sonne); }
+.stufe-silber { --stufe: var(--vc-text-leise); }
+.stufe-bronze { --stufe: var(--vc-verlauf-orange); }
+.erf-anleitung { margin: 4px 0 2px 28px; max-width: 90ch; }   /* auf dem breiten Tablet bleiben die Zeilen lesbar kurz */
+.erf-anleitung p { margin: 6px 0 0; }
+.erf-anleitung ol { margin: 6px 0 0; padding-left: 1.5em; display: grid; gap: 3px; }
+.erf-anleitung li { padding: 0; border: 0; }
+.erf-anleitung .knopf { margin-top: 8px; }
+
+/* Foto des realen Vorbilds (Wikimedia Commons) im Fenster eines Fahrzeugs oder Ortes, darunter Urheber und Lizenz.
+   Breite und Höhe stehen am Bild, der Platz ist also schon vor dem Laden da. Hohe Fotos bleiben ganz sichtbar (contain). */
+.foto { margin: 8px 0 6px; }
+.foto img { display: block; width: 100%; max-width: 480px; height: auto; max-height: 300px; object-fit: contain; object-position: left; }
+.foto figcaption { margin-top: 4px; overflow-wrap: anywhere; }
+/* Im kleinen Fenster auf der Karte: so breit wie das Fenster, feste Höhe, damit nichts springt */
+.popup .foto img { max-width: none; height: 120px; object-fit: cover; object-position: center; }

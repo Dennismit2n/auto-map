@@ -21,7 +21,7 @@ export async function karteAnlegen(element, karte, { onKlick }) {
   H = karte.hoehe;
   const grenzen = [[0, 0], [karte.hoehe, karte.breite]];
   const k = L.map(element, {
-    crs: L.CRS.Simple, minZoom: -2.5, maxZoom: 4, zoomSnap: 0.25, zoomDelta: 0.5,
+    crs: L.CRS.Simple, minZoom: -2.5, maxZoom: 5, zoomSnap: 0.25, zoomDelta: 0.5,
     maxBounds: [[-300, -300], [karte.hoehe + 300, karte.breite + 300]], attributionControl: false, zoomControl: false
   });
   L.control.zoom({ position: 'bottomleft' }).addTo(k);
@@ -30,11 +30,20 @@ export async function karteAnlegen(element, karte, { onKlick }) {
   k.fitBounds(grenzen, { padding: [8, 8] });
 
   // Grundkarte: offizielle Ingame-Karte aus den gtadb-Kacheln, auf die Karteneinheiten gelegt und dunkel umgefärbt
-  // (tools/karte/kacheln-bauen.py). Eigene Kacheln für Zoom 0 bis 3, darüber und darunter skaliert Leaflet.
-  const RAND = 300;
+  // (tools/karte/kacheln-bauen.py). Eigene Kacheln für Zoom 0 bis 4, darüber und darunter skaliert Leaflet.
+  // Bei hoher Pixeldichte (Tablet, Handy) eine Stufe feiner: halb so große Kacheln aus der nächsten Zoomstufe, sonst
+  // verdoppelt der Schirm jeden Punkt. Nicht per detectRetina: das hebt minZoom der Ebene auf 0, die Karte zoomt aber bis -2,5.
+  // Von den kleinen Kacheln bleiben beim Schieben nur 2 Reihen Vorrat stehen (sonst 3), damit nicht viel mehr im Speicher liegen.
+  const RAND = 300; const fein = window.devicePixelRatio >= 2 ? 1 : 0;
   L.tileLayer('./assets/karte/kacheln/{z}/{x}/{y}.webp', {
-    minNativeZoom: 0, maxNativeZoom: 3, minZoom: -2.5, maxZoom: 4, noWrap: true, keepBuffer: 3, className: 'grundkarte',
+    tileSize: fein ? 128 : 256, zoomOffset: fein, minNativeZoom: 0 - fein, maxNativeZoom: 4 - fein, minZoom: -2.5, maxZoom: 5,
+    noWrap: true, keepBuffer: fein ? 2 : 3, className: 'grundkarte',
     bounds: [ll(-RAND, karte.hoehe + RAND), ll(karte.breite + RAND, -RAND)]
+  }).on('tileerror', ({ tile, coords: c }) => {
+    // Ohne Netz fehlt die feine Kachel oft (gespeichert ist nur, was schon angesehen wurde): dann das passende Viertel der gröberen zeigen
+    if (!fein || tile.dataset.eltern) return; tile.dataset.eltern = '1';
+    tile.style.background = `url(./assets/karte/kacheln/${c.z}/${c.x >> 1}/${c.y >> 1}.webp) ${c.x & 1 ? '100%' : '0'} ${c.y & 1 ? '100%' : '0'} / 200% 200%`;
+    tile.src = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
   }).addTo(k);
 
   // Planquadrate wie auf der offiziellen Karte: Spalten 1 bis 9, Zeilen A bis M

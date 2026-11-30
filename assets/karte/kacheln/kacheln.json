@@ -2,7 +2,7 @@
  "url": "assets/karte/kacheln/{z}/{x}/{y}.webp",
  "zoom": [
   0,
-  3
+  4
  ],
  "rand": 300,
  "quelle": "GTA VI Map Tiles (CC BY 4.0), https://map.gtadb.org, gtadb.org and contributors",
