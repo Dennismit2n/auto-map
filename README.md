@@ -6,7 +6,7 @@ Meine inoffizielle Fan-Karte und Checkliste für GTA VI: https://dennismit2n.git
 
 Nicht verbunden mit Rockstar Games oder Take-Two Interactive. Grand Theft Auto ist eine Marke von Take-Two Interactive. Kostenlos, ohne Werbung, ohne Konto.
 
-Im Browser, auf Deutsch und Englisch, nach dem ersten Besuch auch offline. Orte und Läden aus gtadb.org, eine Suche für alles, die 100-%-Liste, Missionen, Nachschlagen mit allen Fahrzeugen (viele mit Foto des realen Vorbilds), Radiosendern und den 55 Erfolgen zum Abhaken, alle Cheats, eigene Pins zum Teilen per Link und ein Schalter, der alles nach deinem Kapitel verbirgt. Dein Fortschritt liegt nur in deinem Browser.
+Im Browser, auf Deutsch und Englisch, nach dem ersten Besuch auch offline. Orte und Läden aus gtadb.org, eine Suche für alles, die 100-%-Liste, Missionen, Nachschlagen mit allen Fahrzeugen (viele mit Foto des realen Vorbilds), Radiosendern, Tieren, Zufallsbegegnungen und den 55 Erfolgen zum Abhaken, alle Cheats, eigene Pins zum Teilen per Link und ein Schalter, der alles nach deinem Kapitel verbirgt. Dein Fortschritt liegt nur in deinem Browser.
 
 ## Quellen und Lizenzen
 

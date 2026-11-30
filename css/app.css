@@ -135,6 +135,12 @@ html.karte-voll .buehne { z-index: 3000; }
   .karte-rahmen { position: relative; top: 0; height: calc(100vh - var(--kopf-h, 120px) - 38px); height: calc(100dvh - var(--kopf-h, 120px) - 38px); min-height: 360px; }
   .tabfeld { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); align-items: start; }
 }
+/* Tablet quer: die Bereiche (100 %, Nachschlagen, ...) stehen wieder rechts neben der Karte, die Karte bleibt beim Blättern stehen */
+@media (pointer: coarse) and (min-width: 700px) and (min-height: 600px) and (orientation: landscape) {
+  .buehne { grid-template-columns: minmax(0, 1fr) minmax(300px, 380px); }
+  .karte-rahmen { position: sticky; top: 12px; }
+  .tabfeld { grid-template-columns: minmax(0, 1fr); }
+}
 /* Tablet bis 1199 Punkte: Die Suche ist in der Zeile schmal und legt sich beim Tippen deckend über die ganze Zeile */
 @media (pointer: coarse) and (min-width: 700px) and (min-height: 600px) and (max-width: 1199px) {
   .seite-kopf { grid-template-columns: auto minmax(48px, 1fr); }
@@ -504,3 +510,9 @@ textarea { width: 100%; resize: vertical; }
 .foto figcaption { margin-top: 4px; overflow-wrap: anywhere; }
 /* Im kleinen Fenster auf der Karte: so breit wie das Fenster, feste Höhe, damit nichts springt */
 .popup .foto img { max-width: none; height: 120px; object-fit: cover; object-position: center; }
+/* Handy: Das Fenster mit Foto passt in die Karte, die Knöpfe darunter bleiben frei (die Zoom-Knöpfe kommen beim Schließen zurück) */
+@media (max-width: 500px) { .popup .foto img { height: 80px; } .popup-offen .leaflet-control-zoom { display: none; } .popup-offen .karte-knoepfe, .popup-offen .vollbild-knopf { visibility: hidden; } }
+/* Liegt die Quellenzeile der Karte über einem offenen Fenster, geht der Tipp an den Knopf darunter und nicht an ihren Link */
+.popup-offen .leaflet-control-attribution { pointer-events: none; }
+/* Touch: Aufklapper, Chips und kleine Knöpfe sind mindestens 40 Punkte hoch (Dennis am 30.11.2026 nach der Browser-Prüfung: „Ja, vergrößern“) */
+@media (pointer: coarse) { .unterliste > summary, .kapitel summary { padding-block: 9px; } .chip, .knopf.klein { min-height: 40px; } }

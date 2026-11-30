@@ -466,6 +466,25 @@
    "y": 1095
   },
   {
+   "id": "ort-anleger-dalton-island",
+   "kat": "ort",
+   "arten": [
+    "marina"
+   ],
+   "name": "Bootsanleger Dalton Island",
+   "name_en": "Dalton Island boat dock",
+   "county": "vicedale",
+   "anker": "Dalton Island",
+   "lage_de": "Dalton Island, Vice City (Punkt nur ungefähr)",
+   "lage_en": "Dalton Island, Vice City (marker is approximate)",
+   "text_de": "Hier liegen die Rennboote Clarion und Speeder 700 GT. Die Clarion ist im eigenen Fahrtest rund 5 km/h schneller und schmaler, also die erste Wahl für Rennen. Hinkommen nur mit Boot oder Fluggerät.",
+   "text_en": "The racing boats Clarion and Speeder 700 GT are moored here. In our own test drive the Clarion is about 5 km/h (3 mph) faster and narrower, so it is the pick for races. Reachable only by boat or aircraft.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "x": 1298,
+   "y": 1217
+  },
+  {
    "id": "ort-vcia",
    "kat": "ort",
    "name": "VCIA",

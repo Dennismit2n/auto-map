@@ -136,6 +136,8 @@ async function start() {
 // ---------- Zeichnen ----------
 function allesZeichnen() {
   const fokus = document.activeElement?.dataset?.fokus;
+  // Unter „Offen“ verschwindet ein abgehakter Erfolg: der Fokus geht dann zum nächsten Kästchen statt verloren
+  let ersatz; for (let li = document.activeElement?.closest?.('.erfolg')?.nextElementSibling; li && !ersatz; li = li.nextElementSibling) ersatz = li.querySelector('input[data-fokus]')?.dataset.fokus;
   suchIndex = null;
   filterBereinigen();
   const p = aktiv(); const pins = sichtbarePins(); const community = sichtbareCommunity();
@@ -159,7 +161,7 @@ function allesZeichnen() {
   positionZeigen(k, zustand.position, t('meinePosition'));
   kopfZeichnen(); tabsZeichnen();
   kartenTabZeichnen(pins, ziel, community); listeZeichnen(); nachschlagenZeichnen(); missionenZeichnen(); datenZeichnen(); legendeZeichnen();
-  if (fokus) document.querySelector(`[data-fokus="${CSS.escape(fokus)}"]`)?.focus();
+  if (fokus) (document.querySelector(`[data-fokus="${CSS.escape(fokus)}"]`) ?? (ersatz && document.querySelector(`[data-fokus="${CSS.escape(ersatz)}"]`)))?.focus();
 }
 
 // Verborgene Kategorien dürfen nicht als Filter hängen bleiben
@@ -962,7 +964,7 @@ function trefferText(e) {
 // Auf dem Handy liegt die Karte unter der Suche: zu ihr rollen, wenn sie nicht ganz im Bild ist
 function karteInsBild() {
   const r = $('.karte-rahmen').getBoundingClientRect();
-  if (r.top < 0 || r.top > innerHeight * 0.5) $('.karte-rahmen').scrollIntoView({ block: 'start', behavior: ROLLEN });
+  if (r.top < 0 || r.top > innerHeight * 0.5 || r.bottom > innerHeight + 8) $('.karte-rahmen').scrollIntoView({ block: 'start', behavior: ROLLEN });
 }
 
 async function zeileZeigen(id) {

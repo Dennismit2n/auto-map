@@ -11,7 +11,7 @@ const el = (tag, klasse, text) => { const e = document.createElement(tag); if (k
 // Fenster der Orte bleiben unter der Knopfreihe oben rechts (Pin setzen, Pins teilen, Ganze Karte)
 const POPUP_RAND = { autoPanPaddingTopLeft: [10, 58], autoPanPaddingBottomRight: [10, 10] };
 // Maße der Fenster nach der Größe der Karte: auf dem Handy schmaler, und nie höher als die Karte (dann rollt der Inhalt)
-const fenster = (k, schmal = 220) => { const g = k.karte.getSize(); return { maxWidth: Math.max(180, Math.min(300, g.x - 70)), minWidth: Math.max(160, Math.min(schmal, g.x - 70)), maxHeight: Math.max(170, g.y - 100), ...POPUP_RAND }; };
+const fenster = (k, schmal = 220) => { const g = k.karte.getSize(); return { maxWidth: Math.max(180, Math.min(300, g.x - 70)), minWidth: Math.max(160, Math.min(schmal, g.x - 70)), maxHeight: Math.max(170, g.y - (g.x < 500 ? 70 : 100)), ...POPUP_RAND, ...(g.x < 500 ? { autoPanPaddingTopLeft: [10, 10], autoPanPaddingBottomRight: [10, 34] } : {}) }; };   // Handy: Knopfreihe und Zoom sind bei offenem Fenster weg (css/app.css), das Fenster bleibt über der Quellenzeile
 const FLUG = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches ? { animate: false } : { duration: 0.6 };
 
 // Ab welcher Zoomstufe ein Namenstyp überhaupt in Frage kommt; ob er erscheint, entscheidet dann der Platz

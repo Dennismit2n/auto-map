@@ -392,6 +392,10 @@
    "titel": "Dexerto: GTA 6 Fastest Cars, Tier List (22.11.2026)",
    "url": "https://www.dexerto.com/wikis/gta-6/fastest-cars/",
    "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q67",
+   "titel": "Eigener Fahrtest eines Spielers (30.11.2026): Clarion gegen Speeder 700 GT, Fundort Bootsanleger Dalton Island"
   }
  ],
  "fahrzeuge": [
@@ -530,17 +534,18 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Spawn-Cheat nach 5 Kampf-Herausforderungen, erst nach der Hauptstory nutzbar; natürliche Fundorte nicht belegt",
-   "erhalt_en": "Spawn cheat after 5 Combat challenges, usable only after the main story; natural spawn locations not documented",
+   "erhalt_de": "Liegt am Bootsanleger auf Dalton Island (Vice City), dort zusammen mit der Clarion. Außerdem Spawn-Cheat nach 5 Kampf-Herausforderungen, erst nach der Hauptstory nutzbar.",
+   "erhalt_en": "Moored at the boat dock on Dalton Island (Vice City), together with the Clarion. Also a spawn cheat after 5 Combat challenges, usable only after the main story.",
    "ab_kapitel": null,
-   "besonderheit_de": "Kleines Sportboot im klassischen Stil mit vier Plätzen. Ob es das schnellste Boot ist, ließ sich nicht belegen, Messwerte gibt es noch nicht.",
-   "besonderheit_en": "Small classic-style sports boat with four seats. Whether it is the fastest boat could not be confirmed, and no measured figures exist yet.",
+   "besonderheit_de": "Kleines Sportboot im klassischen Stil mit vier Plätzen. Im eigenen Fahrtest rund 5 km/h langsamer als die Clarion und breiter; für Rennen ist die Clarion die bessere Wahl.",
+   "besonderheit_en": "Small classic-style sports boat with four seats. In our own test drive about 5 km/h (3 mph) slower than the Clarion and wider; for races the Clarion is the better pick.",
    "quellen": [
     "q35",
     "q36",
     "q40",
     "q55",
-    "q56"
+    "q56",
+    "q67"
    ],
    "sicherheit": "mittel"
   },
@@ -3109,14 +3114,15 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "In der Welt nehmen; Fundorte nicht belegt",
-   "erhalt_en": "Take one in the world; locations not documented",
+   "erhalt_de": "Liegt am Bootsanleger auf Dalton Island (Vice City), dort zusammen mit der Speeder 700 GT. Dalton Island erreichst du nur mit Boot oder Fluggerät.",
+   "erhalt_en": "Moored at the boat dock on Dalton Island (Vice City), together with the Speeder 700 GT. Dalton Island can only be reached by boat or aircraft.",
    "ab_kapitel": null,
-   "besonderheit_de": "Schmales Rennboot mit zwei Motoren, auch auf dem Cover zu sehen.",
-   "besonderheit_en": "Narrow twin-engine racing boat, also shown on the cover art.",
+   "besonderheit_de": "Schmales Rennboot mit zwei Motoren, auch auf dem Cover zu sehen. Im eigenen Fahrtest rund 5 km/h schneller als die Speeder 700 GT und schmaler, darum das bessere Boot für Rennen.",
+   "besonderheit_en": "Narrow twin-engine racing boat, also shown on the cover art. In our own test drive about 5 km/h (3 mph) faster than the Speeder 700 GT and narrower, which makes it the better boat for races.",
    "quellen": [
     "q35",
-    "q36"
+    "q36",
+    "q67"
    ],
    "sicherheit": "mittel"
   },
