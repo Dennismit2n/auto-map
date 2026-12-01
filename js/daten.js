@@ -1,5 +1,7 @@
 // Lädt und prüft Karte, Orte, 100-%-Liste und Missionen. Prüfen ist rein (ohne fetch) und darum testbar.
 
+import { pruefeUpdates } from './updates.js';
+
 const ID = /^[a-z0-9-]{2,120}$/;
 
 // Kategorien der Community-Orte von gtadb.org (CC BY 4.0); die Zuordnung macht tools/karte/gtadb-bauen.mjs
@@ -128,10 +130,10 @@ export async function ladeDaten(basis = './data/') {
     if (!antwort.ok) throw new Error(`${pfad}: ${antwort.status}`);
     return antwort.json();
   };
-  const [karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos] = await Promise.all([holen('karte.json'), holen('orte.json'), holen('checkliste.json'), holen('missionen.json'), holen('gtadb.json'), holen('mapheist.json'), holen('strassen.json'), holen('radio.json'), holen('nachschlagen.json'), holen('fahrzeuge.json'), holen('cheats.json'), holen('erfolge.json'), holen('fotos.json')]);
+  const [karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates] = await Promise.all([holen('karte.json'), holen('orte.json'), holen('checkliste.json'), holen('missionen.json'), holen('gtadb.json'), holen('mapheist.json'), holen('strassen.json'), holen('radio.json'), holen('nachschlagen.json'), holen('fahrzeuge.json'), holen('cheats.json'), holen('erfolge.json'), holen('fotos.json'), holen('updates.json')]);
   orte.kategorien = [...orte.kategorien.filter((k) => k.id !== 'eigen'), ...GTADB_KATEGORIEN, ...orte.kategorien.filter((k) => k.id === 'eigen')];
-  const daten = { karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, community: [...ohneDoppelte(gtadb.orte, orte.orte).map((o) => ({ ...o, quelle: 'gtadb' })), ...ohneDoppelte(mapheist.orte, orte.orte)] };
-  const fehler = pruefeDaten(daten);
+  const daten = { karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates, community: [...ohneDoppelte(gtadb.orte, orte.orte).map((o) => ({ ...o, quelle: 'gtadb' })), ...ohneDoppelte(mapheist.orte, orte.orte)] };
+  const fehler = [...pruefeDaten(daten), ...pruefeUpdates(updates)];
   if (fehler.length) console.warn('Datenfehler:', fehler);
   return daten;
 }

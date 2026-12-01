@@ -12,6 +12,7 @@ import { karteAnlegen, strassenZeichnen, pinsZeichnen, punkteZeichnen, punktOeff
 import { suchen, gruppieren } from './suche.js';
 import { FZ_BEREICHE, fahrzeugListe, fahrzeugKlassen, kapitelText } from './fahrzeuge.js';
 import { ERF_AUSWAHL, erfolgSicht, erfolgListe, erfolgStand, erfolgSuche } from './erfolge.js';
+import { UPD_ARTEN, UPD_BEREICHE, UPD_HERKUNFT, updVerborgen, updPasst, updSicht, updZahlen, updSuche } from './updates.js';
 import { ARTWORTE, KATWORTE, BEREICHWORTE, VERSTECKWORTE } from './suchworte.js';
 import { ARTEN, ART_GRUPPEN, ARTEN_ZU, artenVon, artenAus, artMit, artFarbe, zeichenSvg } from './arten.js';
 import * as sehhilfe from './sehhilfe.js';
@@ -45,6 +46,7 @@ const zustand = {
   fz: { bereich: 'alle', klasse: '', sortierung: 'name' },   // Bereich Fahrzeuge in Nachschlagen
   erf: { auswahl: 'alle', sortierung: 'stufe' }, erfOffen: new Set(),   // Bereich Erfolge: Auswahl und was aufgeklappt ist
   radioOffen: new Set(),
+  upd: { arten: new Set(), herkunft: 'alle', bereich: '', plattform: '' }, updOffen: null, updMarkiert: null,   // Reiter Updates: Auswahl, aufgeklappte Updates, Treffer der Suche
   gesucht: new Set()   // IDs der Orte, die die Suche zuletzt gezeigt hat: bleiben sichtbar, auch wenn ein Filter sie ausblendet
 };
 let k;
@@ -122,6 +124,8 @@ async function start() {
   if (fz) zustand.fz = { ...zustand.fz, ...fz };
   const erf = await speicher.einstellungLesen('erf');
   if (erf) zustand.erf = { ...zustand.erf, ...erf };
+  const upd = await speicher.einstellungLesen('upd');
+  if (upd) zustand.upd = { arten: new Set((upd.arten || []).filter((a) => UPD_ARTEN.includes(a))), herkunft: UPD_HERKUNFT.includes(upd.herkunft) ? upd.herkunft : 'alle', bereich: UPD_BEREICHE.includes(upd.bereich) ? upd.bereich : '', plattform: ['ps5', 'xbox'].includes(upd.plattform) ? upd.plattform : '' };
 
   await zeichenLaden();
   k = await karteAnlegen($('#karte'), zustand.daten.karte, { onKlick: kartenKlick });
@@ -160,7 +164,7 @@ function allesZeichnen() {
   });
   positionZeigen(k, zustand.position, t('meinePosition'));
   kopfZeichnen(); tabsZeichnen();
-  kartenTabZeichnen(pins, ziel, community); listeZeichnen(); nachschlagenZeichnen(); missionenZeichnen(); datenZeichnen(); legendeZeichnen();
+  kartenTabZeichnen(pins, ziel, community); listeZeichnen(); nachschlagenZeichnen(); missionenZeichnen(); updatesZeichnen(); datenZeichnen(); legendeZeichnen();
   if (fokus) (document.querySelector(`[data-fokus="${CSS.escape(fokus)}"]`) ?? (ersatz && document.querySelector(`[data-fokus="${CSS.escape(ersatz)}"]`)))?.focus();
 }
 
@@ -669,6 +673,124 @@ function missionenZeichnen() {
   $('#missionen-inhalt').replaceChildren(...teile);
 }
 
+// ---------- Updates ----------
+// Reiter Updates: jedes Update des Spiels mit allen Punkten aus Rockstars Patchnotes und den Beobachtungen danach.
+// Die Art (neu, behoben, besser, geändert, schlechter) trägt Zeichen und Wort, nicht nur die Farbe. Was Spoilerfrei
+// verbirgt und was die Auswahl ausblendet, entscheidet js/updates.js.
+const UPD_ZEICHEN = { neu: '+', behoben: '✓', besser: '▲', geaendert: '↔', schlechter: '▼' };
+// Anhänge unter den Updates (Liste in data/updates.json) und ihre Überschrift, in dieser Reihenfolge
+const UPD_ANHANG = { bekannt_offen: 'updOffen', unveraendert: 'updUnveraendert', ohne_fund: 'updOhneFund', angekuendigt: 'updAngekuendigt' };
+const updArtSchild = (art) => el('span', { class: `schildchen updart updart-${art}` }, el('span', { 'aria-hidden': 'true', text: `${UPD_ZEICHEN[art]} ` }), t('updArt_' + art));
+// Quellenlinks eines Eintrags; zwei Seiten derselben Quelle heißen „Name“ und „Name (2)“
+const updQuellen = (ids) => {
+  const jeTitel = new Map();
+  return ids.map((id) => zustand.daten.updates.quellen.find((q) => q.id === id)).filter(Boolean).flatMap((q, i) => {
+    const n = (jeTitel.get(q.titel) ?? 0) + 1; jeTitel.set(q.titel, n);
+    return [i ? ', ' : '', quellenLink(n > 1 ? `${q.titel} (${n})` : q.titel, q.url)];
+  });
+};
+function updatesZeichnen() {
+  const d = zustand.daten.updates; const st = stand(); const f = zustand.upd;
+  if (!zustand.updOffen) zustand.updOffen = new Set(d.updates.slice(0, 1).map((u) => u.id));
+  const merken = (id) => (ev) => { if (ev.target.open) zustand.updOffen.add(id); else zustand.updOffen.delete(id); };
+  const offen = d.eintraege.filter((e) => !updVerborgen(e, zustand.spoilerfrei, st));
+  const setze = async (neu) => {
+    const fokus = document.activeElement?.dataset?.fokus;
+    Object.assign(zustand.upd, neu); zustand.updMarkiert = null;
+    await speicher.einstellungSchreiben('upd', { ...zustand.upd, arten: [...zustand.upd.arten] }); updatesZeichnen();
+    // Nach „Auswahl zurücksetzen“ gibt es den Knopf nicht mehr: der Fokus geht dann zum ersten Knopf der Auswahl statt verloren
+    if (fokus) (document.querySelector(`[data-fokus="${CSS.escape(fokus)}"]`) ?? document.querySelector(`[data-fokus="updart-${UPD_ARTEN[0]}"]`))?.focus();
+  };
+  const artWechsel = (a) => { const arten = new Set(f.arten); if (arten.has(a)) arten.delete(a); else arten.add(a); setze({ arten }); };
+  // Die Zahl an jedem Knopf sagt, wie viele Einträge er bei der übrigen Auswahl zeigt
+  const zahlBei = (anders) => zahl(offen.filter((e) => updPasst(e, { ...f, ...anders })).length);
+  const gewaehlt = Boolean(f.arten.size || f.herkunft !== 'alle' || f.bereich || f.plattform);
+  const eintrag = (e) => el('li', { class: `eintrag upd${zustand.updMarkiert === e.id ? ' gefunden' : ''}`, 'data-upd': e.id },
+    // Schildchen und Satz in einer Zeile, wie in einem Änderungsprotokoll
+    el('p', {}, el('span', { class: 'upd-schilder' }, updArtSchild(e.art),
+      e.plattform !== 'alle' ? el('span', { class: 'schildchen ruhig', text: t('updPs_' + e.plattform.replace('-', '')) }) : null,
+      e.offiziell ? null : el('span', { class: 'schildchen ruhig', text: t('updBeobachtet') }),
+      e.sicher !== 'belegt' ? el('span', { class: 'schildchen', text: t('updSicher_' + e.sicher) }) : null), ' ', feld(e, 'text')),
+    e.offiziell ? null : el('p', { class: 'leise-text quelle' }, `${t('quellenKurz')}: `, ...updQuellen(e.quellen)));
+  const update = (u) => {
+    const s = updSicht(d.eintraege, u.id, { spoilerfrei: zustand.spoilerfrei, stand: st, filter: f, immer: zustand.updMarkiert });
+    const zahlen = updZahlen(offen.filter((e) => e.update === u.id));
+    const jeKonsole = (o) => [o?.ps5 ? `PS5 ${o.ps5}` : null, o?.xbox ? `Xbox ${o.xbox}` : null].filter(Boolean).join(', ');
+    const fassung = jeKonsole(u.fassungen); const groesse = jeKonsole(feld(u, 'groesse'));
+    const bereiche = UPD_BEREICHE.map((b) => [b, s.sichtbar.filter((e) => e.bereich === b)]).filter(([, liste]) => liste.length);
+    // Updates vor dem Release haben keine Patchnotes und darum keine Einträge: nur Kurztext, Fassung und Quellen
+    return el('details', { class: 'kapitel update', 'data-update': u.id, open: zustand.updOffen.has(u.id), ontoggle: merken(u.id) },
+      el('summary', { 'data-fokus': `upd-${u.id}` }, el('span', { class: 'schild', text: datumKurz(u.datum) }), el('span', { class: 'kapitel-name', text: unterName(u) }),
+        s.gesamt ? el('span', { class: 'zahl', text: gewaehlt ? `${zahl(s.sichtbar.length)} / ${zahl(s.gesamt - s.verborgen)}` : zahl(s.gesamt - s.verborgen) }) : null),
+      el('p', { text: feld(u, 'kurz') }),
+      el('p', { class: 'leise-text quelle' }, [datum(u.datum), fassung ? `${t('updFassung')} ${fassung}` : null, groesse ? `${t('updGroesse')} ${groesse}` : null].filter(Boolean).join(' · '),
+        u.url ? ' · ' : null, u.url ? quellenLink(t('updNotes'), u.url) : null),
+      el('p', { class: 'leise-text quelle' }, `${t('updAngaben')}: `, ...updQuellen(u.quellen)),
+      s.gesamt ? el('p', { class: 'leise-text', text: UPD_ARTEN.filter((a) => zahlen[a]).map((a) => `${zahl(zahlen[a])} ${t('updArt_' + a)}`).join(' · ') }) : null,
+      ...bereiche.flatMap(([b, liste]) => [
+        el('h3', { class: 'unterkopf', text: `${t('updB_' + b)} (${zahl(liste.length)})` }),
+        el('ul', { class: 'missionen eintraege updates' }, liste.map(eintrag))]),
+      s.gefiltert ? el('p', { class: 'leise-text', text: t('updGefiltert', { n: zahl(s.gefiltert) }) }) : null,
+      s.verborgen ? el('p', { class: 'leise-text', text: t('nachSpaeter', { n: zahl(s.verborgen), k: s.spaeter }) }) : null);
+  };
+  // Anhänge unter den Updates. Einträge mit Quelle tragen Plattform, Herkunft und Sicherheit wie die Einträge oben;
+  // „Gesucht, nichts gefunden“ hat nur den Satz.
+  const anhang = (liste, kopf, schluessel) => {
+    const zu = liste.filter((e) => updVerborgen(e, zustand.spoilerfrei, st)); const offene = liste.filter((e) => !zu.includes(e));
+    // die Wahl der Plattform gilt auch hier: ein Problem nur der PlayStation fällt bei „Xbox“ weg
+    const sichtbar = offene.filter((e) => e.id === zustand.updMarkiert || !e.plattform || updPasst(e, { plattform: f.plattform }));
+    if (!liste.length) return null;
+    const schilder = (e) => [
+      e.plattform && e.plattform !== 'alle' ? el('span', { class: 'schildchen ruhig', text: t('updPs_' + e.plattform.replace('-', '')) }) : null,
+      e.offiziell === false ? el('span', { class: 'schildchen ruhig', text: t('updBeobachtet') }) : null,
+      e.sicher && e.sicher !== 'belegt' ? el('span', { class: 'schildchen', text: t('updSicher_' + e.sicher) }) : null].filter(Boolean);
+    return el('details', { class: 'kapitel update', open: zustand.updOffen.has(schluessel), ontoggle: merken(schluessel) },
+      el('summary', { 'data-fokus': `upd-${schluessel}` }, el('span', { class: 'kapitel-name', text: t(kopf) }), el('span', { class: 'zahl', text: zahl(sichtbar.length) })),
+      el('ul', { class: 'missionen eintraege updates' }, sichtbar.map((e) => el('li', { class: `eintrag upd${zustand.updMarkiert === e.id ? ' gefunden' : ''}`, 'data-upd': e.id },
+        el('p', {}, schilder(e).length ? el('span', { class: 'upd-schilder' }, schilder(e)) : null, schilder(e).length ? ' ' : null, feld(e, 'text')),
+        e.quellen ? el('p', { class: 'leise-text quelle' }, `${t('quellenKurz')}: `, ...updQuellen(e.quellen)) : null))),
+      offene.length > sichtbar.length ? el('p', { class: 'leise-text', text: t('updGefiltert', { n: zahl(offene.length - sichtbar.length) }) }) : null,
+      zu.length ? el('p', { class: 'leise-text', text: t('nachSpaeter', { n: zahl(zu.length), k: Math.min(...zu.map((e) => e.ab_kapitel)) }) }) : null);
+  };
+  $('#updates-inhalt').replaceChildren(...[
+    el('p', { class: 'leise-text', text: t('updEinleitung', { n: zahl(d.updates.filter((u) => !u.vor_release).length), m: zahl(offen.length), tag: datum(d.release) }) }),
+    el('h3', { class: 'unterkopf', text: t('updArten') }),
+    el('div', { class: 'chips', role: 'group', 'aria-label': t('updArten') }, UPD_ARTEN.map((a) => {
+      const c = chip({ text: t('updArt_' + a), an: f.arten.has(a), anzahl: zahlBei({ arten: new Set([a]) }), fokus: `updart-${a}`, onKlick: () => artWechsel(a) });
+      // das Zeichen ist Schmuck wie im Schildchen des Eintrags: nicht vorlesen
+      c.querySelector('.name').prepend(el('span', { 'aria-hidden': 'true', text: `${UPD_ZEICHEN[a]} ` }));
+      c.classList.add('updart', `updart-${a}`); return c;
+    })),
+    el('h3', { class: 'unterkopf', text: t('updHerkunft') }),
+    el('div', { class: 'chips', role: 'group', 'aria-label': t('updHerkunft') }, UPD_HERKUNFT.map((h) => chip({
+      text: t('updHerkunft_' + h), an: f.herkunft === h, anzahl: zahlBei({ herkunft: h }), fokus: `updher-${h}`, onKlick: () => setze({ herkunft: h })
+    }))),
+    el('div', { class: 'reihe fz-wahl' },
+      el('label', {}, el('span', { class: 'unterkopf', text: t('updBereich') }),
+        el('select', { 'data-fokus': 'upd-bereich', onchange: (e) => setze({ bereich: e.target.value }) },
+          new Option(t('updBereichAlle'), '', false, !f.bereich),
+          ...UPD_BEREICHE.filter((b) => b === f.bereich || offen.some((e) => e.bereich === b)).map((b) => new Option(`${t('updB_' + b)} (${zahlBei({ bereich: b })})`, b, false, f.bereich === b)))),
+      el('label', {}, el('span', { class: 'unterkopf', text: t('updPlattform') }),
+        el('select', { 'data-fokus': 'upd-plattform', onchange: (e) => setze({ plattform: e.target.value }) },
+          new Option(t('updP_alle'), '', false, !f.plattform), new Option(t('updP_ps5'), 'ps5', false, f.plattform === 'ps5'), new Option(t('updP_xbox'), 'xbox', false, f.plattform === 'xbox'))),
+      gewaehlt ? knopf(t('updFilterWeg'), () => setze({ arten: new Set(), herkunft: 'alle', bereich: '', plattform: '' }), 'knopf leise', { 'data-fokus': 'upd-weg' }) : null),
+    ...d.updates.map(update),
+    ...Object.entries(UPD_ANHANG).map(([liste, kopf]) => anhang(d[liste] ?? [], kopf, liste)),
+    el('p', { class: 'leise-text quelle', text: t('updStand', { stand: datum(d.stand) }) })
+  ].filter(Boolean));
+}
+
+// Ein Update, einen seiner Einträge oder einen Eintrag eines Anhangs aufschlagen (aus der Suche): Reiter öffnen, aufklappen
+// (auf: ID des Updates oder Name des Anhangs), hinrollen, markieren.
+// Die Auswahl bleibt, wie sie ist; der Treffer steht trotzdem in der Liste (updSicht, immer).
+async function updateZeigen(auf, eintragId) {
+  zustand.tab = 'updates'; zustand.updMarkiert = eintragId; (zustand.updOffen ??= new Set(zustand.daten.updates.updates.slice(0, 1).map((u) => u.id))).add(auf);
+  await speicher.einstellungSchreiben('tab', 'updates');
+  k.karte.closePopup(); allesZeichnen();
+  const ziel = document.querySelector(eintragId ? `[data-upd="${CSS.escape(eintragId)}"]` : `[data-update="${CSS.escape(auf)}"]`);
+  ziel?.scrollIntoView({ block: eintragId ? 'center' : 'start', behavior: ROLLEN });
+}
+
 // ---------- Daten ----------
 function datenZeichnen() {
   $('#provider-liste').replaceChildren(...alleProvider.map((pr) => el('li', {},
@@ -726,7 +848,9 @@ function pinPopup(pin, schliessen) {
 
 // Arten der gtadb-Orte (englische Stichworte) in der Sprache der Oberfläche
 function lageText(o) { return (sprache === 'en' && o.lage_en) ? o.lage_en : (o.lage || ''); }
-const datum = (iso) => new Date(iso).toLocaleDateString(sprache === 'de' ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+// Die Daten tragen Kalendertage (2026-11-30). Als Zeitpunkt wären sie Mitternacht UTC und stünden westlich davon einen Tag zu früh, darum timeZone UTC.
+const datum = (iso) => new Date(iso).toLocaleDateString(sprache === 'de' ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const datumKurz = (iso) => new Date(iso).toLocaleDateString(sprache === 'de' ? 'de-DE' : 'en-GB', { day: '2-digit', month: '2-digit', timeZone: 'UTC' });
 const quellenLink = (text, href) => el('a', { href, target: '_blank', rel: 'noopener', text });
 
 // Freies Foto von Wikimedia Commons (data/fotos.json): immer das reale Vorbild, nie ein Bild aus dem Spiel. Urheber und
@@ -931,7 +1055,9 @@ function suchEintraege() {
   const cheats = zustand.daten.cheats.cheats.map((x) => ({ gruppe: 'cheat', art: 'cheat', id: x.id, name: x.name, gewicht: 1, cheat: x, zusatz: `${x.wirkung_de ?? ''} ${x.wirkung_en ?? ''} cheat cheats code` }));
   // Erfolge: Name englisch und deutsch, Bedingung; ohne versteckte Trophäen, die Spoilerfrei noch verbirgt (js/erfolge.js)
   const erfolge = erfolgSuche(zustand.daten.erfolge.erfolge, sprache, zustand.spoilerfrei, st);
-  suchIndex = [...pins, ...namen, ...wege, ...gtadb, ...zeilen, ...funk, ...wissen, ...nach, ...fahrzeuge, ...cheats, ...erfolge];
+  // Updates des Spiels: die Updates selbst und jeder Eintrag, den Spoilerfrei nicht verbirgt (js/updates.js)
+  const updates = updSuche(zustand.daten.updates, sprache, zustand.spoilerfrei, st);
+  suchIndex = [...pins, ...namen, ...wege, ...gtadb, ...zeilen, ...funk, ...wissen, ...nach, ...fahrzeuge, ...cheats, ...erfolge, ...updates];
   return suchIndex;
 }
 
@@ -955,6 +1081,12 @@ function trefferText(e) {
   if (e.art === 'erfolg') {
     const s = e.erfolg; const bedingung = s.bedingung.length > 70 ? s.bedingung.slice(0, 70).replace(/\s+\S*$/, '') + ' …' : s.bedingung;
     return [e.name, [`${t('erfStufe_' + s.stufe)}, ${zahl(s.gamerscore)} G`, erfolgNameDe(s), bedingung].filter(Boolean).join(' · ')];
+  }
+  if (e.art === 'update') return [e.name, `${t('updUpdate')} · ${datum(e.update.datum)}`];   // der Name steht schon in der Sprache der Oberfläche (updSuche)
+  if (e.art === 'updeintrag' || e.art === 'updanhang') {
+    const x = e.eintrag; const u = zustand.daten.updates.updates.find((y) => y.id === x.update);
+    const wo = e.art === 'updanhang' ? [t(UPD_ANHANG[e.liste])] : [u ? unterName(u) : null, t('updArt_' + x.art), t('updB_' + x.bereich)];
+    return [e.name.length > 80 ? e.name.slice(0, 80).replace(/\s+\S*$/, '') + ' …' : e.name, wo.filter(Boolean).join(' · ')];
   }
   if (e.art === 'titel') return [e.sender.titel[e.nr][1], `${e.sender.titel[e.nr][0]} · ${e.sender.name}`];
   if (e.art === 'gtadb') return [e.name, `${e.namenlos ? feld(kategorie(e.kat), 'name') : (e.artText || feld(kategorie(e.kat), 'name'))} · ${e.lage || county(e.county)?.name || t('ohneCounty')} · ${planquadrat(e.x, e.y, gitter)}`];
@@ -1030,6 +1162,8 @@ function trefferAnfliegen(e) {
   if (e.art === 'fahrzeug') { sucheLoesen(); fahrzeugZeigen(e.fahrzeug); return; }
   if (e.art === 'cheat') { sucheLoesen(); cheatsZeigen(e.id); return; }
   if (e.art === 'erfolg') { sucheLoesen(); erfolgZeigen(e.id); return; }
+  if (e.art === 'update') { sucheLoesen(); updateZeigen(e.id, null); return; }
+  if (e.art === 'updeintrag' || e.art === 'updanhang') { sucheLoesen(); updateZeigen(e.art === 'updanhang' ? e.liste : e.eintrag.update, e.id); return; }
   karteInsBild();
   if (e.art === 'gtadb' || e.art === 'pin') {
     const oeffnen = e.art === 'gtadb' ? punktOeffnen : pinOeffnen;

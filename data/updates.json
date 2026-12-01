@@ -1,0 +1,2525 @@
+{
+ "stand": "2026-12-01",
+ "release": "2026-11-19",
+ "quellen": [
+  {
+   "id": "uq1",
+   "titel": "Of Zen and Computing",
+   "url": "https://www.ofzenandcomputing.com/gta-6-patch-notes-and-updates-tracker/"
+  },
+  {
+   "id": "uq2",
+   "titel": "Beebom",
+   "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+  },
+  {
+   "id": "uq3",
+   "titel": "GGRecon",
+   "url": "https://www.ggrecon.com/articles/gta-6-update-1-002-before-launch/"
+  },
+  {
+   "id": "uq4",
+   "titel": "Red Bull",
+   "url": "https://www.redbull.com/de-de/gta-6-patch-notes"
+  },
+  {
+   "id": "uq5",
+   "titel": "Vice",
+   "url": "https://www.vice.com/en/article/gta-6-second-day-one-patch-ps5-xbox/"
+  },
+  {
+   "id": "uq6",
+   "titel": "Rockstar Support",
+   "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+  },
+  {
+   "id": "uq7",
+   "titel": "Make Tech Easier",
+   "url": "https://maketecheasier.com/gta-6-update-117-fixes/"
+  },
+  {
+   "id": "uq8",
+   "titel": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/GTA-6-update-fixes-crashes-Xbox-issues-and-major-bugs.1463251.0.html"
+  },
+  {
+   "id": "uq9",
+   "titel": "Rockstar Support",
+   "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+  },
+  {
+   "id": "uq10",
+   "titel": "RockstarINTEL",
+   "url": "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
+  },
+  {
+   "id": "uq11",
+   "titel": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-patch-notes-today-update/"
+  },
+  {
+   "id": "uq12",
+   "titel": "MP1st",
+   "url": "https://mp1st.com/title-updates-and-patches/gta-6-update-1-003-released-on-november-30"
+  },
+  {
+   "id": "uq13",
+   "titel": "EZG",
+   "url": "https://www.ezg.com/blog/gta-6-update-01-002-002-graphics-downgrade-ps5-pro"
+  },
+  {
+   "id": "uq14",
+   "titel": "GameGPU",
+   "url": "https://de.gamegpu.com/news/igry/pervoe-obnovlenie-gta-6-vyzvalo-podozreniya-v-skrytom-graficheskom-daungrejde"
+  },
+  {
+   "id": "uq15",
+   "titel": "Sportskeeda",
+   "url": "https://tech.sportskeeda.com/gaming-news/did-rockstar-secretly-downgrade-gta-6-visuals-last-update-fans-show-concern"
+  },
+  {
+   "id": "uq16",
+   "titel": "Tech4Gamers",
+   "url": "https://tech4gamers.com/gta-6-fans-graphical-downgrade/"
+  },
+  {
+   "id": "uq17",
+   "titel": "GameBrief",
+   "url": "https://www.gamebrief.net/gta-6/gta-6-patch-notes"
+  },
+  {
+   "id": "uq18",
+   "titel": "Digital Trends",
+   "url": "https://www.digitaltrends.com/gaming/rockstar-rolls-out-117-fixes-for-gta-6-ends-up-downgrading-visuals-on-gaming-consoles/"
+  },
+  {
+   "id": "uq19",
+   "titel": "Windows Forum",
+   "url": "https://windowsforum.com/news/gta-6-update-930-087-001-fixes-story-bugs-and-closes-xbox-quick-resume-frame-rate-glitch.454759/"
+  },
+  {
+   "id": "uq20",
+   "titel": "Game*Spark",
+   "url": "https://en.gamespark.jp/article/2026/12/01/2869.html"
+  },
+  {
+   "id": "uq21",
+   "titel": "The Nerd Stash",
+   "url": "https://thenerdstash.com/gta-6-update-930-brings-plenty-of-bug-fixes-but-rockstar-still-lets-the-unlimited-money-glitch-run-wild/"
+  },
+  {
+   "id": "uq22",
+   "titel": "Mixed News",
+   "url": "https://mixed-news.com/en/gta-6-xbox-quick-resume-glitch-unlocked-frame-rate/"
+  },
+  {
+   "id": "uq23",
+   "titel": "Sportskeeda",
+   "url": "https://tech.sportskeeda.com/gaming-news/news-gta-6-latest-update-fixes-60fps-bug-xbox-console"
+  },
+  {
+   "id": "uq24",
+   "titel": "PowerUp Gaming",
+   "url": "https://powerupgaming.co.uk/2026/11/30/gta-6-nudity-glitches/"
+  },
+  {
+   "id": "uq25",
+   "titel": "Analytics Insight",
+   "url": "https://www.analyticsinsight.net/news/gta-6-update-fixes-lucias-topless-glitch-but-another-exploit-remains"
+  },
+  {
+   "id": "uq26",
+   "titel": "GTA6Bugs (Fan-Tracker)",
+   "url": "https://gta6bugs.com/bugs/gta-6-screen-looks-psychedelic-after-update-01003000-graphics-481"
+  },
+  {
+   "id": "uq27",
+   "titel": "GTA6Bugs (Fan-Tracker)",
+   "url": "https://gta6bugs.com/news/gta-6-update-01-003-000-fixes-matched-to-player-bugs"
+  },
+  {
+   "id": "uq28",
+   "titel": "GTA6Bugs (Fan-Tracker)",
+   "url": "https://gta6bugs.com/news/gta-6-did-update-01-003-000-fix-jason-softlock-player-data"
+  },
+  {
+   "id": "uq29",
+   "titel": "Rockstar Support",
+   "url": "https://support.rockstargames.com/articles/3ssEH8P4XHr2SSk2dlQR9a/troubleshooting-for-audio-desync-issues-on-playstation-5"
+  },
+  {
+   "id": "uq30",
+   "titel": "Rockstar Support",
+   "url": "https://support.rockstargames.com/articles/6yXGnSzFIH0vrhicfSCuyP/troubleshooting-audio-desync-issues-on-xbox-series-x-or-s"
+  },
+  {
+   "id": "uq31",
+   "titel": "Playfront",
+   "url": "https://playfront.de/en/gta-6-auf-der-ps5-sony-bestaetigt-abstuerze-mit-fehlercode-ce-108255-1/"
+  },
+  {
+   "id": "uq32",
+   "titel": "eGamers.io",
+   "url": "https://egamers.io/gta-6-patch-1-003-000-ps5-xbox-bug-fixes-refund-reports/"
+  },
+  {
+   "id": "uq33",
+   "titel": "PlayCentral",
+   "url": "https://www.playcentral.de/gta-6-update-1-003-patchnotes-fortschrittsfehler/"
+  },
+  {
+   "id": "uq34",
+   "titel": "GTA6Bugs (Fan-Tracker)",
+   "url": "https://gta6bugs.com/news/gta-6-raul-still-not-calling-after-update-01-003-000"
+  },
+  {
+   "id": "uq35",
+   "titel": "GTA6Bugs (Fan-Tracker)",
+   "url": "https://gta6bugs.com/news/gta-6-chapter-5-wardrobe-softlock-not-fixed-update-01-003-000"
+  },
+  {
+   "id": "uq36",
+   "titel": "GTA6Bugs (Fan-Tracker)",
+   "url": "https://gta6bugs.com/bugs/gta-6-la-perle-parking-lot-stunt-jump-65-blocked-by-audacity-484"
+  },
+  {
+   "id": "uq37",
+   "titel": "Playday",
+   "url": "https://playday.one/2026/11/30/gta-6-money-glitch-still-working-after-update"
+  },
+  {
+   "id": "uq38",
+   "titel": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/New-GTA-6-update-leaves-infinite-money-glitch-untouched.1457986.0.html"
+  },
+  {
+   "id": "uq39",
+   "titel": "Time.news",
+   "url": "https://time.news/rockstar-games-patches-gta-6-autosave-bug-weather-stuck-in-endless-sunshine-fixed/"
+  },
+  {
+   "id": "uq40",
+   "titel": "TechPowerUp",
+   "url": "https://www.techpowerup.com/355335/grand-theft-auto-6-gets-a-gigantic-patch-with-117-fixes"
+  }
+ ],
+ "updates": [
+  {
+   "id": "upd-1130",
+   "name": "Title Update 930.087.001",
+   "datum": "2026-11-30",
+   "fassungen": {
+    "ps5": "01.003.000",
+    "xbox": "1.0.3.0"
+   },
+   "groesse_de": {
+    "ps5": "rund 1,18 GB",
+    "xbox": "rund 2,34 GB"
+   },
+   "groesse_en": {
+    "ps5": "about 1.18 GB",
+    "xbox": "about 2.34 GB"
+   },
+   "punkte_offiziell": 117,
+   "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+   "kurz_de": "Großes Reparatur-Update ohne neue Inhalte und ohne Leistungsmodus: blockierte Missionen, Abstürze, schwarze Bildschirme, Ton, Grafik, Fahrzeuge, Polizei und Bedienung. Auf der Xbox kam es sofort für alle, auf der PS5 laut RockstarINTEL in drei Dritteln um 11, 14 und 17 Uhr deutscher Zeit. Die Gesamtgröße des Spiels auf der Xbox bleibt laut RockstarINTEL bei 211,9 GB.",
+   "kurz_en": "Large repair update without new content and without a performance mode: blocked missions, crashes, black screens, audio, graphics, vehicles, police and UI. On Xbox it reached everyone at once, on PS5 it rolled out in three thirds at 10 am, 1 pm and 4 pm GMT according to RockstarINTEL. The total install size on Xbox stays at 211.9 GB according to RockstarINTEL.",
+   "quellen": [
+    "uq9",
+    "uq7",
+    "uq8",
+    "uq10",
+    "uq11",
+    "uq12"
+   ]
+  },
+  {
+   "id": "upd-1123",
+   "name": "Launch-Update vom 23. November (1.02)",
+   "name_en": "Launch update of 23 November (1.02)",
+   "datum": "2026-11-23",
+   "fassungen": {
+    "ps5": "01.002.002",
+    "xbox": "1.0.2.2"
+   },
+   "groesse_de": {
+    "ps5": "603,8 MB",
+    "xbox": "1,6 GB"
+   },
+   "groesse_en": {
+    "ps5": "603.8 MB",
+    "xbox": "1.6 GB"
+   },
+   "punkte_offiziell": 7,
+   "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s",
+   "kurz_de": "Kleines Reparatur-Update mit sieben Korrekturen: Abstürze, stehendes Wetter, automatisches Speichern, Anrufe, Fahndungslevel, die Langhantel im Fitnessstudio und Taschen für Hehler. Rockstar nennt dazu keine Versionsnummer, nur das Datum; die Presse nennt es 1.02. Die Xbox-Fassung 1.0.2.2 nennt Red Bull ausdrücklich, RockstarINTEL bestätigt sie indirekt.",
+   "kurz_en": "Small repair update with seven fixes: crashes, stuck weather, autosave, phone calls, Wanted Level, the gym deadlift bar and bags for fences. Rockstar gives no version number, only the date; the press calls it 1.02. Red Bull names the Xbox version 1.0.2.2 outright, and RockstarINTEL confirms it indirectly.",
+   "quellen": [
+    "uq6",
+    "uq2",
+    "uq7",
+    "uq8",
+    "uq4"
+   ]
+  },
+  {
+   "id": "upd-1116",
+   "name": "Vorab-Update 01.002.001",
+   "name_en": "Pre-release update 01.002.001",
+   "datum": "2026-11-16",
+   "vor_release": true,
+   "fassungen": {
+    "ps5": "01.002.001"
+   },
+   "groesse_de": {
+    "ps5": "602,5 MB",
+    "xbox": "1,59 GB"
+   },
+   "groesse_en": {
+    "ps5": "602.5 MB",
+    "xbox": "1.59 GB"
+   },
+   "kurz_de": "Zweites Update vor dem Release, wieder ohne Patchnotes. Auf der PS5 kam es laut Presse in drei Wellen, auf der Xbox sofort.",
+   "kurz_en": "Second pre-release update, again without patch notes. According to the press it reached PS5 in three waves and Xbox right away.",
+   "quellen": [
+    "uq1",
+    "uq2",
+    "uq5"
+   ]
+  },
+  {
+   "id": "upd-1113",
+   "name": "Vorab-Update 01.002.000",
+   "name_en": "Pre-release update 01.002.000",
+   "datum": "2026-11-13",
+   "vor_release": true,
+   "fassungen": {
+    "ps5": "01.002.000"
+   },
+   "groesse_de": {
+    "ps5": "rund 1,07 GB"
+   },
+   "groesse_en": {
+    "ps5": "about 1.07 GB"
+   },
+   "kurz_de": "Pflicht-Update vor dem Release, ohne Patchnotes. Auf der PS5 tauchte es zunächst als „No Title“ auf, und nicht alle Vorbesteller bekamen es sofort. Die Größe auf der Xbox ist strittig: Red Bull und ein weiterer Bericht nennen 2,18 GB, zwei Tracker nennen 1,07 GB wie auf der PS5.",
+   "kurz_en": "Mandatory pre-release update without patch notes. On PS5 it first showed up as “No Title” and did not reach every pre-order customer at once. The Xbox size is disputed: Red Bull and one other report say 2.18 GB, two trackers say 1.07 GB as on PS5.",
+   "quellen": [
+    "uq1",
+    "uq2",
+    "uq3",
+    "uq4"
+   ]
+  }
+ ],
+ "eintraege": [
+  {
+   "id": "up-1130-001",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "geschichte",
+   "text_de": "Viele Fehler in allen Kapiteln behoben, die dein Weiterkommen in der Geschichte blockiert haben.",
+   "text_en": "Resolved a large number of bugs in every chapter that stopped story progress.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-002",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "geschichte",
+   "text_de": "Der Fortschritt in optionalen Missionen bleibt nicht mehr hängen und wird nicht mehr blockiert.",
+   "text_en": "Progress in optional missions no longer gets stuck or blocked.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-003",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "geschichte",
+   "text_de": "Mehrere Fehler behoben, durch die Hauptmissionen nicht verfügbar waren.",
+   "text_en": "Fixed several bugs that left story missions unavailable.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-004",
+   "update": "upd-1130",
+   "art": "besser",
+   "bereich": "geschichte",
+   "text_de": "Erscheint die Mission „Fully Catered“ doppelt und lässt sich deshalb nicht abschließen, hilft jetzt ein Neustart des Spiels.",
+   "text_en": "If the mission “Fully Catered” shows up twice and cannot be completed, restarting the game now clears the problem.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 4,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-005",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "geschichte",
+   "text_de": "In Kapitel 3 kannst du nach der Mission „Missing Tourists“ wieder zwischen den Figuren wechseln.",
+   "text_en": "In Chapter 3 you can switch characters again after completing the mission “Missing Tourists”.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 3,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-006",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "karte",
+   "text_de": "Die Kartenmarkierung für „It’s a Date“ verschwindet nicht mehr.",
+   "text_en": "The map blip for “It’s a Date” no longer disappears.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 4,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-007",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "geschichte",
+   "text_de": "Jason verliert nicht mehr ab und zu die Tasche mit Lucias Kleidung.",
+   "text_en": "Jason no longer sometimes loses the bag holding Lucia’s clothes.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-008",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Mehrere Wetterfehler behoben: Das Wetter blieb hängen oder wechselte viel zu schnell.",
+   "text_en": "Fixed several weather bugs where the weather froze in place or changed far too quickly.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-009",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "In Kapitel 2 läuft die Tageszeit wieder weiter.",
+   "text_en": "In Chapter 2 the time of day moves forward again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 2,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-010",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "stabilitaet",
+   "text_de": "Mehrere Ursachen behoben, durch die du auf einem schwarzen Bildschirm festsaßt.",
+   "text_en": "Fixed several causes of getting stuck on a black screen.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-011",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "stabilitaet",
+   "text_de": "Sehr viele Absturzursachen behoben.",
+   "text_en": "Fixed a large number of crash causes.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-012",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "ton",
+   "text_de": "Mehrere Fehler behoben, durch die Spielton fehlte oder nicht synchron lief.",
+   "text_en": "Game audio no longer drops out or drifts out of sync in several cases.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-013",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "stabilitaet",
+   "text_de": "Die Warnung, dass das automatische Speichern nicht möglich ist, erscheint nicht mehr fälschlich; mehrere Ursachen behoben.",
+   "text_en": "The warning that autosaving is not possible no longer shows up when it should not; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-014",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "leistung",
+   "text_de": "Auf Xbox Series X und S stimmt die Bildrate nach dem Fortsetzen des Spiels wieder.",
+   "text_en": "On Xbox Series X and S the frame rate is correct again after resuming the game.",
+   "plattform": "xbox",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-015",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Nach dem Benutzen des Handys bleibt die Ansicht nicht mehr in der Ich-Perspektive hängen.",
+   "text_en": "Using the in-game phone no longer leaves you stuck in first-person view.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-016",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "karte",
+   "text_de": "Mehrere GPS-Fehler behoben: Abbiegungen wurden zu früh angesagt, falsche Ziele angezeigt und die Routenlinie fehlte auf der Minikarte.",
+   "text_en": "Fixed several GPS bugs: turns were announced too early, wrong destinations were shown and the route line was missing from the minimap.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-017",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "wirtschaft",
+   "text_de": "Einige Inhalte der Ultimate Edition fehlen nicht mehr in Läden und Geschäften im Spiel.",
+   "text_en": "Some Ultimate Edition content now appears again in in-game stores and businesses.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-018",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Mehrere Fehler behoben, durch die bestimmte Kacheln im Store-Menü des Spiels falsch angezeigt wurden.",
+   "text_en": "Certain tiles in the in-game Store Menu display properly again; several separate bugs were behind it.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-019",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Mit der Einstellung für verringerten Fahrzeugschaden nehmen Fahrzeuge keinen unrealistischen Schaden mehr.",
+   "text_en": "With the reduced vehicle damage setting turned on, vehicles no longer take unrealistic damage.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-020",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "wirtschaft",
+   "text_de": "Guthaben auf deinem BuckMe-Konto bringt wieder Zinsen.",
+   "text_en": "Balances in your BuckMe account earn interest again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-021",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Verschiedene Fehler bei Kollisionen und Kartengrenzen behoben.",
+   "text_en": "Cleaned up assorted problems with collisions and the edges of the map.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-022",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Du wirst nicht mehr ungewollt quer über die Karte versetzt; mehrere Ursachen behoben.",
+   "text_en": "You no longer get teleported across the map unexpectedly; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-023",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Deine Figur bleibt nicht mehr dauerhaft verschwitzt.",
+   "text_en": "Your character no longer stays sweaty for good.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-024",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Du verlierst nicht mehr zeitweise die Kontrolle über deine Figur.",
+   "text_en": "You no longer temporarily lose control of your character.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-025",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Deine Figur steckt nicht mehr im Boden fest und schwebt nicht mehr in der Luft.",
+   "text_en": "Your character no longer appears sunk into the ground or hovering in mid-air.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-026",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Du bleibst nicht mehr in Läden, Garagen oder Aufzügen stecken.",
+   "text_en": "You no longer get trapped inside stores, garages or elevators.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-027",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "In einer Pay ’n’ Spray wirst du nicht mehr aus dem Auto gedrängt.",
+   "text_en": "You are no longer pushed out of your car inside a Pay ’n’ Spray.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-028",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "waffen",
+   "text_de": "Deine Angriffe richten auch auf große Entfernung wieder Schaden an.",
+   "text_en": "Your attacks deal damage again when you shoot from long range.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-029",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "wirtschaft",
+   "text_de": "Hattest du ein explodiertes Farbpaket in der Hand, kannst du danach wieder Stash Bags aufheben.",
+   "text_en": "After holding a dye pack that went off, you can pick up Stash Bags again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 3,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-030",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Mehrere Animationsfehler behoben: wild zuckende Gliedmaßen, Arme, die durch den Körper ragen, und Probleme mit Waffen, im Kampf und bei beidhändigen Tätigkeiten, während du etwas hältst.",
+   "text_en": "Character animations are cleaned up: no more wildly flailing limbs or arms sinking into the body, and using weapons, fighting or two-handed actions while carrying something look right again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-031",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Verrenkte oder zitternde Animationen bei bestimmten Aktionen behoben.",
+   "text_en": "Fixed twisted or jittery animations during certain actions.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-032",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "waffen",
+   "text_de": "Waffen werden nicht mehr unsichtbar und schweben nicht mehr; mehrere Ursachen behoben.",
+   "text_en": "Weapons no longer turn invisible or float; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-033",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Gehaltene Gegenstände kleben nicht mehr an der Hand, ragen nicht mehr durch deine Figur oder andere Gegenstände und werden nicht mehr unsichtbar.",
+   "text_en": "Held items no longer stay stuck to your hand, pass through you or other objects, or turn invisible.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-034",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "waffen",
+   "text_de": "Mehrere Fehler behoben, durch die du bestimmte Waffen gar nicht oder in bestimmten Lagen nicht ausrüsten oder benutzen konntest.",
+   "text_en": "Fixed several bugs that kept you from equipping or using certain weapons, or weapons in certain situations.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-035",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "waffen",
+   "text_de": "Deine angepassten Waffen kannst du wieder mit in Missionen nehmen.",
+   "text_en": "You can take your custom weapons into missions again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-036",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "waffen",
+   "text_de": "Mehrere Fehler bei der Wurfbahn aus der Deckung behoben.",
+   "text_en": "Fixed several problems with the throwing arc while in cover.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-037",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "waffen",
+   "text_de": "Mehrere Fehler behoben, durch die sich Wurfmesser falsch verhielten.",
+   "text_en": "Fixed several bugs that made throwing knives misbehave.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-038",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Weder du noch dein Partner wird noch unsichtbar; mehrere Ursachen behoben.",
+   "text_en": "You or your partner no longer turn invisible; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-039",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Du kannst dein Handy wieder herausholen.",
+   "text_en": "You can take out your phone again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-040",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Mehrere Fehler bei den Animationen der Handykamera behoben: Das Handy ragte in den Körper, die Animation sprang beim Blick aufs Handy nach dem Wechsel vom Gehen ins Ducken, und das Handy ließ sich nicht wegstecken.",
+   "text_en": "Fixed several phone camera animation bugs: the phone passed into the body, the animation snapped when looking at the phone after going from walking to crouching, and the phone could not be put away.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-041",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Mehrere Kamerafehler behoben: Die Kamera drehte sich falsch, ging durch Wände oder durch deine Figur und löste sich von ihr.",
+   "text_en": "Fixed several camera bugs: the camera turned the wrong way, clipped through walls or through you, and came loose from your character.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-042",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "waffen",
+   "text_de": "Gemeinsame Takedowns im waffenlosen Nahkampf lösen wieder richtig aus.",
+   "text_en": "Paired takedowns in unarmed melee trigger properly again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-043",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "waffen",
+   "text_de": "Mehrere Fehler beim Übergeben von Waffen zwischen dir und deinem Partner behoben.",
+   "text_en": "Fixed several problems with passing weapons between partners.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-044",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Animationen beim Waffenwechsel fehlen nicht mehr und laufen nicht mehr zu schnell ab.",
+   "text_en": "Weapon swap animations no longer get skipped or play too fast.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-045",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Dein Partner springt nicht mehr gelegentlich an einen anderen Ort, weder mitten im Spiel noch nach einem Figurenwechsel.",
+   "text_en": "Your partner no longer occasionally teleports during play or after a character swap.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-046",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Ein Figurenwechsel wird dir nicht mehr fälschlich aufgezwungen.",
+   "text_en": "Character swaps are no longer wrongly forced on you.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-047",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Du stirbst nicht mehr beim Figurenwechsel.",
+   "text_en": "You no longer die when swapping characters.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-048",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Figurenwechsel werden nicht mehr blockiert.",
+   "text_en": "Character swaps are no longer blocked.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-049",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Mehrere Fehler im Verhalten deines Partners behoben: bleibt nicht mehr beim Gehen hängen, baut beim Fahren keine Unfälle mehr, sagt keine unpassenden Sätze mehr, wiederholt nicht mehr ständig dieselben Animationen, benimmt sich in Läden nicht mehr seltsam, greift wieder in Kämpfe ein und sucht unter Beschuss wieder Deckung.",
+   "text_en": "Several partner behaviour bugs are fixed: no more getting stuck while walking, causing accidents while driving, saying lines that do not fit, repeating the same animations over and over or acting oddly in stores, and your partner joins fights again and takes cover under fire.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-050",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "NPCs stehen nicht mehr regungslos herum, ohne sich je zu bewegen.",
+   "text_en": "NPCs no longer stand frozen in place forever.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-051",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Passanten tauchen nicht mehr direkt vor dir auf.",
+   "text_en": "Ambient NPCs no longer spawn right in front of you.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-052",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Mehrere Fehler behoben, durch die NPCs nicht passend auf dein Verhalten reagierten.",
+   "text_en": "Fixed several bugs where NPCs did not react properly to what you do.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-053",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "NPCs reagieren bei Überfällen wieder.",
+   "text_en": "NPCs react during robberies again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-054",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Passanten in Kajaks fliehen nicht mehr mit extrem hohem Tempo.",
+   "text_en": "NPCs in kayaks no longer flee at extreme speed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-055",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Unbewaffnete Passanten machen nicht mehr die Bewegung zum Ziehen einer Waffe.",
+   "text_en": "Unarmed ambient NPCs no longer play a weapon-drawing animation.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-056",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Figuren wirken nicht mehr tot, obwohl sie leben, und nicht mehr lebendig, obwohl sie tot sind; mehrere Ursachen behoben.",
+   "text_en": "Characters no longer look dead when they should be alive, or alive when they should be dead; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-057",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Mehrere Wegfindungsfehler behoben bei Passanten, Gegnern, verbündeten Missionsfiguren und Begleitern.",
+   "text_en": "Ambient NPCs, enemies, friendly mission characters and buddies find their way again in several situations where they used to get lost.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-058",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Ein feindlicher Hubschrauber greift wieder an.",
+   "text_en": "An enemy helicopter now attacks as it should.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-059",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Pfeifen lockt Gegner wieder an.",
+   "text_en": "Whistling attracts enemies again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-060",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Mehrere Fehler bei verbündeten Missionsfiguren behoben: Sie griffen dich an, sprangen zu dir, wenn sie feststeckten, fielen durch den Boden oder liefen weg, wenn sie erschraken oder du gesucht wurdest.",
+   "text_en": "Friendly mission characters behave again: they no longer turn on you, warp to your side when they get stuck, sink through the floor, or bolt when frightened or while the police are after you.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-061",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Passanten gehen nicht mehr durch dich oder die Umgebung hindurch; mehrere Ursachen behoben.",
+   "text_en": "Ambient NPCs no longer pass through you or the scenery; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-062",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Bars und Clubs lassen sich wieder betreten und sind nicht mehr leer.",
+   "text_en": "Bars and clubs can be entered again and no longer appear empty.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-063",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Kräne verhalten sich wieder richtig.",
+   "text_en": "Cranes behave correctly again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-064",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Mehrere Animationsfehler bei Gegnern behoben: ruckartige Bewegungen und plötzliche Wechsel der Haltung.",
+   "text_en": "Fixed several enemy animation bugs causing erratic movement or sudden stance changes.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-065",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Bedrohte oder angegriffene NPCs springen nicht mehr in eine stehende Haltung; mehrere Ursachen behoben.",
+   "text_en": "Threatened or attacked NPCs no longer snap into a standing pose; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-066",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Bewusstlose Figuren rutschen nicht mehr durch Boote hindurch.",
+   "text_en": "Unconscious NPCs no longer clip and fall through boats.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-067",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Tiere stehen nicht mehr reglos herum.",
+   "text_en": "Animals no longer stand still without moving.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-068",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Fische schweben nicht mehr über dem Wasser und verschwinden nicht mehr vor deinen Augen.",
+   "text_en": "Fish no longer hover above the water or vanish in front of you.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-069",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "polizei",
+   "text_de": "Die Polizei verhält sich wieder richtig und sagt passende Sätze.",
+   "text_en": "Police behavior and police dialogue are correct again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-070",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "polizei",
+   "text_de": "Mehrere Fehler beim Fahndungslevel behoben: Du wurdest grundlos gesucht, die Stufe stieg oder sank falsch oder gar nicht, und es gab Fahndungen, obwohl keine Zeugen da waren.",
+   "text_en": "Fixed several Wanted Level bugs: being marked as Wanted wrongly, the level rising or falling incorrectly or not at all, and Wanted levels with no witnesses around.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-071",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "polizei",
+   "text_de": "Nachdem du einen Abschlepphof geöffnet hast, geht der Alarm wieder los.",
+   "text_en": "Alarms sound again after you open an impound lot.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-072",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "polizei",
+   "text_de": "Alarmanlagen und Überwachungskameras lassen sich wieder richtig zerstören.",
+   "text_en": "Destroying alarms and CCTV cameras works properly again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-073",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "wirtschaft",
+   "text_de": "Verkäufer in Läden fehlen nicht mehr; mehrere Ursachen behoben.",
+   "text_en": "Store clerks show up again; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-074",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "wirtschaft",
+   "text_de": "Nach einem Überfall bleiben Läden nicht mehr zu lange zu, schließen aber auch nicht mehr gar nicht.",
+   "text_en": "After a robbery, stores no longer stay closed too long, nor do they skip closing altogether.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-075",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Pay ’n’ Spray ist wieder verfügbar.",
+   "text_en": "Pay ’n’ Spray is available again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-076",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "waffen",
+   "text_de": "Bestimmte Waffen kannst du wieder kaufen; mehrere Ursachen behoben.",
+   "text_en": "You can buy certain weapons again; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-077",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "wirtschaft",
+   "text_de": "Manche Preise in Läden werden wieder richtig angezeigt.",
+   "text_en": "Some store prices display correctly again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-078",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Kleidung, die dir gehört, verschwindet nicht mehr aus deinem Kleiderschrank; mehrere Ursachen behoben.",
+   "text_en": "Clothes you own no longer vanish from your wardrobe; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-079",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Manche vorübergehende Kleidungsstücke bleiben nicht mehr länger als vorgesehen an deiner Figur.",
+   "text_en": "Some temporary clothing items no longer stay on you longer than intended.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-080",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "aktivitaeten",
+   "text_de": "Stuntsprünge werden wieder richtig gezählt, sodass die Belohnung für alle Sprünge freigeschaltet wird.",
+   "text_en": "Stunt Jumps are counted correctly again, so the reward for completing all of them unlocks.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-081",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Mehrere Fehler behoben, durch die Einträge im Fortschrittsmenü falsch waren oder sich nicht aktualisierten.",
+   "text_en": "Fixed several bugs where Progress Menu entries were wrong or did not update.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-082",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "aktivitaeten",
+   "text_de": "Mehrere Fehler bei Freizeitaktivitäten behoben: Ziele am Schießstand tauchten wieder auf, beim Billard und Minigolf klappte das Zielen nicht richtig, und beim Angeln fiel deine Figur vom Boot.",
+   "text_en": "Fixed several activity bugs: shooting range targets reappeared, aiming misbehaved in Pool and Mini Golf, and you fell off the boat while Fishing.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-083",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "aktivitaeten",
+   "text_de": "Mehrere Fehler bei den Spielen auf der JoySystem-Konsole im Spiel behoben.",
+   "text_en": "The playable games on the JoySystem, the console inside the game world, work properly again in several respects.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-084",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "aktivitaeten",
+   "text_de": "Mit Taucherausrüstung geht dir nicht mehr die Luft aus.",
+   "text_en": "You no longer run out of oxygen while wearing scuba gear.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-085",
+   "update": "upd-1130",
+   "art": "geaendert",
+   "bereich": "geschichte",
+   "text_de": "In einer Mission hast du nicht mehr unbegrenzt Zombix; das geht nicht mehr.",
+   "text_en": "You no longer get unlimited Zombix during a mission; that no longer works.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-086",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Mehrere Texturfehler behoben.",
+   "text_en": "Several texture glitches are gone.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-087",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "In der Waffenvorschau gibt es keine Grafikfehler mehr.",
+   "text_en": "Previewing weapons no longer causes graphical corruption.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-088",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Mehrere falsche oder unerwartete Spiegelungen behoben.",
+   "text_en": "Fixed several wrong or unexpected reflections.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-089",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Mehrere Fehler bei der Verdeckung von Objekten (Occlusion) behoben.",
+   "text_en": "Objects are hidden behind other objects correctly again in several places (occlusion).",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-090",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Mehrere Fehler bei der Kantenglättung behoben.",
+   "text_en": "Edge smoothing (anti-aliasing) works correctly again in several cases.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-091",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Eine Reihe von Schattenfehlern behoben: Grafikfehler, Verpixelung, Flackern und plötzliches Aufploppen.",
+   "text_en": "Shadows behave properly again: no more corruption, pixelated edges, flicker or sudden pop-in.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-092",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Mehrere Grafikfehler rund um deine Figur und NPCs behoben, darunter Geisterbilder sowie klotzige oder gezackte Artefakte.",
+   "text_en": "Fixed several graphical artifacts around you and NPCs, including ghosting and blocky or jagged corruption.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-093",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Aufgeblasene Gegenstände verlieren ihre Luft wieder richtig; mehrere Ursachen behoben.",
+   "text_en": "Inflated props deflate correctly again; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-094",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Mehrere Grafikfehler im Fokus-Modus behoben.",
+   "text_en": "Focus Mode no longer shows several graphical glitches.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-095",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Mehrere Grafikfehler beim Blick durchs Fernglas und durch Waffenvisiere behoben.",
+   "text_en": "Looking through binoculars or a weapon’s sights no longer produces several visual glitches.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-096",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Mehrere Streaming-Fehler behoben, durch die Licht falsch nachgeladen wurde und plötzlich aufploppte.",
+   "text_en": "Lights no longer load in late and wrongly in several places while the world streams in.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-097",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Gras und Wasser ploppen nicht mehr falsch ins Bild; mehrere Ursachen behoben.",
+   "text_en": "Grass and water no longer pop in incorrectly; several causes fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-098",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Einen HDR-Fehler behoben, durch den die Richtungsanzeigen für Geräusche starr wirken konnten.",
+   "text_en": "With HDR on, the markers that show where a sound comes from no longer appear frozen.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-099",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Die Bedrohungsanzeige zeigt keine Grafikfehler mehr.",
+   "text_en": "The threat indicator no longer shows graphical corruption.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-100",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Straßentexturen wirken nicht mehr verschwommen.",
+   "text_en": "Road textures no longer look blurry.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-101",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Die WAiNK-App blitzt bei der Nutzung nicht mehr kurz auf.",
+   "text_en": "The WAiNK app no longer flashes briefly while you use it.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-102",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Fahrzeuge erscheinen nicht mehr mit zu geringem Detailgrad und ploppen beim Wechsel der Detailstufe (LOD) nicht mehr auf.",
+   "text_en": "Vehicles no longer show up with low detail or visibly pop between detail levels (LOD).",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-103",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Fahrzeuge tauchen nicht mehr plötzlich auf und stecken nicht mehr ineinander.",
+   "text_en": "Vehicles no longer pop into view suddenly or clip into each other.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-104",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Fahrzeuge haben wieder das richtige Gewicht.",
+   "text_en": "Vehicles have the correct weight again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-105",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Fahrzeuge verschwinden nicht mehr vor deinen Augen.",
+   "text_en": "Vehicles no longer vanish in front of you.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-106",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Fahrzeuge fallen nicht mehr durch den Boden.",
+   "text_en": "Vehicles no longer fall through the ground.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-107",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Stoßstangen von Fahrzeugen im Straßenverkehr fallen nicht mehr so leicht ab.",
+   "text_en": "Bumpers on traffic vehicles no longer come off so easily.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-108",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Anhänger im Straßenverkehr verhalten sich nicht mehr unberechenbar.",
+   "text_en": "Trailers in ambient traffic no longer behave erratically.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-109",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Der Straßenverkehr fährt wieder mit passendem Tempo.",
+   "text_en": "Ambient traffic drives at proper speeds again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-110",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Montierte Maschinengewehre bewegen sich nicht mehr ruckartig.",
+   "text_en": "Mounted machine guns no longer jerk around erratically.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-111",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "fahrzeuge",
+   "text_de": "Flugzeuge verhalten sich nach einem Absturz wieder richtig.",
+   "text_en": "Planes now behave properly after a crash.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-112",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Nach einem Figurenwechsel fehlen keine Tasteneinblendungen mehr.",
+   "text_en": "Button prompts no longer go missing after character swaps.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-113",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "karte",
+   "text_de": "Es verschwinden nicht mehr alle Missionsmarkierungen von der Karte.",
+   "text_en": "Mission blips no longer all vanish from the map.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-114",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Die Anzeige des Gebiets erscheint wieder richtig.",
+   "text_en": "The region display shows up correctly again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-115",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Im Whirlpool kannst du dich wieder hinsetzen, die Einblendung dafür ist zurück.",
+   "text_en": "The sit prompt at the hot tub is available again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-116",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Auf dem Handy werden nicht mehr alle Apps als nicht verfügbar angezeigt.",
+   "text_en": "Phone apps no longer all show as unavailable.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-117",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Die Fotogalerie meldet beim Benutzen der Kamera-App nicht mehr fälschlich, sie sei voll.",
+   "text_en": "The photo gallery no longer claims to be full when you use the phone’s Camera app.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-b04",
+   "update": "upd-1130",
+   "art": "schlechter",
+   "bereich": "grafik",
+   "text_de": "Nach dem Update greift die Presse erneut Spielerberichte von Reddit und X auf: weichere Hintergrundtexturen, stärkere Tiefenunschärfe, kürzere Sichtweite, mehr Aufploppen bei schneller Fahrt, weniger detailliertes Haar bei Jason und Lucia und flachere Übergänge von Dämmerung zu Nacht. Ob das wirklich dieses Update betrifft, ist offen, denn der zitierte Vergleich zeigt die Release-Fassung gegen das Update vom 23.11. Rockstar bestätigt nichts, ein unabhängiger Vorher-nachher-Vergleich fehlt.",
+   "text_en": "After the update the press again picked up player reports from Reddit and X: softer background textures, stronger depth-of-field blur, shorter draw distance, more pop-in at high speed, less detailed hair on Jason and Lucia and flatter dusk-to-night transitions. Whether this really concerns this update is unclear, since the cited comparison shows the launch version against the November 23 update. Rockstar has confirmed nothing, and no independent before-and-after comparison exists.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq18",
+    "uq7"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-1130-b05",
+   "update": "upd-1130",
+   "art": "schlechter",
+   "bereich": "welt",
+   "text_de": "Laut Presse berichten Spieler nach dem Update von weniger Passanten und weniger Verkehr in belebten Gegenden. Bestätigt ist das nicht, und ob es dieses Update oder schon das vom 23.11. betrifft, ist offen.",
+   "text_en": "According to the press, players report fewer pedestrians and less traffic in busy areas after the update. This has not been confirmed, and it is unclear whether it concerns this update or the November 23 one.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq18",
+    "uq19"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-1130-b06",
+   "update": "upd-1130",
+   "art": "geaendert",
+   "bereich": "bedienung",
+   "text_de": "Der Handy-Trick, mit dem du seit dem Release dauerhaft in der Ich-Perspektive spielen konntest, geht laut Presse und Spielern nicht mehr. Eine offizielle Ich-Perspektive gibt es weiterhin nicht, manche Spieler wünschen sie sich jetzt als echte Option.",
+   "text_en": "According to the press and players, the phone trick that let you stay in first-person view since launch no longer works. There is still no official first-person mode, and some players are now asking for one as a proper option.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq20",
+    "uq21",
+    "uq18"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1130-b07",
+   "update": "upd-1130",
+   "art": "geaendert",
+   "bereich": "leistung",
+   "text_de": "Der Quick-Resume-Trick auf der Xbox ist laut einer Einschätzung von Digital Foundry geschlossen: Wer das Spiel bei 60 Hz startete, auf 120 Hz umschaltete und es über Quick Resume fortsetzte, bekam vorher mehr als 30 Bilder pro Sekunde (auf der Series X im Schnitt etwa 36), dafür liefen Animationen und Teile der Welt zu schnell. Jetzt soll die 30er-Grenze auch nach dem Fortsetzen gelten.",
+   "text_en": "According to an assessment by Digital Foundry, the Xbox Quick Resume trick is closed: starting the game at 60 Hz, switching to 120 Hz and resuming via Quick Resume used to give more than 30 frames per second (about 36 on average on Series X), but animations and parts of the world ran too fast. The 30 fps cap is now said to hold after resuming too.",
+   "plattform": "xbox",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq22",
+    "uq19",
+    "uq23"
+   ],
+   "sicher": "einzelquelle"
+  },
+  {
+   "id": "up-1130-b08",
+   "update": "upd-1130",
+   "art": "geaendert",
+   "bereich": "figur",
+   "text_de": "Ein Kleidungstrick mit Jeansjacke, Schutzweste und gespeichertem Outfit, durch den Lucia ohne Oberteil herumlaufen konnte, funktioniert laut seinem Entdecker und anderen Spielern nicht mehr. Ein anderer Kleidungstrick mit anderen Teilen soll laut Spielern weiter gehen.",
+   "text_en": "According to its discoverer and other players, an outfit trick using a denim jacket, body armor and a saved outfit that left Lucia without a top no longer works. Players say a different outfit trick using other items still works.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq24",
+    "uq25"
+   ],
+   "sicher": "einzelquelle"
+  },
+  {
+   "id": "up-1130-b09",
+   "update": "upd-1130",
+   "art": "schlechter",
+   "bereich": "grafik",
+   "text_de": "Seit dem Update melden zwei Spieler auf der Xbox Series X|S bunte, verzerrte Bildfehler beim Start des Spiels, die Ladebilder wirken wie zerlaufen; einer sah nach dem Wiederöffnen des Spiels graue und weiße Bildfehler. Ein kompletter Neustart der Konsole half laut einer Stimme, einem anderen Spieler nicht.",
+   "text_en": "Since the update, two players on Xbox Series X|S report colorful, warped image corruption when the game starts, with the loading art looking melted; one saw grey and white corruption after reopening the game. A full console restart helped according to one vote, but not for another player.",
+   "plattform": "xbox",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq26"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-1130-b10",
+   "update": "upd-1130",
+   "art": "behoben",
+   "bereich": "geschichte",
+   "text_de": "Die Korrektur zum Figurenwechsel nach „Missing Tourists“ greift laut Spielern auch bei Spielständen, die schon festhingen, bei manchen aber erst, nachdem sie die Konsole ganz aus- und wieder eingeschaltet hatten. Bei einzelnen Spielern half es zunächst nicht. Ein Fan-Tracker zählte vorher 377 Betroffene.",
+   "text_en": "According to players, the fix for switching characters after “Missing Tourists” also works on saves that were already stuck, though for some only after fully powering the console off and on again. For a few players it did not help at first. A fan tracker had counted 377 affected players before.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 3,
+   "quellen": [
+    "uq27",
+    "uq28"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-1123-001",
+   "update": "upd-1123",
+   "art": "behoben",
+   "bereich": "stabilitaet",
+   "text_de": "Mehrere Ursachen für Abstürze des Spiels sind beseitigt.",
+   "text_en": "Several causes of the game crashing have been fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq6"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1123-002",
+   "update": "upd-1123",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Das Wetter bleibt nicht mehr über lange Zeit gleich, sondern wechselt wieder.",
+   "text_en": "The weather no longer stays the same for long stretches and changes again as it should.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq6"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1123-003",
+   "update": "upd-1123",
+   "art": "behoben",
+   "bereich": "stabilitaet",
+   "text_de": "Das automatische Speichern funktioniert wieder richtig.",
+   "text_en": "Autosaving works properly again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq6"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1123-004",
+   "update": "upd-1123",
+   "art": "behoben",
+   "bereich": "geschichte",
+   "text_de": "Telefonanrufe kommen wieder zuverlässig an, auch solche, die die Geschichte weiterbringen oder neue Missionen freischalten. Rockstar spricht von mehreren Fehlern.",
+   "text_en": "Phone calls now come through reliably again, including those that move the story forward or unlock mission content. Rockstar mentions several separate issues.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq6"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1123-005",
+   "update": "upd-1123",
+   "art": "behoben",
+   "bereich": "polizei",
+   "text_de": "Ein Fehler ist behoben, durch den du dein Fahndungslevel nicht mehr loswerden konntest.",
+   "text_en": "Fixed a bug that left you unable to get rid of your Wanted Level.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq6"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1123-006",
+   "update": "upd-1123",
+   "art": "behoben",
+   "bereich": "aktivitaeten",
+   "text_de": "Die Langhantel zum Kreuzheben im Fitnessstudio lässt sich wieder benutzen.",
+   "text_en": "The deadlift bar in the gym can be used again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq6"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1123-007",
+   "update": "upd-1123",
+   "art": "behoben",
+   "bereich": "wirtschaft",
+   "text_de": "Dein Partner gibt dir die Taschen wieder, sodass du sie bei Hehlern verkaufen kannst.",
+   "text_en": "Your partner hands over bags again, so you can sell them to fences.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq6"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1123-b01",
+   "update": "upd-1123",
+   "art": "schlechter",
+   "bereich": "grafik",
+   "text_de": "Spieler auf PS5 und PS5 Pro berichten seit dem Update von weicheren Texturen an Gebäuden und Straßen, früherem Aufploppen von Objekten beim Fahren und weniger Details bei Haaren und Gesichtern; auf der PS5 Pro sollen Sonnenauf- und untergänge blasser, Wolken pixeliger und Spiegelungen auf nasser Straße schwächer wirken. Rockstar bestätigt nichts, eine Messung gibt es nicht, und manche Spieler sehen keinen Unterschied.",
+   "text_en": "Players on PS5 and PS5 Pro report softer textures on buildings and roads, objects popping in sooner while driving and less detail in hair and faces since the update; on PS5 Pro sunrises and sunsets reportedly look duller, clouds more pixelated and wet road reflections weaker. Rockstar has confirmed nothing, no measurement exists, and some players see no difference.",
+   "plattform": "ps5",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq13",
+    "uq14",
+    "uq15",
+    "uq16"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-1123-b02",
+   "update": "upd-1123",
+   "art": "schlechter",
+   "bereich": "welt",
+   "text_de": "Einige Spieler auf PS5 und PS5 Pro meinen, dass seit dem Update weniger Passanten und Autos auf den Straßen unterwegs sind. Belegt ist das nicht, Rockstar schweigt dazu.",
+   "text_en": "Some PS5 and PS5 Pro players believe there have been fewer pedestrians and cars on the streets since the update. This is not proven and Rockstar has not commented.",
+   "plattform": "ps5",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq14"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-1123-b03",
+   "update": "upd-1123",
+   "art": "schlechter",
+   "bereich": "stabilitaet",
+   "text_de": "Nach dem Einspielen des Updates wurde das laufende Spiel laut einem Videobericht beendet, und beim Neuladen meldete das Spiel, dass nicht verstaute Fahrzeuge, Waffen und Gegenstände verloren sind.",
+   "text_en": "According to a video report, installing the update force-closed the running game, and on reload the game warned that vehicles, weapons and items that had not been stowed were lost.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq17"
+   ],
+   "sicher": "unbestaetigt"
+  }
+ ],
+ "bekannt_offen": [
+  {
+   "id": "up-offen-01",
+   "text_de": "Läuft der Ton auf der PS5 nicht passend zum Bild, verweist Rockstar auf eine allgemeine Hilfeseite vom 19.11. für seine Spiele; ein offener Fehler von GTA VI ist damit nicht gemeldet. Der Rat: prüfen, ob es am Fernseher oder an der Tonanlage liegt (Kopfhörer am DualSense, oder einen Videoclip auf einem anderen Gerät ansehen), dann den Spielmodus am Fernseher einschalten und ALLM in den PS5-Einstellungen ausschalten. Das Update vom 30.11. behebt außerdem mehrere Fälle von fehlendem oder versetztem Ton im Spiel.",
+   "text_en": "If audio and picture drift apart on PS5, Rockstar points to a general help page dated 19 November for its games; that is not a report of an open GTA VI bug. The advice: check whether the TV or audio setup is to blame (headphones on the DualSense, or play a captured clip on another device), then turn on the TV’s Game Mode and switch ALLM off in the PS5 settings. The 30 November update also fixes several cases of missing or out-of-sync game audio.",
+   "plattform": "ps5",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq29"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-offen-02",
+   "text_de": "Dasselbe auf der Xbox Series X|S: Rockstars allgemeine Hilfeseite vom 19.11. rät zur selben Prüfung (Kopfhörer am Controller oder eine Aufnahme ansehen), dann den Spielmodus am Fernseher einschalten und auf der Xbox den automatischen Modus mit niedriger Latenz (ALLM) erlauben, also anders als auf der PS5. Ein offener Fehler von GTA VI ist damit nicht gemeldet.",
+   "text_en": "The same on Xbox Series X|S: Rockstar’s general help page dated 19 November suggests the same check (headphones on the controller or a captured clip), then turning on the TV’s Game Mode and allowing Auto Low-Latency Mode on the Xbox, the opposite of the PS5 advice. That is not a report of an open GTA VI bug.",
+   "plattform": "xbox",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq30"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-offen-03",
+   "text_de": "Der PS5-Absturz mit Fehlercode CE-108255-1 ist auch nach dem Update vom 30.11. nicht nachweislich behoben. Sony India hat den Fehler laut einer auf Reddit geteilten Antwort bestätigt und an die Technik weitergegeben; ein Datenbank-Neuaufbau oder Neuinstallieren hilft laut Presse nicht. Mindestens ein Spieler wurde auf eine Erstattung nach Sonys Regeln für fehlerhafte digitale Inhalte verwiesen, ein allgemeines Erstattungsprogramm gibt es nicht.",
+   "text_en": "The PS5 crash with error code CE-108255-1 is not shown to be fixed by the November 30 update either. According to a reply shared on Reddit, Sony India acknowledged the error and passed it to its technical team; rebuilding the database or reinstalling does not help according to the press. At least one player was pointed to a refund under Sony’s faulty digital content policy, but there is no general refund program.",
+   "plattform": "ps5",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq31",
+    "uq32",
+    "uq33"
+   ],
+   "sicher": "einzelquelle"
+  },
+  {
+   "id": "up-offen-04",
+   "text_de": "In Kapitel 4 ruft Raul nach „Photo/Shoot“ und nach „Heavy Lifting“ bei manchen Spielern nicht an, sodass die Geschichte nicht weitergeht. Rockstars Notes nennen diesen Fehler nicht, Spieler melden ihn auch nach dem Update.",
+   "text_en": "In Chapter 4, for some players Raul does not call after “Photo/Shoot” and after “Heavy Lifting”, so the story cannot continue. Rockstar’s notes do not mention this bug, and players still report it after the update.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 4,
+   "quellen": [
+    "uq27",
+    "uq12",
+    "uq34"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-offen-05",
+   "text_de": "In Kapitel 5 lässt sich nach dem Aufwachen am Kleiderschrank keine Kleidung anziehen, die Aufgabe hängt fest. Spieler melden, dass das Update daran nichts ändert; Neustart der Konsole, Figurenwechsel und Neuinstallation helfen nicht. Rat der Seite: den hängenden Spielstand in einem eigenen Platz sichern und nicht neu spielen.",
+   "text_en": "In Chapter 5, the wardrobe does not let you get dressed after waking up, so the objective is stuck. Players report that the update did not change this; a console restart, switching characters and reinstalling do not help. The site advises keeping the stuck save in a separate slot rather than replaying.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 5,
+   "quellen": [
+    "uq35",
+    "uq27"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-offen-06",
+   "text_de": "Ob der Absturz in „Fully Catered“ bei der Zwischensequenz zur Lieferung behoben ist, bleibt offen: Rockstar nennt nur den Neustart als Hilfe bei doppelt erscheinender Mission, ein Fan-Tracker zählt 228 Meldungen zum Absturz.",
+   "text_en": "Whether the crash in “Fully Catered” at the delivery cutscene is fixed remains unclear: Rockstar only offers a restart for the duplicated mission, and a fan tracker counts 228 reports of the crash.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 4,
+   "quellen": [
+    "uq27"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-offen-07",
+   "text_de": "Ein Spieler meldet, dass nach den AudaCity-Missionen eine Baustelle die Rampe von Stuntsprung Nr. 65 in La Perle versperrt, sodass sich nicht alle 130 Stuntsprünge schaffen lassen. Ob das Update vom 30.11. daran etwas ändert, ist offen.",
+   "text_en": "One player reports that after the AudaCity missions a construction site blocks the ramp of Stunt Jump 65 in La Perle, so not all 130 stunt jumps can be completed. Whether the 30 November update changes this is unclear.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 3,
+   "quellen": [
+    "uq27",
+    "uq36"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-offen-08",
+   "text_de": "Weitere offene Spielermeldungen ohne Bestätigung: Leistungseinbrüche auf der Xbox Series S, stotternder oder versetzter Ton, und bei der Bank lassen sich keine frei gewählten Beträge ein- oder auszahlen.",
+   "text_en": "Further open player reports without confirmation: performance dips on Xbox Series S, stuttering or out-of-sync audio, and the bank does not let you deposit or withdraw custom amounts.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq12"
+   ],
+   "sicher": "einzelquelle"
+  }
+ ],
+ "unveraendert": [
+  {
+   "id": "up-gleich-01",
+   "text_de": "Der Geldtrick mit Stash Bags geht weiter: Eine volle Tasche hockend ablegen und wieder aufnehmen vermehrt den Inhalt. Nach Tests von The Nerd Stash und Insider Gaming hat das Update daran nichts geändert.",
+   "text_en": "The Stash Bag money trick still works: dropping a full bag while crouched and picking it up again multiplies the contents. Tests by The Nerd Stash and Insider Gaming show the update did not change this.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq21",
+    "uq37"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-gleich-02",
+   "text_de": "Die Geldschleife an der roten Scheune nordöstlich von Hamlet (Taschen in den Kofferraum laden, speichern, neu laden, bei Hehlern verkaufen, bis zu 10.000 $ je Runde) hat das Update vom 23.11. laut Presse nicht angetastet; selbst getestet hat das niemand nachweislich.",
+   "text_en": "According to the press, the money loop at the red barn north-east of Hamlet (load bags into the trunk, save, reload, sell to fences, up to $10,000 per run) was left untouched by the November 23 update; no one is known to have actually tested this.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq38",
+    "uq39"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-gleich-03",
+   "text_de": "Die Wetter-Korrektur vom 23.11. hat laut Berichten nicht gewirkt, das Wetter blieb weiter hängen. Das Update vom 30.11. geht die Wetterfehler deshalb erneut an.",
+   "text_en": "According to reports, the weather fix of 23 November did not work and the weather kept getting stuck. The 30 November update therefore tackles the weather bugs again.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq40"
+   ],
+   "sicher": "einzelquelle"
+  }
+ ],
+ "ohne_fund": [
+  {
+   "id": "up-leer-01",
+   "text_de": "Messungen zu Bildrate, Auflösung oder Bildqualität nach einem der beiden Updates: keine. Es gibt weiter nur Digital Foundrys Test zum Release (alle Konsolen 30 Bilder pro Sekunde, kein Leistungsmodus) und keinen unabhängigen Vorher-nachher-Vergleich.",
+   "text_en": "Measurements of frame rate, resolution or image quality after either update: none. There is still only Digital Foundry’s launch test (30 frames per second on every console, no performance mode) and no independent before-and-after comparison."
+  },
+  {
+   "id": "up-leer-02",
+   "text_de": "Neue Inhalte, Einstellungen oder Menüpunkte: keine. Beide Updates beheben nur Fehler.",
+   "text_en": "New content, settings or menu items: none. Both updates only fix bugs."
+  },
+  {
+   "id": "up-leer-03",
+   "text_de": "Stille Änderungen an der Balance (Preise, Auszahlungen, Stärke der Polizei, Schaden, Fahrzeugwerte): keine gefunden.",
+   "text_en": "Silent balance changes (prices, payouts, police strength, damage, vehicle stats): none found."
+  },
+  {
+   "id": "up-leer-04",
+   "text_de": "Geschlossene Geld- oder Duplizier-Tricks: keiner, außer dass es in einer Mission nicht mehr unbegrenzt Zombix gibt (offiziell, 30.11.). Was weiter geht, steht unter „Unverändert“.",
+   "text_en": "Closed money or duplication tricks: none, except that one mission no longer hands out unlimited Zombix (official, 30 November). What still works is listed under “Unchanged”."
+  },
+  {
+   "id": "up-leer-05",
+   "text_de": "Kürzere oder längere Ladezeiten: nichts gefunden.",
+   "text_en": "Shorter or longer loading times: nothing found."
+  },
+  {
+   "id": "up-leer-06",
+   "text_de": "Spielstände, die ein Update unbrauchbar gemacht hat: keine. Berichte über verlorene Spielstände stammen aus der Zeit davor (Abstürze, Stromausfall).",
+   "text_en": "Saves broken by an update: none. Reports of lost saves date from before the updates (crashes, power cuts)."
+  },
+  {
+   "id": "up-leer-07",
+   "text_de": "Weitere Fassungen oder Hotfixes nach dem 30. November: bis zum Stand dieser Seite keine.",
+   "text_en": "Further versions or hotfixes after 30 November: none as of this page’s date."
+  },
+  {
+   "id": "up-leer-08",
+   "text_de": "Ankündigungen von Rockstar zu kommenden Updates, Terminen oder Inhalten: keine. Eine Liste bekannter Probleme führt Rockstar für GTA VI nicht.",
+   "text_en": "Announcements from Rockstar about upcoming updates, dates or content: none. Rockstar keeps no known issues list for GTA VI."
+  }
+ ],
+ "angekuendigt": []
+}

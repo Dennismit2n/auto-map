@@ -90,6 +90,9 @@
 :root[data-vision="invert"] .karte-rahmen:fullscreen { filter: invert(1); }
 /* Erfolge: Die Stufe bleibt in ihrer Metallfarbe (Gold bleibt Gold), sie wird zurückgedreht wie die County-Farbfelder */
 :root[data-vision="invert"] .schildchen.stufe { filter: invert(1); }
+/* Updates: Umgedreht wären „Besser“ und „Schlechter“ als Schrift zu blass (unter 4,5 zu 1). Die Schrift nimmt darum die
+   Textfarbe, der Rand behält die Farbe der Art; Zeichen und Wort tragen die Bedeutung ohnehin. */
+:root[data-vision="invert"] :is(.schildchen.updart, .chip.updart .name) { color: var(--vc-text-haupt); }
 /* Fotos bleiben echt wie die Karte. Im Fenster der Karte sind sie es schon (mit #karte zurückgedreht), im großen Fenster nicht */
 :root[data-vision="invert"] .fenster .foto img { filter: invert(1); }
 @media print {

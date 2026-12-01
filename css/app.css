@@ -175,12 +175,16 @@ html.karte-voll .buehne { z-index: 3000; }
 .spoiler.frei .spoiler-zeichen { color: var(--vc-signal-gruen); }
 
 /* Reiter */
-.tabs { display: flex; flex-wrap: wrap; gap: 6px; padding: 14px 16px 12px; }
-.tabs [role="tab"] { flex: 1 1 auto; }
+/* Sechs Reiter: in einer Reihe, wo jeder mindestens 100 Punkte bekommt (ab 630 Punkten Breite), sonst zwei Reihen zu je drei.
+   Der mittlere Wert von clamp() kippt an dieser Breite von sehr groß auf negativ und wählt so ein Drittel oder ein Sechstel. */
+.tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp((100% - 30px) / 6, (630px - 100%) * 999, (100% - 12px) / 3), 1fr)); gap: 6px; padding: 14px 16px 12px; }
 .tabs [role="tab"] {
   font: 600 .88rem/1.2 var(--vc-schrift-text); color: var(--vc-text-leise); cursor: pointer;
   background: var(--vc-glas-gurt); border: 1px solid var(--vc-glas-rand); border-radius: var(--vc-radius-knopf); padding: 8px 4px;
 }
+/* Schmale Handys: „Nachschlagen“ passt in ein Drittel nur mit kleinerer Schrift, unter 340 Punkten gar nicht mehr (dann zwei Spalten) */
+@media (max-width: 370px) { .tabs [role="tab"] { font-size: .8rem; padding-inline: 1px; } }
+@media (max-width: 340px) { .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .tabs [role="tab"][aria-selected="true"] { background: var(--vc-glas-knopf); color: #fff; border-color: transparent; box-shadow: var(--vc-schatten-klein); }
 
 /* Bedienelemente */
@@ -502,6 +506,24 @@ textarea { width: 100%; resize: vertical; }
 .erf-anleitung ol { margin: 6px 0 0; padding-left: 1.5em; display: grid; gap: 3px; }
 .erf-anleitung li { padding: 0; border: 0; }
 .erf-anleitung .knopf { margin-top: 8px; }
+
+/* Reiter Updates: je Update eine aufklappbare Liste, je Eintrag Schildchen (Art, Plattform, Herkunft) und Text.
+   Die Art trägt Zeichen und Wort; die Farbe kommt nur dazu. */
+.updart-neu { --art: var(--vc-akzent-himmel); }
+.updart-behoben { --art: var(--vc-akzent-tuerkis); }
+.updart-besser { --art: var(--vc-signal-gruen); }
+.updart-geaendert { --art: var(--vc-akzent-sonne); }
+.updart-schlechter { --art: var(--vc-signal-rot); }
+.schildchen.updart { border-color: var(--art); color: var(--art); white-space: nowrap; }
+.chip.updart { --ort: var(--art); }
+.chip.updart .name { color: var(--art); }
+.upd { scroll-margin-top: 12px; }
+.upd-schilder { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-right: 4px; vertical-align: 1px; }
+.upd-schilder .schildchen { white-space: nowrap; }
+.upd p { margin: 0; max-width: 90ch; font-size: .93rem; overflow-wrap: anywhere; }
+.upd p + p { margin-top: 3px; }
+.update > p { max-width: 90ch; }
+.update .unterkopf { margin-top: 16px; }
 
 /* Foto des realen Vorbilds (Wikimedia Commons) im Fenster eines Fahrzeugs oder Ortes, darunter Urheber und Lizenz.
    Breite und Höhe stehen am Bild, der Platz ist also schon vor dem Laden da. Hohe Fotos bleiben ganz sichtbar (contain). */
