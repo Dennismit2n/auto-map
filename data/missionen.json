@@ -486,8 +486,8 @@
    "spoiler": true,
    "rahmen_de": "Laut VGC arbeiten Jason und Lucia verdeckt.",
    "rahmen_en": "According to VGC, Jason and Lucia work undercover.",
-   "notiz_de": "25 Missionen, ein Titel ist wegen Spoiler geschwärzt. Dazu kommt die optionale Mission „That’s Where The Money Is“, sie öffnet die Tresorräume.",
-   "notiz_en": "25 missions, one title is redacted because of spoilers. There is also the optional mission “That’s Where The Money Is”, which opens the vaults.",
+   "notiz_de": "25 Missionen, ein Titel ist wegen Spoiler geschwärzt. Dazu kommen zwei optionale Missionen: „That’s Where The Money Is“ öffnet die Tresorräume, „It’s a Date!“ ist eine kurze Verabredung von Jason und Lucia, laut gta.wiki und Fan-Guides frühestens nach „Heavy Lifting“; sie bringt nur eine bessere Beziehung der beiden, kein Geld und keine neue Funktion.",
+   "notiz_en": "25 missions, one title is redacted because of spoilers. There are also two optional missions: “That’s Where The Money Is” opens the vaults, and “It’s a Date!” is a short date between Jason and Lucia, available after “Heavy Lifting” at the earliest according to gta.wiki and fan guides; it only improves their relationship, with no cash and no new feature.",
    "missionen": [
     {
      "id": "k4-01",
@@ -670,6 +670,13 @@
      "optional": true,
      "frei_de": "Die 8 großen Tresorräume (Vaults)",
      "frei_en": "The 8 large vaults"
+    },
+    {
+     "id": "k4-27",
+     "name": "It’s a Date!",
+     "optional": true,
+     "frei_de": null,
+     "frei_en": null
     }
    ]
   },
