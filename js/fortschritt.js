@@ -24,17 +24,18 @@ export function setzeZaehler(profil, id, wert, zeit = Date.now(), max = Infinity
   return { ...profil, zaehler: { ...(profil.zaehler || {}), [id]: { wert: w, zeit } } };
 }
 
-export function zeileStand(zeile, profil) {
+// ausHaken: was abgehakte Fundorte für diese Zeile zählen (js/fundorte.js, hakenZaehler); es gilt der größere Wert
+export function zeileStand(zeile, profil, ausHaken = 0) {
   if (zeile.art === 'haken') { const an = istGefunden(profil, zeile.id); return { wert: an ? 1 : 0, noetig: 1, erfuellt: an }; }
-  const wert = zaehlerWert(profil, zeile.id);
+  const wert = Math.max(zaehlerWert(profil, zeile.id), ausHaken);
   return { wert, noetig: zeile.noetig, erfuellt: wert >= zeile.noetig };
 }
 
-export function checklisteStand(checkliste, profil) {
+export function checklisteStand(checkliste, profil, ausHaken = () => 0) {
   let gesamt = 0; let erfuellt = 0; let anteil = 0;
   for (const g of checkliste.gruppen) {
     for (const z of g.zeilen) {
-      const s = zeileStand(z, profil); gesamt++;
+      const s = zeileStand(z, profil, ausHaken(z.id)); gesamt++;
       if (s.erfuellt) erfuellt++;
       anteil += Math.min(1, s.wert / s.noetig);
     }

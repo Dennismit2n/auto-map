@@ -31,6 +31,50 @@ export function fundorteSortiert(liste, kat) {
   return [...liste].sort((a, b) => (rang.get(a.untergruppe) ?? 999) - (rang.get(b.untergruppe) ?? 999) || a.nr - b.nr);
 }
 
+// Welche Fundorte zu einer Zeile der 100-%-Liste gehören und wie ihre Haken dort zählen: jeder abgehakte Fundort zählt eins,
+// bei Sets (sets: true) zählt jede Untergruppe, deren Fundorte alle abgehakt sind. ugs: nur diese Untergruppen,
+// ohne: diese nicht, praefix: nur Untergruppen mit diesem Anfang. Der Zähler der Zeile ist dann der größere Wert aus
+// dem, was von Hand gezählt wurde, und den Haken (so geht nichts verloren, was vorher mit Plus gezählt war).
+export const ZEILE_ZAEHLT = {
+  'waink-orte': { kat: 'waink', ohnePraefix: 'playlist-' },
+  'unique-playlists': { kat: 'waink', praefix: 'playlist-', sets: true },
+  'cocaine-flamingos': { kat: 'flamingos' },
+  'sammelkarten-sets': { kat: 'karten', sets: true },
+  'kenton-sets': { kat: 'kenton', ohne: ['abgabe'], sets: true },
+  'unterwasser-entdeckungen': { kat: 'unterwasser' },
+  'magazine-buecher-comics': { kat: 'magazine', ohne: ['weitere-kopie', 'book-swap'] },
+  'meditationsplaetze': { kat: 'meditation' },
+  'rennen-gewonnen': { kat: 'rennen', ugs: ['rennen'] },
+  'renn-challenges-gold': { kat: 'rennen', ugs: ['renn-challenges'] },
+  'schiessstand-gold': { kat: 'schiessstaende' },
+  'videospiele': { kat: 'arcade' },
+  'billard-gegner': { kat: 'billard' },
+  'minigolf-kurse': { kat: 'minigolf' },
+  'basketballkoerbe': { kat: 'basketball' },
+  'drohnen-zeitrennen': { kat: 'drohnen' },
+  'stunts': { kat: 'stunts' },
+  'brets-target-decks': { kat: 'auftraege', ugs: ['bret-target-decks'] },
+  'gang-operations': { kat: 'gangops' },
+  'bank-jobs': { kat: 'banken' },
+  'payday-loan-jobs': { kat: 'payday' },
+  'smash-n-grabs': { kat: 'smash' },
+  'stick-ups': { kat: 'stickups' },
+  'vaults': { kat: 'vaults' }
+};
+export function fundorteZurZeile(fundorte, zeileId, liste = fundorte.fundorte) {
+  const r = ZEILE_ZAEHLT[zeileId];
+  if (!r) return [];
+  return liste.filter((f) => f.kat === r.kat && (!r.ugs || r.ugs.includes(f.untergruppe)) && !(r.ohne ?? []).includes(f.untergruppe)
+    && (!r.praefix || (f.untergruppe ?? '').startsWith(r.praefix)) && !(r.ohnePraefix && (f.untergruppe ?? '').startsWith(r.ohnePraefix)));
+}
+export function hakenZaehler(fundorte, zeileId, profil) {
+  const alle = fundorteZurZeile(fundorte, zeileId);
+  if (!ZEILE_ZAEHLT[zeileId]?.sets) return alle.filter((f) => istGefunden(profil, f.id)).length;
+  const sets = new Map();
+  for (const f of alle) sets.set(f.untergruppe, (sets.get(f.untergruppe) ?? true) && istGefunden(profil, f.id));
+  return [...sets.values()].filter(Boolean).length;
+}
+
 const ID = /^f-[a-z0-9-]{2,120}$/;
 export function pruefeFundorte(fundorte, karte) {
   const fehler = [];

@@ -432,6 +432,18 @@ textarea { width: 100%; resize: vertical; }
 .eintrag .einzug strong { color: var(--vc-text-haupt); font-weight: 600; }
 .eintraege .untergruppe { list-style: none; margin: 12px 0 2px; padding: 0; font: 600 .82rem/1.3 var(--vc-schrift-text); color: var(--vc-text-leise); text-transform: uppercase; letter-spacing: .04em; }
 .kapitel-name .zeichen { display: inline-block; vertical-align: -4px; }
+/* Namenslisten der Fundorte: Haken links, Name als Knopf zur Karte, Lage darunter */
+.fund-liste { margin-top: 8px; }
+.fund-verborgen { margin: 6px 0 0; color: var(--vc-akzent-sonne); }
+.fund-liste > summary { display: flex; justify-content: space-between; gap: 8px; }
+.fund-liste > .knopf { margin: 6px 0 2px; }
+.eintraege .fund-reihe { display: flex; align-items: flex-start; gap: 10px; padding: 3px 0; }
+.fund-reihe input { margin-top: 5px; }
+.fund-name { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 1px; padding: 2px 0; background: none; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.fund-name .leise-text { font-size: .85rem; }
+.fund-name:hover .eintrag-name, .fund-name:focus-visible .eintrag-name { color: var(--vc-akzent-sonne); text-decoration: underline; }
+.fund-reihe .schildchen { flex: none; margin-top: 4px; }
+@media (pointer: coarse) { .fund-name { min-height: 40px; justify-content: center; } }
 .eintrag.gefunden { background: var(--vc-glas-gurt); box-shadow: inset 3px 0 0 var(--vc-akzent-neon); padding-left: 10px; padding-right: 6px; }
 .kapitel > .knopf.klein { margin: 4px 0 2px; }
 

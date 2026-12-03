@@ -133,7 +133,14 @@ export const FUND_ZEICHEN = {
   arcade: { f: `${KREIS(12, 5.5, 3.4)} M10.9 8h2.2v6.5h-2.2z M3 14h18a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1z`, d: `${KREIS(15.5, 17.5, 1.3)} ${KREIS(18.8, 17.5, 1.3)} M5 16.9h4.6v1.2H5z` },
   billard: { f: `${KREIS(15.2, 15.2, 6.4)} M2 4.3L4.3 2l7.4 7.4-2.3 2.3z`, d: KREIS(13.7, 13.7, 2.1) },
   stunt: { f: `M2 21.5L14.5 12.8v8.7z M12.8 8.6l7.2-4.2 2 3.5-7.2 4.2z ${KREIS(15.2, 11.6, 1.5)} ${KREIS(20.6, 8.4, 1.5)}` },
-  tier: { f: `${KREIS(5.8, 10.2, 2.3)} ${KREIS(9.4, 5.4, 2.3)} ${KREIS(14.6, 5.4, 2.3)} ${KREIS(18.2, 10.2, 2.3)} M12 11c3 0 6.2 4.5 6.2 7.3 0 2-1.6 2.9-3 2.9-1.3 0-2-.6-3.2-.6s-1.9.6-3.2.6c-1.4 0-3-.9-3-2.9C5.8 15.5 9 11 12 11z` }
+  tier: { f: `${KREIS(5.8, 10.2, 2.3)} ${KREIS(9.4, 5.4, 2.3)} ${KREIS(14.6, 5.4, 2.3)} ${KREIS(18.2, 10.2, 2.3)} M12 11c3 0 6.2 4.5 6.2 7.3 0 2-1.6 2.9-3 2.9-1.3 0-2-.6-3.2-.6s-1.9.6-3.2.6c-1.4 0-3-.9-3-2.9C5.8 15.5 9 11 12 11z` },
+  // Überfälle und Gangs (Zeilen der 100-%-Liste mit Orten): Totenkopf, Bank, Geldsack, zerbrochenes Fenster, Kasse, Tresor
+  gang: { f: `${KREIS(12, 10, 8)} M7.5 15h9v5.5a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1z`, d: `${KREIS(8.8, 10, 2.2)} ${KREIS(15.2, 10, 2.2)} M11.2 13.2h1.6l-.8 2z M10 18h1v3h-1z M13 18h1v3h-1z` },
+  bankhaus: { f: 'M12 2L22 7.5V9H2V7.5z M3 19.5h18V22H3z M4.5 10.5h3v7.5h-3z M10.5 10.5h3v7.5h-3z M16.5 10.5h3v7.5h-3z' },
+  geldsack: { f: 'M9 2h6l-1.6 3.2h-2.8z M10.2 6h3.6c4.5 2.2 7.2 6.5 7.2 10.4C21 20 18.4 22 12 22s-9-2-9-5.6C3 12.5 5.7 8.2 10.2 6z', d: 'M11.2 11h1.6v8h-1.6z M9.4 13h5.2v1.4H9.4z M9.4 15.6h5.2V17H9.4z' },
+  scherben: { f: 'M3 3h18v18H3z', d: 'M5.2 5.2h5.6l-1.6 4.4 3 1.2-2.6 8H5.2z M12.6 5.2h6.2v6l-3.4-1.4z M18.8 13.2v5.6h-6.6l2.4-6.2z' },
+  kasse: { f: 'M5 4h9v4H5z M3 9h18l1 11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z', d: 'M6 5.2h7v1.6H6z M5 12h2v2H5z M9 12h2v2H9z M13 12h2v2h-2z M5 16h10v2H5z M17 12h3v6h-3z' },
+  tresor: { f: 'M3 3h18a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1h-1v2h-3v-2H7v2H4v-2H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z', d: `${KREIS(11, 11.5, 4.6)} M18 8h1.6v7H18z` }
 };
 
 // Piktogramm als SVG-Text. farbe und dunkel sind CSS-Farben (auch var(...)), für ein Bild auf der Leinwand fertige Werte.

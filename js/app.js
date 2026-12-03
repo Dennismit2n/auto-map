@@ -1,6 +1,6 @@
 import { ladeDaten, versteckVon } from './daten.js';
 import {
-  neuesProfil, umschalten, istGefunden, setzeZaehler, zeileStand, checklisteStand, istVerborgen, missionsName, kapitelStand, sichtbareHinweise,
+  neuesProfil, umschalten, istGefunden, setzeZaehler, zaehlerWert, zeileStand, checklisteStand, istVerborgen, missionsName, kapitelStand, sichtbareHinweise,
   passtZumFilter, zaehlen, zaehlenJeCounty, naechstesOffenes, neuerPin, exportieren, einlesen, importieren, pinsZusammenfuehren,
   pinsNeuheiten, pinsVerpacken, pinsAuspacken, nachschlagenSicht, nachschlagenStand
 } from './fortschritt.js';
@@ -15,7 +15,7 @@ import { ERF_AUSWAHL, erfolgSicht, erfolgListe, erfolgStand, erfolgSuche } from 
 import { UPD_ARTEN, UPD_BEREICHE, UPD_HERKUNFT, updVerborgen, updPasst, updSicht, updZahlen, updSuche } from './updates.js';
 import { ARTWORTE, KATWORTE, BEREICHWORTE, VERSTECKWORTE } from './suchworte.js';
 import { ARTEN, ART_GRUPPEN, ARTEN_ZU, artenVon, artenAus, artMit, artFarbe, zeichenSvg } from './arten.js';
-import { sichtbareFundorte, fundorteAufKarte, fundortStand, fundorteSortiert } from './fundorte.js';
+import { ZEILE_ZAEHLT, fundorteZurZeile, hakenZaehler, sichtbareFundorte, fundorteAufKarte, fundortStand, fundorteSortiert } from './fundorte.js';
 import * as sehhilfe from './sehhilfe.js';
 
 const $ = (sel) => document.querySelector(sel);
@@ -37,12 +37,15 @@ function el(tag, attrs = {}, ...kinder) {
 const knopf = (text, onclick, klasse = 'knopf', extra = {}) => el('button', { type: 'button', class: klasse, text, onclick, ...extra });
 // Knöpfe in Karten-Popups: erst nach dem Klick handeln. Verschwindet der Knopf noch während des Klicks aus dem
 // Dokument, hält Leaflet den Klick für einen Klick auf die Karte und öffnet das Positionsmenü.
-const popupKnopf = (text, onclick, klasse) => knopf(text, () => setTimeout(onclick, 0), klasse);
+const popupKnopf = (text, onclick, klasse, attr) => knopf(text, () => setTimeout(onclick, 0), klasse, attr);
+// „Mein Standort“: setzt deinen Standort auf diesen Punkt; Nächstes Ziel rechnet dann von hier Entfernung und Reihenfolge
+const standortKnopf = (o, klasse) => popupKnopf(t('hierBinIch'), () => positionSetzen(o), klasse, { title: t('hierBinIchTitel') });
 
 const zustand = {
   daten: null, profile: [], aktivId: null, pins: [], position: null, spoilerfrei: true, tab: 'karte',
   filter: { countys: new Set(), kategorien: new Set(), arten: new Set(), versteck: false, sammeln: new Set(), ohneGefundene: false }, offeneKapitel: null, offeneZeile: null,
-  sammelOffen: new Set(['sammeln']), fundOffen: new Set(),   // aufgeklappte Gruppen der Sammelobjekte (Karte) und Kategorien der Fundort-Liste (Nachschlagen)
+  sammelOffen: new Set(['sammeln']), fundOffen: new Set(), fundListeOffen: new Set(),   // fundListeOffen: aufgeklappte Namenslisten (Karte und Sammlung)
+    // aufgeklappte Gruppen der Sammelobjekte (Karte) und Kategorien der Fundort-Liste (Nachschlagen)
   setzmodus: false, nachBereich: 'herausforderungen', nachOffen: new Set(), nachMarkiert: null,
   artOffen: null,      // aufgeklappte Gruppen der Arten im Filter
   fz: { bereich: 'alle', klasse: '', sortierung: 'name' },   // Bereich Fahrzeuge in Nachschlagen
@@ -63,6 +66,12 @@ const fundKat = (id) => zustand.daten.fundorte.kategorien.find((x) => x.id === i
 const fundSicht = () => sichtbareFundorte(zustand.daten.fundorte, zustand.spoilerfrei, stand());
 const fundName = (f) => (sprache === 'en' && f.name_en ? f.name_en : f.name);
 const fundUnter = (f) => fundKat(f.kat)?.untergruppen?.find((u) => u.id === f.untergruppe);
+const slugText = (s) => String(s ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const nachArtSortiert = (liste) => (liste.length ? fundorteSortiert(liste, fundKat(liste[0].kat)) : []);
+// Zähler der 100-%-Liste aus den Haken an Fundorten (Regeln in js/fundorte.js)
+const ausHaken = (zid) => hakenZaehler(zustand.daten.fundorte, zid, aktiv());
+// Was Spoilerfrei von einer Liste verbirgt: Zahl und frühestes Kapitel
+const verborgenVon = (alle) => { const sicht = new Set(fundSicht().map((x) => x.id)); const zu = alle.filter((x) => !sicht.has(x.id)); return zu.length ? { n: zu.length, k: Math.min(...zu.map((x) => x.ab_kapitel ?? 5)) } : null; };
 // Einträge der Unterlisten: Eigennamen haben nur name, übersetzbare zusätzlich name_en
 const unterName = (u) => (sprache === 'en' && u.name_en ? u.name_en : u.name);
 // Piktogramm einer Art als Element (für Knöpfe und Legende) und als fertiges Bild für die Leinwand der Karte
@@ -240,7 +249,7 @@ const filterLeeren = () => { zustand.filter.countys.clear(); zustand.filter.kate
 
 function kartenTabZeichnen(pins, ziel, community, fs) {
   const p = aktiv(); const { karte, orte, checkliste, fundorte } = zustand.daten; const f = zustand.filter;
-  const z = zaehlen(pins, p, f); const cl = checklisteStand(checkliste, p); const ms = missionsStand(p);
+  const z = zaehlen(pins, p, f); const cl = checklisteStand(checkliste, p, ausHaken); const ms = missionsStand(p);
   const fundFertig = fundorte.fundorte.filter((x) => istGefunden(p, x.id)).length;
   $('#uebersicht').replaceChildren(
     gurt(`${z.gefunden} / ${z.gesamt}`, z.gesamt ? z.gefunden / z.gesamt : 0, t('orte')),
@@ -255,10 +264,13 @@ function kartenTabZeichnen(pins, ziel, community, fs) {
     return el('details', { class: 'art-gruppe', open: zustand.sammelOffen.has(g.id), ontoggle: (ev) => { if (ev.target.open) zustand.sammelOffen.add(g.id); else zustand.sammelOffen.delete(g.id); } },
       el('summary', { 'data-fokus': `sammelgruppe-${g.id}` }, el('span', { class: 'art-gruppen-name', style: `--ort:var(${g.farbe})`, text: feld(g, 'name') }), el('span', { class: 'zahl', text: an ? t('artenAn', { n: zahl(an), m: zahl(kats.length) }) : zahl(kats.length) })),
       el('div', { class: 'chips' }, kats.map((x) => {
-        const s = fundortStand(fundorte, x.id, p, fs);
-        return chip({ text: feld(x, 'name'), an: f.sammeln.has(x.id), fund: x, anzahl: `${zahl(s.fertig)}/${zahl(s.gesamt)}`, fokus: `fund-${x.id}`, onKlick: () => wechsel(f.sammeln, x.id) });
+        const sicht = fs.filter((y) => y.kat === x.id); const fertig = sicht.filter((y) => istGefunden(p, y.id)).length;
+        const zu = sicht.length ? null : verborgenVon(fundorte.fundorte.filter((y) => y.kat === x.id));
+        return chip({ text: feld(x, 'name'), an: f.sammeln.has(x.id), fund: x, anzahl: zu ? t('abKapKurz', { k: zu.k }) : `${zahl(fertig)}/${zahl(sicht.length)}`, fokus: `fund-${x.id}`, onKlick: () => wechsel(f.sammeln, x.id) });
       })));
-  }).filter(Boolean), el('div', { class: 'chips' },
+  }).filter(Boolean),
+  ...fundorte.kategorien.filter((x) => f.sammeln.has(x.id)).map((x) => fundListe(nachArtSortiert(fs.filter((y) => y.kat === x.id)), `k-${x.id}`, t('fundListeArt', { name: feld(x, 'name') }), verborgenVon(fundorte.fundorte.filter((y) => y.kat === x.id)), feld(x, 'name'))).filter(Boolean),
+  el('div', { class: 'chips' },
     chip({ text: t('ohneGefundene'), an: f.ohneGefundene, fokus: 'fund-ohne', onKlick: () => { f.ohneGefundene = !f.ohneGefundene; filterGeaendert(); } }),
     f.sammeln.size ? knopf(t('sammelnAus'), () => { f.sammeln.clear(); filterGeaendert(); }, 'knopf leise klein', { 'data-fokus': 'fund-aus' }) : null));
 
@@ -296,7 +308,7 @@ function kartenTabZeichnen(pins, ziel, community, fs) {
 
 // ---------- 100-%-Liste ----------
 function listeZeichnen() {
-  const p = aktiv(); const { checkliste } = zustand.daten; const cl = checklisteStand(checkliste, p);
+  const p = aktiv(); const { checkliste } = zustand.daten; const cl = checklisteStand(checkliste, p, ausHaken);
   const teile = [gurt(`${cl.erfuellt} / ${cl.gesamt}`, cl.prozent / 100, `${t('zeilen')}: ${cl.erfuellt} ${t('erfuellt')}`)];
   for (const g of checkliste.gruppen) {
     teile.push(el('h3', { class: 'unterkopf', text: feld(g, 'name') }));
@@ -307,7 +319,9 @@ function listeZeichnen() {
 }
 
 function zeileZeichnen(z, p) {
-  const s = zeileStand(z, p); const geld = z.art === 'geld';
+  const s = zeileStand(z, p, ausHaken(z.id)); const geld = z.art === 'geld';
+  // Zeilen mit Fundorten: Liste mit Namen statt Plus und Minus, der Zähler folgt den Haken
+  const fundAlle = fundorteZurZeile(zustand.daten.fundorte, z.id);
   const sicht = sichtbareHinweise(z, zustand.spoilerfrei, stand());
   const hinweis = [...sicht.teile.map((h) => h[sprache] ?? h.de), sicht.spaeter ? t('zeileSpaeter', { n: sicht.spaeter }) : null].filter(Boolean).join(' ');
   const unter = sicht.unterliste.length
@@ -317,7 +331,13 @@ function zeileZeichnen(z, p) {
     : null;
   const setzen = async (wert) => { await profilSichern(setzeZaehler(aktiv(), z.id, wert, Date.now(), geld ? 99999999 : (z.vorhanden ?? 9999))); allesZeichnen(); };
   let bedienung;
-  if (z.art === 'haken') {
+  if (fundAlle.length) {
+    const vonHand = zaehlerWert(p, z.id); const haken = ausHaken(z.id);
+    bedienung = el('div', {},
+      el('p', { class: 'leise-text', text: t(ZEILE_ZAEHLT[z.id].sets ? 'zaehltSets' : 'zaehltHaken', { n: zahl(haken) }) }),
+      fundListe(nachArtSortiert(fundorteZurZeile(zustand.daten.fundorte, z.id, fundSicht())), `z-${z.id}`, null, verborgenVon(fundAlle), feld(z, 'name')),
+      vonHand > haken ? el('p', { class: 'leise-text' }, t('vonHand', { n: zahl(vonHand) }), ' ', knopf(t('vonHandLoeschen'), () => setzen(0), 'knopf leise klein', { 'data-fokus': `z-${z.id}-hand` })) : null);
+  } else if (z.art === 'haken') {
     bedienung = knopf(s.erfuellt ? `✓ ${t('erledigt')}` : t('abhaken'), () => abhaken(z.id), s.erfuellt ? 'knopf leise' : 'knopf', { 'aria-pressed': String(s.erfuellt), 'data-fokus': `z-${z.id}` });
   } else {
     const schritt = geld ? 5000 : 1;
@@ -330,7 +350,7 @@ function zeileZeichnen(z, p) {
   const zusatz = z.vorhanden != null && z.vorhanden !== z.noetig ? ` (${zahl(z.vorhanden)} ${t('imSpiel')})` : '';
   return el('div', { class: `zeile${s.erfuellt ? ' erfuellt' : ''}`, 'data-zeile': z.id },
     el('div', { class: 'zeile-kopf' }, el('span', { class: 'zeile-name', text: `${s.erfuellt ? '✓ ' : ''}${feld(z, 'name')}` }), el('span', { class: 'zeile-zahl', text: ziel + zusatz })),
-    hinweis ? el('p', { class: 'leise-text', text: hinweis }) : null, unter, aufKarteKnopf(ARTEN_ZU[z.id]), fundKnopf(fundZu(null, z.id)), bedienung);
+    hinweis ? el('p', { class: 'leise-text', text: hinweis }) : null, unter, aufKarteKnopf(ARTEN_ZU[z.id]), fundAlle.length ? null : fundKnopf(fundZu(null, z.id)), bedienung);
 }
 
 // ---------- Nachschlagen ----------
@@ -353,6 +373,18 @@ const zeilenKnopf = (zid) => {
 function fundZu(nachId, zeileId) {
   const ids = zustand.daten.fundorte.kategorien.filter((x) => (x.nach ?? []).includes(nachId) || (zeileId && x.zeile === zeileId)).map((x) => x.id);
   return ids.length ? ids : null;
+}
+// Fundorte unter einem Eintrag von Nachschlagen: die ganze Art, wenn sie den Eintrag selbst nennt (bei den Playlists nur deren Plakate),
+// sonst die Untergruppe oder der Fundort, der wie der Eintrag heißt (Kartenset, Wrack, WAiNK-Typ, legendäres Tier, Tierpark)
+const NUR_UNTERGRUPPE = { 's-erkundung-05': 'playlist-' };
+const kernName = (s) => slugText(s).replace(/^(snapmatic|unique)-/, '');
+function fundorteZuEintrag(e, quelle = fundSicht()) {
+  const name = kernName(e.name_en ?? e.name);
+  return nachArtSortiert(quelle.filter((f) => {
+    const nach = fundKat(f.kat)?.nach ?? [];
+    if (nach.includes(e.id)) return !NUR_UNTERGRUPPE[e.id] || Boolean(f.untergruppe?.startsWith(NUR_UNTERGRUPPE[e.id]));
+    return nach.includes(e.gruppe) && (f.untergruppe === name || kernName(f.name) === name);
+  }));
 }
 function nachschlagenZeichnen() {
   const n = zustand.daten.nachschlagen; const p = aktiv(); const st = stand();
@@ -381,6 +413,8 @@ function nachschlagenZeichnen() {
         e.schwer ? el('span', { class: 'schildchen', text: t('nachSchwer') }) : null)
       : el('p', { class: 'eintrag-name', text: name });
     const zusatz = feld(e, 'zusatz');
+    // Fundorte des Eintrags mit Namen; was Spoilerfrei noch verbirgt, steht nur als Zahl da
+    const liste = fundorteZuEintrag(e); const verborgen = verborgenVon(fundorteZuEintrag(e, zustand.daten.fundorte.fundorte));
     return el('li', { class: `eintrag${abhakbar(e) ? '' : ' ohne-haken'}${zustand.nachMarkiert === e.id ? ' gefunden' : ''}`, 'data-eintrag': e.id },
       kopf,
       el('p', { class: 'leise-text einzug', text: feld(e, 'text') }),
@@ -388,7 +422,7 @@ function nachschlagenZeichnen() {
       !zustand.spoilerfrei && feld(e, 'spoiler') ? el('p', { class: 'leise-text einzug', text: feld(e, 'spoiler') }) : null,
       e.zeile && !n.gruppen.find((g) => g.id === e.gruppe)?.zeile ? el('div', { class: 'einzug' }, zeilenKnopf(e.zeile)) : null,
       ARTEN_ZU[e.id] ? el('div', { class: 'einzug' }, aufKarteKnopf(ARTEN_ZU[e.id])) : null,
-      fundZu(e.id) ? el('div', { class: 'einzug' }, fundKnopf(fundZu(e.id))) : null);
+      fundListe(liste, `e-${e.id}`, null, verborgen, name) ?? (fundZu(e.id) ? el('div', { class: 'einzug' }, fundKnopf(fundZu(e.id))) : null));
   };
   const teile = [];
   if (s.gesamt) teile.push(gurt(`${s.fertig} / ${s.gesamt}`, s.fertig / s.gesamt, bereich.noetig ? t('nachNoetig', { n: zahl(bereich.noetig) }) : null));
@@ -684,13 +718,40 @@ function fundKnopf(katIds) {
   const fertig = sicht.filter((x) => istGefunden(p, x.id)).length;
   return knopf(t('fundAufKarte', { n: zahl(sicht.length), m: zahl(fertig) }), () => fundZeigen(kats.map((k2) => k2.id)), 'knopf leise klein');
 }
-async function fundZeigen(katIds, id) {
+async function fundZeigen(katIds, id, nur) {
   for (const x of katIds) { zustand.filter.sammeln.add(x); zustand.sammelOffen.add(fundKat(x).gruppe); }
   zustand.tab = 'karte'; await speicher.einstellungSchreiben('tab', 'karte');
   await filterGeaendert();
   k.karte.closePopup(); karteInsBild();
   if (id) { pinOeffnen(k, id); return; }
-  ausschnittZeigen(k, fundSicht().filter((x) => katIds.includes(x.kat)));
+  ausschnittZeigen(k, fundSicht().filter((x) => (nur ? nur.includes(x.id) : katIds.includes(x.kat))));
+}
+
+// Aufklappbare Namensliste von Fundorten (eine Art, schon sortiert): Haken setzen, Namen antippen fliegt zum Punkt auf der Karte.
+// Die Zeilen entstehen erst beim Aufklappen, damit 480 Sammelkarten den Reiter nicht bremsen, solange die Liste zu ist.
+function fundListe(liste, schluessel, titel, verborgen, name) {
+  const hinweis = verborgen ? el('p', { class: 'leise-text fund-verborgen', text: t(liste.length ? 'fundVerborgen' : 'fundAlleVerborgen', { n: zahl(verborgen.n), k: verborgen.k, stand: stand(), name: name ?? '' }) }) : null;
+  if (!liste.length) return hinweis;
+  const rahmen = (...teile) => (hinweis ? el('div', { class: 'fund-liste-rahmen' }, ...teile, hinweis) : teile[0]);
+  const p = aktiv(); const fertig = liste.filter((x) => istGefunden(p, x.id)).length;
+  const kopf = el('summary', { 'data-fokus': `fl-${schluessel}` }, el('span', { text: titel ?? t('fundListe', { n: zahl(liste.length) }) }), el('span', { class: 'zahl', text: `${zahl(fertig)} / ${zahl(liste.length)}` }));
+  if (!zustand.fundListeOffen.has(schluessel)) {
+    return rahmen(el('details', { class: 'unterliste fund-liste', ontoggle: (ev) => { if (ev.target.open) { zustand.fundListeOffen.add(schluessel); allesZeichnen(); } } }, kopf));
+  }
+  const kat = fundKat(liste[0].kat); const mehrere = new Set(liste.map((x) => x.untergruppe)).size > 1;
+  const reihen = []; let vorige;
+  for (const x of liste) {
+    if (mehrere && x.untergruppe !== vorige) { const ug = fundUnter(x); reihen.push(el('li', { class: 'untergruppe', text: ug ? feld(ug, 'name') : t('fundOhneGruppe') })); vorige = x.untergruppe; }
+    const an = istGefunden(p, x.id);
+    reihen.push(el('li', { class: `fund-reihe${an ? ' fertig' : ''}` },
+      el('input', { type: 'checkbox', checked: an, 'aria-label': fundName(x), 'data-fokus': `fh-${schluessel}-${x.id}`, onchange: () => abhaken(x.id) }),
+      el('button', { type: 'button', class: 'fund-name', 'aria-label': t('fundNameKarte', { name: fundName(x) }), 'data-fokus': `fk-${schluessel}-${x.id}`, onclick: () => fundZeigen([x.kat], x.id) },
+        el('span', { class: 'eintrag-name', text: fundName(x) }), el('span', { class: 'leise-text', text: feld(x, 'lage') })),
+      x.genau !== 'genau' ? el('span', { class: 'schildchen', text: t('fundGenauKurz_' + x.genau) }) : null));
+  }
+  return rahmen(el('details', { class: 'unterliste fund-liste', open: true, ontoggle: (ev) => { if (!ev.target.open) zustand.fundListeOffen.delete(schluessel); } }, kopf,
+    knopf(t('fundListeAlle', { n: zahl(liste.length) }), () => fundZeigen([kat.id], null, liste.map((x) => x.id)), 'knopf leise klein', { 'data-fokus': `fa-${schluessel}` }),
+    el('ul', { class: 'missionen eintraege fund-reihen' }, reihen)));
 }
 
 // Fenster eines Fundorts: was es ist, wo genau, wie man hinkommt, wie sicher die Lage ist; Abhaken wie bei jedem Ort
@@ -705,7 +766,7 @@ function fundortPopup(f, schliessen) {
     el('p', { class: 'leise-text', text: [f.ab_kapitel ? `${t('ab')} ${f.ab_kapitel}` : null, t('fundGenau_' + f.genau)].filter(Boolean).join(' · ') }),
     el('div', { class: 'reihe' },
       popupKnopf(an ? t('zuruecknehmen') : t('abhaken'), () => { schliessen(); abhaken(f.id); }),
-      popupKnopf(t('hierBinIch'), () => positionSetzen(f), 'knopf leise'),
+      standortKnopf(f, 'knopf leise'),
       popupKnopf(t('fundInListe'), () => { schliessen(); fundInListe(f); }, 'knopf leise')));
 }
 
@@ -966,7 +1027,7 @@ function pinPopup(pin, schliessen) {
     teile.push(versteckZeile(pin, schliessen));
   }
   const reihe = el('div', { class: 'reihe' }, popupKnopf(istGefunden(aktiv(), pin.id) ? t('zuruecknehmen') : t('abhaken'), () => { schliessen(); abhaken(pin.id); }),
-    popupKnopf(t('hierBinIch'), () => positionSetzen(pin), 'knopf leise'));
+    standortKnopf(pin, 'knopf leise'));
   if (eigen) reihe.append(popupKnopf(t('pinLoeschen'), async () => {
     if (!confirm(t('pinLoeschenFrage'))) return;
     const weg = { ...zustand.pins.find((x) => x.id === pin.id), geloescht: true, zeit: Date.now() };
@@ -1026,7 +1087,7 @@ function punktPopup(o, schliessen) {
     o.kat === 'g-parkhaus' ? el('p', { class: 'leise-text', text: t('parkhausText') }) : null,
     versteckZeile(o, schliessen),
     quelle,
-    el('div', { class: 'reihe' }, popupKnopf(t('hierBinIch'), () => positionSetzen(o))));
+    el('div', { class: 'reihe' }, standortKnopf(o)));
 }
 
 // Zeile „Versteck auf der Flucht“ im Fenster eines Ortes: wogegen der Ort hilft, mit Sprung zum Fluchtwissen
@@ -1082,7 +1143,7 @@ function ortsnameZeigen(e, latlng) {
   popupZeigen(k, latlng, el('div', { class: 'popup' },
     el('strong', { class: 'schild popup-titel', text: e.name }),
     el('p', { class: 'leise-text', text: `${t('t_' + e.typ)} · ${t('planquadrat')} ${planquadrat(e.x, e.y, zustand.daten.karte.gitter)}` }),
-    el('div', { class: 'reihe' }, popupKnopf(t('hierBinIch'), () => positionSetzen(e)))));
+    el('div', { class: 'reihe' }, standortKnopf(e))));
 }
 
 // ---------- Pins teilen per Link ----------
@@ -1156,7 +1217,7 @@ function suchEintraege() {
     // ohne Gewicht: Trifft nur der Hinweistext einer Zeile, steht sie hinter Orten, deren Art das Suchwort ist
     const sicht = sichtbareHinweise(z, zustand.spoilerfrei, st);
     const text = sicht.teile.map((h) => h[sprache] ?? h.de).join(' ');
-    const kopf = { gruppe: 'liste', art: 'zeile', id: z.id, name: feld(z, 'name'), gewicht: 0, wert: zeileStand(z, p), zeile: z, zusatz: `${z.name_de} ${z.name_en} ${text} ${feld(g, 'name')}${g.id === 'erkundung' ? ' sammelobjekt sammelobjekte collectible collectibles' : ''}` };
+    const kopf = { gruppe: 'liste', art: 'zeile', id: z.id, name: feld(z, 'name'), gewicht: 0, wert: zeileStand(z, p, ausHaken(z.id)), zeile: z, zusatz: `${z.name_de} ${z.name_en} ${text} ${feld(g, 'name')}${g.id === 'erkundung' ? ' sammelobjekt sammelobjekte collectible collectibles' : ''}` };
     const unter = sicht.unterliste.map((u) => ({ gruppe: 'liste', art: 'zeile', id: z.id, name: unterName(u), gewicht: 0, in: feld(z, 'name'), zusatz: `${u.name} ${u.name_en ?? ''} ${feld(u, 'info') ?? ''} ${feld(z, 'name')}` }));
     return [kopf, ...unter];
   }));
