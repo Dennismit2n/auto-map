@@ -116,9 +116,29 @@ export const ZEICHEN = {
   parkplatz: { f: KACHEL, d: 'M8.5 6.5h4.7a3.8 3.8 0 0 1 0 7.6H11v3.4H8.5z M11 8.8v3h2a1.5 1.5 0 0 0 0-3z' }
 };
 
+// Piktogramme der Fundorte (data/fundorte.json, Feld zeichen der Kategorien), gleiche Formensprache, eigene Zeichnungen
+export const FUND_ZEICHEN = {
+  waink: { f: 'M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z', d: `M8 4.5h8V17H8z ${KREIS(12, 10.7, 2.6)} M11 19h2v1.2h-2z` },
+  flamingo: { f: `${KREIS(8, 4.2, 2.1)} M6.2 3.9L3.2 6.6l3.3-.9z M6.6 5.4c-1.7 2.6-1.4 4.8 1.4 6l1-1.6c-1.6-.8-1.9-2.1-1-3.8z M8.4 9.6c2.2-2 7.3-2.4 10.3-.6 1.4.8 2.2 2 2.5 3.6-2.4-.4-3.6 1.5-6.6 2.4-3 .8-5.6-1.4-6.2-5.4z M13 14.3h1.3V22H13z M13.2 18.2l-3.1 2 .7 1 2.6-1.7z` },
+  // zwei gefächerte Karten mit Stern, damit sie neben dem Handy der WAiNK-Orte nicht wie ein Rechteck aussehen
+  sammelkarte: { f: 'M2.6 6.6L11.6 4.2 15.4 18.6 6.4 21z M10.3 2.6L20.2 4.7 17 19.8 7.1 17.7z', d: 'M9.5 2.5l1.2.25L7.6 17.9l-1.2-.25z M13.4 7.8L14.2 10.0L16.5 10.1L14.7 11.5L15.3 13.8L13.4 12.4L11.5 13.8L12.1 11.5L10.3 10.1L12.6 10.0z' },
+  schluessel: { f: `${KREIS(7.5, 12, 5.2)} M11.8 10.7H22v2.6h-1.8v3.2h-2.6v-3.2h-1.4v2.2h-2.6v-2.2h-1.8z`, d: KREIS(6.6, 12, 2) },
+  auftrag: { f: 'M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8l-5.5 4.5V17H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z', d: 'M10.8 5.2h2.4v6.2h-2.4z M10.8 12.6h2.4V15h-2.4z' },
+  schatz: { f: 'M3 9.5A5 5 0 0 1 8 4.5h8a5 5 0 0 1 5 5v1H3z M3 12h18v8.5H3z', d: 'M10.4 9.6h3.2v5h-3.2z M3 10.5h18V12H3z' },
+  tauchen: { f: `${KREIS(8, 7, 3)} ${KREIS(15.5, 4.2, 2)} ${KREIS(16.5, 10.8, 2.4)} M2 15.6c2.5-2 5-2 7.5 0s5 2 7.5 0 3.5-1.6 5 0V21H2z`, d: `${KREIS(7.2, 6.2, 1)} M4 18.4c1.6-1 3-1 4.6 0s3 1 4.6 0 3-1 4.6 0 2.4-.8 3.2 0v.9c-.8-.8-1.6-.8-3.2 0s-3 1-4.6 0-3-1-4.6 0-3 1-4.6 0z` },
+  magazin: { f: 'M2 5c3.5-1 6.8-.6 9.2 1.2V21C8.8 19.4 5.5 19 2 20z M22 5c-3.5-1-6.8-.6-9.2 1.2V21c2.4-1.6 5.7-2 9.2-1z' },
+  meditation: { f: 'M12 3c2 2.5 2.8 5.5 2 9-.5 1.6-1.2 2.7-2 3.5-.8-.8-1.5-1.9-2-3.5-.8-3.5 0-6.5 2-9z M3 8.6c3.5.3 6.2 2.6 7.5 6.6l.3 1.5C7.2 16.3 4 13.6 3 8.6z M21 8.6c-3.5.3-6.2 2.6-7.5 6.6l-.3 1.5c3.6-.4 6.8-3.1 7.8-8.1z M3 18.6c3-.8 6-.8 9 .5 3-1.3 6-1.3 9-.5v2c-3-.8-6-.6-9 .8-3-1.4-6-1.6-9-.8z' },
+  basketball: { f: KREIS(12, 12, 9.5), s: 'M2.5 12h19 M12 2.5v19 M5.6 5.2c3 3 3 10.6 0 13.6 M18.4 5.2c-3 3-3 10.6 0 13.6' },
+  drohne: { f: `${KREIS(5.5, 5.5, 3)} ${KREIS(18.5, 5.5, 3)} ${KREIS(5.5, 18.5, 3)} ${KREIS(18.5, 18.5, 3)} M6.4 5l5.6 5.6L17.6 5l1.4 1.4-5.6 5.6 5.6 5.6-1.4 1.4-5.6-5.6-5.6 5.6L5 17.6l5.6-5.6L5 6.4z M9 9h6v6H9z`, d: `${KREIS(5.5, 5.5, 1)} ${KREIS(18.5, 5.5, 1)} ${KREIS(5.5, 18.5, 1)} ${KREIS(18.5, 18.5, 1)} ${KREIS(12, 12, 1.4)}` },
+  arcade: { f: `${KREIS(12, 5.5, 3.4)} M10.9 8h2.2v6.5h-2.2z M3 14h18a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1z`, d: `${KREIS(15.5, 17.5, 1.3)} ${KREIS(18.8, 17.5, 1.3)} M5 16.9h4.6v1.2H5z` },
+  billard: { f: `${KREIS(15.2, 15.2, 6.4)} M2 4.3L4.3 2l7.4 7.4-2.3 2.3z`, d: KREIS(13.7, 13.7, 2.1) },
+  stunt: { f: `M2 21.5L14.5 12.8v8.7z M12.8 8.6l7.2-4.2 2 3.5-7.2 4.2z ${KREIS(15.2, 11.6, 1.5)} ${KREIS(20.6, 8.4, 1.5)}` },
+  tier: { f: `${KREIS(5.8, 10.2, 2.3)} ${KREIS(9.4, 5.4, 2.3)} ${KREIS(14.6, 5.4, 2.3)} ${KREIS(18.2, 10.2, 2.3)} M12 11c3 0 6.2 4.5 6.2 7.3 0 2-1.6 2.9-3 2.9-1.3 0-2-.6-3.2-.6s-1.9.6-3.2.6c-1.4 0-3-.9-3-2.9C5.8 15.5 9 11 12 11z` }
+};
+
 // Piktogramm als SVG-Text. farbe und dunkel sind CSS-Farben (auch var(...)), für ein Bild auf der Leinwand fertige Werte.
 export function zeichenSvg(id, farbe, dunkel, groesse = 24) {
-  const z = ZEICHEN[id];
+  const z = ZEICHEN[id] ?? FUND_ZEICHEN[id];
   if (!z) return '';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" width="${groesse}" height="${groesse}" aria-hidden="true" focusable="false">`
     + `<path d="${z.f}" style="fill:${dunkel};stroke:${dunkel};stroke-width:3.4;stroke-linejoin:round"/>`

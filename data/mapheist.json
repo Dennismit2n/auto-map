@@ -1,7 +1,7 @@
 {
  "quelle": "Data: mapheist.com (CC BY 4.0), https://mapheist.com/en/data/",
  "lizenz": "https://creativecommons.org/licenses/by/4.0/",
- "stand": "2026-11-17",
+ "stand": "2026-12-02",
  "aenderungen": "Nur Einträge mit Lage übernommen, auf diese Karte umgerechnet.",
  "arten": {
   "place": "Ort",
@@ -135,15 +135,15 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/port-gellhorn-01/",
-   "x": 547.6,
-   "y": 738.3,
+   "x": 548.1,
+   "y": 739,
    "county": "kelly"
   },
   {
    "id": "m-port-gellhorn-04",
    "kat": "m-schauplatz",
    "quelle": "mapheist",
-   "name": "Delights Cabaret",
+   "name": "Delights strip club",
    "lage": "Vorbild: Bambi’s Dollhouse, 2915 US-98 BUS, Panama City, FL 32401",
    "lage_en": "Real-world model: Bambi’s Dollhouse, 2915 US-98 BUS, Panama City, FL 32401",
    "art": [
@@ -151,8 +151,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/port-gellhorn-04/",
-   "x": 448,
-   "y": 728.2,
+   "x": 447,
+   "y": 729.1,
    "county": "kelly"
   },
   {
@@ -167,8 +167,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-hanks-waffles/",
-   "x": 435.5,
-   "y": 749.8,
+   "x": 464.8,
+   "y": 633.4,
    "county": "kelly"
   },
   {
@@ -183,8 +183,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/ambrosia-01/",
-   "x": 814.1,
-   "y": 661.7,
+   "x": 814.2,
+   "y": 662.1,
    "county": "kelly"
   },
   {
@@ -200,24 +200,8 @@
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/ambrosia-04/",
    "x": 898.7,
-   "y": 726.3,
+   "y": 726.5,
    "county": "leonard"
-  },
-  {
-   "id": "m-grassrivers-01",
-   "kat": "m-schauplatz",
-   "quelle": "mapheist",
-   "name": "Alligator hunt",
-   "lage": "",
-   "lage_en": "",
-   "art": [
-    "frame"
-   ],
-   "sicherheit": "community",
-   "link": "https://mapheist.com/en/case/grassrivers-01/",
-   "x": 741.9,
-   "y": 1551.2,
-   "county": "mariana"
   },
   {
    "id": "m-grassrivers-04",
@@ -247,8 +231,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/mount-kalaga-04/",
-   "x": 613.2,
-   "y": 510,
+   "x": 613.5,
+   "y": 509.8,
    "county": "lummox"
   },
   {
@@ -263,8 +247,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/mount-kalaga-06/",
-   "x": 632.2,
-   "y": 336,
+   "x": 634,
+   "y": 333.4,
    "county": "lummox"
   },
   {
@@ -316,22 +300,6 @@
    "county": "vicedale"
   },
   {
-   "id": "m-vice-city-04",
-   "kat": "m-schauplatz",
-   "quelle": "mapheist",
-   "name": "Two men from La Perle",
-   "lage": "",
-   "lage_en": "",
-   "art": [
-    "frame"
-   ],
-   "sicherheit": "community",
-   "link": "https://mapheist.com/en/case/vice-city-04/",
-   "x": 988,
-   "y": 961.5,
-   "county": "vicedale"
-  },
-  {
    "id": "m-place-caribbean-club",
    "kat": "m-schauplatz",
    "quelle": "mapheist",
@@ -359,8 +327,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-seven-mile/",
-   "x": 711.7,
-   "y": 1809,
+   "x": 711.5,
+   "y": 1808.9,
    "county": "mariana"
   },
   {
@@ -407,8 +375,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-us-sugar/",
-   "x": 795.4,
-   "y": 712.5,
+   "x": 795.5,
+   "y": 712.9,
    "county": "kelly"
   },
   {
@@ -440,8 +408,8 @@
    ],
    "sicherheit": "unverified",
    "link": "https://mapheist.com/en/case/veh-ganado/",
-   "x": 856.4,
-   "y": 1659.4,
+   "x": 855.2,
+   "y": 1664.2,
    "county": "mariana"
   },
   {
@@ -456,8 +424,8 @@
    ],
    "sicherheit": "unverified",
    "link": "https://mapheist.com/en/case/veh-enduro/",
-   "x": 853.4,
-   "y": 1662.2,
+   "x": 857.2,
+   "y": 1664.2,
    "county": "mariana"
   },
   {
@@ -472,9 +440,41 @@
    ],
    "sicherheit": "official",
    "link": "https://mapheist.com/en/case/veh-crest-kayak/",
-   "x": 850.4,
-   "y": 1658.4,
+   "x": 851.8,
+   "y": 1661.8,
    "county": "mariana"
+  },
+  {
+   "id": "m-chr-donnie",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Donnie",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "character"
+   ],
+   "sicherheit": "official",
+   "link": "https://mapheist.com/en/case/chr-donnie/",
+   "x": 824.5,
+   "y": 1714.1,
+   "county": "mariana"
+  },
+  {
+   "id": "m-chr-yasmani",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Yasmani",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "character"
+   ],
+   "sicherheit": "official",
+   "link": "https://mapheist.com/en/case/chr-yasmani/",
+   "x": 971.9,
+   "y": 1087.3,
+   "county": "vicedale"
   },
   {
    "id": "m-place-venetian-causeway",
@@ -616,8 +616,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-gellhorn-pawn/",
-   "x": 454.6,
-   "y": 766.8,
+   "x": 449.5,
+   "y": 760,
    "county": "kelly"
   },
   {
@@ -632,8 +632,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-gellhorn-watkins/",
-   "x": 427.5,
-   "y": 735.3,
+   "x": 428.2,
+   "y": 736.2,
    "county": "kelly"
   },
   {
@@ -648,8 +648,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-keys-pier/",
-   "x": 838.1,
-   "y": 1674.9,
+   "x": 861.5,
+   "y": 1635.3,
    "county": "mariana"
   },
   {
@@ -728,8 +728,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-redneck-mud-park/",
-   "x": 684.7,
-   "y": 608.4,
+   "x": 683.3,
+   "y": 615.7,
    "county": "kelly"
   },
   {
@@ -744,8 +744,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-jason-house/",
-   "x": 853.8,
-   "y": 1658.8,
+   "x": 856.1,
+   "y": 1661,
    "county": "mariana"
   },
   {
@@ -761,7 +761,7 @@
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-clewiston-town/",
    "x": 812.7,
-   "y": 571.6,
+   "y": 571.8,
    "county": "kelly"
   },
   {
@@ -776,8 +776,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-twisted-tonic/",
-   "x": 1258.4,
-   "y": 959.1,
+   "x": 1240.3,
+   "y": 959.5,
    "county": "vicedale"
   },
   {
@@ -904,8 +904,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/venue-only-raw/",
-   "x": 1022.6,
-   "y": 970.2,
+   "x": 1030.2,
+   "y": 974.2,
    "county": "vicedale"
   },
   {
@@ -984,15 +984,15 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-autodrome/",
-   "x": 408.1,
-   "y": 859.9,
+   "x": 409.3,
+   "y": 860.1,
    "county": "kelly"
   },
   {
    "id": "m-place-belmar-condo",
    "kat": "m-schauplatz",
    "quelle": "mapheist",
-   "name": "Lucia’s building, the Belmar condo",
+   "name": "Boobie Ike’s apartment block, the Belmar condo",
    "lage": "Vorbild: Belmar Condo, Edgewater, Miami",
    "lage_en": "Real-world model: Belmar Condo, Edgewater, Miami",
    "art": [
@@ -1000,8 +1000,8 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/place-belmar-condo/",
-   "x": 1044.4,
-   "y": 972,
+   "x": 1048.1,
+   "y": 969.4,
    "county": "vicedale"
   },
   {
@@ -1117,6 +1117,54 @@
    "county": "vicedale"
   },
   {
+   "id": "m-venue-electric-fang",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Electric Fang Tattoo",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-electric-fang/",
+   "x": 1055.3,
+   "y": 907.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "m-venue-ptt-youngins",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Kamar Devon Community Center",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-ptt-youngins/",
+   "x": 923.7,
+   "y": 1296.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "m-venue-kingfishers-shacks",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Fishing Shacks",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "official",
+   "link": "https://mapheist.com/en/case/venue-kingfishers-shacks/",
+   "x": 642.3,
+   "y": 1552.4,
+   "county": "mariana"
+  },
+  {
    "id": "m-venue-saras-salon",
    "kat": "m-schauplatz",
    "quelle": "mapheist",
@@ -1133,6 +1181,22 @@
    "county": "vicedale"
   },
   {
+   "id": "m-venue-rideout-customs",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Rideout Customs",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-rideout-customs/",
+   "x": 1007,
+   "y": 996.5,
+   "county": "vicedale"
+  },
+  {
    "id": "m-venue-wymans-world",
    "kat": "m-schauplatz",
    "quelle": "mapheist",
@@ -1142,11 +1206,11 @@
    "art": [
     "venue"
    ],
-   "sicherheit": "community",
+   "sicherheit": "official",
    "link": "https://mapheist.com/en/case/venue-wymans-world/",
-   "x": 436.9,
-   "y": 781.8,
-   "county": "kelly"
+   "x": 485.7,
+   "y": 1115.7,
+   "county": "mariana"
   },
   {
    "id": "m-venue-paradise-garage",
@@ -1160,8 +1224,8 @@
    ],
    "sicherheit": "unverified",
    "link": "https://mapheist.com/en/case/venue-paradise-garage/",
-   "x": 590.9,
-   "y": 1438.1,
+   "x": 689.1,
+   "y": 1399.1,
    "county": "mariana"
   },
   {
@@ -1176,9 +1240,9 @@
    ],
    "sicherheit": "community",
    "link": "https://mapheist.com/en/case/venue-one-eyed-willies/",
-   "x": 828.4,
-   "y": 676.6,
-   "county": "kelly"
+   "x": 906.3,
+   "y": 517.1,
+   "county": "leonard"
   },
   {
    "id": "m-place-keys-welcome",
@@ -1242,6 +1306,262 @@
    "link": "https://mapheist.com/en/case/place-brians-marina/",
    "x": 834.4,
    "y": 1691,
+   "county": "mariana"
+  },
+  {
+   "id": "m-venue-la-cascara-motel",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "La Cascara Motel",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-la-cascara-motel/",
+   "x": 395.7,
+   "y": 691.6,
+   "county": "kelly"
+  },
+  {
+   "id": "m-venue-brooks-boatworks",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Brooks Boatworks",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-brooks-boatworks/",
+   "x": 426.5,
+   "y": 654.6,
+   "county": "kelly"
+  },
+  {
+   "id": "m-venue-june-warehouse",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "June Warehouse",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-june-warehouse/",
+   "x": 432.7,
+   "y": 733,
+   "county": "kelly"
+  },
+  {
+   "id": "m-chr-kenton",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Kenton",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "character"
+   ],
+   "sicherheit": "official",
+   "link": "https://mapheist.com/en/case/chr-kenton/",
+   "x": 891.1,
+   "y": 1678.6,
+   "county": "mariana"
+  },
+  {
+   "id": "m-venue-exotic-animals-front",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Exotic Animals Front",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-exotic-animals-front/",
+   "x": 844.4,
+   "y": 1706.3,
+   "county": "mariana"
+  },
+  {
+   "id": "m-venue-slator-towing",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Slator Towing Inc",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-slator-towing/",
+   "x": 949.5,
+   "y": 1232.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "m-venue-nova-junkyard",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Nova Auto Junkyard",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-nova-junkyard/",
+   "x": 842.8,
+   "y": 1444.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "m-venue-lombank-ocean-beach",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Lombank – Ocean Beach",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-lombank-ocean-beach/",
+   "x": 1239.5,
+   "y": 1060.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "m-venue-lombank-ocean-beach-fleeca",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Lombank – Ocean Beach (by Fleeca)",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-lombank-ocean-beach-fleeca/",
+   "x": 1264.3,
+   "y": 1093.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "m-venue-biker-hideout",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Biker Hideout",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-biker-hideout/",
+   "x": 889.1,
+   "y": 697.5,
+   "county": "kelly"
+  },
+  {
+   "id": "m-venue-saber-shipping-yard",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Saber Shipping Yard",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-saber-shipping-yard/",
+   "x": 951,
+   "y": 1081.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "m-veh-zombie-bobber",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Western Searing Zombie Bobber",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "vehicle"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/veh-zombie-bobber/",
+   "x": 977.2,
+   "y": 712.3,
+   "county": "leonard"
+  },
+  {
+   "id": "m-veh-bourbon-windsor",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Buckingham Bourbon Windsor",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "vehicle"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/veh-bourbon-windsor/",
+   "x": 1057.5,
+   "y": 900.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "m-veh-nightlight-schafer",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Benefactor Nightlight Schafer",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "vehicle"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/veh-nightlight-schafer/",
+   "x": 980.6,
+   "y": 1054,
+   "county": "vicedale"
+  },
+  {
+   "id": "m-venue-victoria-lee-jeweler",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Victoria Lee Jeweler",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-victoria-lee-jeweler/",
+   "x": 396.9,
+   "y": 1072,
+   "county": "mariana"
+  },
+  {
+   "id": "m-venue-gibson-brothers-bank",
+   "kat": "m-schauplatz",
+   "quelle": "mapheist",
+   "name": "Gibson Brothers Bank",
+   "lage": "",
+   "lage_en": "",
+   "art": [
+    "venue"
+   ],
+   "sicherheit": "unverified",
+   "link": "https://mapheist.com/en/case/venue-gibson-brothers-bank/",
+   "x": 388.7,
+   "y": 1067.4,
    "county": "mariana"
   }
  ]

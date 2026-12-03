@@ -115,7 +115,7 @@ export function pinsZeichnen(k, { pins, profil, zielId }) {
         iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -13]
       } : {})
     });
-    const marker = L.marker(ll(p.x, p.y), { icon, title: p.name, alt: p.name, keyboard: true, zIndexOffset: p.id === zielId ? 500 : 0 });
+    const marker = L.marker(ll(p.x, p.y), { icon, title: p.name, alt: p.name, keyboard: true, zIndexOffset: p.id === zielId ? 800 : p.kat === 'fund' ? 700 : 0 });   // Fundorte über den Bündeln der Community-Orte (600)
     marker.bindPopup(() => p.popup(() => k.karte.closePopup()), fenster(k));
     marker.addTo(k.pins); k.nachId.set(p.id, marker);
   }

@@ -1,6 +1,7 @@
 // Lädt und prüft Karte, Orte, 100-%-Liste und Missionen. Prüfen ist rein (ohne fetch) und darum testbar.
 
 import { pruefeUpdates } from './updates.js';
+import { pruefeFundorte } from './fundorte.js';
 
 const ID = /^[a-z0-9-]{2,120}$/;
 
@@ -27,7 +28,7 @@ export function versteckVon(ort) {
   return /ammu-nation/i.test(name) ? 'ammu-nation' : null;
 }
 
-export function pruefeDaten({ karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, erfolge }) {
+export function pruefeDaten({ karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, erfolge, fundorte }) {
   const fehler = [];
   const kapitelOk = (k) => k == null || (Number.isInteger(k) && k >= 1 && k <= 5);
   const ids = new Set();
@@ -108,6 +109,7 @@ export function pruefeDaten({ karte, orte, checkliste, missionen, gtadb, mapheis
   }
   // Erfolge: ihre Haken liegen wie alle anderen im Durchgang (punkte), die ID darf darum mit nichts zusammenfallen
   for (const e of erfolge?.erfolge ?? []) neu(e.id, 'Erfolg');
+  for (const f of fundorte?.fundorte ?? []) neu(f.id, 'Fundort');
   return fehler;
 }
 
@@ -130,10 +132,10 @@ export async function ladeDaten(basis = './data/') {
     if (!antwort.ok) throw new Error(`${pfad}: ${antwort.status}`);
     return antwort.json();
   };
-  const [karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates] = await Promise.all([holen('karte.json'), holen('orte.json'), holen('checkliste.json'), holen('missionen.json'), holen('gtadb.json'), holen('mapheist.json'), holen('strassen.json'), holen('radio.json'), holen('nachschlagen.json'), holen('fahrzeuge.json'), holen('cheats.json'), holen('erfolge.json'), holen('fotos.json'), holen('updates.json')]);
+  const [karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates, fundorte] = await Promise.all([holen('karte.json'), holen('orte.json'), holen('checkliste.json'), holen('missionen.json'), holen('gtadb.json'), holen('mapheist.json'), holen('strassen.json'), holen('radio.json'), holen('nachschlagen.json'), holen('fahrzeuge.json'), holen('cheats.json'), holen('erfolge.json'), holen('fotos.json'), holen('updates.json'), holen('fundorte.json')]);
   orte.kategorien = [...orte.kategorien.filter((k) => k.id !== 'eigen'), ...GTADB_KATEGORIEN, ...orte.kategorien.filter((k) => k.id === 'eigen')];
-  const daten = { karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates, community: [...ohneDoppelte(gtadb.orte, orte.orte).map((o) => ({ ...o, quelle: 'gtadb' })), ...ohneDoppelte(mapheist.orte, orte.orte)] };
-  const fehler = [...pruefeDaten(daten), ...pruefeUpdates(updates)];
+  const daten = { karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates, fundorte, community: [...ohneDoppelte(gtadb.orte, orte.orte).map((o) => ({ ...o, quelle: 'gtadb' })), ...ohneDoppelte(mapheist.orte, orte.orte)] };
+  const fehler = [...pruefeDaten(daten), ...pruefeUpdates(updates), ...pruefeFundorte(fundorte, karte)];
   if (fehler.length) console.warn('Datenfehler:', fehler);
   return daten;
 }

@@ -5,17 +5,17 @@
  "stand": "2026-11-29",
  "umrechnung": {
   "u": [
-   0.10414217862291862,
-   0.0005368478968148097,
-   1105.7991919905228
+   0.10386989924214647,
+   0.00044708319981362016,
+   1103.973567836772
   ],
   "v": [
-   -0.0007059853354513369,
-   -0.10487725585841337,
-   1088.9756414488572
+   -0.0002961503881923769,
+   -0.10481999012555943,
+   1092.5852260713334
   ],
-  "passpunkte": 30,
-  "mittlerer_fehler": 18.5
+  "passpunkte": 33,
+  "mittlerer_fehler": 15.6
  },
  "verfeinert": {
   "u": [
@@ -632,10 +632,20 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l83",
+   "kat": "g-gebaeude",
+   "name": "Yoyo",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1278.4,
+   "y": 985,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l85",
    "kat": "g-gebaeude",
    "name": "Vice Museum of Art",
-   "lage": "Ocean Beach, Vice Beach",
+   "lage": "Washington Beach, Vice Beach",
    "art": [],
    "x": 1278.1,
    "y": 946.8,
@@ -700,6 +710,19 @@
    ],
    "x": 1247.5,
    "y": 960.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l113",
+   "kat": "g-freizeit",
+   "name": "Blanco Memorial",
+   "lage": "Salton Memorial Island, Vice-Dale County",
+   "art": [
+    "sculpture",
+    "landmark"
+   ],
+   "x": 1176.1,
+   "y": 1002.2,
    "county": "vicedale"
   },
   {
@@ -781,7 +804,7 @@
    "id": "g-l151",
    "kat": "g-gebaeude",
    "name": "Redwood Suites",
-   "lage": "Rialto Islands",
+   "lage": "Regent Ct, Catalan Island, Vice Beach",
    "art": [
     "residential"
    ],
@@ -790,13 +813,36 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l157",
+   "kat": "g-gebaeude",
+   "name": "Leonard County Sheriff’s Office",
+   "lage": "Waning Sands",
+   "art": [
+    "police",
+    "residential"
+   ],
+   "x": 1092.8,
+   "y": 662.4,
+   "county": "leonard"
+  },
+  {
+   "id": "g-l158",
+   "kat": "g-gebaeude",
+   "name": "Thundergolf (under construction)",
+   "lage": "Waning Sands",
+   "art": [],
+   "x": 1082.3,
+   "y": 664.3,
+   "county": "leonard"
+  },
+  {
    "id": "g-l160",
    "kat": "g-gebaeude",
    "name": "Construction Site",
    "lage": "Waning Sands",
    "art": [],
-   "x": 1090.8,
-   "y": 666.4,
+   "x": 1086.9,
+   "y": 665.2,
    "county": "leonard"
   },
   {
@@ -867,7 +913,7 @@
   {
    "id": "g-l168",
    "kat": "g-gebaeude",
-   "name": "Construction Site",
+   "name": "Opulence",
    "lage": "Vice Decor District, Vice City",
    "art": [],
    "x": 1098.7,
@@ -935,7 +981,7 @@
   {
    "id": "g-l179",
    "kat": "g-gebaeude",
-   "name": "Archipelago (N)",
+   "name": "Archipelago Apartments (N)",
    "lage": "Bayside, Vice City",
    "art": [
     "enterable",
@@ -961,6 +1007,16 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l181",
+   "kat": "g-gebaeude",
+   "name": "The Shore Club",
+   "lage": "Bayside, Vice City",
+   "art": [],
+   "x": 1055.7,
+   "y": 987.9,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l182",
    "kat": "g-gebaeude",
    "name": "Gemini Tower",
@@ -970,6 +1026,18 @@
    ],
    "x": 1064.1,
    "y": 999.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l184",
+   "kat": "g-gebaeude",
+   "name": "Aida Towers",
+   "lage": "Bayside, Vice City",
+   "art": [
+    "residential"
+   ],
+   "x": 1049.7,
+   "y": 1008,
    "county": "vicedale"
   },
   {
@@ -992,7 +1060,7 @@
    "art": [
     "leisure"
    ],
-   "x": 1043.7,
+   "x": 1043.1,
    "y": 1022.7,
    "county": "vicedale"
   },
@@ -1039,8 +1107,8 @@
   {
    "id": "g-l192",
    "kat": "g-gebaeude",
-   "name": "Venture Apts North",
-   "lage": "Rockridge, Vice City",
+   "name": "Parlor Apartments Rockridge",
+   "lage": "Vice City",
    "art": [
     "enterable",
     "residential"
@@ -1052,7 +1120,7 @@
   {
    "id": "g-l193",
    "kat": "g-gebaeude",
-   "name": "Venture Apts South",
+   "name": "Venture Apartments",
    "lage": "Rockridge, Vice City",
    "art": [
     "enterable",
@@ -1180,8 +1248,8 @@
    "art": [
     "enterable"
    ],
-   "x": 1048,
-   "y": 1126.7,
+   "x": 1047.5,
+   "y": 1127.5,
    "county": "vicedale"
   },
   {
@@ -1243,8 +1311,8 @@
     "enterable",
     "office"
    ],
-   "x": 1013.4,
-   "y": 1141.5,
+   "x": 1013.8,
+   "y": 1140.7,
    "county": "vicedale"
   },
   {
@@ -1269,8 +1337,8 @@
     "enterable",
     "residential"
    ],
-   "x": 1038.3,
-   "y": 1154.2,
+   "x": 1037.1,
+   "y": 1153.7,
    "county": "vicedale"
   },
   {
@@ -1282,8 +1350,8 @@
     "enterable",
     "office"
    ],
-   "x": 1054.1,
-   "y": 1147.7,
+   "x": 1054.8,
+   "y": 1148.9,
    "county": "vicedale"
   },
   {
@@ -1397,7 +1465,7 @@
   {
    "id": "g-l240",
    "kat": "g-gebaeude",
-   "name": "Grand Majestic",
+   "name": "Grand Majestic Aparthotel",
    "lage": "Tequesta, Vice City",
    "art": [],
    "x": 987.3,
@@ -1434,6 +1502,18 @@
    ],
    "x": 1009.6,
    "y": 1254.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l253",
+   "kat": "g-gebaeude",
+   "name": "Peacock Bay Luxury Condominiums",
+   "lage": "SW 9th Ave, Peacock Bay, Vice City",
+   "art": [
+    "residential"
+   ],
+   "x": 956.8,
+   "y": 1317.8,
    "county": "vicedale"
   },
   {
@@ -1597,7 +1677,7 @@
   {
    "id": "g-l274",
    "kat": "g-freizeit",
-   "name": "Blimp",
+   "name": "Thicc Herbie",
    "lage": "Maroon Key",
    "art": [
     "blimp"
@@ -1634,8 +1714,8 @@
    "name": "Warehouse",
    "lage": "Kelly County",
    "art": [],
-   "x": 615.9,
-   "y": 906.9,
+   "x": 617.3,
+   "y": 906.3,
    "county": "kelly"
   },
   {
@@ -1833,8 +1913,8 @@
    "art": [
     "utilities"
    ],
-   "x": 434.3,
-   "y": 734.6,
+   "x": 433.1,
+   "y": 742,
    "county": "kelly"
   },
   {
@@ -1871,7 +1951,7 @@
     "enterable"
    ],
    "x": 548.5,
-   "y": 741.2,
+   "y": 740.9,
    "county": "kelly"
   },
   {
@@ -2487,6 +2567,29 @@
    "county": "mariana"
   },
   {
+   "id": "g-l397",
+   "kat": "g-laden",
+   "name": "Pearl Hotel & Restaurant",
+   "lage": "Watson Bay",
+   "art": [
+    "restaurant",
+    "hotel"
+   ],
+   "x": 583.2,
+   "y": 1427.4,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l398",
+   "kat": "g-gebaeude",
+   "name": "Watson Bay Volunteer Fire Rescue",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 583.8,
+   "y": 1442.1,
+   "county": "mariana"
+  },
+  {
    "id": "g-l399",
    "kat": "g-gebaeude",
    "name": "Sugar Mill",
@@ -2663,8 +2766,8 @@
    "lage": "Leaf Links, Vice Beach",
    "art": [],
    "unsicher": true,
-   "x": 1167.6,
-   "y": 860.5,
+   "x": 1169.8,
+   "y": 860.6,
    "county": "vicedale"
   },
   {
@@ -2677,6 +2780,18 @@
    ],
    "x": 1124.4,
    "y": 1071.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l436",
+   "kat": "g-freizeit",
+   "name": "Genesis Harlan Concert Hall",
+   "lage": "Catalan Blvd, Bayside, Vice City",
+   "art": [
+    "leisure"
+   ],
+   "x": 1056.5,
+   "y": 1023.5,
    "county": "vicedale"
   },
   {
@@ -2732,6 +2847,30 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l442",
+   "kat": "g-gebaeude",
+   "name": "Peacock Bay Luxury Condominiums",
+   "lage": "SW 9th Ave, Peacock Bay, Vice City",
+   "art": [
+    "residential"
+   ],
+   "x": 957.4,
+   "y": 1309.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l443",
+   "kat": "g-gebaeude",
+   "name": "Peacock Bay Luxury Condominiums",
+   "lage": "SW 9th Ave, Peacock Bay, Vice City",
+   "art": [
+    "residential"
+   ],
+   "x": 957.4,
+   "y": 1303.1,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l445",
    "kat": "g-freizeit",
    "name": "Presidential Bunker",
@@ -2776,6 +2915,16 @@
    "art": [],
    "x": 1028.2,
    "y": 966.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l451",
+   "kat": "g-gebaeude",
+   "name": "Cappo Appliances",
+   "lage": "Crosstown, Vice City",
+   "art": [],
+   "x": 1030.8,
+   "y": 964.6,
    "county": "vicedale"
   },
   {
@@ -2871,8 +3020,8 @@
    "art": [
     "enterable"
    ],
-   "x": 1274.4,
-   "y": 964,
+   "x": 1273.9,
+   "y": 963.6,
    "county": "vicedale"
   },
   {
@@ -2890,7 +3039,7 @@
   {
    "id": "g-l475",
    "kat": "g-gebaeude",
-   "name": "Bayside Apartments",
+   "name": "Vice City Heights Apartments",
    "lage": "Bayside, Vice City",
    "art": [
     "enterable",
@@ -2920,6 +3069,18 @@
    ],
    "x": 1050.9,
    "y": 923.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l482",
+   "kat": "g-laden",
+   "name": "Bao Hound",
+   "lage": "Stockyard, Vice City",
+   "art": [
+    "retail"
+   ],
+   "x": 1059.8,
+   "y": 915.5,
    "county": "vicedale"
   },
   {
@@ -2975,6 +3136,16 @@
    "art": [],
    "x": 1027,
    "y": 956.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l495",
+   "kat": "g-gebaeude",
+   "name": "Kirkwood Distribution",
+   "lage": "NE 4th Ave, Crosstown, Vice City",
+   "art": [],
+   "x": 1027.1,
+   "y": 959.2,
    "county": "vicedale"
   },
   {
@@ -3095,6 +3266,16 @@
    "county": "kelly"
   },
   {
+   "id": "g-l518",
+   "kat": "g-gebaeude",
+   "name": "Expanse Building",
+   "lage": "Vice Beach",
+   "art": [],
+   "x": 1246,
+   "y": 883,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l522",
    "kat": "g-gebaeude",
    "name": "Suburban",
@@ -3105,13 +3286,35 @@
    "county": "vicedale"
   },
   {
-   "id": "g-l524",
+   "id": "g-l523",
    "kat": "g-gebaeude",
-   "name": "Buckme",
+   "name": "Leonida Point",
    "lage": "Catalan Blvd, Downtown, Vice City",
    "art": [],
-   "x": 1048,
-   "y": 1112.9,
+   "x": 1047.6,
+   "y": 1121.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l524",
+   "kat": "g-gebaeude",
+   "name": "New Quay Plaza",
+   "lage": "Catalan Blvd, Downtown, Vice City",
+   "art": [],
+   "x": 1047,
+   "y": 1113.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l525",
+   "kat": "g-gebaeude",
+   "name": "Leonida National Bank",
+   "lage": "Downtown, Vice City",
+   "art": [
+    "bank"
+   ],
+   "x": 1041.8,
+   "y": 1126.4,
    "county": "vicedale"
   },
   {
@@ -3123,8 +3326,8 @@
     "jail",
     "government"
    ],
-   "x": 580.1,
-   "y": 909,
+   "x": 581.2,
+   "y": 909.9,
    "county": "kelly"
   },
   {
@@ -3355,13 +3558,11 @@
   {
    "id": "g-l567",
    "kat": "g-verkehr",
-   "name": "Marina",
-   "namenlos": true,
+   "name": "Vice City Marina",
    "lage": "Shoreline, Vice City",
    "art": [
     "marina"
    ],
-   "unsicher": true,
    "x": 1081.9,
    "y": 1081,
    "county": "vicedale"
@@ -3515,6 +3716,16 @@
    "county": "kelly"
   },
   {
+   "id": "g-l617",
+   "kat": "g-gebaeude",
+   "name": "Hardware Store",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 578.7,
+   "y": 1436.4,
+   "county": "mariana"
+  },
+  {
    "id": "g-l619",
    "kat": "g-verkehr",
    "name": "Marina",
@@ -3525,6 +3736,26 @@
    ],
    "x": 570.3,
    "y": 1441.9,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l621",
+   "kat": "g-gebaeude",
+   "name": "Watson Bay Emporium",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 585.2,
+   "y": 1430.5,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l622",
+   "kat": "g-gebaeude",
+   "name": "The Parker’s Law Firm of Watson Bay",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 596.9,
+   "y": 1442.9,
    "county": "mariana"
   },
   {
@@ -3597,8 +3828,8 @@
    "art": [
     "utilities"
    ],
-   "x": 434.7,
-   "y": 737.3,
+   "x": 434.5,
+   "y": 737.6,
    "county": "kelly"
   },
   {
@@ -3708,6 +3939,16 @@
    "county": "mariana"
   },
   {
+   "id": "g-l676",
+   "kat": "g-gebaeude",
+   "name": "Mart Nouveau",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1277.9,
+   "y": 987.5,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l677",
    "kat": "g-laden",
    "name": "Cipher Mall",
@@ -3764,8 +4005,8 @@
    "art": [
     "hotel"
    ],
-   "x": 1047,
-   "y": 1106.5,
+   "x": 1045.6,
+   "y": 1105.2,
    "county": "vicedale"
   },
   {
@@ -3901,14 +4142,13 @@
   {
    "id": "g-l702",
    "kat": "g-gebaeude",
-   "name": "Status Auto Resort",
+   "name": "Status Auto Imports",
    "lage": "Crosstown, Vice City",
    "art": [
-    "cardealer",
     "enterable"
    ],
-   "x": 1039.8,
-   "y": 947.1,
+   "x": 1038.2,
+   "y": 947,
    "county": "vicedale"
   },
   {
@@ -4035,16 +4275,26 @@
   {
    "id": "g-l726",
    "kat": "g-laden",
-   "name": "Barber",
-   "namenlos": true,
+   "name": "The Good Place",
    "lage": "Watson Bay",
    "art": [
     "hair",
     "enterable"
    ],
-   "unsicher": true,
-   "x": 590.4,
-   "y": 1437.4,
+   "x": 588.5,
+   "y": 1434.3,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l727",
+   "kat": "g-gebaeude",
+   "name": "Beachie’s Bar",
+   "lage": "Watson Bay",
+   "art": [
+    "bar"
+   ],
+   "x": 585.9,
+   "y": 1431.5,
    "county": "mariana"
   },
   {
@@ -4075,7 +4325,7 @@
   {
    "id": "g-l744",
    "kat": "g-gebaeude",
-   "name": "Archipelago (S)",
+   "name": "Archipelago Apartments (S)",
    "lage": "Bayside, Vice City",
    "art": [
     "enterable"
@@ -4104,7 +4354,7 @@
     "transportation"
    ],
    "unsicher": true,
-   "x": 1054.2,
+   "x": 1053.6,
    "y": 1121,
    "county": "vicedale"
   },
@@ -4191,6 +4441,72 @@
    "county": "mariana"
   },
   {
+   "id": "g-l769",
+   "kat": "g-gebaeude",
+   "name": "Watson Bay Antiques",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 586.2,
+   "y": 1438.2,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l770",
+   "kat": "g-gebaeude",
+   "name": "City Hall & Police Dept",
+   "lage": "Watson Bay",
+   "art": [
+    "police"
+   ],
+   "x": 586.9,
+   "y": 1439.7,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l771",
+   "kat": "g-gebaeude",
+   "name": "Watson Bay Visitor Center",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 584.9,
+   "y": 1436.5,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l772",
+   "kat": "g-laden",
+   "name": "Watson Bay Motel",
+   "lage": "Watson Bay",
+   "art": [
+    "hotel"
+   ],
+   "x": 582.4,
+   "y": 1434.1,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l774",
+   "kat": "g-gebaeude",
+   "name": "Ol’ Smokey’s Seafood Market",
+   "lage": "Watson Bay",
+   "art": [
+    "restaurant"
+   ],
+   "x": 586.8,
+   "y": 1445.8,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l775",
+   "kat": "g-gebaeude",
+   "name": "Go Postal",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 590.9,
+   "y": 1444,
+   "county": "mariana"
+  },
+  {
    "id": "g-l776",
    "kat": "g-gebaeude",
    "name": "Donnie’s Auto Repair",
@@ -4198,6 +4514,51 @@
    "art": [],
    "x": 590.5,
    "y": 1448.3,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l779",
+   "kat": "g-gebaeude",
+   "name": "The Beat",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 580.3,
+   "y": 1438.7,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l780",
+   "kat": "g-gebaeude",
+   "name": "Sandy’s Scoops-???-Birchers Medical Center",
+   "lage": "Watson Bay",
+   "art": [
+    "hospital",
+    "residential"
+   ],
+   "x": 598.8,
+   "y": 1444.6,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l797",
+   "kat": "g-gebaeude",
+   "name": "Bayside Fashion",
+   "lage": "Watson Bay",
+   "art": [
+    "clothes"
+   ],
+   "x": 593.9,
+   "y": 1440.3,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l798",
+   "kat": "g-gebaeude",
+   "name": "Angel Wings Emporium-Deshay’s Classic Cutz",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 594.6,
+   "y": 1441.1,
    "county": "mariana"
   },
   {
@@ -4741,7 +5102,7 @@
    "lage": "Downtown, Vice City",
    "art": [],
    "x": 1005,
-   "y": 1111.4,
+   "y": 1110.6,
    "county": "vicedale"
   },
   {
@@ -4843,12 +5204,11 @@
   {
    "id": "g-l926",
    "kat": "g-freizeit",
-   "name": "Football Stadium?",
+   "name": "Ambrosia Rodeo",
    "lage": "Ambrosia",
    "art": [
     "leisure"
    ],
-   "unsicher": true,
    "x": 773.8,
    "y": 650.8,
    "county": "kelly"
@@ -4903,8 +5263,8 @@
    "name": "Juice Fruit Sign",
    "lage": "Port Gellhorn",
    "art": [],
-   "x": 426.4,
-   "y": 723.9,
+   "x": 426.6,
+   "y": 727,
    "county": "kelly"
   },
   {
@@ -5009,6 +5369,19 @@
    "x": 1003.5,
    "y": 1204.5,
    "county": "vicedale"
+  },
+  {
+   "id": "g-l983",
+   "kat": "g-laden",
+   "name": "Akery Inn",
+   "lage": "Leonida",
+   "art": [
+    "events",
+    "hotel"
+   ],
+   "x": 456.5,
+   "y": 724.9,
+   "county": "kelly"
   },
   {
    "id": "g-l990",
@@ -5162,9 +5535,11 @@
   {
    "id": "g-l1027",
    "kat": "g-gebaeude",
-   "name": "Cabin",
+   "name": "Grayson Motel",
    "lage": "Lummox County",
-   "art": [],
+   "art": [
+    "hotel"
+   ],
    "x": 661.6,
    "y": 346.4,
    "county": "lummox"
@@ -5202,8 +5577,8 @@
    "art": [
     "utilities"
    ],
-   "x": 902.7,
-   "y": 1626.8,
+   "x": 898.6,
+   "y": 1628.4,
    "county": "mariana"
   },
   {
@@ -5308,8 +5683,8 @@
    "art": [
     "transportation"
    ],
-   "x": 1044.6,
-   "y": 1165.9,
+   "x": 1043.9,
+   "y": 1165.4,
    "county": "vicedale"
   },
   {
@@ -5357,18 +5732,6 @@
    "x": 892.8,
    "y": 745.8,
    "county": "kelly"
-  },
-  {
-   "id": "g-l1068",
-   "kat": "g-freizeit",
-   "name": "Bobcat Key",
-   "lage": "Mariana County",
-   "art": [
-    "natural"
-   ],
-   "x": 434.6,
-   "y": 1251,
-   "county": "mariana"
   },
   {
    "id": "g-l1069",
@@ -5584,6 +5947,16 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l1110",
+   "kat": "g-gebaeude",
+   "name": "Ca Ca",
+   "lage": "Vice Decor District, Vice City",
+   "art": [],
+   "x": 1067.3,
+   "y": 861.8,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l1111",
    "kat": "g-freizeit",
    "name": "Kudzu House",
@@ -5700,8 +6073,22 @@
    "art": [
     "enterable"
    ],
-   "x": 1276,
-   "y": 958.4,
+   "x": 1275.9,
+   "y": 957.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l1141",
+   "kat": "g-laden",
+   "name": "Cafe Orquídea Cuban Restaurant",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [
+    "food",
+    "restaurant",
+    "cafe"
+   ],
+   "x": 1269.1,
+   "y": 982,
    "county": "vicedale"
   },
   {
@@ -5737,6 +6124,28 @@
    "x": 553.5,
    "y": 741.7,
    "county": "kelly"
+  },
+  {
+   "id": "g-l1161",
+   "kat": "g-gebaeude",
+   "name": "Pawn",
+   "lage": "Route 1, Key Lento",
+   "art": [
+    "pawn"
+   ],
+   "x": 826.4,
+   "y": 1733.4,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l1174",
+   "kat": "g-gebaeude",
+   "name": "Sunshine Sports Bait & Tackle",
+   "lage": "Route 1, Key Lento",
+   "art": [],
+   "x": 804.6,
+   "y": 1753.3,
+   "county": "mariana"
   },
   {
    "id": "g-l1186",
@@ -5795,8 +6204,20 @@
     "ice",
     "food"
    ],
-   "x": 1281.1,
-   "y": 958.6,
+   "x": 1281.2,
+   "y": 959.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l1225",
+   "kat": "g-gebaeude",
+   "name": "Waves",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [
+    "enterable"
+   ],
+   "x": 1282.8,
+   "y": 959,
    "county": "vicedale"
   },
   {
@@ -5821,8 +6242,8 @@
     "clothes",
     "enterable"
    ],
-   "x": 1279.9,
-   "y": 964.1,
+   "x": 1280.3,
+   "y": 964,
    "county": "vicedale"
   },
   {
@@ -5834,7 +6255,7 @@
     "clothes",
     "enterable"
    ],
-   "x": 1283.4,
+   "x": 1283,
    "y": 964.2,
    "county": "vicedale"
   },
@@ -6359,7 +6780,7 @@
    "lage": "Stockyard, Vice City",
    "art": [],
    "x": 1057.7,
-   "y": 919.7,
+   "y": 918.9,
    "county": "vicedale"
   },
   {
@@ -6500,7 +6921,7 @@
    "id": "g-l1413",
    "kat": "g-verkehr",
    "name": "Bus Stop",
-   "lage": "Ocean Beach, Vice Beach",
+   "lage": "Washington Beach, Vice Beach",
    "art": [
     "bus",
     "transportation"
@@ -6784,8 +7205,8 @@
     "enterable",
     "retail"
    ],
-   "x": 1061.9,
-   "y": 916.6,
+   "x": 1060.4,
+   "y": 916.1,
    "county": "vicedale"
   },
   {
@@ -6826,15 +7247,13 @@
   {
    "id": "g-l1504",
    "kat": "g-laden",
-   "name": "Clothing store",
-   "namenlos": true,
+   "name": "Ferruccio Tucci",
    "lage": "Vice Decor District, Vice City",
    "art": [
     "clothes",
     "enterable",
     "retail"
    ],
-   "unsicher": true,
    "x": 1070.5,
    "y": 871.2,
    "county": "vicedale"
@@ -6855,10 +7274,10 @@
   {
    "id": "g-l1507",
    "kat": "g-freizeit",
-   "name": "Fake Tunnel Mural",
+   "name": "Mural",
    "lage": "Vice Decor District, Vice City",
    "art": [
-    "events"
+    "landmark"
    ],
    "x": 1074.8,
    "y": 876.7,
@@ -7134,6 +7553,16 @@
    "county": "mariana"
   },
   {
+   "id": "g-l1559",
+   "kat": "g-gebaeude",
+   "name": "Lighthouse",
+   "lage": "Mariana County",
+   "art": [],
+   "x": 478.4,
+   "y": 1595.9,
+   "county": "mariana"
+  },
+  {
    "id": "g-l1560",
    "kat": "g-verkehr",
    "name": "Airfield",
@@ -7184,7 +7613,7 @@
   {
    "id": "g-l1565",
    "kat": "g-verkehr",
-   "name": "Airfield",
+   "name": "Private Airfield",
    "lage": "Leonard County",
    "art": [
     "airport"
@@ -7284,7 +7713,7 @@
   {
    "id": "g-l1587",
    "kat": "g-gebaeude",
-   "name": "Hospital",
+   "name": "Brooks Health Care",
    "lage": "Southside, Vice City",
    "art": [
     "hospital",
@@ -7327,8 +7756,8 @@
    "art": [
     "enterable"
    ],
-   "x": 930.7,
-   "y": 1284.5,
+   "x": 930.5,
+   "y": 1280.9,
    "county": "vicedale"
   },
   {
@@ -7601,6 +8030,26 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l1648",
+   "kat": "g-gebaeude",
+   "name": "The Little Downtown Bakery",
+   "lage": "Downtown, Vice City",
+   "art": [],
+   "x": 1016,
+   "y": 1087.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l1652",
+   "kat": "g-gebaeude",
+   "name": "Lucretia Law Group",
+   "lage": "Downtown, Vice City",
+   "art": [],
+   "x": 1040.7,
+   "y": 1076.4,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l1654",
    "kat": "g-parkhaus",
    "name": "Parking Garage",
@@ -7634,6 +8083,18 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l1659",
+   "kat": "g-gebaeude",
+   "name": "Block Books",
+   "lage": "Stockyard, Vice City",
+   "art": [
+    "enterable"
+   ],
+   "x": 1059.1,
+   "y": 909.2,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l1660",
    "kat": "g-gebaeude",
    "name": "Lârss & Elbö",
@@ -7652,8 +8113,8 @@
     "guns",
     "enterable"
    ],
-   "x": 1067.7,
-   "y": 910.4,
+   "x": 1067.9,
+   "y": 909.9,
    "county": "vicedale"
   },
   {
@@ -7726,6 +8187,18 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l1675",
+   "kat": "g-gebaeude",
+   "name": "Ozius Hotel",
+   "lage": "Crosstown, Vice City",
+   "art": [
+    "hotel"
+   ],
+   "x": 1044.7,
+   "y": 941.6,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l1676",
    "kat": "g-verkehr",
    "name": "Redshaw’s Gas & General Store",
@@ -7757,7 +8230,7 @@
     "hotel"
    ],
    "x": 1029.4,
-   "y": 1029,
+   "y": 1028.8,
    "county": "vicedale"
   },
   {
@@ -7782,6 +8255,26 @@
    ],
    "x": 1031.6,
    "y": 1060.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l1701",
+   "kat": "g-gebaeude",
+   "name": "Wiener Club",
+   "lage": "Downtown, Vice City",
+   "art": [],
+   "x": 1035.9,
+   "y": 1076.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l1708",
+   "kat": "g-gebaeude",
+   "name": "SR International Warehouse",
+   "lage": "Salton, Vice City",
+   "art": [],
+   "x": 971.7,
+   "y": 1145.6,
    "county": "vicedale"
   },
   {
@@ -7839,6 +8332,16 @@
    "x": 447.8,
    "y": 698,
    "county": "kelly"
+  },
+  {
+   "id": "g-l1718",
+   "kat": "g-gebaeude",
+   "name": "Pompano Bistro",
+   "lage": "Peacock Bay, Vice City",
+   "art": [],
+   "x": 961.1,
+   "y": 1291.1,
+   "county": "vicedale"
   },
   {
    "id": "g-l1724",
@@ -8150,9 +8653,10 @@
   {
    "id": "g-l1829",
    "kat": "g-freizeit",
-   "name": "Casino",
-   "lage": "Buckskin",
+   "name": "Kowaachobee Hotel & Casino",
+   "lage": "Omega Pkwy, Buckskin",
    "art": [
+    "hotel",
     "leisure"
    ],
    "x": 681.5,
@@ -8636,8 +9140,8 @@
     "transportation"
    ],
    "unsicher": true,
-   "x": 1026.1,
-   "y": 462.8,
+   "x": 1018.4,
+   "y": 464.9,
    "county": "lummox"
   },
   {
@@ -8682,8 +9186,8 @@
    "art": [
     "natural"
    ],
-   "x": 864.2,
-   "y": 317.6,
+   "x": 847.1,
+   "y": 328.5,
    "county": "lummox"
   },
   {
@@ -8788,6 +9292,16 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l1937",
+   "kat": "g-gebaeude",
+   "name": "Pfister Design",
+   "lage": "NE 4th Ave, Crosstown, Vice City",
+   "art": [],
+   "x": 1050.6,
+   "y": 941.5,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l1953",
    "kat": "g-laden",
    "name": "Tequesta Guns & Ammo",
@@ -8838,6 +9352,26 @@
    "county": "lummox"
   },
   {
+   "id": "g-l1997",
+   "kat": "g-gebaeude",
+   "name": "CBA Independent",
+   "lage": "Downtown, Vice City",
+   "art": [],
+   "x": 1008.7,
+   "y": 1108.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l1999",
+   "kat": "g-gebaeude",
+   "name": "Carter Mining Co.",
+   "lage": "Lummox County",
+   "art": [],
+   "x": 698.7,
+   "y": 220.2,
+   "county": "lummox"
+  },
+  {
    "id": "g-l2000",
    "kat": "g-gebaeude",
    "name": "\"Mount Lummox\"",
@@ -8846,6 +9380,40 @@
    "x": 703.6,
    "y": 305.5,
    "county": "lummox"
+  },
+  {
+   "id": "g-l2015",
+   "kat": "g-gebaeude",
+   "name": "Xero Gas Station",
+   "lage": "Hamlet",
+   "art": [
+    "gas"
+   ],
+   "x": 761.1,
+   "y": 1401.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l2016",
+   "kat": "g-gebaeude",
+   "name": "Abandoned Gas Station",
+   "lage": "Hamlet",
+   "art": [
+    "gas"
+   ],
+   "x": 761.7,
+   "y": 1395.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l2018",
+   "kat": "g-gebaeude",
+   "name": "Gil Reynold’s Residence",
+   "lage": "Peacock Estates, Vice City",
+   "art": [],
+   "x": 990.8,
+   "y": 1369.2,
+   "county": "vicedale"
   },
   {
    "id": "g-l2019",
@@ -8988,6 +9556,16 @@
    ],
    "x": 1261.2,
    "y": 1090.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l2098",
+   "kat": "g-gebaeude",
+   "name": "Hamlet City Fire Rescue Department",
+   "lage": "Hamlet",
+   "art": [],
+   "x": 766.8,
+   "y": 1410,
    "county": "vicedale"
   },
   {
@@ -9141,8 +9719,8 @@
    "art": [
     "enterable"
    ],
-   "x": 1274.9,
-   "y": 966.4,
+   "x": 1273.8,
+   "y": 965.4,
    "county": "vicedale"
   },
   {
@@ -9187,19 +9765,19 @@
    "art": [
     "enterable"
    ],
-   "x": 1276.7,
-   "y": 959.2,
+   "x": 1275.4,
+   "y": 959,
    "county": "vicedale"
   },
   {
    "id": "g-l2195",
    "kat": "g-gebaeude",
    "name": "Electrotoke",
-   "lage": "Ocean Beach, Vice Beach",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
    "art": [
     "enterable"
    ],
-   "x": 1275.6,
+   "x": 1274.3,
    "y": 969.8,
    "county": "vicedale"
   },
@@ -9329,8 +9907,8 @@
    "art": [
     "enterable"
    ],
-   "x": 1275,
-   "y": 959.1,
+   "x": 1274.4,
+   "y": 958.9,
    "county": "vicedale"
   },
   {
@@ -9351,8 +9929,8 @@
    "art": [
     "enterable"
    ],
-   "x": 1275.7,
-   "y": 972,
+   "x": 1274.9,
+   "y": 973,
    "county": "vicedale"
   },
   {
@@ -9414,12 +9992,12 @@
    "id": "g-l2265",
    "kat": "g-laden",
    "name": "Fufu",
-   "lage": "Vice Decor District, Vice City",
+   "lage": "Decor District, Vice City",
    "art": [
     "retail"
    ],
-   "x": 1061.9,
-   "y": 867.4,
+   "x": 1061.2,
+   "y": 869.9,
    "county": "vicedale"
   },
   {
@@ -9442,6 +10020,16 @@
    "art": [],
    "x": 952.7,
    "y": 1209.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l2281",
+   "kat": "g-gebaeude",
+   "name": "Driscoll Tower",
+   "lage": "Downtown, Vice City",
+   "art": [],
+   "x": 1024.5,
+   "y": 1113.3,
    "county": "vicedale"
   },
   {
@@ -9938,16 +10526,17 @@
   },
   {
    "id": "g-l2406",
-   "kat": "g-laden",
-   "name": "Guns Aplenty!",
+   "kat": "g-verkehr",
+   "name": "Randy’s Big Gas Mart",
    "lage": "Watson Bay",
    "art": [
+    "gas",
     "guns",
     "enterable",
     "retail"
    ],
-   "x": 601.4,
-   "y": 1439.3,
+   "x": 602.5,
+   "y": 1441.1,
    "county": "mariana"
   },
   {
@@ -10434,14 +11023,14 @@
   {
    "id": "g-l2517",
    "kat": "g-laden",
-   "name": "R",
-   "lage": "Vice Decor District, Vice City",
+   "name": "Roval",
+   "lage": "Decor District, Vice City",
    "art": [
     "enterable",
     "retail"
    ],
-   "x": 1062.2,
-   "y": 870.8,
+   "x": 1060.6,
+   "y": 867.1,
    "county": "vicedale"
   },
   {
@@ -10450,8 +11039,18 @@
    "name": "Infinity Tower",
    "lage": "Vice Decor District, Vice City",
    "art": [],
-   "x": 1056.1,
-   "y": 872.5,
+   "x": 1055.9,
+   "y": 872.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l2519",
+   "kat": "g-gebaeude",
+   "name": "Etna Gallery",
+   "lage": "Vice Decor District, Vice City",
+   "art": [],
+   "x": 1052.1,
+   "y": 874.9,
    "county": "vicedale"
   },
   {
@@ -10745,7 +11344,7 @@
   {
    "id": "g-l2607",
    "kat": "g-gebaeude",
-   "name": "Hamlet Platinum(?) Plaza",
+   "name": "Hamlet Shopping Plaza",
    "lage": "Hamlet",
    "art": [
     "enterable"
@@ -10869,6 +11468,36 @@
    "art": [],
    "x": 1058.8,
    "y": 927.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l2630",
+   "kat": "g-gebaeude",
+   "name": "Stockyard Walls",
+   "lage": "Stockyard, Vice City",
+   "art": [],
+   "x": 1065.4,
+   "y": 917.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l2631",
+   "kat": "g-gebaeude",
+   "name": "The Stockyard Collective",
+   "lage": "Stockyard, Vice City",
+   "art": [],
+   "x": 1066.5,
+   "y": 918.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l2634",
+   "kat": "g-gebaeude",
+   "name": "Creps Inc.",
+   "lage": "Stockyard, Vice City",
+   "art": [],
+   "x": 1066,
+   "y": 896.1,
    "county": "vicedale"
   },
   {
@@ -12080,8 +12709,8 @@
    "art": [
     "parkplatz"
    ],
-   "x": 1042.1,
-   "y": 1120.9,
+   "x": 1040.8,
+   "y": 1121.1,
    "county": "vicedale"
   },
   {
@@ -12344,6 +12973,19 @@
    "unsicher": true,
    "x": 1278.1,
    "y": 997.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l2872",
+   "kat": "g-laden",
+   "name": "Alpha Sports",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [
+    "clothing",
+    "enterable"
+   ],
+   "x": 1270.8,
+   "y": 976.6,
    "county": "vicedale"
   },
   {
@@ -13144,6 +13786,16 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l3100",
+   "kat": "g-gebaeude",
+   "name": "In House",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1071.4,
+   "y": 889.3,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l3102",
    "kat": "g-gebaeude",
    "name": "Construction Site",
@@ -13251,7 +13903,7 @@
    "id": "g-l3112",
    "kat": "g-verkehr",
    "name": "Bus Stop",
-   "lage": "Ocean Beach, Vice Beach",
+   "lage": "Washington Beach, Vice Beach",
    "art": [
     "bus"
    ],
@@ -13281,6 +13933,19 @@
    ],
    "x": 916.1,
    "y": 1332.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l3115",
+   "kat": "g-freizeit",
+   "name": "Gimme All Your Oil",
+   "lage": "Catalan Blvd, Vice Decor District, Vice City",
+   "art": [
+    "sculpture",
+    "landmark"
+   ],
+   "x": 1083.7,
+   "y": 890.2,
    "county": "vicedale"
   },
   {
@@ -13563,8 +14228,8 @@
     "train",
     "transportation"
    ],
-   "x": 343.4,
-   "y": 573.9,
+   "x": 349.5,
+   "y": 601.1,
    "county": "kelly"
   },
   {
@@ -13744,6 +14409,28 @@
    "county": "vicedale"
   },
   {
+   "id": "g-l3226",
+   "kat": "g-gebaeude",
+   "name": "Bull",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1062.3,
+   "y": 869.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l3227",
+   "kat": "g-laden",
+   "name": "Enema",
+   "lage": "Decor District, Vice City",
+   "art": [
+    "retail"
+   ],
+   "x": 1060.1,
+   "y": 869.9,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l3228",
    "kat": "g-laden",
    "name": "Mammacita’s",
@@ -13755,6 +14442,16 @@
    ],
    "x": 1042.9,
    "y": 1144.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l3237",
+   "kat": "g-gebaeude",
+   "name": "Creative Market",
+   "lage": "Vice Decor District, Vice City",
+   "art": [],
+   "x": 1062.8,
+   "y": 875.5,
    "county": "vicedale"
   },
   {
@@ -14066,31 +14763,27 @@
   {
    "id": "g-l3302",
    "kat": "g-laden",
-   "name": "Shoe store",
-   "namenlos": true,
+   "name": "Callus Footwear",
    "lage": "Vice Decor District, Vice City",
    "art": [
     "shoes",
     "enterable",
     "retail"
    ],
-   "unsicher": true,
-   "x": 1073.5,
+   "x": 1074,
    "y": 868.8,
    "county": "vicedale"
   },
   {
    "id": "g-l3303",
    "kat": "g-laden",
-   "name": "Clothing store",
-   "namenlos": true,
+   "name": "This / That",
    "lage": "Vice Decor District, Vice City",
    "art": [
     "clothes",
     "enterable",
     "retail"
    ],
-   "unsicher": true,
    "x": 1071.4,
    "y": 860.1,
    "county": "vicedale"
@@ -14171,8 +14864,8 @@
    "art": [
     "bus"
    ],
-   "x": 1272.9,
-   "y": 956.7,
+   "x": 1272,
+   "y": 957.4,
    "county": "vicedale"
   },
   {
@@ -14364,6 +15057,38 @@
    "county": "kelly"
   },
   {
+   "id": "g-l3359",
+   "kat": "g-gebaeude",
+   "name": "Porcelain Boutique Bathrooms",
+   "lage": "Vice Decor District, Vice City",
+   "art": [
+    "clothes"
+   ],
+   "x": 1083.7,
+   "y": 882.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l3360",
+   "kat": "g-gebaeude",
+   "name": "State Gallery",
+   "lage": "Vice Decor District, Vice City",
+   "art": [],
+   "x": 1091.4,
+   "y": 890.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l3365",
+   "kat": "g-gebaeude",
+   "name": "Hivemind Behavioral Center",
+   "lage": "Vice Decor District, Vice City",
+   "art": [],
+   "x": 1068.5,
+   "y": 889.5,
+   "county": "vicedale"
+  },
+  {
    "id": "g-l3389",
    "kat": "g-gebaeude",
    "name": "Bridge",
@@ -14501,8 +15226,8 @@
    "name": "RES TRADE PAINT",
    "lage": "La Perle, Vice City",
    "art": [],
-   "x": 999.6,
-   "y": 967,
+   "x": 997.7,
+   "y": 972.4,
    "county": "vicedale"
   },
   {
@@ -14726,6 +15451,16 @@
    "county": "mariana"
   },
   {
+   "id": "g-l3579",
+   "kat": "g-gebaeude",
+   "name": "Moreau Watch Tower",
+   "lage": "Moreau",
+   "art": [],
+   "x": 708.9,
+   "y": 302.7,
+   "county": "lummox"
+  },
+  {
    "id": "g-l3583",
    "kat": "g-gebaeude",
    "name": "Cellerica Campus",
@@ -14734,6 +15469,18 @@
    "x": 965.6,
    "y": 823.1,
    "county": "leonard"
+  },
+  {
+   "id": "g-l3587",
+   "kat": "g-gebaeude",
+   "name": "Plaza Island Motel",
+   "lage": "Watson Bay",
+   "art": [
+    "hotel"
+   ],
+   "x": 572.2,
+   "y": 1416.2,
+   "county": "mariana"
   },
   {
    "id": "g-l3595",
@@ -14745,6 +15492,28 @@
    ],
    "x": 566.8,
    "y": 1424.1,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l3596",
+   "kat": "g-gebaeude",
+   "name": "Mini Mart",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 570.1,
+   "y": 1421.5,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l3597",
+   "kat": "g-gebaeude",
+   "name": "Paul Fisher & Sons Seafood",
+   "lage": "Watson Bay",
+   "art": [
+    "restaurant"
+   ],
+   "x": 568.6,
+   "y": 1418.6,
    "county": "mariana"
   },
   {
@@ -15026,45 +15795,39 @@
   {
    "id": "g-l3745",
    "kat": "g-laden",
-   "name": "Food",
-   "namenlos": true,
+   "name": "Sipster",
    "lage": "Decor District, Vice City",
    "art": [
     "food",
     "restaurant"
    ],
-   "unsicher": true,
-   "x": 1063.1,
-   "y": 862.3,
+   "x": 1061.6,
+   "y": 861.3,
    "county": "vicedale"
   },
   {
    "id": "g-l3746",
    "kat": "g-laden",
-   "name": "Food",
-   "namenlos": true,
+   "name": "Vice Fine Art",
    "lage": "Decor District, Vice City",
    "art": [
     "food",
     "restaurant"
    ],
-   "unsicher": true,
-   "x": 1067.3,
-   "y": 861.9,
+   "x": 1066.4,
+   "y": 861.5,
    "county": "vicedale"
   },
   {
    "id": "g-l3747",
    "kat": "g-laden",
-   "name": "Clothing store",
-   "namenlos": true,
+   "name": "Nola",
    "lage": "Decor District, Vice City",
    "art": [
     "clothes"
    ],
-   "unsicher": true,
-   "x": 1070.7,
-   "y": 875.5,
+   "x": 1070.9,
+   "y": 875.2,
    "county": "vicedale"
   },
   {
@@ -15123,7 +15886,7 @@
    "id": "g-l3754",
    "kat": "g-freizeit",
    "name": "The Monument of Leonidan Supremacy",
-   "lage": "Leonida",
+   "lage": "Kelly County",
    "art": [
     "sculpture"
    ],
@@ -15133,10 +15896,12 @@
   },
   {
    "id": "g-l3757",
-   "kat": "g-gebaeude",
-   "name": "Sculpture",
+   "kat": "g-freizeit",
+   "name": "Fatal Incursion Plaque",
    "lage": "Key Lento",
-   "art": [],
+   "art": [
+    "sculpture"
+   ],
    "x": 748.9,
    "y": 1793.1,
    "county": "mariana"
@@ -15447,6 +16212,18 @@
    "county": "lummox"
   },
   {
+   "id": "g-l3801",
+   "kat": "g-gebaeude",
+   "name": "Derelict Gas Station",
+   "lage": "Buck Creek",
+   "art": [
+    "gas"
+   ],
+   "x": 757.6,
+   "y": 280.6,
+   "county": "lummox"
+  },
+  {
    "id": "g-l3804",
    "kat": "g-gebaeude",
    "name": "Capri’s Corked Wines",
@@ -15503,7 +16280,7 @@
   {
    "id": "g-l3809",
    "kat": "g-gebaeude",
-   "name": "Stone Hill Cafe Shop",
+   "name": "Stone Hill Cafe Shop (abandoned)",
    "lage": "Grayson",
    "art": [
     "cafe"
@@ -15594,6 +16371,36 @@
    ],
    "x": 773.2,
    "y": 387.2,
+   "county": "lummox"
+  },
+  {
+   "id": "g-l3819",
+   "kat": "g-gebaeude",
+   "name": "Kalaga Watch Tower",
+   "lage": "Lummox County",
+   "art": [],
+   "x": 784.2,
+   "y": 372.2,
+   "county": "lummox"
+  },
+  {
+   "id": "g-l3820",
+   "kat": "g-gebaeude",
+   "name": "Stone Hills Watch Tower",
+   "lage": "Lummox County",
+   "art": [],
+   "x": 662.1,
+   "y": 428.7,
+   "county": "lummox"
+  },
+  {
+   "id": "g-l3821",
+   "kat": "g-gebaeude",
+   "name": "Switchback Watch Tower",
+   "lage": "Lummox County",
+   "art": [],
+   "x": 835,
+   "y": 455.3,
    "county": "lummox"
   },
   {
@@ -16140,8 +16947,8 @@
     "vendor",
     "restaurant"
    ],
-   "x": 991.9,
-   "y": 1081.2,
+   "x": 991.8,
+   "y": 1081.3,
    "county": "vicedale"
   },
   {
@@ -16354,8 +17161,8 @@
    "name": "Bobcat Creek",
    "lage": "Mariana County",
    "art": [],
-   "x": 495.4,
-   "y": 1369.3,
+   "x": 496.4,
+   "y": 1367.3,
    "county": "mariana"
   },
   {
@@ -16406,6 +17213,18 @@
    "art": [],
    "x": 1048.3,
    "y": 608.3,
+   "county": "leonard"
+  },
+  {
+   "id": "g-l4479",
+   "kat": "g-gebaeude",
+   "name": "Chariot Hotel and Resort",
+   "lage": "Waning Sands",
+   "art": [
+    "hotel"
+   ],
+   "x": 1044.2,
+   "y": 600.4,
    "county": "leonard"
   },
   {
@@ -16463,6 +17282,62 @@
    "county": "mariana"
   },
   {
+   "id": "g-l4490",
+   "kat": "g-gebaeude",
+   "name": "Shorefront",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 579.9,
+   "y": 1430.1,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l4497",
+   "kat": "g-gebaeude",
+   "name": "Tiptop Seafood",
+   "lage": "Watson Bay",
+   "art": [
+    "restaurant"
+   ],
+   "x": 610.9,
+   "y": 1442.4,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l4510",
+   "kat": "g-gebaeude",
+   "name": "The Flying Fish Cafe",
+   "lage": "Watson Bay",
+   "art": [
+    "cafe"
+   ],
+   "x": 614.6,
+   "y": 1440.2,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l4518",
+   "kat": "g-gebaeude",
+   "name": "Stiff Tips Pizzeria",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 634.9,
+   "y": 1432.4,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l4577",
+   "kat": "g-gebaeude",
+   "name": "Bassrivers Seafood Market",
+   "lage": "Watson Bay",
+   "art": [
+    "restaurant"
+   ],
+   "x": 564.1,
+   "y": 1414.1,
+   "county": "mariana"
+  },
+  {
    "id": "g-l4585",
    "kat": "g-gebaeude",
    "name": "Sloppy Molly’s",
@@ -16490,6 +17365,38 @@
    "art": [],
    "x": 730.1,
    "y": 1380.3,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l4598",
+   "kat": "g-gebaeude",
+   "name": "Poppers Convenience Store",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 592.9,
+   "y": 1445.3,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l4599",
+   "kat": "g-gebaeude",
+   "name": "Antiques",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 589.9,
+   "y": 1441.8,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l4602",
+   "kat": "g-freizeit",
+   "name": "Fingerpost",
+   "lage": "Permit Keys",
+   "art": [
+    "curiosity"
+   ],
+   "x": 487.4,
+   "y": 1731.8,
    "county": "mariana"
   },
   {
@@ -16593,6 +17500,16 @@
    "x": 959.8,
    "y": 801.4,
    "county": "leonard"
+  },
+  {
+   "id": "g-l4648",
+   "kat": "g-gebaeude",
+   "name": "The Edgy Veggie",
+   "lage": "Downtown, Vice City",
+   "art": [],
+   "x": 1002.6,
+   "y": 1082.4,
+   "county": "vicedale"
   },
   {
    "id": "g-l4657",
@@ -16746,6 +17663,106 @@
    "art": [],
    "x": 1006.7,
    "y": 1160.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l4686",
+   "kat": "g-gebaeude",
+   "name": "Williams + Whittaker",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1056.6,
+   "y": 883.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l4687",
+   "kat": "g-gebaeude",
+   "name": "Immaginazione Customized Italian Interiors",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1056.2,
+   "y": 879.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l4688",
+   "kat": "g-gebaeude",
+   "name": "Vice Decor District Optometrist",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1051.8,
+   "y": 880.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l4689",
+   "kat": "g-gebaeude",
+   "name": "U.S. National Mail Service",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1071.3,
+   "y": 880.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l4690",
+   "kat": "g-gebaeude",
+   "name": "Blaguers",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1075.6,
+   "y": 880.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l4691",
+   "kat": "g-gebaeude",
+   "name": "Irradiate",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1082.6,
+   "y": 874.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l4693",
+   "kat": "g-gebaeude",
+   "name": "Palazzo",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1083.3,
+   "y": 885.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l4694",
+   "kat": "g-gebaeude",
+   "name": "For Rent",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1061.1,
+   "y": 884.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l4695",
+   "kat": "g-gebaeude",
+   "name": "Floozi",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1061.9,
+   "y": 880.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l4696",
+   "kat": "g-gebaeude",
+   "name": "Vangelico",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1067.3,
+   "y": 866.2,
    "county": "vicedale"
   },
   {
@@ -16917,6 +17934,18 @@
    "county": "lummox"
   },
   {
+   "id": "g-l4794",
+   "kat": "g-gebaeude",
+   "name": "Redshaw’s Gas Station",
+   "lage": "Lummox County",
+   "art": [
+    "gas"
+   ],
+   "x": 775,
+   "y": 384.6,
+   "county": "lummox"
+  },
+  {
    "id": "g-l4795",
    "kat": "g-laden",
    "name": "Romeo Cole",
@@ -17002,6 +18031,16 @@
    "art": [],
    "x": 444.1,
    "y": 1731.1,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l4805",
+   "kat": "g-gebaeude",
+   "name": "Strip Mall",
+   "lage": "Southwind",
+   "art": [],
+   "x": 440.5,
+   "y": 1738.4,
    "county": "mariana"
   },
   {
@@ -17607,8 +18646,8 @@
    "name": "Fenestra Plaza",
    "lage": "Tequesta, Vice City",
    "art": [],
-   "x": 1031.5,
-   "y": 1191.7,
+   "x": 1031.6,
+   "y": 1191.3,
    "county": "vicedale"
   },
   {
@@ -17814,8 +18853,8 @@
    "art": [
     "clothes"
    ],
-   "x": 1277.8,
-   "y": 959.2,
+   "x": 1277.3,
+   "y": 959.1,
    "county": "vicedale"
   },
   {
@@ -18057,7 +19096,7 @@
    "id": "g-l4928",
    "kat": "g-gebaeude",
    "name": "Misty’s Boutique",
-   "lage": "",
+   "lage": "Ocean Beach, Vice Beach",
    "art": [
     "clothes"
    ],
@@ -18758,6 +19797,1618 @@
    "x": 1271.5,
    "y": 988.2,
    "county": "vicedale"
+  },
+  {
+   "id": "g-l5010",
+   "kat": "g-gebaeude",
+   "name": "Buddy’s Auto Scrap",
+   "lage": "Balsero, Vice City",
+   "art": [],
+   "x": 838,
+   "y": 1033.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5067",
+   "kat": "g-gebaeude",
+   "name": "The Prawn Shop",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1271.3,
+   "y": 985.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5068",
+   "kat": "g-gebaeude",
+   "name": "For Rent",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1270,
+   "y": 985.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5069",
+   "kat": "g-gebaeude",
+   "name": "Marian’s Fashion",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [
+    "clothes"
+   ],
+   "x": 1269.4,
+   "y": 985.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5070",
+   "kat": "g-gebaeude",
+   "name": "Salon Celosa Hair & Nail",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1268.9,
+   "y": 985.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5072",
+   "kat": "g-gebaeude",
+   "name": "Bunditos",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1276.3,
+   "y": 994.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5073",
+   "kat": "g-gebaeude",
+   "name": "Casa de Empeño",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1276.3,
+   "y": 993.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5074",
+   "kat": "g-gebaeude",
+   "name": "Fuki Japanese Buffet",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1276.3,
+   "y": 992.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5075",
+   "kat": "g-gebaeude",
+   "name": "Mantra Tattoo",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1276.3,
+   "y": 992.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5076",
+   "kat": "g-gebaeude",
+   "name": "Pawn Shop",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [
+    "pawn"
+   ],
+   "x": 1276.3,
+   "y": 991.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5077",
+   "kat": "g-gebaeude",
+   "name": "Vice Gifts",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1276.3,
+   "y": 991,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5078",
+   "kat": "g-gebaeude",
+   "name": "The Happy Hippy",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1276.3,
+   "y": 990.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5079",
+   "kat": "g-gebaeude",
+   "name": "Ocean Beach Souvenirs & Gifts",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1276.3,
+   "y": 989.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5080",
+   "kat": "g-gebaeude",
+   "name": "Daily Grind Coffee House",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [
+    "cafe"
+   ],
+   "x": 1276.3,
+   "y": 989,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5081",
+   "kat": "g-gebaeude",
+   "name": "ShoreFront",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1275.8,
+   "y": 980.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5082",
+   "kat": "g-gebaeude",
+   "name": "Fahringer Building",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1270.6,
+   "y": 981.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5083",
+   "kat": "g-gebaeude",
+   "name": "Out of Towners",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1271.4,
+   "y": 982.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5084",
+   "kat": "g-gebaeude",
+   "name": "Pizza This",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [
+    "restaurant"
+   ],
+   "x": 1270.3,
+   "y": 982.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5085",
+   "kat": "g-gebaeude",
+   "name": "Thigh Pit",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1271.4,
+   "y": 980.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5086",
+   "kat": "g-gebaeude",
+   "name": "Digital Den",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1271.3,
+   "y": 979.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5087",
+   "kat": "g-gebaeude",
+   "name": "Escalera Rent-a-Car",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1271.2,
+   "y": 978.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5088",
+   "kat": "g-gebaeude",
+   "name": "Paragon Tattoo",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1271.2,
+   "y": 978.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5089",
+   "kat": "g-gebaeude",
+   "name": "Doodads",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1271.2,
+   "y": 977.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5090",
+   "kat": "g-gebaeude",
+   "name": "Cluckin’ Bell",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1270.8,
+   "y": 974.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5091",
+   "kat": "g-gebaeude",
+   "name": "Luna",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1270.6,
+   "y": 972.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5092",
+   "kat": "g-gebaeude",
+   "name": "Kaimana Surf & Skate Shop",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1269.6,
+   "y": 972.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5093",
+   "kat": "g-gebaeude",
+   "name": "Void",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1268.4,
+   "y": 972.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5094",
+   "kat": "g-gebaeude",
+   "name": "Big Smoke Cigar Co.",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1267.3,
+   "y": 973.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5095",
+   "kat": "g-gebaeude",
+   "name": "Piesces Fish Restaurant",
+   "lage": "Vice Beach",
+   "art": [
+    "restaurant"
+   ],
+   "x": 1263.9,
+   "y": 923.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5096",
+   "kat": "g-gebaeude",
+   "name": "Injury Attorney",
+   "lage": "Vice Beach",
+   "art": [],
+   "x": 1263.4,
+   "y": 922.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5098",
+   "kat": "g-gebaeude",
+   "name": "Deandra’s Beauty Salon & Spa",
+   "lage": "Cicada Ave, Hamlet",
+   "art": [],
+   "x": 832,
+   "y": 1420.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5099",
+   "kat": "g-gebaeude",
+   "name": "Hangout Dry Cleaners",
+   "lage": "Cicada Ave, Hamlet",
+   "art": [],
+   "x": 831.4,
+   "y": 1420.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5100",
+   "kat": "g-gebaeude",
+   "name": "Mariana’s Cafeterial",
+   "lage": "Cicada Ave, Hamlet",
+   "art": [],
+   "x": 830.9,
+   "y": 1420.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5101",
+   "kat": "g-gebaeude",
+   "name": "Caminos Associates",
+   "lage": "Cicada Ave, Hamlet",
+   "art": [],
+   "x": 830.9,
+   "y": 1419.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5102",
+   "kat": "g-gebaeude",
+   "name": "Zekes Gadgets",
+   "lage": "Cicada Ave, Hamlet",
+   "art": [],
+   "x": 830.9,
+   "y": 1418.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5103",
+   "kat": "g-gebaeude",
+   "name": "Joyería Empeños",
+   "lage": "Cicada Ave, Hamlet",
+   "art": [],
+   "x": 831,
+   "y": 1418.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5104",
+   "kat": "g-gebaeude",
+   "name": "Al’s Food Store",
+   "lage": "Cicada Ave, Hamlet",
+   "art": [],
+   "x": 831,
+   "y": 1417.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5111",
+   "kat": "g-laden",
+   "name": "Crossroads Inn",
+   "lage": "Buckskin",
+   "art": [
+    "hotel"
+   ],
+   "x": 731.5,
+   "y": 1020.3,
+   "county": "kelly"
+  },
+  {
+   "id": "g-l5112",
+   "kat": "g-gebaeude",
+   "name": "National Coast Guard",
+   "lage": "Kelly County",
+   "art": [],
+   "x": 325.4,
+   "y": 896.5,
+   "county": "kelly"
+  },
+  {
+   "id": "g-l5113",
+   "kat": "g-gebaeude",
+   "name": "Xero Gas Station",
+   "lage": "Omega Pkwy, Buckskin",
+   "art": [
+    "gas"
+   ],
+   "x": 725,
+   "y": 1019.8,
+   "county": "kelly"
+  },
+  {
+   "id": "g-l5114",
+   "kat": "g-gebaeude",
+   "name": "Big Joe’s Auto Glow",
+   "lage": "Ambrosia",
+   "art": [],
+   "x": 816.5,
+   "y": 679,
+   "county": "kelly"
+  },
+  {
+   "id": "g-l5115",
+   "kat": "g-gebaeude",
+   "name": "Fashion Flare",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [
+    "clothes"
+   ],
+   "x": 1274.4,
+   "y": 970.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5116",
+   "kat": "g-gebaeude",
+   "name": "City Digital",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1274.1,
+   "y": 968.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5117",
+   "kat": "g-gebaeude",
+   "name": "Beach Fashion",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [
+    "clothes"
+   ],
+   "x": 1274,
+   "y": 968.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5118",
+   "kat": "g-gebaeude",
+   "name": "Dream Shoes",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [
+    "shoes"
+   ],
+   "x": 1270.6,
+   "y": 969.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5119",
+   "kat": "g-gebaeude",
+   "name": "Dentist",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1270.6,
+   "y": 968.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5120",
+   "kat": "g-gebaeude",
+   "name": "Vice Fried Chicken",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1270.5,
+   "y": 967.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5121",
+   "kat": "g-gebaeude",
+   "name": "Shameless Plugs",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1270.5,
+   "y": 966.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5122",
+   "kat": "g-gebaeude",
+   "name": "Pagonis",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1276.4,
+   "y": 963.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5123",
+   "kat": "g-gebaeude",
+   "name": "Ed’s Pizza",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [
+    "restaurant"
+   ],
+   "x": 1278.7,
+   "y": 959.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5124",
+   "kat": "g-gebaeude",
+   "name": "Play",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1279.5,
+   "y": 959.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5125",
+   "kat": "g-gebaeude",
+   "name": "The Dock",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1280.2,
+   "y": 959.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5126",
+   "kat": "g-gebaeude",
+   "name": "Overboard Board Game Cafe",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [
+    "cafe"
+   ],
+   "x": 1279.1,
+   "y": 963.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5127",
+   "kat": "g-gebaeude",
+   "name": "Faba Falafel",
+   "lage": "Thompson Ave, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1274.4,
+   "y": 957.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5128",
+   "kat": "g-gebaeude",
+   "name": "El Cubano Café",
+   "lage": "Ocean Beach, Vice Beach",
+   "art": [
+    "cafe"
+   ],
+   "x": 1274.6,
+   "y": 955.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5129",
+   "kat": "g-laden",
+   "name": "One Stop Liquor",
+   "lage": "Barlow St, Ocean Beach, Vice Beach",
+   "art": [
+    "liquor"
+   ],
+   "x": 1277,
+   "y": 955.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5130",
+   "kat": "g-gebaeude",
+   "name": "Rinkydink",
+   "lage": "Barlow St, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1278.1,
+   "y": 955.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5131",
+   "kat": "g-gebaeude",
+   "name": "Sunsetters",
+   "lage": "Barlow St, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1279.3,
+   "y": 955,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5132",
+   "kat": "g-gebaeude",
+   "name": "Dystopia Gallery",
+   "lage": "Barlow St, Ocean Beach, Vice Beach",
+   "art": [],
+   "x": 1280.4,
+   "y": 954.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5133",
+   "kat": "g-gebaeude",
+   "name": "Cafe Doppio",
+   "lage": "Barlow St, Ocean Beach, Vice Beach",
+   "art": [
+    "cafe"
+   ],
+   "x": 1281.6,
+   "y": 954.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5134",
+   "kat": "g-freizeit",
+   "name": "Pixel Fountain",
+   "lage": "Tequesta",
+   "art": [
+    "sculpture"
+   ],
+   "x": 1018.4,
+   "y": 1185.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5135",
+   "kat": "g-freizeit",
+   "name": "Large Lure",
+   "lage": "Ocean Beach",
+   "art": [
+    "sculpture"
+   ],
+   "x": 1254.7,
+   "y": 1128.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5136",
+   "kat": "g-gebaeude",
+   "name": "Water Tower",
+   "lage": "Emerald Springs",
+   "art": [],
+   "x": 705.8,
+   "y": 815,
+   "county": "kelly"
+  },
+  {
+   "id": "g-l5137",
+   "kat": "g-gebaeude",
+   "name": "Leonida Industrial Services",
+   "lage": "Mariana County",
+   "art": [],
+   "x": 603,
+   "y": 1238,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l5138",
+   "kat": "g-freizeit",
+   "name": "Vice Noveltease",
+   "lage": "Decor District, Vice City",
+   "art": [
+    "enterable",
+    "events"
+   ],
+   "x": 1075.7,
+   "y": 889.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5139",
+   "kat": "g-gebaeude",
+   "name": "Rulo",
+   "lage": "Stockyard, Vice City",
+   "art": [],
+   "x": 1056,
+   "y": 921.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5140",
+   "kat": "g-laden",
+   "name": "Fresco",
+   "lage": "Stockyard, Vice City",
+   "art": [
+    "food",
+    "restaurant"
+   ],
+   "x": 1059.9,
+   "y": 921.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5145",
+   "kat": "g-gebaeude",
+   "name": "Spiral Cafe",
+   "lage": "Stockyard, Vice City",
+   "art": [
+    "cafe"
+   ],
+   "x": 1063.9,
+   "y": 909.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5146",
+   "kat": "g-gebaeude",
+   "name": "Arrest Records",
+   "lage": "Stockyard, Vice City",
+   "art": [],
+   "x": 1060.4,
+   "y": 903.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5147",
+   "kat": "g-gebaeude",
+   "name": "Hurricane",
+   "lage": "Stockyard, Vice City",
+   "art": [],
+   "x": 1060.9,
+   "y": 902.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5148",
+   "kat": "g-gebaeude",
+   "name": "Behind Bars",
+   "lage": "Stockyard, Vice City",
+   "art": [],
+   "x": 1061,
+   "y": 902.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5149",
+   "kat": "g-gebaeude",
+   "name": "Rosa’s Cocktail Bar",
+   "lage": "Stockyard, Vice City",
+   "art": [
+    "bar"
+   ],
+   "x": 1061,
+   "y": 901.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5150",
+   "kat": "g-gebaeude",
+   "name": "Palate Events Catering",
+   "lage": "Stockyard, Vice City",
+   "art": [],
+   "x": 1061.4,
+   "y": 900.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5151",
+   "kat": "g-gebaeude",
+   "name": "Slab",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1068.6,
+   "y": 885.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5152",
+   "kat": "g-gebaeude",
+   "name": "Sand Castle",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1069.3,
+   "y": 886,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5153",
+   "kat": "g-gebaeude",
+   "name": "Ripley",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1070.3,
+   "y": 886,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5154",
+   "kat": "g-gebaeude",
+   "name": "Broker",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1071.4,
+   "y": 886,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5155",
+   "kat": "g-gebaeude",
+   "name": "Doodlesack Graphic Design",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1072.1,
+   "y": 888.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5156",
+   "kat": "g-gebaeude",
+   "name": "Del Perro",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1077.3,
+   "y": 885.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5157",
+   "kat": "g-gebaeude",
+   "name": "Yeti",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1079.4,
+   "y": 884.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5158",
+   "kat": "g-gebaeude",
+   "name": "Dimlit Designer Lighting",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1082,
+   "y": 879.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5159",
+   "kat": "g-gebaeude",
+   "name": "Kanu Kanu Furniture",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1081.6,
+   "y": 872.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5160",
+   "kat": "g-gebaeude",
+   "name": "Novella",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1081.5,
+   "y": 871,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5161",
+   "kat": "g-gebaeude",
+   "name": "Giles Hunt Creative Arts Center",
+   "lage": "",
+   "art": [],
+   "x": 1081.4,
+   "y": 865.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5162",
+   "kat": "g-gebaeude",
+   "name": "Imogen’s Whisper",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1080.3,
+   "y": 864.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5163",
+   "kat": "g-gebaeude",
+   "name": "Hello Vice City",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1079.8,
+   "y": 861.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5164",
+   "kat": "g-gebaeude",
+   "name": "Mangia Italian Dining",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1079.5,
+   "y": 859.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5165",
+   "kat": "g-gebaeude",
+   "name": "Süperfluous Store",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1079.6,
+   "y": 857.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5166",
+   "kat": "g-gebaeude",
+   "name": "Eve Tanner",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1076.2,
+   "y": 860.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5167",
+   "kat": "g-gebaeude",
+   "name": "Gussét",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1075.1,
+   "y": 859.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5168",
+   "kat": "g-gebaeude",
+   "name": "TSLC",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1074.3,
+   "y": 859.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5169",
+   "kat": "g-gebaeude",
+   "name": "Cimicino",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1073.3,
+   "y": 860,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5170",
+   "kat": "g-gebaeude",
+   "name": "Andrius",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1070.4,
+   "y": 860.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5171",
+   "kat": "g-gebaeude",
+   "name": "WYWH Craft and Bakery",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1069.3,
+   "y": 860.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5172",
+   "kat": "g-gebaeude",
+   "name": "Rimmers",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1065.4,
+   "y": 861.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5173",
+   "kat": "g-gebaeude",
+   "name": "Wags to Riches",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1063.6,
+   "y": 861.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5174",
+   "kat": "g-gebaeude",
+   "name": "Coiro",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1062.5,
+   "y": 861.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5175",
+   "kat": "g-gebaeude",
+   "name": "Naxos",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1059.5,
+   "y": 861.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5176",
+   "kat": "g-gebaeude",
+   "name": "Val-de-Grace",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1059.5,
+   "y": 866.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5177",
+   "kat": "g-gebaeude",
+   "name": "Pendulus",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1061.6,
+   "y": 867,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5178",
+   "kat": "g-gebaeude",
+   "name": "de Koch",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1062.6,
+   "y": 866.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5179",
+   "kat": "g-gebaeude",
+   "name": "Perseus",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1063.9,
+   "y": 866.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5180",
+   "kat": "g-gebaeude",
+   "name": "Kronos",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1065.2,
+   "y": 866.6,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5181",
+   "kat": "g-gebaeude",
+   "name": "Guido Zenitalia",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1064.8,
+   "y": 869.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5182",
+   "kat": "g-gebaeude",
+   "name": "Santo Capra",
+   "lage": "",
+   "art": [],
+   "x": 1063.2,
+   "y": 869.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5183",
+   "kat": "g-gebaeude",
+   "name": "Blanc & Giroud",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1066.4,
+   "y": 869.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5184",
+   "kat": "g-gebaeude",
+   "name": "Le Chien",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1067.9,
+   "y": 869.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5185",
+   "kat": "g-gebaeude",
+   "name": "Quincy Biro",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1066.3,
+   "y": 866.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5186",
+   "kat": "g-gebaeude",
+   "name": "Ushero",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1070,
+   "y": 865.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5187",
+   "kat": "g-gebaeude",
+   "name": "Rossi",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1072.4,
+   "y": 865.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5188",
+   "kat": "g-gebaeude",
+   "name": "Judith Mantovani",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1074,
+   "y": 865.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5189",
+   "kat": "g-gebaeude",
+   "name": "Anna Ackles",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1076.7,
+   "y": 865.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5190",
+   "kat": "g-gebaeude",
+   "name": "Sessanta Nove",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1077.1,
+   "y": 868.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5191",
+   "kat": "g-gebaeude",
+   "name": "Didiersachs",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1076.3,
+   "y": 868.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5192",
+   "kat": "g-gebaeude",
+   "name": "Tim Vapid",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1075.2,
+   "y": 868.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5193",
+   "kat": "g-gebaeude",
+   "name": "Flying Bravo",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1072.4,
+   "y": 868.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5194",
+   "kat": "g-gebaeude",
+   "name": "Têtes à Claques",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1070.3,
+   "y": 869.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5195",
+   "kat": "g-gebaeude",
+   "name": "Gaulle",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1071.6,
+   "y": 871.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5196",
+   "kat": "g-gebaeude",
+   "name": "Aiongold",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1072.7,
+   "y": 871.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5197",
+   "kat": "g-gebaeude",
+   "name": "Crowex",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1073.8,
+   "y": 872.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5198",
+   "kat": "g-gebaeude",
+   "name": "Île de Stylo",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1073,
+   "y": 873.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5199",
+   "kat": "g-gebaeude",
+   "name": "Winfrey Castiglione",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1070,
+   "y": 875.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5200",
+   "kat": "g-gebaeude",
+   "name": "Brandwagon",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1068.8,
+   "y": 875.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5201",
+   "kat": "g-gebaeude",
+   "name": "Cazzotto Espresso Bar",
+   "lage": "Decor District, Vice City",
+   "art": [
+    "bar"
+   ],
+   "x": 1066.4,
+   "y": 874,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5202",
+   "kat": "g-gebaeude",
+   "name": "Coil",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1078.1,
+   "y": 880.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5203",
+   "kat": "g-gebaeude",
+   "name": "Crespi Italia",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1077.7,
+   "y": 876.5,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5204",
+   "kat": "g-gebaeude",
+   "name": "Vontasha Cherie",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1065.5,
+   "y": 882.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5205",
+   "kat": "g-gebaeude",
+   "name": "Bargueño",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1060.7,
+   "y": 881.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5206",
+   "kat": "g-gebaeude",
+   "name": "Slinger",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1060.9,
+   "y": 883.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5207",
+   "kat": "g-gebaeude",
+   "name": "Wendy Hart Liberty City",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1060.9,
+   "y": 883.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5208",
+   "kat": "g-gebaeude",
+   "name": "Mezzasega",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1061,
+   "y": 884.3,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5210",
+   "kat": "g-gebaeude",
+   "name": "Moretti Homes",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1057,
+   "y": 882.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5212",
+   "kat": "g-gebaeude",
+   "name": "Sebastian Dix",
+   "lage": "Decor District, Vice City",
+   "art": [],
+   "x": 1059.9,
+   "y": 871.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5216",
+   "kat": "g-gebaeude",
+   "name": "Spicy Mermaid",
+   "lage": "Downtown, Vice City",
+   "art": [],
+   "x": 1048.6,
+   "y": 1118.8,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5217",
+   "kat": "g-gebaeude",
+   "name": "Bartons Department Store",
+   "lage": "Downtown, Vice City",
+   "art": [],
+   "x": 1037.4,
+   "y": 1114.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5218",
+   "kat": "g-gebaeude",
+   "name": "Sun International Mall",
+   "lage": "Downtown, Vice City",
+   "art": [],
+   "x": 1029.3,
+   "y": 1107.9,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5220",
+   "kat": "g-gebaeude",
+   "name": "Emerald Springs Ranch",
+   "lage": "Emerald Springs",
+   "art": [],
+   "x": 715.4,
+   "y": 851.9,
+   "county": "kelly"
+  },
+  {
+   "id": "g-l5222",
+   "kat": "g-gebaeude",
+   "name": "Waterfall",
+   "lage": "Lummox County",
+   "art": [],
+   "x": 861.3,
+   "y": 319.4,
+   "county": "lummox"
+  },
+  {
+   "id": "g-l5223",
+   "kat": "g-freizeit",
+   "name": "Beach Party Site",
+   "lage": "Permit Keys",
+   "art": [
+    "curiosity"
+   ],
+   "x": 493.1,
+   "y": 1724.3,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l5224",
+   "kat": "g-freizeit",
+   "name": "Fake Tunnel Mural",
+   "lage": "NE 17th St, Decor District, Vice City",
+   "art": [
+    "events"
+   ],
+   "x": 1059.3,
+   "y": 886.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5225",
+   "kat": "g-gebaeude",
+   "name": "Thorpe Adventures",
+   "lage": "Mariana County",
+   "art": [],
+   "x": 717.3,
+   "y": 1417.5,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l5226",
+   "kat": "g-gebaeude",
+   "name": "Royal Bay Marina",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 629.8,
+   "y": 1432.1,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l5227",
+   "kat": "g-gebaeude",
+   "name": "Seabreeze Building Supplies & Hardware",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 605.4,
+   "y": 1447.7,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l5228",
+   "kat": "g-gebaeude",
+   "name": "Antiqui-Tease",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 596.2,
+   "y": 1442,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l5229",
+   "kat": "g-gebaeude",
+   "name": "Lori Scott Hair & Beauty",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 591.8,
+   "y": 1436.8,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l5230",
+   "kat": "g-gebaeude",
+   "name": "Arts & Antiques",
+   "lage": "Watson Bay",
+   "art": [],
+   "x": 590.8,
+   "y": 1436.3,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l5233",
+   "kat": "g-gebaeude",
+   "name": "Vivaneau Seafood",
+   "lage": "La Perle, Vice City",
+   "art": [
+    "restaurant"
+   ],
+   "x": 999.7,
+   "y": 967.2,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5234",
+   "kat": "g-gebaeude",
+   "name": "Eden Hospice",
+   "lage": "Ambrosia",
+   "art": [],
+   "x": 823.3,
+   "y": 690,
+   "county": "kelly"
+  },
+  {
+   "id": "g-l5236",
+   "kat": "g-gebaeude",
+   "name": "Strip Mall",
+   "lage": "Southwind",
+   "art": [],
+   "x": 439.6,
+   "y": 1736.1,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l5237",
+   "kat": "g-gebaeude",
+   "name": "Strip Mall",
+   "lage": "Route 1, Key Lento",
+   "art": [],
+   "x": 778.8,
+   "y": 1760.6,
+   "county": "mariana"
+  },
+  {
+   "id": "g-l5238",
+   "kat": "g-gebaeude",
+   "name": "Caliber Watches & Jewelry",
+   "lage": "Vineyard Dr, Washington Island, Vice Beach",
+   "art": [],
+   "x": 1252,
+   "y": 884.4,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5239",
+   "kat": "g-gebaeude",
+   "name": "Void Gallery",
+   "lage": "Vineyard Dr, Washington Island, Vice Beach",
+   "art": [],
+   "x": 1251.4,
+   "y": 884.7,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5240",
+   "kat": "g-gebaeude",
+   "name": "Dr. John Shunk M.D. Cosmetic Surgeon",
+   "lage": "Vineyard Dr, Washington Island, Vice Beach",
+   "art": [],
+   "x": 1252.5,
+   "y": 884.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5241",
+   "kat": "g-gebaeude",
+   "name": "Dwindle Wood",
+   "lage": "Waning Sands",
+   "art": [],
+   "x": 1141.2,
+   "y": 669.2,
+   "county": "leonard"
+  },
+  {
+   "id": "g-l5242",
+   "kat": "g-gebaeude",
+   "name": "Doigt d’Or",
+   "lage": "Vice Beach",
+   "art": [],
+   "x": 1292.1,
+   "y": 980.1,
+   "county": "vicedale"
+  },
+  {
+   "id": "g-l5268",
+   "kat": "g-gebaeude",
+   "name": "Abandoned Radar Station",
+   "lage": "",
+   "art": [],
+   "x": 826.8,
+   "y": 1521,
+   "county": "mariana"
   }
  ]
 }

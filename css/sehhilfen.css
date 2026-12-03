@@ -16,7 +16,7 @@
   --vc-ort-vicecity: #E19FCE; --vc-ort-keys: #5FCF8F; --vc-ort-gellhorn: #FE8F13; --vc-ort-ambrosia: #7AA3DC;
   --vc-ort-grassrivers: #8CBF2A; --vc-ort-kalaga: #E3D36B;
   --vc-art-laden: #E58FB4; --vc-art-waffen: #F96962; --vc-art-auto: #E8A33C; --vc-art-nacht: #B79CF0;
-  --vc-art-aktiv: #7FCF7A; --vc-art-dienst: #7AA9E8; --vc-art-verkehr: #6FD0CF;
+  --vc-art-aktiv: #7FCF7A; --vc-art-dienst: #7AA9E8; --vc-art-verkehr: #6FD0CF; --vc-art-sammeln: #FFD166;
   --vc-signal-gruen: #35D07F; --vc-signal-rot: #FF626A; --vc-signal-tinte: #000000;
   --vc-schatten-platte: none; --vc-schatten-klein: none;
   --vc-kappe: linear-gradient(var(--vc-akzent-sonne), var(--vc-akzent-sonne));
@@ -34,7 +34,7 @@
   --vc-ort-vicecity: #7E436E; --vc-ort-keys: #006439; --vc-ort-gellhorn: #864700; --vc-ort-ambrosia: #33588C;
   --vc-ort-grassrivers: #436000; --vc-ort-kalaga: #635700;
   --vc-art-laden: #893D61; --vc-art-waffen: #AB1A21; --vc-art-auto: #794E00; --vc-art-nacht: #644895;
-  --vc-art-aktiv: #0D650F; --vc-art-dienst: #2D5891; --vc-art-verkehr: #006161;
+  --vc-art-aktiv: #0D650F; --vc-art-dienst: #2D5891; --vc-art-verkehr: #006161; --vc-art-sammeln: #7A5800;
   --vc-signal-gruen: #006537; --vc-signal-rot: #B1002B; --vc-signal-tinte: #FFFFFF;
   --vc-schatten-platte: none; --vc-schatten-klein: none;
   --vc-kappe: linear-gradient(var(--vc-akzent-sonne), var(--vc-akzent-sonne));
@@ -71,7 +71,7 @@
   --vc-ort-vicecity: #CC79A7; --vc-ort-keys: #009E73; --vc-ort-gellhorn: #E69F00; --vc-ort-ambrosia: #56B4E9;
   --vc-ort-grassrivers: #E8743A; --vc-ort-kalaga: #F0E442;
   --vc-art-laden: #CC79A7; --vc-art-waffen: #E8743A; --vc-art-auto: #E69F00; --vc-art-nacht: #F0E442;
-  --vc-art-aktiv: #009E73; --vc-art-dienst: #56B4E9; --vc-art-verkehr: #D0D0D0;
+  --vc-art-aktiv: #009E73; --vc-art-dienst: #56B4E9; --vc-art-verkehr: #D0D0D0; --vc-art-sammeln: #FFFFFF;
   --vc-signal-gruen: #56B4E9; --vc-signal-rot: #E8743A;
 }
 :root[data-vision="cvd"] .spoiler { box-shadow: var(--vc-schatten-klein), 0 0 18px rgba(232, 116, 58, .55); }

@@ -430,6 +430,8 @@ textarea { width: 100%; resize: vertical; }
 .eintrag.ohne-haken .einzug { margin-left: 0; }
 .eintrag .einzug { margin-top: 2px; }
 .eintrag .einzug strong { color: var(--vc-text-haupt); font-weight: 600; }
+.eintraege .untergruppe { list-style: none; margin: 12px 0 2px; padding: 0; font: 600 .82rem/1.3 var(--vc-schrift-text); color: var(--vc-text-leise); text-transform: uppercase; letter-spacing: .04em; }
+.kapitel-name .zeichen { display: inline-block; vertical-align: -4px; }
 .eintrag.gefunden { background: var(--vc-glas-gurt); box-shadow: inset 3px 0 0 var(--vc-akzent-neon); padding-left: 10px; padding-right: 6px; }
 .kapitel > .knopf.klein { margin: 4px 0 2px; }
 
