@@ -15,7 +15,7 @@ import { ERF_AUSWAHL, erfolgSicht, erfolgListe, erfolgStand, erfolgSuche } from 
 import { UPD_ARTEN, UPD_BEREICHE, UPD_HERKUNFT, updVerborgen, updPasst, updSicht, updZahlen, updSuche } from './updates.js';
 import { ARTWORTE, KATWORTE, BEREICHWORTE, VERSTECKWORTE } from './suchworte.js';
 import { ARTEN, ART_GRUPPEN, ARTEN_ZU, artenVon, artenAus, artMit, artFarbe, zeichenSvg } from './arten.js';
-import { ZEILE_ZAEHLT, fundorteZurZeile, hakenZaehler, sichtbareFundorte, fundorteAufKarte, fundortStand, fundorteSortiert } from './fundorte.js';
+import { fundZeichen, ZEILE_ZAEHLT, fundorteZurZeile, hakenZaehler, sichtbareFundorte, fundorteAufKarte, fundortStand, fundorteSortiert } from './fundorte.js';
 import * as sehhilfe from './sehhilfe.js';
 
 const $ = (sel) => document.querySelector(sel);
@@ -45,8 +45,8 @@ const popupKnopf = (text, onclick, klasse, attr) => knopf(text, () => setTimeout
 const standortKnopf = (o, klasse) => popupKnopf(t('hierBinIch'), () => positionSetzen(o), klasse, { title: t('hierBinIchTitel') });
 
 const zustand = {
-  daten: null, profile: [], aktivId: null, pins: [], position: null, spoilerfrei: true, tab: 'karte',
-  filter: { countys: new Set(), kategorien: new Set(), arten: new Set(), versteck: false, sammeln: new Set(), ohneGefundene: false }, offeneKapitel: null, offeneZeile: null,
+  daten: null, profile: [], aktivId: null, pins: [], position: null, spoilerfrei: true, tab: 'karte', gemerkt: null,
+  filter: { countys: new Set(), kategorien: new Set(), arten: new Set(), versteck: false, sammeln: new Set(), ohneGefundene: false, leer: false }, offeneKapitel: null, offeneZeile: null,
   sammelOffen: new Set(['sammeln']), fundOffen: new Set(), fundListeOffen: new Set(),   // fundListeOffen: aufgeklappte Namenslisten (Karte und Sammlung)
     // aufgeklappte Gruppen der Sammelobjekte (Karte) und Kategorien der Fundort-Liste (Nachschlagen)
   setzmodus: false, nachBereich: 'herausforderungen', nachOffen: new Set(), nachMarkiert: null,
@@ -70,10 +70,17 @@ const fundSicht = () => sichtbareFundorte(zustand.daten.fundorte, zustand.spoile
 const fundName = (f) => (sprache === 'en' && f.name_en ? f.name_en : f.name);
 const fundUnter = (f) => fundKat(f.kat)?.untergruppen?.find((u) => u.id === f.untergruppe);
 const slugText = (s) => String(s ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const nachArtSortiert = (liste) => (liste.length ? fundorteSortiert(liste, fundKat(liste[0].kat)) : []);
+// Liste in Reihenfolge der Arten, innerhalb der Art nach Untergruppe und Nummer (eine Zeile der 100-%-Liste kann mehrere Arten umfassen)
+const nachArtSortiert = (liste) => {
+  const je = new Map(); for (const x of liste) je.set(x.kat, [...(je.get(x.kat) ?? []), x]);
+  const rang = new Map(zustand.daten.fundorte.kategorien.map((x, i) => [x.id, i]));
+  return [...je.keys()].sort((a, b) => (rang.get(a) ?? 999) - (rang.get(b) ?? 999)).flatMap((id) => fundorteSortiert(je.get(id), fundKat(id)));
+};
 // Zähler der 100-%-Liste aus den Haken an Fundorten (Regeln in js/fundorte.js)
 const ausHaken = (zid) => hakenZaehler(zustand.daten.fundorte, zid, aktiv());
 // Was Spoilerfrei von einer Liste verbirgt: Zahl und frühestes Kapitel
+// Arten, deren Name selbst etwas verrät (jede Gang ist eine Art): unter Spoilerfrei erst zeigen, wenn einer ihrer Fundorte zu sehen ist
+const namenVerborgen = (kat, sicht) => Boolean(kat.name_spoiler) && zustand.spoilerfrei && !sicht.some((y) => y.kat === kat.id);
 const verborgenVon = (alle) => { const sicht = new Set(fundSicht().map((x) => x.id)); const zu = alle.filter((x) => !sicht.has(x.id)); return zu.length ? { n: zu.length, k: Math.min(...zu.map((x) => x.ab_kapitel ?? 5)) } : null; };
 // Einträge der Unterlisten: Eigennamen haben nur name, übersetzbare zusätzlich name_en
 const unterName = (u) => (sprache === 'en' && u.name_en ? u.name_en : u.name);
@@ -132,7 +139,8 @@ async function start() {
   if (!aktiv()) zustand.aktivId = zustand.profile[0].id;
   zustand.pins = await speicher.allePins();
   const f = await speicher.einstellungLesen('filter');
-  if (f) zustand.filter = { countys: new Set(f.countys || []), kategorien: new Set(f.kategorien || []), arten: new Set(f.arten || []), versteck: f.versteck === true, sammeln: new Set(f.sammeln || []), ohneGefundene: f.ohneGefundene === true };
+  if (f) zustand.filter = filterAus(f);
+  zustand.gemerkt = (await speicher.einstellungLesen('gemerkt').catch(() => null)) || null;
   zustand.artOffen = new Set(zustand.filter.arten.size ? [...zustand.filter.arten].map((a) => artMit(a)?.gruppe) : [ART_GRUPPEN[0].id]);
   const pos = await speicher.einstellungLesen('position');
   zustand.position = pos && innerhalb(pos.x, pos.y, zustand.daten.karte) ? pos : null;
@@ -172,7 +180,8 @@ function allesZeichnen() {
     ? naechstesOffenes(fundAuf.filter((x) => f.sammeln.has(x.kat)).map((x) => ({ ...x, name: fundName(x) })), p, null, zustand.position)
     : naechstesOffenes(pins, p, zustand.filter, zustand.position);
   // Was die Suche zuletzt gezeigt hat, bleibt auf der Karte, auch wenn der Filter es sonst ausblendet
-  const zeigen = (x) => zustand.gesucht.has(x.id) || passtZumFilter(x, zustand.filter);
+  // nach „Alles leeren“ (filter.leer) stehen keine Orte auf der Karte, bis wieder ein County, eine Kategorie oder eine Art an ist
+  const zeigen = (x) => zustand.gesucht.has(x.id) || (!zustand.filter.leer && passtZumFilter(x, zustand.filter));
   pinsZeichnen(k, {
     profil: p, zielId: ziel?.pin.id,
     pins: pins.filter(zeigen).map((x) => {
@@ -183,7 +192,7 @@ function allesZeichnen() {
       };
     }).concat(fundAuf.map((x) => {
       const kat = fundKat(x.kat);
-      return { ...x, kat: 'fund', name: fundName(x), farbe: kat.farbe, bild: zeichenSvg(kat.zeichen, `var(${kat.farbe})`, DUNKEL, 26), artFarbe: kat.farbe, popup: (zu) => fundortPopup(x, zu) };
+      return { ...x, kat: 'fund', name: fundName(x), farbe: kat.farbe, bild: zeichenSvg(fundZeichen(x, kat), `var(${kat.farbe})`, DUNKEL, 26), artFarbe: kat.farbe, popup: (zu) => fundortPopup(x, zu) };
     }))
   });
   punkteZeichnen(k, {
@@ -196,15 +205,19 @@ function allesZeichnen() {
   if (fokus) (document.querySelector(`[data-fokus="${CSS.escape(fokus)}"]`) ?? (ersatz && document.querySelector(`[data-fokus="${CSS.escape(ersatz)}"]`)))?.focus();
 }
 
-// Verborgene Kategorien dürfen nicht als Filter hängen bleiben
-function filterBereinigen() {
-  for (const id of [...zustand.filter.kategorien]) {
+// Verborgene Kategorien dürfen nicht als Filter hängen bleiben; gilt für die Auswahl auf der Karte und für die gemerkte
+function bereinigt(f) {
+  // bis 08.12.2026 gab es die Arten gangops und gangs, seitdem ist jede Gang eine eigene Art
+  if (f.sammeln.has('gangops') || f.sammeln.has('gangs')) for (const x of zustand.daten.fundorte.kategorien) if (x.gruppe === 'gangs') f.sammeln.add(x.id);
+  for (const id of [...f.kategorien]) {
     const kat = kategorie(id);
-    if (!kat || (zustand.spoilerfrei && kat.spoiler)) zustand.filter.kategorien.delete(id);
+    if (!kat || (zustand.spoilerfrei && kat.spoiler)) f.kategorien.delete(id);
   }
-  for (const id of [...zustand.filter.arten]) if (!artMit(id)) zustand.filter.arten.delete(id);
-  for (const id of [...zustand.filter.sammeln]) if (!fundKat(id)) zustand.filter.sammeln.delete(id);
+  for (const id of [...f.arten]) if (!artMit(id)) f.arten.delete(id);
+  for (const id of [...f.sammeln]) if (!fundKat(id)) f.sammeln.delete(id);
+  return f;
 }
+const filterBereinigen = () => bereinigt(zustand.filter);
 
 function kopfZeichnen() {
   $('#profil-wahl').replaceChildren(...zustand.profile.map((p) => new Option(p.name, p.id, false, p.id === zustand.aktivId)));
@@ -243,12 +256,51 @@ function chip({ text, an, farbe, art, fund, anzahl, onKlick, fokus }) {
     farbe ? el('span', { class: 'farbe', 'aria-hidden': 'true' }) : null, art ? zeichenEl(art) : fund ? fundZeichenEl(fund) : null, el('span', { class: 'name', text }), anzahl ? el('span', { class: 'anzahl', text: anzahl }) : null);
 }
 
+// Filter als einfache Listen (zum Speichern und Merken) und zurück als Mengen
+const filterRoh = (f) => ({ countys: [...f.countys], kategorien: [...f.kategorien], arten: [...f.arten], versteck: f.versteck, sammeln: [...f.sammeln], ohneGefundene: f.ohneGefundene, leer: f.leer });
+const filterAus = (f) => ({ countys: new Set(f.countys || []), kategorien: new Set(f.kategorien || []), arten: new Set(f.arten || []), versteck: f.versteck === true, sammeln: new Set(f.sammeln || []), ohneGefundene: f.ohneGefundene === true, leer: f.leer === true });
 async function filterGeaendert() {
-  await speicher.einstellungSchreiben('filter', { countys: [...zustand.filter.countys], kategorien: [...zustand.filter.kategorien], arten: [...zustand.filter.arten], versteck: zustand.filter.versteck, sammeln: [...zustand.filter.sammeln], ohneGefundene: zustand.filter.ohneGefundene });
+  await speicher.einstellungSchreiben('filter', filterRoh(zustand.filter));
   allesZeichnen();
 }
-const wechsel = (menge, id) => { if (menge.has(id)) menge.delete(id); else menge.add(id); filterGeaendert(); };
-const filterLeeren = () => { zustand.filter.countys.clear(); zustand.filter.kategorien.clear(); zustand.filter.arten.clear(); zustand.filter.versteck = false; };
+// Meine Auswahl: alles, was auf der Karte eingeschaltet ist, lässt sich merken, leeren und später wieder holen.
+// „Abgehakte ausblenden“ ist eine Ansicht und gehört nicht dazu; filter.leer (Orte ausgeblendet) gehört dazu.
+const wahlZahl = (f) => f.countys.size + f.kategorien.size + f.arten.size + f.sammeln.size + (f.versteck ? 1 : 0);
+const wahlGleich = (a, b) => ['countys', 'kategorien', 'arten', 'sammeln'].every((m) => a[m].size === b[m].size && [...a[m]].every((id) => b[m].has(id))) && a.versteck === b.versteck && Boolean(a.leer) === Boolean(b.leer);
+// Namen der gemerkten Schalter, damit man sieht, was gemerkt ist; bei mehr als acht die ersten sechs und die Zahl der übrigen
+function wahlNamen(f) {
+  const namen = [...[...f.countys].map((id) => county(id)?.name), ...[...f.kategorien].map((id) => feld(kategorie(id), 'name')), ...(f.versteck ? [t('versteckChip')] : []),
+    ...[...f.arten].map((id) => feld(artMit(id), 'name')), ...[...f.sammeln].map((id) => feld(fundKat(id), 'name'))].filter(Boolean);
+  return namen.length > 8 ? t('auswahlUndWeitere', { namen: namen.slice(0, 6).join(', '), n: zahl(namen.length - 6) }) : namen.join(', ');
+}
+const gemerktSicht = () => (zustand.gemerkt ? bereinigt(filterAus(zustand.gemerkt)) : null);
+async function merkeJetzt() { const roh = filterRoh(zustand.filter); delete roh.ohneGefundene; zustand.gemerkt = roh; await speicher.einstellungSchreiben('gemerkt', roh); }
+async function auswahlMerken() {
+  if (zustand.gemerkt && !confirm(t('auswahlErsetzen'))) return;
+  await merkeJetzt(); allesZeichnen();
+}
+async function auswahlZeigen() {
+  const gem = gemerktSicht(); if (!gem) return;
+  // eine jetzige Auswahl, die nicht gemerkt ist, ginge verloren: vorher fragen
+  if (wahlZahl(zustand.filter) && !wahlGleich(zustand.filter, gem) && !confirm(t('auswahlZeigenFrage'))) return;
+  gem.ohneGefundene = zustand.filter.ohneGefundene; zustand.filter = gem;
+  for (const id of gem.arten) zustand.artOffen.add(artMit(id).gruppe);
+  for (const id of gem.sammeln) zustand.sammelOffen.add(fundKat(id).gruppe);
+  // Suchtreffer und Ausschnitt der Einzelsuche weg, damit man die Auswahl auch sieht
+  zustand.gesucht.clear(); markierungWeg(k); k.karte.closePopup(); $('#suche').value = '';
+  await filterGeaendert(); ganzeKarte(k);
+}
+async function auswahlLeeren() {
+  const gem = gemerktSicht(); const an = wahlZahl(zustand.filter);
+  // nichts gemerkt: die jetzige Auswahl vor dem Leeren von selbst merken; anderes gemerkt: fragen, weil die jetzige verloren ginge
+  if (an && !zustand.gemerkt) await merkeJetzt();
+  else if (an && gem && !wahlGleich(zustand.filter, gem) && !confirm(t('auswahlLeerenFrage'))) return;
+  filterLeeren(); zustand.filter.sammeln.clear(); zustand.filter.leer = true; zustand.gesucht.clear(); markierungWeg(k); k.karte.closePopup(); $('#suche').value = '';
+  await filterGeaendert();
+}
+// Ein Filter der Orte (County, Kategorie, Art) holt die Orte nach „Alles leeren“ zurück, eine Fundort-Art nicht
+const wechsel = (menge, id) => { if (menge.has(id)) menge.delete(id); else menge.add(id); if (menge !== zustand.filter.sammeln) zustand.filter.leer = false; filterGeaendert(); };
+const filterLeeren = () => { zustand.filter.countys.clear(); zustand.filter.kategorien.clear(); zustand.filter.arten.clear(); zustand.filter.versteck = false; zustand.filter.leer = false; };
 
 function kartenTabZeichnen(pins, ziel, community, fs) {
   const p = aktiv(); const { karte, orte, checkliste, fundorte } = zustand.daten; const f = zustand.filter;
@@ -259,18 +311,29 @@ function kartenTabZeichnen(pins, ziel, community, fs) {
     gurt(`${zahl(fundFertig)} / ${zahl(fundorte.fundorte.length)}`, fundorte.fundorte.length ? fundFertig / fundorte.fundorte.length : 0, t('fundorte')),
     gurt(`${cl.erfuellt} / ${cl.gesamt}`, cl.prozent / 100, t('zeilen')),
     gurt(`${ms.fertig} / ${ms.gesamt}`, ms.gesamt ? ms.fertig / ms.gesamt : 0, t('missionen')));
+  // Meine Auswahl: merken, leeren, wieder holen
+  const gem = gemerktSicht(); const gemZahl = gem ? wahlZahl(gem) : 0; const gleich = Boolean(gem) && wahlGleich(f, gem); const wahl = wahlZahl(f);
+  $('#auswahl').replaceChildren(...[
+    el('p', { class: 'leise-text', 'data-fokus': 'auswahl-text', text: !gem ? t('auswahlKeine') : !gemZahl ? t('auswahlVerdeckt') : t(gleich ? 'auswahlGemerktAn' : 'auswahlGemerkt', { teile: wahlNamen(gem) }) }),
+    f.leer ? el('p', { class: 'leise-text', 'data-fokus': 'auswahl-leer', text: t('auswahlLeer') }) : null,
+    el('div', { class: 'chips' },
+      knopf(t(gem && !gleich ? 'auswahlNeuMerken' : 'auswahlMerken'), auswahlMerken, 'knopf leise klein', { 'data-fokus': 'auswahl-merken', disabled: !wahl || gleich }),
+      knopf(t('auswahlZeigen'), auswahlZeigen, 'knopf klein', { 'data-fokus': 'auswahl-zeigen', disabled: !gemZahl || gleich }),
+      knopf(t('auswahlLeeren'), auswahlLeeren, 'knopf leise klein', { 'data-fokus': 'auswahl-leeren', disabled: f.leer && !wahl && !zustand.gesucht.size }))].filter(Boolean));   // replaceChildren schriebe null sonst als Text
   // Sammelobjekte: je Gruppe aufklappbar, jede Art mit Piktogramm und „abgehakt / alle“. Eine Art einschalten zeigt jeden ihrer Fundorte.
   $('#sammeln-chips').replaceChildren(...fundorte.gruppen.map((g) => {
-    const kats = fundorte.kategorien.filter((x) => x.gruppe === g.id && fundorte.fundorte.some((y) => y.kat === x.id));
-    if (!kats.length) return null;
+    const alle = fundorte.kategorien.filter((x) => x.gruppe === g.id && fundorte.fundorte.some((y) => y.kat === x.id));
+    const kats = alle.filter((x) => !namenVerborgen(x, fs)); const zu = alle.filter((x) => namenVerborgen(x, fs));
+    if (!alle.length) return null;
     const an = kats.filter((x) => f.sammeln.has(x.id)).length;
     return el('details', { class: 'art-gruppe', open: zustand.sammelOffen.has(g.id), ontoggle: (ev) => { if (ev.target.open) zustand.sammelOffen.add(g.id); else zustand.sammelOffen.delete(g.id); } },
       el('summary', { 'data-fokus': `sammelgruppe-${g.id}` }, el('span', { class: 'art-gruppen-name', style: `--ort:var(${g.farbe})`, text: feld(g, 'name') }), el('span', { class: 'zahl', text: an ? t('artenAn', { n: zahl(an), m: zahl(kats.length) }) : zahl(kats.length) })),
       el('div', { class: 'chips' }, kats.map((x) => {
         const sicht = fs.filter((y) => y.kat === x.id); const fertig = sicht.filter((y) => istGefunden(p, y.id)).length;
-        const zu = sicht.length ? null : verborgenVon(fundorte.fundorte.filter((y) => y.kat === x.id));
-        return chip({ text: feld(x, 'name'), an: f.sammeln.has(x.id), fund: x, anzahl: zu ? t('abKapKurz', { k: zu.k }) : `${zahl(fertig)}/${zahl(sicht.length)}`, fokus: `fund-${x.id}`, onKlick: () => wechsel(f.sammeln, x.id) });
-      })));
+        const spaeter = sicht.length ? null : verborgenVon(fundorte.fundorte.filter((y) => y.kat === x.id));
+        return chip({ text: feld(x, 'name'), an: f.sammeln.has(x.id), fund: x, anzahl: spaeter ? t('abKapKurz', { k: spaeter.k }) : `${zahl(fertig)}/${zahl(sicht.length)}`, fokus: `fund-${x.id}`, onKlick: () => wechsel(f.sammeln, x.id) });
+      })),
+      zu.length ? el('p', { class: 'leise-text', 'data-fokus': `sammelgruppe-${g.id}-zu`, text: t('fundArtenVerborgen', { n: zahl(zu.length), k: Math.min(...zu.map((x) => verborgenVon(fundorte.fundorte.filter((y) => y.kat === x.id))?.k ?? 5)) }) }) : null);
   }).filter(Boolean),
   ...fundorte.kategorien.filter((x) => f.sammeln.has(x.id)).map((x) => fundListe(nachArtSortiert(fs.filter((y) => y.kat === x.id)), `k-${x.id}`, t('fundListeArt', { name: feld(x, 'name') }), verborgenVon(fundorte.fundorte.filter((y) => y.kat === x.id)), feld(x, 'name'))).filter(Boolean),
   el('div', { class: 'chips' },
@@ -284,7 +347,7 @@ function kartenTabZeichnen(pins, ziel, community, fs) {
   })));
   $('#kategorien-chips').replaceChildren(...orte.kategorien.filter((x) => !(zustand.spoilerfrei && x.spoiler)).map((x) => chip({
     text: `${x.zeichen} · ${feld(x, 'name')}`, an: f.kategorien.has(x.id), fokus: `kat-${x.id}`, onKlick: () => wechsel(f.kategorien, x.id)
-  })), chip({ text: t('versteckChip'), an: f.versteck, fokus: 'kat-versteck', onKlick: () => { f.versteck = !f.versteck; filterGeaendert(); } }));
+  })), chip({ text: t('versteckChip'), an: f.versteck, fokus: 'kat-versteck', onKlick: () => { f.versteck = !f.versteck; f.leer = false; filterGeaendert(); } }));
   // Arten: je Gruppe aufklappbar, jede Art mit ihrem Piktogramm und der Zahl ihrer Orte (im gewählten County)
   const jeArt = new Map();
   for (const o of [...pins, ...community]) if (!f.countys.size || f.countys.has(o.county)) for (const a of o.artIds ?? []) jeArt.set(a, (jeArt.get(a) ?? 0) + 1);
@@ -296,7 +359,7 @@ function kartenTabZeichnen(pins, ziel, community, fs) {
       el('summary', { 'data-fokus': `artgruppe-${g.id}` }, el('span', { class: 'art-gruppen-name', style: `--ort:var(${g.farbe})`, text: feld(g, 'name') }), el('span', { class: 'zahl', text: an ? t('artenAn', { n: zahl(an), m: zahl(arten.length) }) : zahl(arten.length) })),
       el('div', { class: 'chips' }, arten.map((a) => chip({ text: feld(a, 'name'), an: f.arten.has(a.id), art: a.id, anzahl: zahl(jeArt.get(a.id) ?? 0), fokus: `art-${a.id}`, onKlick: () => wechsel(f.arten, a.id) }))));
   }).filter(Boolean));
-  $('#filter-alle').hidden = !f.countys.size && !f.kategorien.size && !f.arten.size && !f.versteck;
+  $('#filter-alle').hidden = !f.leer && !f.countys.size && !f.kategorien.size && !f.arten.size && !f.versteck;
 
   const box = $('#ziel-inhalt'); box.replaceChildren();
   if (!ziel) { box.append(el('p', { class: 'leise-text', text: t('zielLeer') })); return; }
@@ -722,7 +785,11 @@ function fundKnopf(katIds) {
   return knopf(t('fundAufKarte', { n: zahl(sicht.length), m: zahl(fertig) }), () => fundZeigen(kats.map((k2) => k2.id)), 'knopf leise klein');
 }
 async function fundZeigen(katIds, id, nur) {
-  for (const x of katIds) { zustand.filter.sammeln.add(x); zustand.sammelOffen.add(fundKat(x).gruppe); }
+  // Umfasst die Liste nur einen Teil ihrer Arten (Zeile Gang Operations: ohne die Reviere), stehen genau diese Punkte auf der Karte,
+  // so wie Suchtreffer; sonst werden die Arten eingeschaltet
+  const teil = Boolean(nur) && fundSicht().some((x) => katIds.includes(x.kat) && !nur.includes(x.id));
+  if (teil) { zustand.gesucht.clear(); for (const x of nur) zustand.gesucht.add(x); }
+  else for (const x of katIds) { zustand.filter.sammeln.add(x); zustand.sammelOffen.add(fundKat(x).gruppe); }
   zustand.tab = 'karte'; await speicher.einstellungSchreiben('tab', 'karte');
   await filterGeaendert();
   k.karte.closePopup(); karteInsBild();
@@ -741,10 +808,13 @@ function fundListe(liste, schluessel, titel, verborgen, name) {
   if (!zustand.fundListeOffen.has(schluessel)) {
     return rahmen(el('details', { class: 'unterliste fund-liste', ontoggle: (ev) => { if (ev.target.open) { zustand.fundListeOffen.add(schluessel); allesZeichnen(); } } }, kopf));
   }
-  const kat = fundKat(liste[0].kat); const mehrere = new Set(liste.map((x) => x.untergruppe)).size > 1;
+  // Zwischenzeilen: je Untergruppe; umfasst die Liste mehrere Arten und trägt eine Art nur eine Untergruppe bei, heißt die Zwischenzeile wie die Art (die Gang)
+  const katIds = [...new Set(liste.map((x) => x.kat))]; const ugJeKat = new Map(); for (const x of liste) ugJeKat.set(x.kat, (ugJeKat.get(x.kat) ?? new Set()).add(x.untergruppe));
+  const mehrere = katIds.length > 1 || new Set(liste.map((x) => x.untergruppe)).size > 1;
   const reihen = []; let vorige;
   for (const x of liste) {
-    if (mehrere && x.untergruppe !== vorige) { const ug = fundUnter(x); reihen.push(el('li', { class: 'untergruppe', text: ug ? feld(ug, 'name') : t('fundOhneGruppe') })); vorige = x.untergruppe; }
+    const gruppe = `${x.kat}|${x.untergruppe}`;
+    if (mehrere && gruppe !== vorige) { const ug = fundUnter(x); const nurArt = katIds.length > 1 && ugJeKat.get(x.kat).size === 1; reihen.push(el('li', { class: 'untergruppe', text: nurArt ? feld(fundKat(x.kat), 'name') : ug ? feld(ug, 'name') : t('fundOhneGruppe') })); vorige = gruppe; }
     const an = istGefunden(p, x.id);
     reihen.push(el('li', { class: `fund-reihe${an ? ' fertig' : ''}` },
       el('input', { type: 'checkbox', checked: an, 'aria-label': fundName(x), 'data-fokus': `fh-${schluessel}-${x.id}`, onchange: () => abhaken(x.id) }),
@@ -753,7 +823,7 @@ function fundListe(liste, schluessel, titel, verborgen, name) {
       x.genau !== 'genau' ? el('span', { class: 'schildchen', text: t('fundGenauKurz_' + x.genau) }) : null));
   }
   return rahmen(el('details', { class: 'unterliste fund-liste', open: true, ontoggle: (ev) => { if (!ev.target.open) zustand.fundListeOffen.delete(schluessel); } }, kopf,
-    knopf(t('fundListeAlle', { n: zahl(liste.length) }), () => fundZeigen([kat.id], null, liste.map((x) => x.id)), 'knopf leise klein', { 'data-fokus': `fa-${schluessel}` }),
+    knopf(t('fundListeAlle', { n: zahl(liste.length) }), () => fundZeigen(katIds, null, liste.map((x) => x.id)), 'knopf leise klein', { 'data-fokus': `fa-${schluessel}` }),
     el('ul', { class: 'missionen eintraege fund-reihen' }, reihen)));
 }
 
@@ -787,7 +857,7 @@ function fundorteTeile() {
   const gesamt = fk.fundorte.length; const fertig = fk.fundorte.filter((x) => istGefunden(p, x.id)).length;
   const teile = [gurt(`${zahl(fertig)} / ${zahl(gesamt)}`, gesamt ? fertig / gesamt : 0, null), el('p', { class: 'leise-text', text: feld(fk, 'hinweis') })];
   for (const g of fk.gruppen) {
-    const kats = fk.kategorien.filter((x) => x.gruppe === g.id && fk.fundorte.some((y) => y.kat === x.id));
+    const kats = fk.kategorien.filter((x) => x.gruppe === g.id && fk.fundorte.some((y) => y.kat === x.id) && !namenVerborgen(x, fs));
     if (!kats.length) continue;
     teile.push(el('h3', { class: 'unterkopf', text: feld(g, 'name') }));
     for (const kat of kats) {

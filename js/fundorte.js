@@ -5,6 +5,9 @@ import { FUND_ZEICHEN } from './arten.js';
 
 export const GENAUIGKEIT = ['genau', 'nah', 'ungefaehr'];
 
+// Piktogramm eines Fundorts: das seiner Untergruppe, wenn sie ein eigenes hat (Revierfahne neben den Gang Operations einer Gang), sonst das der Art
+export const fundZeichen = (f, kat) => kat?.untergruppen?.find((u) => u.id === f.untergruppe)?.zeichen ?? kat?.zeichen;
+
 // Fundorte, die der Durchgang sehen darf (Spoilerfrei verbirgt spätere Kapitel und Verräterisches)
 export function sichtbareFundorte(fundorte, spoilerfrei, stand) {
   return fundorte.fundorte.filter((f) => !istVerborgen(f, null, spoilerfrei, stand));
@@ -32,7 +35,8 @@ export function fundorteSortiert(liste, kat) {
 }
 
 // Welche Fundorte zu einer Zeile der 100-%-Liste gehören und wie ihre Haken dort zählen: jeder abgehakte Fundort zählt eins,
-// bei Sets (sets: true) zählt jede Untergruppe, deren Fundorte alle abgehakt sind. ugs: nur diese Untergruppen,
+// bei Sets (sets: true) zählt jede Untergruppe, deren Fundorte alle abgehakt sind. katPraefix statt kat: alle Arten mit diesem Anfang
+// (jede Gang ist eine eigene Art, ihre Gang Operations zählen zusammen in einer Zeile). ugs: nur diese Untergruppen,
 // ohne: diese nicht, praefix: nur Untergruppen mit diesem Anfang, auch: zusätzlich Fundorte einer anderen Art (die vier
 // Peewees-Werbetafeln sind eine eigene Aufgabe im Spielmenü und zählen trotzdem als WAiNK-Scans). Der Zähler der Zeile ist dann der größere Wert aus
 // dem, was von Hand gezählt wurde, und den Haken (so geht nichts verloren, was vorher mit Plus gezählt war).
@@ -55,7 +59,7 @@ export const ZEILE_ZAEHLT = {
   'drohnen-zeitrennen': { kat: 'drohnen' },
   'stunts': { kat: 'stunts' },
   'brets-target-decks': { kat: 'bret', ugs: ['bret-target-decks'] },
-  'gang-operations': { kat: 'gangops' },
+  'gang-operations': { katPraefix: 'bande-', ugs: ['gang-operations'] },
   'bank-jobs': { kat: 'banken' },
   'payday-loan-jobs': { kat: 'payday' },
   'smash-n-grabs': { kat: 'smash' },
@@ -65,7 +69,7 @@ export const ZEILE_ZAEHLT = {
 export function fundorteZurZeile(fundorte, zeileId, liste = fundorte.fundorte) {
   const r = ZEILE_ZAEHLT[zeileId];
   if (!r) return [];
-  return liste.filter((f) => (f.kat === r.kat && (!r.ugs || r.ugs.includes(f.untergruppe)) && !(r.ohne ?? []).includes(f.untergruppe)
+  return liste.filter((f) => ((r.katPraefix ? f.kat.startsWith(r.katPraefix) : f.kat === r.kat) && (!r.ugs || r.ugs.includes(f.untergruppe)) && !(r.ohne ?? []).includes(f.untergruppe)
     && (!r.praefix || (f.untergruppe ?? '').startsWith(r.praefix)) && !(r.ohnePraefix && (f.untergruppe ?? '').startsWith(r.ohnePraefix)))
     || (r.auch ?? []).some((a) => f.kat === a.kat && (!a.ugs || a.ugs.includes(f.untergruppe))));
 }
@@ -89,6 +93,7 @@ export function pruefeFundorte(fundorte, karte) {
     if (!k.name_de || !k.name_en) fehler.push(`Fundort-Kategorie ${k.id}: Name fehlt`);
     if (!FUND_ZEICHEN[k.zeichen] && !['schiessstand', 'rennstrecke', 'golf', 'fitness', 'nachtclub'].includes(k.zeichen)) fehler.push(`Fundort-Kategorie ${k.id}: Piktogramm ${k.zeichen} fehlt`);
     if (!/^--vc-/.test(k.farbe ?? '')) fehler.push(`Fundort-Kategorie ${k.id}: Farbe muss ein Token sein`);
+    for (const u of k.untergruppen ?? []) if (u.zeichen && !FUND_ZEICHEN[u.zeichen]) fehler.push(`Fundort-Kategorie ${k.id}: Piktogramm ${u.zeichen} der Untergruppe ${u.id} fehlt`);
   }
   const ids = new Set();
   for (const f of fundorte.fundorte) {

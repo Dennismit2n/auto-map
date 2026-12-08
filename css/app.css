@@ -307,6 +307,8 @@ textarea { width: 100%; resize: vertical; }
 .suche { position: relative; flex: 1 1 calc(100% - 84px); min-width: 0; max-width: 760px; }
 /* Aktualisieren: Symbol-Knopf in der Zeile der Suche ganz rechts, so hoch wie das Suchfeld. Die Kopfzeile wird dadurch nicht höher. */
 #aktualisieren { flex: none; align-self: stretch; aspect-ratio: 1; min-width: 49px; margin-left: auto; padding: 0; display: grid; place-items: center; }
+/* gesperrte Knöpfe (Meine Auswahl: nichts zu merken, nichts zu holen) */
+.knopf:disabled { opacity: .45; cursor: default; box-shadow: none; filter: saturate(.35); }
 #aktualisieren[aria-busy="true"] svg { animation: aktualisieren-dreh .9s linear infinite; }
 @keyframes aktualisieren-dreh { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { #aktualisieren[aria-busy="true"] svg { animation: none; } }
