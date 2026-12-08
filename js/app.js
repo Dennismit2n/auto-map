@@ -21,6 +21,9 @@ import * as sehhilfe from './sehhilfe.js';
 const $ = (sel) => document.querySelector(sel);
 // Wer im System „Bewegung reduzieren“ gewählt hat, bekommt kein weiches Rollen (die Karte springt dann ebenfalls, js/karte.js)
 const ROLLEN = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+// Zu einem Eintrag rollen: in die Mitte, wenn er in den sichtbaren Bereich passt, sonst an den Anfang (sonst läge die Überschrift
+// oberhalb, vor allem in der festen Seite, wo nur der Bereich unter den Reitern rollt)
+const rollHin = (z) => z?.scrollIntoView({ block: z.offsetHeight > (z.closest('.tabfeld')?.clientHeight || innerHeight) * 0.8 ? 'start' : 'center', behavior: ROLLEN });
 function el(tag, attrs = {}, ...kinder) {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
@@ -691,7 +694,7 @@ async function eintragZeigen(id) {
   if (e.gruppe) zustand.nachOffen.add(e.gruppe);
   await speicher.einstellungSchreiben('tab', 'nachschlagen'); await speicher.einstellungSchreiben('nachBereich', e.bereich);
   k.karte.closePopup(); allesZeichnen();
-  document.querySelector(`[data-eintrag="${CSS.escape(id)}"]`)?.scrollIntoView({ block: 'center', behavior: ROLLEN });
+  rollHin(document.querySelector(`[data-eintrag="${CSS.escape(id)}"]`));
 }
 
 // Orte bestimmter Arten auf der Karte zeigen (aus der 100-%-Liste, dem Reiter Nachschlagen oder dem Ladenwissen):
@@ -775,7 +778,7 @@ async function fundInListe(f) {
   zustand.tab = 'nachschlagen'; zustand.nachBereich = 'fundorte'; zustand.nachMarkiert = f.id; zustand.fundOffen.add(f.kat);
   await speicher.einstellungSchreiben('tab', 'nachschlagen'); await speicher.einstellungSchreiben('nachBereich', 'fundorte');
   k.karte.closePopup(); allesZeichnen();
-  document.querySelector(`[data-eintrag="${CSS.escape(f.id)}"]`)?.scrollIntoView({ block: 'center', behavior: ROLLEN });
+  rollHin(document.querySelector(`[data-eintrag="${CSS.escape(f.id)}"]`));
 }
 
 // Bereich Fundorte unter Nachschlagen: jede Art mit allen Fundorten, je Untergruppe, jeder einzeln abhakbar
@@ -809,7 +812,7 @@ function fundorteTeile() {
       const verborgen = s.gesamt - s.sichtbar;
       teile.push(el('details', { class: 'kapitel', open: zustand.fundOffen.has(kat.id), ontoggle: (ev) => { if (ev.target.open) zustand.fundOffen.add(kat.id); else zustand.fundOffen.delete(kat.id); } },
         el('summary', {}, el('span', { class: 'kapitel-name' }, fundZeichenEl(kat, 18), ` ${feld(kat, 'name')}`), el('span', { class: 'zahl', text: `${zahl(s.fertig)} / ${zahl(s.gesamt)}` })),
-        feld(kat, 'text') ? el('p', { class: 'leise-text', text: feld(kat, 'text') }) : null,
+        feld(kat, 'text') && !(zustand.spoilerfrei && (kat.text_ab ?? 1) > stand()) ? el('p', { class: 'leise-text', text: feld(kat, 'text') }) : null,
         el('div', { class: 'reihe' }, fundKnopf([kat.id]), kat.zeile ? zeilenKnopf(kat.zeile) : null),
         el('ul', { class: 'missionen eintraege' }, reihen),
         verborgen ? el('p', { class: 'leise-text', text: t('fundSpaeter', { n: zahl(verborgen) }) }) : null));
@@ -840,7 +843,10 @@ function missionenZeichnen() {
     const erstes = missionen.kapitel.find((kap) => kap.missionen.some((m) => !istGefunden(p, m.id)));
     zustand.offeneKapitel = new Set(erstes ? [erstes.id] : []);
   }
-  const texte = { mission: t('mission'), geschwaerzt: t('geschwaerzt') }; const st = stand();
+  const texte = { mission: t('mission'), geschwaerzt: t('geschwaerzt'), sprache }; const st = stand();
+  // Deutsche Fassung: der Titel aus dem deutschen Spiel vorn, der englische klein dahinter (so heißen die Missionen in Guides)
+  const kern = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  const original = (x, zu) => (sprache === 'de' && !zu && x.name_de && x.name && kern(x.name_de) !== kern(x.name) && !x.name_de.includes('**') ? el('span', { class: 'name-original', lang: 'en', text: x.name }) : null);
   const teile = [gurt(`${ms.fertig} / ${ms.gesamt}`, ms.gesamt ? ms.fertig / ms.gesamt : 0, t('missionen'))];
   for (const kap of missionen.kapitel) {
     const verborgen = zustand.spoilerfrei && kap.nr > st;
@@ -850,12 +856,12 @@ function missionenZeichnen() {
       return el('li', {},
         el('label', { class: an ? 'fertig' : null },
           el('input', { type: 'checkbox', checked: an, 'data-fokus': `m-${m.id}`, onchange: () => abhaken(m.id) }),
-          el('span', { text: missionsName(m, kap, zustand.spoilerfrei, texte, st) }),
+          el('span', {}, missionsName(m, kap, zustand.spoilerfrei, texte, st), original(m, verborgen)),
           m.optional && !verborgen ? el('span', { class: 'schildchen', text: t('optional') }) : null),
         frei ? el('p', { class: 'leise-text einzug', text: `${t('schaltetFrei')}: ${frei}` }) : null);
     }));
     const kopf = el('summary', {}, el('span', { class: 'schild', text: `${t('kapitel')} ${kap.nr}` }),
-      el('span', { class: 'kapitel-name', text: verborgen ? t('nameVerborgen') : kap.name }), el('span', { class: 'zahl', text: `${fertig} / ${kap.missionen.length}` }));
+      el('span', { class: 'kapitel-name' }, verborgen ? t('nameVerborgen') : (sprache === 'de' && kap.name_de) || kap.name, original(kap, verborgen)), el('span', { class: 'zahl', text: `${fertig} / ${kap.missionen.length}` }));
     const d = el('details', { class: 'kapitel', open: zustand.offeneKapitel.has(kap.id), ontoggle: (e) => { if (e.target.open) zustand.offeneKapitel.add(kap.id); else zustand.offeneKapitel.delete(kap.id); } },
       kopf, verborgen ? null : el('p', { class: 'leise-text', text: [feld(kap, 'rahmen'), feld(kap, 'notiz')].filter(Boolean).join(' ') }), liste);
     teile.push(d);
@@ -1303,7 +1309,7 @@ async function zeileZeigen(id) {
   zustand.tab = 'liste'; zustand.offeneZeile = id; await speicher.einstellungSchreiben('tab', 'liste'); allesZeichnen();
   const ziel = document.querySelector(`[data-zeile="${CSS.escape(id)}"]`);
   if (!ziel) return;
-  ziel.classList.add('gefunden'); ziel.scrollIntoView({ block: 'center', behavior: ROLLEN });
+  ziel.classList.add('gefunden'); rollHin(ziel);
 }
 
 function fensterZeigen(...inhalt) {
@@ -1463,6 +1469,13 @@ function vollbildVerdrahten() {
     document.documentElement.style.setProperty('--kopf-h', `${Math.ceil(kopf.getBoundingClientRect().height)}px`);
     requestAnimationFrame(() => k.karte.invalidateSize());   // die Karte wächst mit, Leaflet muss es wissen
   }).observe(kopf);
+  // Feste Seite: Breite des Rollbalkens im Bereich unter den Reitern, damit die Platten bündig unter der Reiterleiste stehen
+  const leiste = $('.seitenleiste');
+  const rollbalken = () => {
+    const feld = leiste.querySelector('.tabfeld:not([hidden])');
+    if (feld) document.documentElement.style.setProperty('--rb', `${Math.min(14, Math.max(0, feld.offsetWidth - feld.clientWidth))}px`);
+  };
+  new ResizeObserver(rollbalken).observe(leiste);
 }
 
 function steuerungVerdrahten() {

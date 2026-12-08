@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-08",
  "quelle_de": "Eigene Zusammenfassung aus Guides eine Woche nach Release, ergänzt am 30.11.2026; Quellen in den Nachträgen vom 27.11. und 30.11.2026.",
  "quelle_en": "Own summary from guides one week after release, updated on 30 November 2026.",
  "bereiche": [
@@ -13,7 +13,7 @@
   },
   {
    "id": "sammlung",
-   "name_de": "Sammlung",
+   "name_de": "Sammlungen",
    "name_en": "Collections",
    "abhaken": true,
    "text_de": "Die Karte Sammlungen im Fortschritt-Menü: Kentons Schätze, Sammelkarten, WAiNK-Orte und Erkundung. Zahlen und Bedingungen für 100 % stehen im Reiter 100 %.",
@@ -33,7 +33,7 @@
    "name_en": "Challenges",
    "abhaken": true,
    "noetig": 70,
-   "text_de": "80 Herausforderungen in acht Gruppen zu je zehn, 70 reichen für 100 %. Alle sind ab Spielstart sichtbar. 5 und alle 10 einer Gruppe schalten je einen Fahrzeug-Cheat frei, alle 80 den Kampfjet Hauners P-996 Lazer, 50 die Trophäe „One Last Thing“. Cheats kannst du erst nach dem Abspann nutzen.",
+   "text_de": "80 Herausforderungen in acht Gruppen zu je zehn, 70 reichen für 100 %. Alle sind ab Spielstart sichtbar. 5 und alle 10 einer Gruppe schalten je einen Fahrzeug-Cheat frei, alle 80 den Kampfjet Hauners P-996 Lazer, 50 die Trophäe „Noch eine Sache“. Cheats kannst du erst nach dem Abspann nutzen.",
    "text_en": "80 challenges in eight groups of ten, 70 are enough for 100%. All are visible from the start. 5 and all 10 of a group each unlock a vehicle cheat, all 80 the Hauners P-996 Lazer jet, 50 the trophy “One Last Thing”. Cheats only work after the credits."
   },
   {
@@ -43,6 +43,14 @@
    "abhaken": false,
    "text_de": "Wie du eine Fahndung abschüttelst und wo du dich verstecken kannst. Orte mit Versteck-Wert zeigt die Karte über den Filter Versteck.",
    "text_en": "How to shake off the police and where to hide. Places that help are shown on the map with the Hideout filter."
+  },
+  {
+   "id": "gangs",
+   "name_de": "Gangs",
+   "name_en": "Gangs",
+   "abhaken": false,
+   "text_de": "Die Gangs von Leonida mit ihren Revieren, Treffpunkten und Orten aus der Geschichte. Im Spielmenü stehen acht Gangs und die Sammelgruppe „Other Criminals“ (Pause > Fortschritt > Gangs), je Zeile mit entdeckten und geräumten Operationen, gestohlenen Waren, Begegnungen und getöteten Mitgliedern. Dazu kommen Gruppen ohne eigene Operationen wie der Devil’s Dozen MC, Cash City, Billys Mud-Club-Crew und die albanische Mafia. Ein Revierkampf-System wie in San Andreas ist nicht belegt; mit den Gangs legst du dich in Story-Missionen, Strangers & Freaks und bei den 39 Gang Operations an. Für die Trophäe „Schädlingsbekämpfung“ (Bronze) reicht je eine ausgeraubte Operation aller neun Gruppen.",
+   "text_en": "The gangs of Leonida with their turf, hangouts and story locations. The game menu lists eight gangs plus the catch-all group “Other Criminals” (Pause > Progress > Gangs), each row tracking operations discovered and cleared, goods stolen, encounters and members killed. There are also groups without operations of their own such as the Devil’s Dozen MC, Cash City, Billy’s Mud Club crew and the Albanian Mob. No turf war system like in San Andreas is confirmed; you clash with gangs in story missions, Strangers & Freaks and the 39 gang operations. The bronze trophy “Pest Control” only needs one robbed operation from each of the nine groups."
   },
   {
    "id": "tiere",
@@ -171,6 +179,13 @@
    "name_en": "Where to hide"
   },
   {
+   "id": "gang-steckbriefe",
+   "bereich": "gangs",
+   "name_de": "Gangs und Gruppen",
+   "name_en": "Gangs and groups",
+   "abhaken": false
+  },
+  {
    "id": "tw-journal",
    "bereich": "tiere",
    "name_de": "Tier-Journal und Tierorte",
@@ -233,7 +248,7 @@
    "name": "Binoculars",
    "text_de": "Ziele, Gegner und Überfallorte aus der Ferne auskundschaften, Tiere beobachten (zählt fürs Studieren).",
    "text_en": "Scout distant targets, enemies and robbery spots, and watch animals from afar (works for studying them).",
-   "zusatz_de": "Bekommst du automatisch in der Mission „Gone Fishing“ (Kapitel 1).",
+   "zusatz_de": "Bekommst du automatisch in der Mission „Angeltour“ (Kapitel 1).",
    "zusatz_en": "Given automatically during the mission “Gone Fishing” (Chapter 1).",
    "stichworte": "fernglas"
   },
@@ -244,7 +259,7 @@
    "name": "Flashlight",
    "text_de": "Leuchtet dunkle Orte aus, ersetzt aber keine Waffe.",
    "text_en": "Lights up dark places, but it is no substitute for a weapon.",
-   "zusatz_de": "Bekommst du zusammen mit dem Fernglas in „Gone Fishing“ (Kapitel 1).",
+   "zusatz_de": "Bekommst du zusammen mit dem Fernglas in „Angeltour“ (Kapitel 1).",
    "zusatz_en": "Comes with the binoculars in “Gone Fishing” (Chapter 1).",
    "stichworte": "taschenlampe lampe"
   },
@@ -255,7 +270,7 @@
    "name": "Duffel Bag",
    "text_de": "Trägt Wertsachen wie markierte Scheine, Schmuck und Drogen zur Übergabe.",
    "text_en": "Carries valuables such as marked bills, jewelry and narcotics to a drop-off.",
-   "zusatz_de": "Bekommst du automatisch in der Mission „Lab Fees“ (Kapitel 1). Laut einer Quelle taucht sie auf, sobald du mehr als 20.000 $ Bargeld dabeihast.",
+   "zusatz_de": "Bekommst du automatisch in der Mission „Laborgebühren“ (Kapitel 1). Laut einer Quelle taucht sie auf, sobald du mehr als 20.000 $ Bargeld dabeihast.",
    "zusatz_en": "Given automatically in the mission “Lab Fees” (Chapter 1). One source says it shows up once your pocket cash goes past $20,000.",
    "stichworte": "tasche beutel sporttasche beutetasche"
   },
@@ -266,7 +281,7 @@
    "name": "Headphones",
    "text_de": "Radio, Playlists und Podcasts hören, während du zu Fuß unterwegs bist.",
    "text_en": "Listen to radio, playlists and podcasts while on foot.",
-   "zusatz_de": "Kaufst du in Elektronikläden, sobald nach der Mission „Gear Up“ (Kapitel 1) das freie Spiel offen ist.",
+   "zusatz_de": "Kaufst du in Elektronikläden, sobald nach der Mission „Zu den Waffen“ (Kapitel 1) das freie Spiel offen ist.",
    "zusatz_en": "Bought at electronics stores once free roam opens after the mission “Gear Up” (Chapter 1).",
    "stichworte": "kopfhörer"
   },
@@ -277,7 +292,7 @@
    "name": "Pry Bar",
    "text_de": "Bricht versiegelte Kisten auf, bringt bei manchen Überfällen mehr Beute.",
    "text_en": "Breaks open sealed crates and can raise the take on some robberies.",
-   "zusatz_de": "Kommt automatisch in der Mission „Meet the Heders“ (Kapitel 3) dazu und wird an öffnenbaren Holzkisten von selbst gezückt.",
+   "zusatz_de": "Kommt automatisch in der Mission „Triff die Heders“ (Kapitel 3) dazu und wird an öffnenbaren Holzkisten von selbst gezückt.",
    "zusatz_en": "Added automatically in the mission “Meet the Heders” (Chapter 3) and pulled out on its own near crates you can open.",
    "ab_kapitel": 3,
    "stichworte": "brechstange brecheisen stemmeisen crowbar"
@@ -289,7 +304,7 @@
    "name": "Masks",
    "text_de": "Verbirgt dein Gesicht vor Polizei und Zeugen. Abnehmen, sobald du außer Sicht bist.",
    "text_en": "Hides your face from the police and witnesses. Take it off once you are out of sight.",
-   "zusatz_de": "Kaufst du bei Ammu-Nation nach der Mission „Gear Up“ (Kapitel 1). Weitere gibt es laut einer Quelle durch Story-Überfälle.",
+   "zusatz_de": "Kaufst du bei Ammu-Nation nach der Mission „Zu den Waffen“ (Kapitel 1). Weitere gibt es laut einer Quelle durch Story-Überfälle.",
    "zusatz_en": "Bought at Ammu-Nation after the mission “Gear Up” (Chapter 1). One source says more are handed out in story robberies.",
    "stichworte": "masken maske"
   },
@@ -311,7 +326,7 @@
    "name": "Slim Jim",
    "text_de": "Öffnet Autotüren leise, ohne Alarm. Leiser als Scheibe einschlagen, aber langsamer. Startet keine Autos mit schlüssellosem Zugang.",
    "text_en": "Opens car doors quietly without setting off the alarm. Quieter than smashing a window but slower. It will not start keyless cars.",
-   "zusatz_de": "Gibt dir der Hehler Moses in der Mission „Moses“ (Kapitel 2, nach „Girls’ Trip“), nachdem du seinen Autodiebstahl-Test bestanden hast.",
+   "zusatz_de": "Gibt dir der Hehler Moses in der Mission „Moses“ (Kapitel 2, nach „Girls-Trip“), nachdem du seinen Autodiebstahl-Test bestanden hast.",
    "zusatz_en": "Handed over by the fence Moses in the mission “Moses” (Chapter 2, after “Girls’ Trip”) once you pass his car theft test.",
    "ab_kapitel": 2,
    "stichworte": "autoöffner auto aufbrechen"
@@ -323,7 +338,7 @@
    "name": "Snap Gun",
    "text_de": "Mechanischer Dietrich für verschlossene Gebäudetüren, nicht für Autotüren. Umgeht den Alarm der Tür, schaltet die Anlage aber nicht ab: Eingetretene Türen, eingeschlagene Vitrinen oder das Personal lösen sie trotzdem aus. Kein Überfall setzt ihn voraus.",
    "text_en": "Mechanical lock pick for locked building doors, not car doors. It bypasses the door alarm but does not switch the system off: kicked doors, smashed display cases or the staff still trigger it. No robbery requires it.",
-   "zusatz_de": "Gibt dir der Schmuckhehler Yasmani nach dem Juwelier-Raub in der Mission „Dubious Provenance“ (Kapitel 3). Seine Juwelier-Jobs öffnen sich nach „Boobie Time“ (Kapitel 3).",
+   "zusatz_de": "Gibt dir der Schmuckhehler Yasmani nach dem Juwelier-Raub in der Mission „Dubiose Herkunft“ (Kapitel 3). Seine Juwelier-Jobs öffnen sich nach „Boobie Time“ (Kapitel 3).",
    "zusatz_en": "Given to you by the jewelry fence Yasmani after the jewelry heist in the mission “Dubious Provenance” (Chapter 3). His jewelry jobs open after “Boobie Time” (Chapter 3).",
    "ab_kapitel": 3,
    "stichworte": "pickpistole schloss knacken lockpick"
@@ -335,7 +350,7 @@
    "name": "Cut-Off Tool",
    "text_de": "Schneidet Schlösser an schweren Containern (z. B. SCOOP-Container) und bestimmten Fahrzeugen auf. Laut, aber wirksam.",
    "text_en": "Cuts locks on heavy containers, such as SCOOP containers, and certain vehicles. Loud but effective.",
-   "zusatz_de": "Bekommst du in der Mission „Meet the Heders“ (Kapitel 3) und behältst es danach. Nicht im Laden erhältlich.",
+   "zusatz_de": "Bekommst du in der Mission „Triff die Heders“ (Kapitel 3) und behältst es danach. Nicht im Laden erhältlich.",
    "zusatz_en": "Received in the mission “Meet the Heders” (Chapter 3) and kept afterwards. Not sold in shops.",
    "ab_kapitel": 3,
    "stichworte": "trennschleifer flex schneidwerkzeug"
@@ -347,7 +362,7 @@
    "name": "Key Cloner",
    "text_de": "Umgeht die Sicherung von Autos mit schlüssellosem Zugang, damit du auch die modernsten Wagen stehlen kannst.",
    "text_en": "Bypasses the security of keyless cars so you can steal even the most advanced ones.",
-   "zusatz_de": "Randy schickt dir die App in seinem Auftrag „Clonin’ Keys, Makin’ GS“ (auf der Karte auch „Steal the Zorrusso for Randy“, Kapitel 3). Du installierst sie über das Handy, danach haben sie beide Figuren.",
+   "zusatz_de": "Randy schickt dir die App in seinem Auftrag „Clonin’ Keys, Makin’ GS“ (auf der Karte auch „Stiehl den Zorrusso für Randy“, Kapitel 3). Du installierst sie über das Handy, danach haben sie beide Figuren.",
    "zusatz_en": "Randy sends you the app during his job “Clonin’ Keys, Makin’ GS” (also labelled “Steal the Zorrusso for Randy” on the map, Chapter 3). You install it from your phone, after which both characters have it.",
    "ab_kapitel": 3,
    "stichworte": "schlüssel klonen keyless"
@@ -359,7 +374,7 @@
    "name": "Dye Pack Jammer",
    "text_de": "Schaltet Farbbeutel bei Bank- und Payday-Loans-Überfällen von selbst ab. Nötig, um markierte Scheine aus solchen Überfällen loszuwerden.",
    "text_en": "Automatically disables dye packs during bank and payday loan robberies. Needed to fence marked bills from those jobs.",
-   "zusatz_de": "Bekommst du automatisch in der Mission „Credit Check“ (Raul’s Crew, Kapitel 3).",
+   "zusatz_de": "Bekommst du automatisch in der Mission „Kreditwürdigkeit“ (Raul’s Crew, Kapitel 3).",
    "zusatz_en": "Given automatically in the mission “Credit Check” (meeting Raul’s crew, Chapter 3).",
    "ab_kapitel": 3,
    "stichworte": "farbbeutel farbpatronen störsender"
@@ -717,11 +732,13 @@
    "id": "s-waink-05",
    "bereich": "sammlung",
    "gruppe": "s-waink",
-   "name": "Peewees Billboards",
-   "text_de": "Werbetafeln, ausgelöst durch einen Snapmatic-Post von Mr Enigma. Belohnung: Peewee’s-Shirt und Kappe. Anzahl nur aus einer Quelle.",
-   "text_en": "Billboards, triggered by a Snapmatic post from Mr Enigma. Reward: a Peewee’s shirt and cap. Count from a single source.",
+   "name": "Peewees-Werbetafeln",
+   "text_de": "Im Kartenfilter Erkundung heißt die Aufgabe „Finde Peewees-Werbetafeln“: vier rosa Werbetafeln von Mr. Enigma an Fernstraßen, die du mit WAiNK scannst. Die markierten Buchstaben ergeben BELVILLE, dort holst du im Peewees den Preis ab: Kappe und T-Shirt für Jason und Lucia. Die vier Tafeln zählen zu den WAiNK-Orten.",
+   "text_en": "The Exploration map filter calls this task “Find Peewees Billboards”: four pink Mr. Enigma billboards along highways that you scan with WAiNK. The marked letters spell BELVILLE, where you collect the prize at Peewees: a cap and T-shirt for Jason and Lucia. The four billboards count as WAiNK locations.",
    "anzahl": 4,
-   "zeile": "waink-orte"
+   "zeile": "waink-orte",
+   "name_en": "Peewees Billboards",
+   "stichworte": "peewees peewee werbetafel werbetafeln plakat plakate billboard billboards mr enigma belville"
   },
   {
    "id": "s-erkundung-01",
@@ -749,12 +766,13 @@
    "id": "s-erkundung-03",
    "bereich": "sammlung",
    "gruppe": "s-erkundung",
-   "name": "Meditationsplätze",
+   "name": "Meditationen",
    "name_en": "Meditation Spots",
-   "text_de": "18 im Spiel, 15 für 100 %. Hinweise im Reiter 100 %.",
+   "text_de": "18 im Spiel, 15 für 100 %. Im Kartenfilter Erkundung heißt die Aufgabe „Meditiere in Leonida“. Hinweise im Reiter 100 %.",
    "text_en": "18 in the game, 15 for 100%. Tips in the 100% tab.",
    "anzahl": 18,
-   "zeile": "meditationsplaetze"
+   "zeile": "meditationsplaetze",
+   "stichworte": "meditation meditationen meditationsplatz meditationsplätze meditationsorte meditiere in leonida fokus"
   },
   {
    "id": "s-erkundung-04",
@@ -793,7 +811,9 @@
    "name": "Angeln",
    "name_en": "Fishing",
    "text_de": "Geht fast von Anfang an überall am Wasser, zuerst am Steg hinter Jasons Haus in Key Lento. Nach „Feng Shui“ stellt Cal dir eine Angel-Aufgabe. Fische setzt du wieder aus, verkaufen geht nicht. 100 Fische schalten den Filter „Fisheye“ frei. Keine eigene 100-%-Zeile.",
-   "text_en": "Possible almost from the start anywhere near water, first at the dock behind Jason’s house in Key Lento. After “Feng Shui” Cal gives you a fishing challenge. You release the fish again; selling them is not possible. 100 fish unlock the “Fisheye” filter. No 100% row of its own."
+   "text_en": "Possible almost from the start anywhere near water, first at the dock behind Jason’s house in Key Lento. After “Feng Shui” Cal gives you a fishing challenge. You release the fish again; selling them is not possible. 100 fish unlock the “Fisheye” filter. No 100% row of its own.",
+   "zusatz_de": "35 Fischarten, jede mit einem Hotspot laut Fischlog; die Hotspots stehen als Fundorte auf der Karte, alle nur ungefähr. Kleine Süß- und Salzwasserköder hast du von Anfang an, der mittlere Süßwasserköder kommt mit der Story, der große Salzwasserköder laut einem Guide ab Kapitel 3. Alle 35 Arten geben die Herausforderung „Pro Angler“, Cals Aufgabe die Trophäe „Aalflüsterer“.",
+   "zusatz_en": "35 fish species, each with a hotspot according to the fish log; the hotspots are on the map as locations, all only approximate. Small freshwater and saltwater lures are there from the start, the medium freshwater lure comes with the story, the large saltwater lure from Chapter 3 according to one guide. All 35 species give the “Pro Angler” challenge, Cal’s task the “Baited My Tackle” trophy."
   },
   {
    "id": "t-jagen",
@@ -801,7 +821,7 @@
    "gruppe": null,
    "name": "Jagen (Brets Target Decks)",
    "name_en": "Hunting (Bret’s Target Decks)",
-   "text_de": "Nur mit Jason, über Bret Vogel ab Kapitel 2; der erste Auftrag „Veteran Hunted“ kommt nach „Coffee Break“. 15 Target Decks, Brets Hütte liegt ganz im Norden von Lummox County. Der erste Job gibt ein Jagdgewehr, am Ende ein goldenes Gewehr und die Trophäe „Fair Game“.",
+   "text_de": "Nur mit Jason, über Bret Vogel ab Kapitel 2; der erste Auftrag „Veteran Hunted“ kommt nach „Kaffeepause“. 15 Target Decks, Brets Hütte liegt ganz im Norden von Lummox County. Der erste Job gibt ein Jagdgewehr, am Ende ein goldenes Gewehr und die Trophäe „Freiwild“.",
    "text_en": "Jason only, through Bret Vogel from Chapter 2; the first job, “Veteran Hunted”, comes after “Coffee Break”. 15 Target Decks; Bret’s cabin is in the far north of Lummox County. The first job gives you a hunting rifle, and at the end you get a gold rifle and the trophy “Fair Game”.",
    "ab_kapitel": 2,
    "zeile": "brets-target-decks"
@@ -812,9 +832,11 @@
    "gruppe": null,
    "name": "Golf und Minigolf",
    "name_en": "Golf and mini golf",
-   "text_de": "Fünf Plätze: drei Minigolf-Anlagen (King Gator Adventure Golf in Buckskin Swamp, Frontier Adventure Golf in Waning Sands, Dino Golf Challenge in Frogswater) und zwei echte 18-Loch-Plätze (Leaf Links in Vice Beach, Mount Hailes in Waning Sands). Für 100 % zählen nur zwei der drei Minigolf-Anlagen.",
-   "text_en": "Five courses: three mini golf venues (King Gator Adventure Golf in Buckskin Swamp, Frontier Adventure Golf in Waning Sands, Dino Golf Challenge in Frogswater) and two real 18-hole courses (Leaf Links in Vice Beach, Mount Hailes in Waning Sands). Only two of the three mini golf venues count for 100%.",
-   "zeile": "minigolf-kurse"
+   "text_de": "Fünf Plätze: drei Minigolf-Anlagen (King Gator Adventure Golf in Buckskin Swamp, Frontier Adventure Golf in Waning Sands, Dino Golf Challenge in Frogswater) und zwei echte Plätze (Leaf Links in Vice Beach mit 9 Löchern, Mount Hailes Country Club in Waning Sands mit 18 Löchern und Driving Range). Für 100 % zählen nur zwei der drei Minigolf-Anlagen.",
+   "text_en": "Five courses: three mini golf venues (King Gator Adventure Golf in Buckskin Swamp, Frontier Adventure Golf in Waning Sands, Dino Golf Challenge in Frogswater) and two real courses (Leaf Links in Vice Beach with 9 holes, Mount Hailes Country Club in Waning Sands with 18 holes and a driving range). Only two of the three mini golf venues count for 100%.",
+   "zeile": "minigolf-kurse",
+   "zusatz_de": "Die echten Plätze sind Privatgelände mit Wachleuten: Hinein kommst du über eine Golftasche auf einem unbewachten Golfwagen. Medaillen gibt es je Loch. Eine Runde Golf oder Minigolf zählt für die Trophäe „Von allem etwas“.",
+   "zusatz_en": "The real courses are private grounds with guards: you get in through a golf bag on an unattended golf cart. Medals are awarded per hole. One round of golf or mini golf counts for the “Master of None” trophy."
   },
   {
    "id": "t-basketball",
@@ -841,11 +863,11 @@
    "gruppe": null,
    "name": "Rennen",
    "name_en": "Racing",
-   "text_de": "40 Rennen: 9 Straßenrennen „Hit ’N Run VC“ (nach „Dealer’s Choice“ über die optionale Mission „Join a Street Race“), 11 auf dem Gellhorn International Raceway, 8 im Thrillbilly Mud Club (Billys Mission „Thrillbillies“), 8 „Animal Crackers“ in Lummox und Mariana County, 2 auf dem Boone Speedway, 2 Demolition auf dem Ambrosia Raceway. Blaue Symbole erscheinen in etwa 100 m Nähe. 30 Siege zählen für 100 %, 20 geben „Earn Cash, Not Kudos“.",
+   "text_de": "40 Rennen: 9 Straßenrennen „Hit ’N Run VC“ (nach „Dealerempfehlung“ über die optionale Mission „Join a Street Race“), 11 auf dem Gellhorn International Raceway, 8 im Thrillbilly Mud Club (Billys Mission „Thrillbillys“), 8 „Animal Crackers“ in Lummox und Mariana County, 2 auf dem Boone Speedway, 2 Demolition auf dem Ambrosia Raceway. Blaue Symbole erscheinen in etwa 100 m Nähe. 30 Siege zählen für 100 %, 20 geben „Cash, nicht Kudos“.",
    "text_en": "40 races: 9 “Hit ’N Run VC” street races (after “Dealer’s Choice” through the optional mission “Join a Street Race”), 11 at Gellhorn International Raceway, 8 at Thrillbilly Mud Club (Billy’s mission “Thrillbillies”), 8 “Animal Crackers” in Lummox and Mariana County, 2 at Boone Speedway, 2 Demolition races at Ambrosia Raceway. Blue icons appear when you are within about 100 m. 30 wins count for 100%, 20 give “Earn Cash, Not Kudos”.",
    "ab_kapitel": 3,
    "zeile": "rennen-gewonnen",
-   "spoiler_de": "Die Straßenrennen öffnen erst in Kapitel 3 nach „Dealer’s Choice“, der Mud Club in Kapitel 2.",
+   "spoiler_de": "Die Straßenrennen öffnen erst in Kapitel 3 nach „Dealerempfehlung“, der Mud Club in Kapitel 2.",
    "spoiler_en": "Street races open in chapter 3 after “Dealer’s Choice”, the Mud Club in chapter 2."
   },
   {
@@ -864,7 +886,7 @@
    "gruppe": null,
    "name": "Schießstand",
    "name_en": "Shooting Range",
-   "text_de": "Zwei eigene Schießstände: Griffin Shooting Range im Nordwesten von Vice City und Rodgers Ranch nordöstlich von Port Gellhorn. Für 5 $ kaufst du beim Personal den Haftungsverzicht, dann öffnen die Challenges. 42 Goldmedaillen zählen für 100 % und geben „The Shootist“; nach der Story schalten Medaillen Cheats frei. Griffin hat 6 Parcours mit je 3 Gold (18), Rodgers Ranch 6 Parcours mit je 4 Gold (24).",
+   "text_de": "Zwei eigene Schießstände: Griffin Shooting Range im Nordwesten von Vice City und Rodgers Ranch nordöstlich von Port Gellhorn. Für 5 $ kaufst du beim Personal den Haftungsverzicht, dann öffnen die Challenges. 42 Goldmedaillen zählen für 100 % und geben „Der Scharfschütze“; nach der Story schalten Medaillen Cheats frei. Griffin hat 6 Parcours mit je 3 Gold (18), Rodgers Ranch 6 Parcours mit je 4 Gold (24).",
    "text_en": "Two dedicated shooting ranges: Griffin Shooting Range in northwest Vice City and Rodgers Ranch northeast of Port Gellhorn. Buy the liability waiver from the staff for $5 and the challenges open up. 42 gold medals count for 100% and give “The Shootist”; after the story, medals unlock cheats. Griffin has 6 courses with 3 golds each (18), Rodgers Ranch 6 courses with 4 golds each (24).",
    "zeile": "schiessstand-gold"
   },
@@ -874,7 +896,7 @@
    "gruppe": null,
    "name": "Videospiele",
    "name_en": "Video Games",
-   "text_de": "Vier Spiele: drei auf der JoySystem-Konsole zu Hause (Street Trash 3: Dezombifier, Tenebrae Lux, Time Jackers: Rewind) und Bang For Your Buck an Spielautomaten draußen. Eingeführt in „Feng Shui“, in Teilen von Kapitel 2 nicht erreichbar. Für 100 % jedes einmal starten; ein Spiel durchspielen gibt „Stick Fiddler“.",
+   "text_de": "Vier Spiele: drei auf der JoySystem-Konsole zu Hause (Street Trash 3: Dezombifier, Tenebrae Lux, Time Jackers: Rewind) und Bang For Your Buck an Spielautomaten draußen. Eingeführt in „Feng Shui“, in Teilen von Kapitel 2 nicht erreichbar. Für 100 % jedes einmal starten; ein Spiel durchspielen gibt „Joystickakrobat“.",
    "text_en": "Four games: three on the JoySystem console at home (Street Trash 3: Dezombifier, Tenebrae Lux, Time Jackers: Rewind) and Bang For Your Buck on arcade cabinets outside. Introduced in “Feng Shui”, out of reach during parts of Chapter 2. For 100% start each one once; finishing a game gives “Stick Fiddler”.",
    "zeile": "videospiele"
   },
@@ -904,7 +926,9 @@
    "name": "Fitness",
    "name_en": "Gym / Workouts",
    "text_de": "Kraft- und Ausdauertraining auf Jasons Terrasse ab Kapitel 1, in öffentlichen Studios mit Mitgliedschaft. Steigert Gesundheit und Ausdauer, 100 Workouts schalten den Cheat „Body Armor“ frei. Zählt nicht für 100 %.",
-   "text_en": "Strength and cardio on Jason’s deck from chapter 1, membership gyms. Raises health and stamina; 100 workouts unlock the Body Armor cheat. Not part of 100%."
+   "text_en": "Strength and cardio on Jason’s deck from chapter 1, membership gyms. Raises health and stamina; 100 workouts unlock the Body Armor cheat. Not part of 100%.",
+   "zusatz_de": "Neun Studios in Vice City und Vice Beach (Muscle Sands kostenlos, sonst 250 $ bis 1.800 $ Mitgliedschaft), dazu freie Geräte bei Jason und am Starlet Motel. Kraft- und Ausdauertraining hebt Gesundheit, Ausdauer und Stärke; Jason und Lucia können zusammen trainieren. Die Studios stehen als Fundorte auf der Karte.",
+   "zusatz_en": "Nine gyms in Vice City and Vice Beach (Muscle Sands free, otherwise $250 to $1,800 membership), plus free equipment at Jason’s and the Starlet Motel. Strength and cardio raise health, stamina and strength; Jason and Lucia can train together. The gyms are on the map as locations."
   },
   {
    "id": "t-stripclubs",
@@ -925,6 +949,17 @@
    "name_en": "Bars and nightlife",
    "text_de": "Bars zum Trinken und Billardspielen, dazu der Nachtclub The Vault neben NINE1NINE. Das Casino Merlin’s Palace ist zu, Glücksspiel gibt es nicht. Keine eigene Zeile im Menü belegt.",
    "text_en": "Bars for drinking and playing pool, plus The Vault nightclub next to NINE1NINE. The Merlin’s Palace casino is closed, and there is no gambling. No row of its own in the menu is documented."
+  },
+  {
+   "id": "t-wrestling",
+   "bereich": "aktivitaeten",
+   "gruppe": null,
+   "name": "Hinterhof-Wrestling",
+   "name_en": "Backyard wrestling",
+   "text_de": "Einmaliger Kampf gegen The Gentrifier in einem Hinterhof in West-Hamlet: Garten hinter dem grün-weißen Haus an der Grisette Ave, Ring mit Holztribüne und Wohnwagen. Klopf an den Wohnwagen, wirf Flaschen oder Dosen dagegen und klopf noch einmal, dann beginnt der Kampf. Nicht schießen. Sieg gibt die Luchador-Maske aus dem Wohnwagen. Einmalige Begegnung, keine Menü-Aktivität.",
+   "text_en": "One-off fight against The Gentrifier in a backyard in West Hamlet: yard behind the green and white house on Grisette Ave, ring with wooden stands and a trailer. Knock on the trailer, throw bottles or cans at it and knock again to start the fight. Do not shoot. Winning gives the Luchador Mask from the trailer. One-off encounter, not a menu activity.",
+   "stichworte": "wrestling ringen ring kampf gentrifier luchador maske hinterhof hamlet backyard",
+   "abhaken": false
   },
   {
    "id": "h-combat-01",
@@ -1851,7 +1886,7 @@
    "gruppe": "f-regeln",
    "name": "Pay ’n’ Spray nur ungesehen",
    "name_en": "Pay ’n’ Spray only when unseen",
-   "text_de": "Solange die Polizei dich sieht, bleibt das Tor zu. Werkstätten zum Tunen lassen dich als bekannter Verdächtiger gar nicht rein. Das Umlackieren nimmt nur das Fahrzeug-Symbol weg, nicht Outfit oder Gesicht. Eingeführt wird das Pay ’n’ Spray in „Unwanted Attention“.",
+   "text_de": "Solange die Polizei dich sieht, bleibt das Tor zu. Werkstätten zum Tunen lassen dich als bekannter Verdächtiger gar nicht rein. Das Umlackieren nimmt nur das Fahrzeug-Symbol weg, nicht Outfit oder Gesicht. Eingeführt wird das Pay ’n’ Spray in „Unerwünschte Aufmerksamkeit“.",
    "text_en": "As long as the police can see you, the gate stays shut. Mod shops will not let you in at all as a known suspect. A respray only removes the vehicle icon, not your outfit or face. The Pay ’n’ Spray is introduced in “Unwanted Attention”."
   },
   {
@@ -1969,7 +2004,7 @@
    "gruppe": "f-regeln",
    "name": "Trophäen fürs Entkommen",
    "name_en": "Escape trophies",
-   "text_de": "„Hot Together“ (4 Sterne mit dem Partner abschütteln), „A Classic Blitz Play“ (Geldtransporter ausrauben) und „Maximum Withdrawal“ (5 Tresore) zählen erst, wenn du auch aus dem roten Heat-Gebiet raus bist; nur das blinkende Suchgebiet reicht nicht. Tresor-Raube geben sofort 4 Sterne, gut für „Hot Together“.",
+   "text_de": "„Hot Together“ (4 Sterne mit dem Partner abschütteln), „Eine klassische Blitzaktion“ (Geldtransporter ausrauben) und „Maximale Abhebung“ (5 Tresore) zählen erst, wenn du auch aus dem roten Heat-Gebiet raus bist; nur das blinkende Suchgebiet reicht nicht. Tresor-Raube geben sofort 4 Sterne, gut für „Hot Together“.",
    "text_en": "“Hot Together” (escape 4 stars with your partner), “A Classic Blitz Play” (rob an armored truck) and “Maximum Withdrawal” (5 vaults) only count once you are also out of the red heat area; the flashing search area alone is not enough. Vault robberies give 4 stars instantly, good for “Hot Together”."
   },
   {
@@ -2098,6 +2133,181 @@
    "name_en": "Not confirmed",
    "text_de": "Für GTA VI nicht belegt sind: Eigene Garage, Wasser, Tauchen, Sumpf. Tipps dazu stammen aus GTA V.",
    "text_en": "Not confirmed for GTA VI: Owned garage, Water, diving, Swamp. Such tips come from GTA V."
+  },
+  {
+   "id": "gang-kingfishers",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "Kingfishers",
+   "text_de": "Schmugglerbande aus den Grassrivers, die die Sümpfe kaum verlässt. Mit ihrer Ortskenntnis bringen sie Drogen und andere Ware über die Wasserwege von der Küste ins Herz von Süd-Leonida; ihr Stützpunkt ist der Sunrise RV Park. Jason gerät in Kapitel 1 mit ihnen aneinander, als er Donnie dort herausholt („Angeltour“); danach lauern sie ihm vor Chuck’s Tackle & Shot in Key Lento auf („Zu den Waffen“). In „Verwische Donnies Spuren“ und „Unter aller Sau“ kämpfst du gegen sie in ihren Lagern. Drei Gang Operations: Fishing Shacks, Sunrise RV Park, Manatee Motel.",
+   "text_en": "Smuggling gang from the Grassrivers that rarely leaves the swamps. Using their local knowledge they move drugs and other goods along the waterways from the coast into the heart of south Leonida; their base is the Sunrise RV Park. Jason clashes with them in Chapter 1 when he pulls Donnie out of there (“Gone Fishing”); afterwards they ambush him outside Chuck’s Tackle & Shot in Key Lento (“Gear Up”). In “Clean Up After Donnie” and “Swamped” you fight them in their camps. Three gang operations: Fishing Shacks, Sunrise RV Park, Manatee Motel.",
+   "zusatz_de": "Erkennungszeichen: Hinterwäldler-Look, Pickups wie der Bison 900, Airboats in den Sümpfen. Ihr Wappen ist ein Alligator mit Krone.",
+   "zusatz_en": "How to spot them: Backwoods look, pickups such as the Bison 900, airboats in the swamps. Their emblem is a crowned alligator.",
+   "stichworte": "gang gangs bande kingfishers"
+  },
+  {
+   "id": "gang-kolt-associates",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "Kolt & Associates",
+   "text_de": "Kriminelle Sippe aus Port Gellhorn, angeführt offenbar von Barbara Kolt. Sie beherrschen den illegalen Handel mit Schmerzmitteln an der Golfküste, ihre gefälschten Pillen sind mit gefährlichen Stoffen gestreckt. Lucia trifft in Kapitel 2 zum ersten Mal auf sie, als Kolts in einer Waschanlage Dunk bedrängen („Girls-Trip“). In „Gott sei Dunk“ führt Dr. Bill zu einem Kolt-Gelände an den Docks, später endet der Deal mit Declan an der Radarstation am Wild Hog Point in einer Schießerei. Danach wird Dunk dein Hehler für Drogen. Fünf Gang Operations rund um Port Gellhorn.",
+   "text_en": "Criminal clan from Port Gellhorn, apparently led by Barbara Kolt. They run the illegal painkiller trade along the Gulf Coast, and their fake pills are cut with dangerous substances. Lucia first meets them in Chapter 2 when Kolts corner Dunk at a car wash (“Girls’ Trip”). In “Slam Dunk” Dr. Bill leads you to a Kolt compound at the docks, and later the deal with Declan at the Wild Hog Point radar base ends in a shootout. Dunk then becomes your fence for drugs. Five gang operations around Port Gellhorn.",
+   "zusatz_de": "Erkennungszeichen: Weiße Kleinstadt-Ganoven in Straßenkleidung. Feste Farben oder Fahrzeuge sind nicht sicher belegt.",
+   "zusatz_en": "How to spot them: White small-town thugs in street wear. Fixed colours or vehicles are not reliably confirmed.",
+   "stichworte": "gang gangs bande kolt associates",
+   "ab_kapitel": 2
+  },
+  {
+   "id": "gang-m7",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "M7",
+   "text_de": "Salvadorianische Gang, die Hamlet fest im Griff hat, besonders rund um die Cicada Avenue. Erkennbar an Gesichtstattoos, berüchtigt für Gewalt und Erpressung, Geld machen sie mit Meth. Der Final Chapter MC steht über ihnen und lässt sie teils sein Meth verkaufen. In Kapitel 3 legen sich Lucia und ihre Mutter Mia mit ihnen an („Mami weiß es am besten“, „South Leonida Real Estate“); der örtliche Boss heißt Terro, Viper ist eine seiner Anführerinnen vor Ort. Zwei Gang Operations: Nova Auto Junkyard an der Galerina Street und eine Grasplantage am Lake Tallaloko.",
+   "text_en": "Salvadoran gang with a firm hold on Hamlet, especially around Cicada Avenue. Recognisable by face tattoos, notorious for violence and extortion, they make their money with meth. The Final Chapter MC ranks above them and at times makes them sell its meth. In Chapter 3 Lucia and her mother Mia cross them (“Mami Knows Best”, “South Leonida Real Estate”); the local boss is Terro, and Viper is one of his ranking members on the street. Two gang operations: Nova Auto Junkyard on Galerina Street and a weed grow at Lake Tallaloko.",
+   "zusatz_de": "Erkennungszeichen: Tattoos im Gesicht und am ganzen Körper, Bandanas, Goldzähne, Lowrider vor ihren Häusern.",
+   "zusatz_en": "How to spot them: Tattoos on the face and all over the body, bandanas, gold teeth, lowriders parked outside their houses.",
+   "stichworte": "gang gangs bande m7",
+   "ab_kapitel": 3
+  },
+  {
+   "id": "gang-la-polilla-negra",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "La Polilla Negra",
+   "text_de": "Kolumbianisches Kartell („Die schwarze Motte“) aus ehemaligen Paramilitärs, einer der größten Drogenverteiler der Welt. Leonida ist ihr Eingangstor in die USA, ihre zwei Gang Operations liegen in Watson Bay und auf Bobcat Key.",
+   "text_en": "Colombian cartel (“The Black Moth”) made up of ex-paramilitaries, one of the biggest drug distributors in the world. Leonida is their gateway into the USA, and their two gang operations sit in Watson Bay and on Bobcat Key.",
+   "zusatz_de": "Erkennungszeichen: Schwer bewaffnete Wachen mit militärischer Ausrüstung. Ihr umgebauter Geländewagen Black Moth Kamacho steht als Standout-Fahrzeug auf einem Anwesen in Watson Bay.",
+   "zusatz_en": "How to spot them: Heavily armed guards with military gear. Their custom Black Moth Kamacho off-roader is a standout vehicle at a property in Watson Bay.",
+   "spoiler_de": "In Vice City schmuggeln die Guardia Brothers für sie über den Vice River, und die Sinfrontera National Bank gehört ihnen zum Geldwaschen. In der Geschichte von Kapitel 3 spielt das Kartell eine große Rolle.",
+   "spoiler_en": "In Vice City the Guardia Brothers run drugs for them along the Vice River, and they own the Sinfrontera National Bank to launder money. The cartel plays a big part in the Chapter 3 story.",
+   "stichworte": "gang gangs bande la polilla negra"
+  },
+  {
+   "id": "gang-final-chapter-mc",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "Final Chapter MC",
+   "text_de": "Motorradclub aus Ambrosia, laut Aufnäher seit 1982, aktiv in Kelly und Lummox County. Nach außen patriotisch und wohltätig, mit Spendenfahrten für Veteranen und Seite an Seite mit der Polizei von Ambrosia; hinter verschlossenen Türen Meth, Erpressung und Schutzgeld. Clubhaus ist die Bar The Thirsty Wolf, ihre Lieferwagen tragen das Logo der Bar. Jason trifft sie schon in Kapitel 1 („Klarer Himmel“). Vier Gang Operations rund um Ambrosia.",
+   "text_en": "Motorcycle club from Ambrosia, founded in 1982 according to their patches, active in Kelly and Lummox County. Patriotic and charitable on the surface, with charity rides for veterans and close ties to the Ambrosia police; behind closed doors it is meth, extortion and racketeering. Their clubhouse is the bar The Thirsty Wolf, and their vans carry the bar’s logo. Jason meets them as early as Chapter 1 (“Clear Skies”). Four gang operations around Ambrosia.",
+   "zusatz_de": "Erkennungszeichen: Lederkutten mit „Final Chapter“-Aufnäher, Jahreszahl 1982 und Ambrosia-Schriftzug; Farben Rot und Gelb nach Vorbild der Bandidos. Chopper wie Avarus, Sovereign 107 und Zombie Chopper, dazu Thirsty-Wolf-Lieferwagen.",
+   "zusatz_en": "How to spot them: Leather cuts with “Final Chapter” patch, the year 1982 and an Ambrosia rocker; red and yellow modelled on the Bandidos. Choppers such as the Avarus, Sovereign 107 and Zombie Chopper, plus Thirsty Wolf vans.",
+   "spoiler_de": "Später greifen sie Billys Crew in „Hometown Heroes“ an.",
+   "spoiler_en": "Later they attack Billy’s crew in “Hometown Heroes”.",
+   "stichworte": "gang gangs bande final chapter mc"
+  },
+  {
+   "id": "gang-san4san",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "San4San",
+   "text_de": "Haitianische Straßengang aus La Perle, seit Jahrzehnten eine feste Größe in Vice City. Sie handeln mit Kokain und Gras und stecken über das Label Sound4Sound tief in der Musikszene. In Kapitel 3 holst du für Boobie Ike Kokain bei Raymond in den Venture Apartments ab („Ziegelhagel“), dort führen sie ein Drogenlabor. Ihr Mitglied Tyrone in La Perle wird nach „Hier, Katzi, Katzi!“ dein bester Hehler für Drogen. Fünf Gang Operations im Norden von Vice City.",
+   "text_en": "Haitian street gang from La Perle, a fixture in Vice City for decades. They deal cocaine and weed and are deep in the music scene through the Sound4Sound label. In Chapter 3 you pick up cocaine for Boobie Ike from Raymond at the Venture Apartments (“Bricked Up”), where they run a drug lab. Their member Tyrone in La Perle becomes your best drug fence after “Here, Kitty Kitty”. Five gang operations in northern Vice City.",
+   "zusatz_de": "Erkennungszeichen: Ketten mit „San4San“, T-Shirts von Sound4Sound, Graffiti „S4S“ und das Wandbild „S4SLIFE“ in La Perle. Laut Wiki Rot, Weiß und Gold.",
+   "zusatz_en": "How to spot them: “San4San” chains, Sound4Sound T-shirts, “S4S” tags and the “S4SLIFE” mural in La Perle. Red, white and gold per wiki.",
+   "stichworte": "gang gangs bande san4san",
+   "ab_kapitel": 3
+  },
+  {
+   "id": "gang-ptt-youngin",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "PTT Youngin$",
+   "text_de": "Junge Straßengang aus Southside, die mit viralen Videos genauso auffällt wie auf der Straße. Was ihnen an Erfahrung fehlt, machen sie mit Rücksichtslosigkeit wett. Sie lagern Hehlerware im Kamar Devon Community Center und im Southside Trap House. Mit der Ultimate Edition kommt der Überfall auf ihren Illegal Goods Store dazu, der nach „Boobie Time“ in Kapitel 3 auf der Karte erscheint und nicht zu den 39 zählt.",
+   "text_en": "Young street gang from Southside, as known for viral videos as for their street presence. What they lack in experience they make up for in recklessness. They store stolen goods in the Kamar Devon Community Center and the Southside Trap House. The Ultimate Edition adds the raid on their Illegal Goods Store, which appears on the map after “Boobie Time” in Chapter 3 and does not count toward the 39.",
+   "zusatz_de": "Erkennungszeichen: Auffällige Streetwear, laut einem Wiki in Grün, Türkis und Magenta. Fahrzeuge: Dirtbikes Manchez und Sanchez, Quad Street Blazer, dazu Chavos XS, FR36, Intruder und Sojourn.",
+   "zusatz_en": "How to spot them: Flashy streetwear, green, cyan and magenta per one wiki. Vehicles: Manchez and Sanchez dirt bikes, Street Blazer quad, plus Chavos XS, FR36, Intruder and Sojourn.",
+   "stichworte": "gang gangs bande ptt youngin",
+   "ab_kapitel": 3
+  },
+  {
+   "id": "gang-guardia-brothers",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "Guardia Brothers",
+   "text_de": "Kubanische Mafiafamilie über mehrere Generationen, mit der Hand in fast jedem Geschäft von Vice City: Drogen, Raub, Entführung, Erpressung und Politik. Hochburg ist Little Cuba, Tarnfirma die Spedition Saber, Treffpunkt und Lager die Casa Guardia. Sie schmuggeln für La Polilla Negra Drogen über den Vice River. In Kapitel 3 fängst du für Raul ihr Drogenboot ab („Quer durch die Stadt“) und sollst danach ihre Lager ausräumen; in „Brother to Brother“ will Yago auf dem Tisha-Wocka Flea Market bei ihnen aufgenommen werden. Drei Gang Operations: Saber Shipping Yard, Saber Shipping Facility, Casa Guardia.",
+   "text_en": "Multigenerational Cuban mob family with a hand in almost every racket in Vice City: drugs, robbery, kidnapping, extortion and politics. Their stronghold is Little Cuba, their front the shipping company Saber, and Casa Guardia is their stash house and meeting point. They smuggle drugs for La Polilla Negra along the Vice River. In Chapter 3 you intercept their drug boat for Raul (“Crosstown Traffic”) and are then asked to raid their fronts; in “Brother to Brother” Yago tries to join them at the Tisha-Wocka Flea Market. Three gang operations: Saber Shipping Yard, Saber Shipping Facility, Casa Guardia.",
+   "zusatz_de": "Erkennungszeichen: Zeigen sich protzig an jeder Ecke von Little Cuba. Feste Farben oder Fahrzeuge sind nicht sicher belegt.",
+   "zusatz_en": "How to spot them: They show off on every corner of Little Cuba. Fixed colours or vehicles are not reliably confirmed.",
+   "stichworte": "gang gangs bande guardia brothers",
+   "ab_kapitel": 3
+  },
+  {
+   "id": "gang-other-criminals",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "Other Criminals",
+   "text_de": "Keine Gang, sondern die Sammelgruppe im Menü für kleine, unabhängige Crews überall in Leonida. Dazu zählen etwa ein dominikanisches Kartell in der Vespucci Mansion, Ex-Soldaten mit Waffenschmuggel in Balsero und diverse Drogenküchen in Tankstellen, Salons und Scheunen. Mit 13 Operationen ist es die größte Gruppe.",
+   "text_en": "Not a gang but the menu’s catch-all group for small independent crews all over Leonida. Among them are a Dominican cartel at the Vespucci Mansion, ex-soldiers smuggling guns in Balsero and various drug labs in gas stations, salons and barns. With 13 operations it is the largest group.",
+   "zusatz_de": "Erkennungszeichen: Kein gemeinsames Erkennungszeichen.",
+   "zusatz_en": "How to spot them: No shared colours or symbols.",
+   "stichworte": "gang gangs bande other criminals"
+  },
+  {
+   "id": "gang-devils-dozen-mc",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "Devil’s Dozen MC",
+   "text_de": "Kleinerer Motorradclub ohne eigene Operationen und ohne Eintrag im Gang-Menü. Ein Mitglied vermittelt in „Klarer Himmel“ (Kapitel 1) den Deal zwischen Donnie und dem Final Chapter MC am Henry J Edwards Airport auf Bobcat Key und wird dabei von den Final-Chapter-Bikern getötet.",
+   "text_en": "Smaller motorcycle club without operations of its own and without an entry in the gangs menu. One member sets up the deal between Donnie and the Final Chapter MC at Henry J Edwards Airport on Bobcat Key in “Clear Skies” (Chapter 1) and is killed by the Final Chapter bikers.",
+   "zusatz_de": "Erkennungszeichen: Bikerkutte mit eigenem Aufnäher, mehr ist nicht belegt.",
+   "zusatz_en": "How to spot them: Biker cut with its own patch; nothing more is confirmed.",
+   "stichworte": "gang gangs bande devils dozen mc"
+  },
+  {
+   "id": "gang-thrillbilly-crew-billy",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "Thrillbilly-Crew (Billy)",
+   "name_en": "Thrillbilly crew (Billy)",
+   "text_de": "Dirtbike-Crew um Billy vom Thrillbilly Mud Club in Kelly County, dazu gehören Ricky, Brittney, Sam und Ian. Aus Rennen und Mutproben werden in den Strangers & Freaks Diebstähle und Überfälle. Keine Gang Operations.",
+   "text_en": "Dirt bike crew around Billy from the Thrillbilly Mud Club in Kelly County, with Ricky, Brittney, Sam and Ian. In the Strangers & Freaks their races and dares turn into thefts and robberies. No gang operations.",
+   "zusatz_de": "Erkennungszeichen: Dirtbikes wie die Sanchez, ein bemalter gestohlener Polizei-Impaler.",
+   "zusatz_en": "How to spot them: Dirt bikes such as the Sanchez, a painted stolen police Impaler.",
+   "spoiler_de": "Zuletzt kommt der Raub an der Ambrosia Raceway in „Hometown Heroes“, bei dem der Final Chapter MC zurückschlägt.",
+   "spoiler_en": "It ends with the Ambrosia Raceway job in “Hometown Heroes”, where the Final Chapter MC strikes back.",
+   "stichworte": "gang gangs bande thrillbilly crew billy",
+   "ab_kapitel": 2
+  },
+  {
+   "id": "gang-albanische-mafia-balkan-mob",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "Albanische Mafia (Balkan Mob)",
+   "name_en": "Albanian Mafia (Balkan Mob)",
+   "text_de": "Internationales Syndikat vom Balkan, das Kokain aus Leonida nach Europa verschifft. Nach einer beschlagnahmten Lieferung von zwanzig Tonnen setzen Dardan, Burim und Alexis den Reeder Giorgio Gallo unter Druck, wodurch Jason und Lucia in ihr Visier geraten. Sie treten nur in Story-Missionen auf, ein festes Revier auf der Karte haben sie nicht.",
+   "text_en": "International Balkan syndicate that ships cocaine from Leonida to Europe. After a seized shipment of twenty tons, Dardan, Burim and Alexis put pressure on shipping magnate Giorgio Gallo, which puts Jason and Lucia in their sights. They only appear in story missions and have no fixed turf on the map.",
+   "zusatz_de": "Erkennungszeichen: Keine festen Farben belegt; sie sprechen Albanisch und andere Balkansprachen.",
+   "zusatz_en": "How to spot them: No fixed colours confirmed; they speak Albanian and other Balkan languages.",
+   "stichworte": "gang gangs bande albanische mafia balkan mob",
+   "ab_kapitel": 5,
+   "spoiler": true
+  },
+  {
+   "id": "gang-cash-city",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "Cash City",
+   "text_de": "Straßengang aus Vice-Dale County, die der Rapper DWNPLY für seinen Schutz bezahlt. Sie stellen sich Dre’Quan und den Real Dimez in den Weg, nachdem Jason und Dre’Quan DWNPLYs Auto gestohlen haben (Kapitel 3). Keine Gang Operations, kein festes Revier auf der Karte.",
+   "text_en": "Street gang from Vice-Dale County that the rapper DWNPLY pays for protection. They get in the way of Dre’Quan and the Real Dimez after Jason and Dre’Quan steal DWNPLY’s car (Chapter 3). No gang operations and no fixed turf on the map.",
+   "zusatz_de": "Erkennungszeichen: Keine festen Farben oder Fahrzeuge belegt; sie sind meist mit DWNPLY unterwegs.",
+   "zusatz_en": "How to spot them: No fixed colours or vehicles confirmed; they usually travel with DWNPLY.",
+   "spoiler_de": "In Kapitel 4 tauchen sie bei weiteren Aufträgen für Dre’Quan wieder auf.",
+   "spoiler_en": "They turn up again in later jobs for Dre’Quan in Chapter 4.",
+   "stichworte": "gang gangs bande cash city",
+   "ab_kapitel": 3
+  },
+  {
+   "id": "gang-fuerzas-armadas-populares-fap",
+   "bereich": "gangs",
+   "gruppe": "gang-steckbriefe",
+   "name": "Fuerzas Armadas Populares (FAP)",
+   "text_de": "Kolumbianische Revolutionsgruppe, die als Söldner arbeitet. Sie haben eine Rechnung mit César Navarro offen, dem Chef des Senders Megamundo, und schlagen in Vice City mehrmals zu, unter anderem beim Überfall auf die neuen Megamundo-Büros in Downtown. Sie treten nur in Story-Missionen von Kapitel 4 auf.",
+   "text_en": "Colombian revolutionary group working as mercenaries. They hold a grudge against César Navarro, head of the Megamundo network, and strike several times in Vice City, including the raid on Megamundo’s new offices in Downtown. They only appear in Chapter 4 story missions.",
+   "zusatz_de": "Erkennungszeichen: Bewaffnete Söldner, keine festen Farben belegt.",
+   "zusatz_en": "How to spot them: Armed mercenaries; no fixed colours confirmed.",
+   "stichworte": "gang gangs bande fuerzas armadas populares fap",
+   "ab_kapitel": 4,
+   "spoiler": true
   },
   {
    "id": "tw-journal-kategorien",
@@ -2607,7 +2817,7 @@
    "name_en": "UFO abduction",
    "text_de": "Nachts steht in Kelly County östlich von Port Gellhorn ein verlassenes Auto mit Warnblinker, dessen Spur in den Wald zu einem Lichtstrahl führt.",
    "text_en": "At night in Kelly County east of Port Gellhorn, an abandoned car with flashing lights leads into the woods toward a beam of light.",
-   "zusatz_de": "Ab Kapitel 2 nach etwa 2 Uhr auf dem Feldweg nahe dem Starlet Motel, das Auto erscheint nicht jede Nacht. Hilf der Frau zurück zu ihrem Wagen. Bringt die Bronze-Trophäe „The Truth Is Out There“, für 100 % nicht nötig.",
+   "zusatz_de": "Ab Kapitel 2 nach etwa 2 Uhr auf dem Feldweg nahe dem Starlet Motel, das Auto erscheint nicht jede Nacht. Hilf der Frau zurück zu ihrem Wagen. Bringt die Bronze-Trophäe „Die Wahrheit ist da draußen“, für 100 % nicht nötig.",
    "zusatz_en": "From Chapter 2, after about 2 a.m. on the dirt road near the Starlet Motel, the car doesn’t show every night. Help the woman back to her car. Unlocks the bronze trophy “The Truth Is Out There”, not needed for 100%.",
    "spoiler_de": "Auf dem Rückweg kehrt das UFO zurück und entführt deine Figur, danach ruft der Partner an und fragt, wo du warst.",
    "spoiler_en": "On the way back the UFO returns and abducts your character, afterwards your partner calls asking where you were.",

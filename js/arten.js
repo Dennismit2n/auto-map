@@ -140,7 +140,17 @@ export const FUND_ZEICHEN = {
   geldsack: { f: 'M9 2h6l-1.6 3.2h-2.8z M10.2 6h3.6c4.5 2.2 7.2 6.5 7.2 10.4C21 20 18.4 22 12 22s-9-2-9-5.6C3 12.5 5.7 8.2 10.2 6z', d: 'M11.2 11h1.6v8h-1.6z M9.4 13h5.2v1.4H9.4z M9.4 15.6h5.2V17H9.4z' },
   scherben: { f: 'M3 3h18v18H3z', d: 'M5.2 5.2h5.6l-1.6 4.4 3 1.2-2.6 8H5.2z M12.6 5.2h6.2v6l-3.4-1.4z M18.8 13.2v5.6h-6.6l2.4-6.2z' },
   kasse: { f: 'M5 4h9v4H5z M3 9h18l1 11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z', d: 'M6 5.2h7v1.6H6z M5 12h2v2H5z M9 12h2v2H9z M13 12h2v2h-2z M5 16h10v2H5z M17 12h3v6h-3z' },
-  tresor: { f: 'M3 3h18a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1h-1v2h-3v-2H7v2H4v-2H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z', d: `${KREIS(11, 11.5, 4.6)} M18 8h1.6v7H18z` }
+  tresor: { f: 'M3 3h18a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1h-1v2h-3v-2H7v2H4v-2H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z', d: `${KREIS(11, 11.5, 4.6)} M18 8h1.6v7H18z` },
+  // Aufgaben aus dem Spielmenü Erkundung: Sprühdose (1010s Streetart), Werbetafel (Peewees), Vermisstenplakat (Gellhorns Touristen), Fahne (Gang-Revier)
+  farbklecks: { f: 'M12 2.8c4.7 0 8.4 3.3 8.4 7.5 0 2.4-1.2 4.5-3.1 5.9v3.6a1.35 1.35 0 0 1-2.7 0v-2.2c-.5.1-1 .2-1.5.2v4.1a1.35 1.35 0 0 1-2.7 0v-4.2c-.6-.1-1.1-.2-1.6-.4v1.9a1.35 1.35 0 0 1-2.7 0v-3.5C4.5 14.3 3.6 12.4 3.6 10.3c0-4.2 3.7-7.5 8.4-7.5z', d: `${KREIS(12, 10.2, 4.3)} ${KREIS(12, 10.2, 2.5)} ${KREIS(12, 10.2, 1)}` },
+  werbetafel: { f: 'M1.5 3h21v11h-21z M6 14h2.4v8H6z M15.6 14H18v8h-2.4z', d: `M4 5.6h8.6v1.9H4z M4 9.2h6v1.9H4z ${KREIS(17.2, 8.5, 2.6)}` },
+  vermisst: { f: 'M5 2h14a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z', d: `${KREIS(12, 8.2, 2.7)} M7.4 16.4c0-2.7 2-4.2 4.6-4.2s4.6 1.5 4.6 4.2v.6H7.4z M7.4 18.6h9.2V20H7.4z` },
+  revier: { f: 'M3.5 2H6v20H3.5z M7 3.4c3-1.5 5.4 1.5 8.4.5 1.7-.5 3-1.1 4.6-1.9v10c-1.6.9-2.9 1.4-4.6 1.8-3 .7-5.4-1.7-8.4-.4z', d: `${KREIS(13, 7.6, 2)}` },
+  // Autowrack (Finde Autos für Wyman) und Zielkarte (Brets Target Decks)
+  wrack: { f: `M2.5 12.2l2.2-5.4a2 2 0 0 1 1.9-1.3h10.8a2 2 0 0 1 1.9 1.3l2.2 5.4v6.3H2.5z M3.6 18.5h3.6V21H3.6z M16.8 18.5h3.6V21h-3.6z`, d: `M6.9 7.6h10.2l1.5 3.9H5.4z ${KREIS(6.6, 15, 1.5)} ${KREIS(17.4, 15, 1.5)} M10.6 5.5l1.2 3-1.6 1.2 1.4 1.8h1.3l-1-1.6 1.6-1.3-1.2-3.1z` },
+  zielkarte: { f: 'M5 2h14a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 19 22H5a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 5 2z', d: `M12 7.4a4.6 4.6 0 1 0 0 9.2a4.6 4.6 0 1 0 0-9.2z M12 9.4a2.6 2.6 0 1 1 0 5.2a2.6 2.6 0 1 1 0-5.2z ${KREIS(12, 12, 1)}`, s: 'M12 4.3v2.4 M12 17.3v2.4 M5.7 12h1.8 M16.5 12h1.8' },
+  // Fisch (Angeln: Fisch-Hotspots, Steg und Köder)
+  fisch: { f: 'M2 12c2.6-4 6-5.8 9.6-5.8 3 0 5.4 1.2 7.2 3.2L22 6.8v10.4l-3.2-2.6c-1.8 2-4.2 3.2-7.2 3.2-3.6 0-7-1.8-9.6-5.8z', d: `${KREIS(6.8, 11, 1.2)} M11.2 8.6c1.3 2.2 1.3 4.6 0 6.8l-1.3-.7c1-1.8 1-3.6 0-5.4z` }
 };
 
 // Piktogramm als SVG-Text. farbe und dunkel sind CSS-Farben (auch var(...)), für ein Bild auf der Leinwand fertige Werte.

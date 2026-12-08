@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01",
+ "stand": "2026-12-08",
  "release": "2026-11-19",
  "quellen": [
   {
@@ -201,6 +201,31 @@
    "id": "uq40",
    "titel": "TechPowerUp",
    "url": "https://www.techpowerup.com/355335/grand-theft-auto-6-gets-a-gigantic-patch-with-117-fixes"
+  },
+  {
+   "id": "uq41",
+   "titel": "RockstarINTEL",
+   "url": "https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/"
+  },
+  {
+   "id": "uq42",
+   "titel": "GameRant",
+   "url": "https://gamerant.com/gta-6-update-1-003-patch-notes/"
+  },
+  {
+   "id": "uq43",
+   "titel": "GTA Culture",
+   "url": "https://gtaculture.com/guides/gta-6-patch-notes"
+  },
+  {
+   "id": "uq44",
+   "titel": "Beebom",
+   "url": "https://beebom.com/gta-6-story-softlock-bug-how-to-fix/"
+  },
+  {
+   "id": "uq45",
+   "titel": "EZG",
+   "url": "https://www.ezg.com/blog/gta-6-money-glitch-still-works-november-30"
   }
  ],
  "updates": [
@@ -363,7 +388,7 @@
    "update": "upd-1130",
    "art": "besser",
    "bereich": "geschichte",
-   "text_de": "Erscheint die Mission „Fully Catered“ doppelt und lässt sich deshalb nicht abschließen, hilft jetzt ein Neustart des Spiels.",
+   "text_de": "Erscheint die Mission „Cateringservice“ doppelt und lässt sich deshalb nicht abschließen, hilft jetzt ein Neustart des Spiels.",
    "text_en": "If the mission “Fully Catered” shows up twice and cannot be completed, restarting the game now clears the problem.",
    "plattform": "alle",
    "offiziell": true,
@@ -2182,6 +2207,38 @@
    "sicher": "unbestaetigt"
   },
   {
+   "id": "up-1130-b11",
+   "update": "upd-1130",
+   "art": "besser",
+   "bereich": "wirtschaft",
+   "text_de": "Bei Überfällen auf Läden kannst du den Kassierer jetzt sofort erneut bedrohen. Vor dem Update war die Aufforderung zum Bedrohen nach jedem Einsatz einige Sekunden gesperrt. Rockstars Notes erwähnen das nicht, aufgefallen ist es einem Reddit-Nutzer.",
+   "text_en": "When robbing stores you can now threaten the cashier again right away. Before the update the threaten prompt was locked for a few seconds after each use. Rockstar’s notes do not mention this; a Reddit user spotted it.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq41",
+    "uq42"
+   ],
+   "sicher": "einzelquelle"
+  },
+  {
+   "id": "up-1130-b12",
+   "update": "upd-1130",
+   "art": "besser",
+   "bereich": "bedienung",
+   "text_de": "Im Fotomodus kommst du mit der Kamera jetzt deutlich näher an Objekte heran. Kommt deine Figur dabei ins Bild, blendet das Spiel sie aus. Eine frei fliegende Kamera gibt es weiterhin nicht. Rockstars Notes nennen die Änderung nicht.",
+   "text_en": "In photo mode the camera can now get much closer to objects. If your character gets in the way, the game hides them. There is still no free-flying camera. Rockstar’s notes do not list the change.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq41",
+    "uq42"
+   ],
+   "sicher": "einzelquelle"
+  },
+  {
    "id": "up-1123-001",
    "update": "upd-1123",
    "art": "behoben",
@@ -2376,15 +2433,17 @@
   },
   {
    "id": "up-offen-04",
-   "text_de": "In Kapitel 4 ruft Raul nach „Photo/Shoot“ und nach „Heavy Lifting“ bei manchen Spielern nicht an, sodass die Geschichte nicht weitergeht. Rockstars Notes nennen diesen Fehler nicht, Spieler melden ihn auch nach dem Update.",
-   "text_en": "In Chapter 4, for some players Raul does not call after “Photo/Shoot” and after “Heavy Lifting”, so the story cannot continue. Rockstar’s notes do not mention this bug, and players still report it after the update.",
+   "text_de": "In Kapitel 4 ruft Raul bei manchen Spielern nie an, sodass die Geschichte nicht weitergeht. Rockstars Notes nennen diesen Fehler nicht, Spieler melden ihn auch nach dem Update. Als Umweg wird genannt: alle Aufträge von Yasmani abschließen (auch einen offenen Schmuckverkauf, mit der Figur, die den Job gemacht hat), die Benachrichtigungen am Handy leeren, Jason und Lucia trennen, als Lucia im Hotelzimmer speichern, die Konsole ganz neu starten und das Hotel als Lucia ohne Jason verlassen; dann ruft zuerst Valentina an und nach ihrem Auftrag Raul. Das klappt nicht bei jedem Spielstand.",
+   "text_en": "In Chapter 4, for some players Raul never calls, so the story cannot continue. Rockstar’s notes do not mention this bug, and players still report it after the update. A reported workaround: finish all of Yasmani’s jobs (including an open jewelry sale, with the character who did the job), clear the phone notifications, split up Jason and Lucia, save as Lucia in the hotel room, fully restart the console and leave the hotel as Lucia without Jason; Valentina then calls first, and Raul after her job. It does not work on every save.",
    "plattform": "alle",
    "offiziell": false,
    "ab_kapitel": 4,
    "quellen": [
     "uq27",
     "uq12",
-    "uq34"
+    "uq34",
+    "uq43",
+    "uq44"
    ],
    "sicher": "unbestaetigt"
   },
@@ -2403,7 +2462,7 @@
   },
   {
    "id": "up-offen-06",
-   "text_de": "Ob der Absturz in „Fully Catered“ bei der Zwischensequenz zur Lieferung behoben ist, bleibt offen: Rockstar nennt nur den Neustart als Hilfe bei doppelt erscheinender Mission, ein Fan-Tracker zählt 228 Meldungen zum Absturz.",
+   "text_de": "Ob der Absturz in „Cateringservice“ bei der Zwischensequenz zur Lieferung behoben ist, bleibt offen: Rockstar nennt nur den Neustart als Hilfe bei doppelt erscheinender Mission, ein Fan-Tracker zählt 228 Meldungen zum Absturz.",
    "text_en": "Whether the crash in “Fully Catered” at the delivery cutscene is fixed remains unclear: Rockstar only offers a restart for the duplicated mission, and a fan tracker counts 228 reports of the crash.",
    "plattform": "alle",
    "offiziell": false,
@@ -2442,14 +2501,15 @@
  "unveraendert": [
   {
    "id": "up-gleich-01",
-   "text_de": "Der Geldtrick mit Stash Bags geht weiter: Eine volle Tasche hockend ablegen und wieder aufnehmen vermehrt den Inhalt. Nach Tests von The Nerd Stash und Insider Gaming hat das Update daran nichts geändert.",
-   "text_en": "The Stash Bag money trick still works: dropping a full bag while crouched and picking it up again multiplies the contents. Tests by The Nerd Stash and Insider Gaming show the update did not change this.",
+   "text_de": "Der Geldtrick mit Stash Bags geht weiter: Eine volle Tasche hockend ablegen und wieder aufnehmen vermehrt den Inhalt. Nach Tests von The Nerd Stash und Insider Gaming hat das Update daran nichts geändert. Laut Berichten ging er auch Anfang Dezember noch, aber nicht in jeder Sitzung.",
+   "text_en": "The Stash Bag money trick still works: dropping a full bag while crouched and picking it up again multiplies the contents. Tests by The Nerd Stash and Insider Gaming show the update did not change this. According to reports it still worked in early December, though not in every session.",
    "plattform": "alle",
    "offiziell": false,
    "ab_kapitel": 1,
    "quellen": [
     "uq21",
-    "uq37"
+    "uq37",
+    "uq45"
    ],
    "sicher": "belegt"
   },
@@ -2492,8 +2552,8 @@
   },
   {
    "id": "up-leer-03",
-   "text_de": "Stille Änderungen an der Balance (Preise, Auszahlungen, Stärke der Polizei, Schaden, Fahrzeugwerte): keine gefunden.",
-   "text_en": "Silent balance changes (prices, payouts, police strength, damage, vehicle stats): none found."
+   "text_de": "Stille Änderungen an der Balance (Preise, Auszahlungen, Stärke der Polizei, Schaden, Fahrzeugwerte): keine gefunden. Zwei kleine Änderungen, die Rockstars Notes nicht nennen, sind später aufgefallen (Bedrohen bei Überfällen, Kamera im Fotomodus); sie stehen bei den Beobachtungen zum Update vom 30.11.",
+   "text_en": "Silent balance changes (prices, payouts, police strength, damage, vehicle stats): none found. Two small changes that Rockstar’s notes do not list were spotted later (threatening during store robberies, the photo mode camera); they are listed with the observations for the 30 November update."
   },
   {
    "id": "up-leer-04",
@@ -2512,8 +2572,8 @@
   },
   {
    "id": "up-leer-07",
-   "text_de": "Weitere Fassungen oder Hotfixes nach dem 30. November: bis zum Stand dieser Seite keine.",
-   "text_en": "Further versions or hotfixes after 30 November: none as of this page’s date."
+   "text_de": "Weitere Fassungen oder Hotfixes nach dem 30. November: keine. Rockstars Hilfeseiten führten am 8. Dezember weiter das Title Update 930.087.001 als neuestes.",
+   "text_en": "Further versions or hotfixes after 30 November: none. On 8 December Rockstar’s support pages still listed Title Update 930.087.001 as the latest."
   },
   {
    "id": "up-leer-08",

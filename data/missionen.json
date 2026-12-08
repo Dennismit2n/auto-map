@@ -15,6 +15,7 @@
     {
      "id": "k1-01",
      "name": "Prologue",
+     "name_de": "Prolog",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -22,6 +23,7 @@
     {
      "id": "k1-02",
      "name": "Gone Fishing",
+     "name_de": "Angeltour",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -29,6 +31,7 @@
     {
      "id": "k1-03",
      "name": "Gear Up",
+     "name_de": "Zu den Waffen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -36,6 +39,7 @@
     {
      "id": "k1-04",
      "name": "Just A Scratch",
+     "name_de": "Nur ein Kratzer",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -43,6 +47,7 @@
     {
      "id": "k1-05",
      "name": "Lab Fees",
+     "name_de": "Laborgebühren",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -50,6 +55,7 @@
     {
      "id": "k1-06",
      "name": "Unwanted Attention",
+     "name_de": "Unerwünschte Aufmerksamkeit",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -57,6 +63,7 @@
     {
      "id": "k1-07",
      "name": "Pipework",
+     "name_de": "Rohre verlegen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -64,6 +71,7 @@
     {
      "id": "k1-08",
      "name": "Hey Arnold!",
+     "name_de": "Hey, Arnold!",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -71,6 +79,7 @@
     {
      "id": "k1-09",
      "name": "Island Dreams",
+     "name_de": "Island Dreams",
      "optional": false,
      "frei_de": "Kentons Tauch- und Schatzsuche",
      "frei_en": "Kenton’s diving and treasure hunt"
@@ -78,6 +87,7 @@
     {
      "id": "k1-10",
      "name": "Feng Shui",
+     "name_de": "Feng Shui",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -85,6 +95,7 @@
     {
      "id": "k1-11",
      "name": "Coming Home",
+     "name_de": "Heimkehr",
      "optional": false,
      "frei_de": "Laut Guide zehn Ultimate-Extras",
      "frei_en": "Ten Ultimate extras, according to a guide"
@@ -92,6 +103,7 @@
     {
      "id": "k1-12",
      "name": "Buck Me",
+     "name_de": "Buck mich",
      "optional": false,
      "frei_de": "BuckMe-Bankkonto",
      "frei_en": "BuckMe bank account"
@@ -99,6 +111,7 @@
     {
      "id": "k1-13",
      "name": "Clean Up After Donnie",
+     "name_de": "Verwische Donnies Spuren",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -106,6 +119,7 @@
     {
      "id": "k1-14",
      "name": "Down To Earth",
+     "name_de": "Boden der Tatsachen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -113,6 +127,7 @@
     {
      "id": "k1-15",
      "name": "Clear Skies",
+     "name_de": "Klarer Himmel",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -120,6 +135,7 @@
     {
      "id": "k1-16",
      "name": "Day Release",
+     "name_de": "Freigang",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -127,6 +143,7 @@
     {
      "id": "k1-17",
      "name": "Swamped",
+     "name_de": "Unter aller Sau",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -134,6 +151,7 @@
     {
      "id": "k1-18",
      "name": "Don Gone",
+     "name_de": "Don ist weg",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -141,6 +159,7 @@
     {
      "id": "k1-19",
      "name": "Recalibration",
+     "name_de": "Neujustierung",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -148,6 +167,7 @@
     {
      "id": "k1-20",
      "name": "Tourist Trap",
+     "name_de": "Touristenfalle",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -155,6 +175,7 @@
     {
      "id": "k1-21",
      "name": "Home Sweet Home",
+     "name_de": "Trautes Heim",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -162,6 +183,7 @@
     {
      "id": "k1-22",
      "name": "Discharge Time",
+     "name_de": "Gegen ärztlichen Rat",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -181,6 +203,7 @@
     {
      "id": "k2-01",
      "name": "What’s In The Bag?",
+     "name_de": "Was ist in der Tasche?",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -188,6 +211,7 @@
     {
      "id": "k2-02",
      "name": "Ambulance Chaser",
+     "name_de": "Kranke Jagd",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -195,13 +219,15 @@
     {
      "id": "k2-03",
      "name": "Just Moved In",
+     "name_de": "Frisch eingezogen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
     },
     {
      "id": "k2-04",
-     "name": "Girl’s Trip",
+     "name": "Girls’ Trip",
+     "name_de": "Girls-Trip",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -209,6 +235,7 @@
     {
      "id": "k2-05",
      "name": "Moses",
+     "name_de": "Moses",
      "optional": false,
      "frei_de": "Fahrzeug-Registrierung, Slim Jim, Scooter-Bros-App, Autoverkauf an Moses",
      "frei_en": "Vehicle registration, Slim Jim, Scooter Bros app, selling cars to Moses"
@@ -216,6 +243,7 @@
     {
      "id": "k2-06",
      "name": "Daily Driver",
+     "name_de": "Alltagsfahrer",
      "optional": false,
      "frei_de": "Port-Gellhorn-Garage und die 8 kaufbaren Garagen (Vice City Real Estate App)",
      "frei_en": "Port Gellhorn garage and the 8 purchasable garages (Vice City Real Estate app)"
@@ -223,6 +251,7 @@
     {
      "id": "k2-07",
      "name": "Slam Dunk",
+     "name_de": "Gott sei Dunk",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -230,6 +259,7 @@
     {
      "id": "k2-08",
      "name": "Breakfast Run",
+     "name_de": "Frühstück to go",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -237,6 +267,7 @@
     {
      "id": "k2-09",
      "name": "Coffee Break",
+     "name_de": "Kaffeepause",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -244,6 +275,7 @@
     {
      "id": "k2-10",
      "name": "Afternoon Delight",
+     "name_de": "Afternoon Delight",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -251,6 +283,7 @@
     {
      "id": "k2-11",
      "name": "Thrillbillies",
+     "name_de": "Thrillbillys",
      "optional": false,
      "frei_de": "Mud Club, kurz danach Marker für den Dominator Buggy",
      "frei_en": "Mud Club, shortly afterwards a marker for the Dominator Buggy"
@@ -258,6 +291,7 @@
     {
      "id": "k2-12",
      "name": "Twist Wrist, Smash, Grab",
+     "name_de": "Losbrettern, plattmachen, ausnehmen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -265,6 +299,7 @@
     {
      "id": "k2-13",
      "name": "Checking Out",
+     "name_de": "Check-out",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -275,6 +310,7 @@
    "id": "k3",
    "nr": 3,
    "name": "Tits Ass Drug Money",
+   "name_de": "T****n, Ärsche & Drogengeld",
    "spoiler": false,
    "rahmen_de": "Rückkehr nach Vice City.",
    "rahmen_en": "Return to Vice City.",
@@ -284,6 +320,7 @@
     {
      "id": "k3-01",
      "name": "Welcome to Vice City",
+     "name_de": "Welcome to Vice City",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -291,6 +328,7 @@
     {
      "id": "k3-02",
      "name": "Dealer’s Choice",
+     "name_de": "Dealerempfehlung",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -298,6 +336,7 @@
     {
      "id": "k3-03",
      "name": "Meet The Heders",
+     "name_de": "Triff die Heders",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -305,6 +344,7 @@
     {
      "id": "k3-04",
      "name": "Dubious Provenance",
+     "name_de": "Dubiose Herkunft",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -312,6 +352,7 @@
     {
      "id": "k3-05",
      "name": "Mami Knows Best",
+     "name_de": "Mami weiß es am besten",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -319,6 +360,7 @@
     {
      "id": "k3-06",
      "name": "South Leonida Real Estate",
+     "name_de": "South Leonida Real Estate",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -326,6 +368,7 @@
     {
      "id": "k3-07",
      "name": "Tyrone",
+     "name_de": "Tyrone",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -333,6 +376,7 @@
     {
      "id": "k3-08",
      "name": "Here, Kitty Kitty",
+     "name_de": "Hier, Katzi, Katzi!",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -340,6 +384,7 @@
     {
      "id": "k3-09",
      "name": "Kitty Litter Labs",
+     "name_de": "Katzenstreulabore",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -353,7 +398,8 @@
     },
     {
      "id": "k3-11",
-     "name": "Car Service",
+     "name": "Car Services",
+     "name_de": "Fahrdienst",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -361,6 +407,7 @@
     {
      "id": "k3-12",
      "name": "Top Billing",
+     "name_de": "Headliner",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -368,6 +415,7 @@
     {
      "id": "k3-13",
      "name": "Boobie Time",
+     "name_de": "Boobie Time",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -375,6 +423,7 @@
     {
      "id": "k3-14",
      "name": "First Impressions",
+     "name_de": "Erste Eindrücke",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -382,6 +431,7 @@
     {
      "id": "k3-15",
      "name": "Caught Slipping",
+     "name_de": "Falsche Adresse",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -389,6 +439,7 @@
     {
      "id": "k3-16",
      "name": "Crosstown Traffic",
+     "name_de": "Quer durch die Stadt",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -396,13 +447,15 @@
     {
      "id": "k3-17",
      "name": "Credit Check",
+     "name_de": "Kreditwürdigkeit",
      "optional": false,
      "frei_de": "Bank Jobs, Payday-Loan-Jobs und der Dye Pack Jammer (nötig für markierte Scheine)",
      "frei_en": "Bank Jobs, Payday Loan Jobs and the Dye Pack Jammer (needed for marked bills)"
     },
     {
      "id": "k3-18",
-     "name": "Steal Zorruss For Randy",
+     "name": "Steal the Zorrusso for Randy",
+     "name_de": "Stiehl den Zorrusso für Randy",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -410,6 +463,7 @@
     {
      "id": "k3-19",
      "name": "Sinfrontera National Bank",
+     "name_de": "Sinfrontera National Bank",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -417,6 +471,7 @@
     {
      "id": "k3-20",
      "name": "Security Expert",
+     "name_de": "Sicherheitsexpertin",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -424,6 +479,7 @@
     {
      "id": "k3-21",
      "name": "Ride or Die",
+     "name_de": "Ride or Die",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -431,6 +487,7 @@
     {
      "id": "k3-22",
      "name": "Company Property",
+     "name_de": "Firmeneigentum",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -438,6 +495,7 @@
     {
      "id": "k3-23",
      "name": "The Missing Link",
+     "name_de": "Das fehlende Puzzleteil",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -445,6 +503,7 @@
     {
      "id": "k3-24",
      "name": "Safe Word",
+     "name_de": "Safeword",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -452,6 +511,7 @@
     {
      "id": "k3-25",
      "name": "Cooties",
+     "name_de": "Cooties",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -459,6 +519,7 @@
     {
      "id": "k3-26",
      "name": "Bricked Up",
+     "name_de": "Ziegelhagel",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -466,6 +527,7 @@
     {
      "id": "k3-27",
      "name": "Hidden Charges",
+     "name_de": "Explosiver Empfang",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -473,6 +535,7 @@
     {
      "id": "k3-28",
      "name": "The Cartel Heist",
+     "name_de": "Der Kartellüberfall",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -483,15 +546,17 @@
    "id": "k4",
    "nr": 4,
    "name": "Vice City, Baby",
+   "name_de": "Vice City, Baby!",
    "spoiler": true,
    "rahmen_de": "Laut VGC arbeiten Jason und Lucia verdeckt.",
    "rahmen_en": "According to VGC, Jason and Lucia work undercover.",
-   "notiz_de": "25 Missionen, ein Titel ist wegen Spoiler geschwärzt. Dazu kommen zwei optionale Missionen: „That’s Where The Money Is“ öffnet die Tresorräume, „It’s a Date!“ ist eine kurze Verabredung von Jason und Lucia, laut gta.wiki und Fan-Guides frühestens nach „Heavy Lifting“; sie bringt nur eine bessere Beziehung der beiden, kein Geld und keine neue Funktion.",
-   "notiz_en": "25 missions, one title is redacted because of spoilers. There are also two optional missions: “That’s Where The Money Is” opens the vaults, and “It’s a Date!” is a short date between Jason and Lucia, available after “Heavy Lifting” at the earliest according to gta.wiki and fan guides; it only improves their relationship, with no cash and no new feature.",
+   "notiz_de": "25 Missionen. Dazu kommen zwei optionale Missionen: „That’s Where The Money Is“ öffnet die Tresorräume, „It’s a Date!“ ist eine kurze Verabredung von Jason und Lucia, laut gta.wiki und Fan-Guides frühestens nach „Schwerstarbeit“; sie bringt nur eine bessere Beziehung der beiden, kein Geld und keine neue Funktion.",
+   "notiz_en": "25 missions. There are also two optional missions: “That’s Where The Money Is” opens the vaults, and “It’s a Date!” is a short date between Jason and Lucia, available after “Heavy Lifting” at the earliest according to gta.wiki and fan guides; it only improves their relationship, with no cash and no new feature.",
    "missionen": [
     {
      "id": "k4-01",
      "name": "Ocean Beach",
+     "name_de": "Ocean Beach",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -499,6 +564,7 @@
     {
      "id": "k4-02",
      "name": "Another Life",
+     "name_de": "Ein anderes Leben",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -506,6 +572,7 @@
     {
      "id": "k4-03",
      "name": "Company Cars",
+     "name_de": "Firmenwagen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -513,6 +580,7 @@
     {
      "id": "k4-04",
      "name": "Lawyer Up",
+     "name_de": "Ein Anwalt muss her",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -520,6 +588,7 @@
     {
      "id": "k4-05",
      "name": "Party Hard",
+     "name_de": "Wilde Party",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -527,6 +596,7 @@
     {
      "id": "k4-06",
      "name": "Heavy Lifting",
+     "name_de": "Schwerstarbeit",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -534,6 +604,7 @@
     {
      "id": "k4-07",
      "name": "Photo/Shoot",
+     "name_de": "Photo/Shoot",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -541,6 +612,7 @@
     {
      "id": "k4-08",
      "name": "Making Gainz",
+     "name_de": "Alles für die Gainz",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -548,6 +620,7 @@
     {
      "id": "k4-09",
      "name": "Watch It",
+     "name_de": "Die Uhr tickt",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -555,6 +628,7 @@
     {
      "id": "k4-10",
      "name": "Cash Injections",
+     "name_de": "Geldspritzen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -562,6 +636,7 @@
     {
      "id": "k4-11",
      "name": "Amateur Hour",
+     "name_de": "Schäferstündchen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -569,6 +644,7 @@
     {
      "id": "k4-12",
      "name": "Dirty Work",
+     "name_de": "Schmutzige Spielchen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -576,6 +652,7 @@
     {
      "id": "k4-13",
      "name": "Too Much Baggage",
+     "name_de": "Übergepäck",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -583,6 +660,7 @@
     {
      "id": "k4-14",
      "name": "Adventures in Babysitting",
+     "name_de": "Nanny für eine Nacht",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -590,6 +668,7 @@
     {
      "id": "k4-15",
      "name": "Fresh Evidence",
+     "name_de": "Beweissicherung",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -597,6 +676,7 @@
     {
      "id": "k4-16",
      "name": "Power Play",
+     "name_de": "Machtspiel",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -604,6 +684,7 @@
     {
      "id": "k4-17",
      "name": "Child’s Play",
+     "name_de": "Kinderspiel",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -611,6 +692,7 @@
     {
      "id": "k4-18",
      "name": "Headliners",
+     "name_de": "Headliners",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -618,6 +700,7 @@
     {
      "id": "k4-19",
      "name": "Close Surveillance",
+     "name_de": "Unter Beobachtung",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -625,6 +708,7 @@
     {
      "id": "k4-20",
      "name": "Delivery Method",
+     "name_de": "Projekt Lieferung",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -632,6 +716,7 @@
     {
      "id": "k4-21",
      "name": "Team Building",
+     "name_de": "Teambuilding",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -639,13 +724,15 @@
     {
      "id": "k4-22",
      "name": "Fully Catered",
+     "name_de": "Cateringservice",
      "optional": false,
      "frei_de": null,
      "frei_en": null
     },
     {
      "id": "k4-23",
-     "name": null,
+     "name": "VCIA Takedown",
+     "name_de": "VCIA-Showdown",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -653,6 +740,7 @@
     {
      "id": "k4-24",
      "name": "Sunset",
+     "name_de": "Sonnenuntergang",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -660,6 +748,7 @@
     {
      "id": "k4-25",
      "name": "Starting From Zero",
+     "name_de": "Alles auf Null",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -684,22 +773,25 @@
    "id": "k5",
    "nr": 5,
    "name": "Top of the World, Ma",
+   "name_de": "Die Welt gehört uns, Ma",
    "spoiler": true,
    "rahmen_de": "Finale.",
    "rahmen_en": "Finale.",
-   "notiz_de": "7 Missionen, drei Titel geschwärzt. „Honest Abe“ (Auslöser für den Grotti Cheetah) liegt laut Push Square auch in Kapitel 5. „Mall Rats“ stand im ersten Bericht, fehlt aber in der VGC-Liste. „Operation Savage Glory“ schaltet laut Fan-Guide die NE 15th Street Garage und die Pegassi Residences Garage frei.",
-   "notiz_en": "7 missions, three titles redacted. According to Push Square, “Honest Abe” (trigger for the Grotti Cheetah) is also in chapter 5. “Mall Rats” appeared in the first report but is missing from the VGC list. According to a fan guide, “Operation Savage Glory” unlocks the NE 15th Street Garage and the Pegassi Residences Garage.",
+   "notiz_de": "7 Missionen, der englische Titel der letzten ist nicht belegt. „Honest Abe“ (Auslöser für den Grotti Cheetah) liegt laut Push Square auch in Kapitel 5. „Mall Rats“ stand im ersten Bericht, fehlt aber in der VGC-Liste. „Operation: Savage Glory“ schaltet laut Fan-Guide die NE 15th Street Garage und die Pegassi Residences Garage frei.",
+   "notiz_en": "7 missions; the English title of the last one is not confirmed. According to Push Square, “Honest Abe” (trigger for the Grotti Cheetah) is also in chapter 5. “Mall Rats” appeared in the first report but is missing from the VGC list. According to a fan guide, “Operation Savage Glory” unlocks the NE 15th Street Garage and the Pegassi Residences Garage.",
    "missionen": [
     {
      "id": "k5-01",
      "name": "Bird In the Hand",
+     "name_de": "Ausgeflogen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
     },
     {
      "id": "k5-02",
-     "name": null,
+     "name": "Taking Liberties",
+     "name_de": "Ein schmutziges Geschäft",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -707,6 +799,7 @@
     {
      "id": "k5-03",
      "name": "VC Baby",
+     "name_de": "VC Baby",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -714,6 +807,7 @@
     {
      "id": "k5-04",
      "name": "Doggie Bag",
+     "name_de": "Auf den Hund gekommen",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -721,13 +815,15 @@
     {
      "id": "k5-05",
      "name": "Operation Savage Glory",
+     "name_de": "Operation: Savage Glory",
      "optional": false,
      "frei_de": null,
      "frei_en": null
     },
     {
      "id": "k5-06",
-     "name": null,
+     "name": "Protective Custody",
+     "name_de": "Schutzhaft",
      "optional": false,
      "frei_de": null,
      "frei_en": null
@@ -735,6 +831,7 @@
     {
      "id": "k5-07",
      "name": null,
+     "name_de": "Das Ende des Weges",
      "optional": false,
      "frei_de": null,
      "frei_en": null

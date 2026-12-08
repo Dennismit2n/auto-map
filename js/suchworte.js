@@ -67,6 +67,7 @@ export const BEREICHWORTE = {
   aktivitaeten: 'aktivität aktivitäten activity activities freizeit minispiel minispiele hobby pastime',
   herausforderungen: 'herausforderung herausforderungen challenge challenges aufgabe',
   flucht: 'flucht fliehen fahndung fahndungslevel polizei cops abhängen abschütteln entkommen verstecken versteck sterne heat wanted escape evade hide police',
+  gangs: 'gang gangs bande banden gangster kartell mafia motorradclub biker revier reviere turf steckbrief crew crews criminal criminals',
   tiere: 'tier tiere tierwelt wildtier wildtiere animal animals wildlife journal jagd jagen hunting legendär legendary snapmatic begegnung begegnungen zufall zufällig zufallsbegegnung zufallsbegegnungen ereignis ereignisse random encounter encounters event events strangers'
 };
 export const VERSTECKWORTE = 'versteck verstecke verstecken versteckmöglichkeit flucht fluchtort fahndung polizei cops abhängen abschütteln entkommen hideout hide escape evade police wanted';

@@ -33,10 +33,11 @@ export function fundorteSortiert(liste, kat) {
 
 // Welche Fundorte zu einer Zeile der 100-%-Liste gehören und wie ihre Haken dort zählen: jeder abgehakte Fundort zählt eins,
 // bei Sets (sets: true) zählt jede Untergruppe, deren Fundorte alle abgehakt sind. ugs: nur diese Untergruppen,
-// ohne: diese nicht, praefix: nur Untergruppen mit diesem Anfang. Der Zähler der Zeile ist dann der größere Wert aus
+// ohne: diese nicht, praefix: nur Untergruppen mit diesem Anfang, auch: zusätzlich Fundorte einer anderen Art (die vier
+// Peewees-Werbetafeln sind eine eigene Aufgabe im Spielmenü und zählen trotzdem als WAiNK-Scans). Der Zähler der Zeile ist dann der größere Wert aus
 // dem, was von Hand gezählt wurde, und den Haken (so geht nichts verloren, was vorher mit Plus gezählt war).
 export const ZEILE_ZAEHLT = {
-  'waink-orte': { kat: 'waink', ohnePraefix: 'playlist-' },
+  'waink-orte': { kat: 'waink', ohnePraefix: 'playlist-', auch: [{ kat: 'peewees', ugs: ['peewees-billboards'] }] },
   'unique-playlists': { kat: 'waink', praefix: 'playlist-', sets: true },
   'cocaine-flamingos': { kat: 'flamingos' },
   'sammelkarten-sets': { kat: 'karten', sets: true },
@@ -48,12 +49,12 @@ export const ZEILE_ZAEHLT = {
   'renn-challenges-gold': { kat: 'rennen', ugs: ['renn-challenges'] },
   'schiessstand-gold': { kat: 'schiessstaende' },
   'videospiele': { kat: 'arcade' },
-  'billard-gegner': { kat: 'billard' },
-  'minigolf-kurse': { kat: 'minigolf' },
+  'billard-gegner': { kat: 'billard', ugs: ['billard'] },
+  'minigolf-kurse': { kat: 'minigolf', ugs: ['minigolf'] },
   'basketballkoerbe': { kat: 'basketball' },
   'drohnen-zeitrennen': { kat: 'drohnen' },
   'stunts': { kat: 'stunts' },
-  'brets-target-decks': { kat: 'auftraege', ugs: ['bret-target-decks'] },
+  'brets-target-decks': { kat: 'bret', ugs: ['bret-target-decks'] },
   'gang-operations': { kat: 'gangops' },
   'bank-jobs': { kat: 'banken' },
   'payday-loan-jobs': { kat: 'payday' },
@@ -64,8 +65,9 @@ export const ZEILE_ZAEHLT = {
 export function fundorteZurZeile(fundorte, zeileId, liste = fundorte.fundorte) {
   const r = ZEILE_ZAEHLT[zeileId];
   if (!r) return [];
-  return liste.filter((f) => f.kat === r.kat && (!r.ugs || r.ugs.includes(f.untergruppe)) && !(r.ohne ?? []).includes(f.untergruppe)
-    && (!r.praefix || (f.untergruppe ?? '').startsWith(r.praefix)) && !(r.ohnePraefix && (f.untergruppe ?? '').startsWith(r.ohnePraefix)));
+  return liste.filter((f) => (f.kat === r.kat && (!r.ugs || r.ugs.includes(f.untergruppe)) && !(r.ohne ?? []).includes(f.untergruppe)
+    && (!r.praefix || (f.untergruppe ?? '').startsWith(r.praefix)) && !(r.ohnePraefix && (f.untergruppe ?? '').startsWith(r.ohnePraefix)))
+    || (r.auch ?? []).some((a) => f.kat === a.kat && (!a.ugs || a.ugs.includes(f.untergruppe))));
 }
 export function hakenZaehler(fundorte, zeileId, profil) {
   const alle = fundorteZurZeile(fundorte, zeileId);
@@ -85,7 +87,7 @@ export function pruefeFundorte(fundorte, karte) {
     if (kats.has(k.id)) fehler.push(`Fundort-Kategorie ${k.id}: doppelt`);
     kats.set(k.id, k);
     if (!k.name_de || !k.name_en) fehler.push(`Fundort-Kategorie ${k.id}: Name fehlt`);
-    if (!FUND_ZEICHEN[k.zeichen] && !['schiessstand', 'rennstrecke', 'golf'].includes(k.zeichen)) fehler.push(`Fundort-Kategorie ${k.id}: Piktogramm ${k.zeichen} fehlt`);
+    if (!FUND_ZEICHEN[k.zeichen] && !['schiessstand', 'rennstrecke', 'golf', 'fitness', 'nachtclub'].includes(k.zeichen)) fehler.push(`Fundort-Kategorie ${k.id}: Piktogramm ${k.zeichen} fehlt`);
     if (!/^--vc-/.test(k.farbe ?? '')) fehler.push(`Fundort-Kategorie ${k.id}: Farbe muss ein Token sein`);
   }
   const ids = new Set();

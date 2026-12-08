@@ -77,7 +77,7 @@ export function sichtbareHinweise(zeile, spoilerfrei, stand = KAPITEL_ALT) {
 export function missionsName(mission, kapitel, spoilerfrei, texte, stand = KAPITEL_ALT) {
   const nr = mission.id.split('-')[1];
   if (spoilerfrei && kapitel.nr > stand) return `${texte.mission} ${kapitel.nr}.${nr}`;
-  return mission.name ?? `${texte.mission} ${kapitel.nr}.${nr} (${texte.geschwaerzt})`;
+  return (texte.sprache === 'de' ? mission.name_de : null) ?? mission.name ?? `${texte.mission} ${kapitel.nr}.${nr} (${texte.geschwaerzt})`;
 }
 
 // ---- Filter, Zählen, nächstes Ziel für Pins ----

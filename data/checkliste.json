@@ -17,7 +17,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Alle 91 Pflichtmissionen in fünf Kapiteln bis zu den Credits abschließen (das Story-Recap zählt teils 93). Die 100-%-Liste erscheint erst nach der Story unter Progress > Stats > 100% Completion, zählt aber alles, was du vorher erledigt hast. Laut Guides ist für 100 % nichts endgültig verpassbar, alles geht auch danach im Free Roam.",
+       "de": "Alle 91 Pflichtmissionen in fünf Kapiteln bis zu den Credits abschließen (das Story-Recap zählt teils 93). Die 100-%-Liste erscheint erst nach der Story unter Fortschritt > Statistiken > 100% Completion, zählt aber alles, was du vorher erledigt hast. Laut Guides ist für 100 % nichts endgültig verpassbar, alles geht auch danach im Free Roam.",
        "en": "Finish all 91 required missions across five chapters up to the credits (the Story Recap sometimes counts 93). The 100% list only appears after the story under Progress > Stats > 100% Completion, but it counts everything you did before. According to guides nothing is permanently missable for 100%, everything can be done in free roam afterwards."
       },
       {
@@ -57,7 +57,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Alle 39 nötig, verteilt auf neun Gangs. Gelbe Symbole, Fortschritt unter Progress > Gangs. Eine Operation zählt erst, wenn ihre Karteninfo „All key valuables found“ zeigt: meist ein Safe, eine Einzelstück-Waffe, manchmal ein Standout-Fahrzeug. Lässt du etwas liegen, kommt die Operation nach einer langen Pause wieder. Viele Luxusuhren für die Styles liegen hier, die Drogen verkaufst du beim Hehler. Je eine Operation pro Gang gibt die Trophäe „Pest Control“, 25 mit dem Partner den Filter „Pinhole“.",
+       "de": "Alle 39 nötig, verteilt auf neun Gangs. Gelbe Symbole, Fortschritt unter Fortschritt > Gangs. Eine Operation zählt erst, wenn ihre Karteninfo „All key valuables found“ zeigt: meist ein Safe, eine Einzelstück-Waffe, manchmal ein Standout-Fahrzeug. Lässt du etwas liegen, kommt die Operation nach einer langen Pause wieder. Viele Luxusuhren für die Styles liegen hier, die Drogen verkaufst du beim Hehler. Je eine Operation pro Gang gibt die Trophäe „Schädlingsbekämpfung“, 25 mit dem Partner den Filter „Pinhole“.",
        "en": "All 39 required, spread across nine gangs. Yellow icons, progress under Progress > Gangs. An operation only counts once its map card shows “All key valuables found”: usually a safe, a unique weapon and sometimes a standout vehicle. If you leave something behind, the operation returns after a long cooldown. Many luxury watches for the styles row are found here, and you sell the drugs to a fence. One operation per gang gives the “Pest Control” trophy, 25 with your partner unlock the “Pinhole” filter."
       }
      ]
@@ -77,7 +77,7 @@
       },
       {
        "ab": 3,
-       "de": "Ab „Credit Check“ (Kapitel 3), Karte > Robberies > Bank Jobs.",
+       "de": "Ab „Kreditwürdigkeit“ (Kapitel 3), Karte > Überfälle > Bank Jobs.",
        "en": "Available from “Credit Check” (Chapter 3), Map > Robberies > Bank Jobs."
       },
       {
@@ -113,12 +113,12 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Alle 7 nötig. Schalter und den Safe im Hinterzimmer ausräumen. Die Beute sind markierte Scheine, also erst mit dem Dye Pack Jammer rauben. Karte > Robberies > Payday Loans.",
+       "de": "Alle 7 nötig. Schalter und den Safe im Hinterzimmer ausräumen. Die Beute sind markierte Scheine, also erst mit dem Dye Pack Jammer rauben. Karte > Überfälle > Payday Loans.",
        "en": "All 7 required. Clear the teller and the back-room safe. The loot is marked bills, so only rob them once you have the Dye Pack Jammer. Map > Robberies > Payday Loans."
       },
       {
        "ab": 3,
-       "de": "Ab Kapitel 3 nach „Credit Check“, die Jobs kommen über Anrufe von Yasmani.",
+       "de": "Ab Kapitel 3 nach „Kreditwürdigkeit“, die Jobs kommen über Anrufe von Yasmani.",
        "en": "Available in Chapter 3 after “Credit Check”, the jobs come through calls from Yasmani."
       }
      ]
@@ -133,12 +133,12 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "34 von 35 nötig: 15 Pfandhäuser und 20 Juweliere. Vitrinen allein reichen nicht, leere auch den Keypad-Safe im Hinterzimmer; den Code findest du auf der Jobkarte, auf einem Zettel oder beim Personal. Mehrere Läden hintereinander bringen bis zu 4 Sterne. Ein unentdeckter Juwelier-Raub gibt die Trophäe „Sneakthief“.",
+       "de": "34 von 35 nötig: 15 Pfandhäuser und 20 Juweliere. Vitrinen allein reichen nicht, leere auch den Keypad-Safe im Hinterzimmer; den Code findest du auf der Jobkarte, auf einem Zettel oder beim Personal. Mehrere Läden hintereinander bringen bis zu 4 Sterne. Ein unentdeckter Juwelier-Raub gibt die Trophäe „Diebische Elster“.",
        "en": "34 of 35 required: 15 pawn shops and 20 jewelry stores. Display cases alone are not enough, empty the keypad safe in the back room too; the code is on the job card, on a note or from the staff. Several stores in a row can reach 4 stars. Robbing a jewelry store undetected gives the “Sneakthief” trophy."
       },
       {
        "ab": 3,
-       "de": "Pfandhäuser ab „Coffee Break“ (Kapitel 2), Juweliere ab „Yasmani’s Jewelry Jobs“ (Kapitel 3, Anruf von Yasmani).",
+       "de": "Pfandhäuser ab „Kaffeepause“ (Kapitel 2), Juweliere ab „Yasmani’s Jewelry Jobs“ (Kapitel 3, Anruf von Yasmani).",
        "en": "Pawn shops from “Coffee Break” (Chapter 2), jewelry stores from “Yasmani’s Jewelry Jobs” (Chapter 3, a call from Yasmani)."
       }
      ],
@@ -147,7 +147,7 @@
        "name": "Pfandhäuser",
        "name_en": "Pawn shops",
        "anzahl": 15,
-       "info_de": "Ab „Coffee Break“ (Kapitel 2).",
+       "info_de": "Ab „Kaffeepause“ (Kapitel 2).",
        "info_en": "From “Coffee Break” (Chapter 2).",
        "ab": 2
       },
@@ -171,7 +171,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "50 von 91. Convenience Stores, Spirituosenläden und Fast-Food-Läden; sie erscheinen auf der Karte, sobald dort der Nebel weg ist (Karte > Robberies > Stick Ups). 50 Überfälle mit dem Partner schalten den Filter „Faded Glory“ frei, 3 hintereinander mit dem Partner ohne Fahndungsverlust die Trophäe „Retail Therapy“.",
+       "de": "50 von 91. Convenience Stores, Spirituosenläden und Fast-Food-Läden; sie erscheinen auf der Karte, sobald dort der Nebel weg ist (Karte > Überfälle > Stick Ups). 50 Überfälle mit dem Partner schalten den Filter „Faded Glory“ frei, 3 hintereinander mit dem Partner ohne Fahndungsverlust die Trophäe „Frustshoppen“.",
        "en": "50 of 91. Convenience stores, liquor stores and fast food places; they appear on the map once the fog there is cleared (Map > Robberies > Stick Ups). 50 robberies with your partner unlock the “Faded Glory” filter, 3 in a row with your partner without losing the wanted level give the “Retail Therapy” trophy."
       }
      ]
@@ -191,7 +191,7 @@
       },
       {
        "ab": 3,
-       "de": "Hehler: Brian ab Kapitel 1, Dunk nach „Slam Dunk“ (Kapitel 2), Yasmani und Tyrone ab Kapitel 3.",
+       "de": "Hehler: Brian ab Kapitel 1, Dunk nach „Gott sei Dunk“ (Kapitel 2), Yasmani und Tyrone ab Kapitel 3.",
        "en": "Fences: Brian from Chapter 1, Dunk after “Slam Dunk” (Chapter 2), Yasmani and Tyrone from Chapter 3."
       }
      ]
@@ -226,12 +226,12 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Kommen aus Bank- und Payday-Loan-Jobs. Die Scheine bleiben im Beutel, bis ein Hehler sie kauft, und sind bei Tod oder Festnahme weg. 250.000 $ geben zugleich die Trophäe „Dime on the Dollar“.",
+       "de": "Kommen aus Bank- und Payday-Loan-Jobs. Die Scheine bleiben im Beutel, bis ein Hehler sie kauft, und sind bei Tod oder Festnahme weg. 250.000 $ geben zugleich die Trophäe „Kleinvieh macht auch Mist“.",
        "en": "They come from bank and payday loan jobs. The bills stay in your stash bag until a fence buys them and are lost if you are wasted or busted. $250,000 also unlocks the “Dime on the Dollar” trophy."
       },
       {
        "ab": 3,
-       "de": "Den Dye Pack Jammer bekommst du von Karim in „Credit Check“ (Kapitel 3). Yasmani zahlt am besten.",
+       "de": "Den Dye Pack Jammer bekommst du von Karim in „Kreditwürdigkeit“ (Kapitel 3). Yasmani zahlt am besten.",
        "en": "Karim gives you the Dye Pack Jammer in “Credit Check” (Chapter 3). Yasmani pays best."
       }
      ]
@@ -251,7 +251,7 @@
       },
       {
        "ab": 4,
-       "de": "Ab der optionalen Mission „That’s Where The Money Is… (Wait at the Cafe)“ gegen Ende von Kapitel 4; danach wiederholbar, auch nach der Story. Der Tresor lässt sich weder knacken noch sprengen: Er geht nur auf, wenn ein Geldtransporter liefert. Folge dem Wachmann durch die offene Tür und heb das Geld von Hand auf, Drüberlaufen reicht nicht. Laut Guides bis zu 205.000 $ pro Tresor. 5 Tresore mit Flucht geben die Trophäe „Maximum Withdrawal“. Stell vorher ein zweites Auto mit Ersatzkleidung in ein Parkhaus und wechsle dort nach dem Raub. Nimm eine Pistole, die du verbergen kannst; eine Langwaffe macht die Wachen sofort misstrauisch. Yasmani verkauft dir für 10.000 $ einen Tipp, wann ein Geldtransporter liefert.",
+       "de": "Ab der optionalen Mission „That’s Where The Money Is… (Wait at the Cafe)“ gegen Ende von Kapitel 4; danach wiederholbar, auch nach der Story. Der Tresor lässt sich weder knacken noch sprengen: Er geht nur auf, wenn ein Geldtransporter liefert. Folge dem Wachmann durch die offene Tür und heb das Geld von Hand auf, Drüberlaufen reicht nicht. Laut Guides bis zu 205.000 $ pro Tresor. 5 Tresore mit Flucht geben die Trophäe „Maximale Abhebung“. Stell vorher ein zweites Auto mit Ersatzkleidung in ein Parkhaus und wechsle dort nach dem Raub. Nimm eine Pistole, die du verbergen kannst; eine Langwaffe macht die Wachen sofort misstrauisch. Yasmani verkauft dir für 10.000 $ einen Tipp, wann ein Geldtransporter liefert.",
        "en": "From the optional mission “That’s Where The Money Is… (Wait at the Cafe)” near the end of Chapter 4; repeatable afterwards, also after the story. The vault cannot be cracked or blown open: it only opens when an armored truck makes a delivery. Follow the guard through the open door and pick up the cash by hand, running over it does not work. According to guides up to $205,000 per vault. 5 vaults with an escape give the “Maximum Withdrawal” trophy. Park a second car with spare clothes in a parking garage beforehand and switch there after the robbery. Take a pistol you can conceal; a longarm makes the guards suspicious right away. Yasmani sells you a tip for $10,000 on when an armored truck makes its delivery."
       }
      ]
@@ -298,12 +298,12 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Kentons Schatzsuche ab „Island Dreams“ (Kapitel 1, Jason). Tauchausrüstung am Boot anlegen, mit dem Metalldetektor suchen, Fundstücke bei Kenton abgeben; das nächste Set kommt per SMS. Kenton zahlt pro Stück (als Beispiel: Dublonen rund 400 $, die Guides nennen verschiedene Beträge) und später einen Bonus pro vollem Set. Alle Wracks liegen im offenen Wasser bei den Keys (Mariana County). Die Kenton-Wracks zählen auch als Unterwasser-Entdeckungen, deshalb lohnen sich alle Sets. Falle: Kentert das Boot auf dem Rückweg, kann ein Set verloren gehen; vorher speichern. Fortschritt unter Progress > Characters > Kenton Rees. Es gibt 8 Tauchplätze, aber 7 Kenton-Sets. Am besten passt: Die 7 Sets sind alle Wracks außer del Ocio (zusammen 41 Fundstücke), del Ocio aus „Island Dreams“ ist ein eigener Fund mit 10 Dublonen. Für die Zeile reichen 5 Sets, für die Unterwasser-Entdeckungen brauchst du trotzdem die sechs zählenden Wracks. Nach Kapitel 1 ist Kenton eine Weile nicht da, laut einem Guide meldet er sich zwischen Kapitel 2 und 3 wieder. Tauchausrüstung legst du bei Island Dreams in Key Lento oder an Bord an; Kentons Boot Huntress liegt vor dem Laden. Du musst nicht alle Stücke eines Wracks auf einmal holen: Teilfunde kannst du verkaufen und später weitersuchen, für ein volles Set zahlt Kenton einen Bonus.",
+       "de": "Kentons Schatzsuche ab „Island Dreams“ (Kapitel 1, Jason). Tauchausrüstung am Boot anlegen, mit dem Metalldetektor suchen, Fundstücke bei Kenton abgeben; das nächste Set kommt per SMS. Kenton zahlt pro Stück (als Beispiel: Dublonen rund 400 $, die Guides nennen verschiedene Beträge) und später einen Bonus pro vollem Set. Alle Wracks liegen im offenen Wasser bei den Keys (Mariana County). Die Kenton-Wracks zählen auch als Unterwasser-Entdeckungen, deshalb lohnen sich alle Sets. Falle: Kentert das Boot auf dem Rückweg, kann ein Set verloren gehen; vorher speichern. Fortschritt unter Fortschritt > Characters > Kenton Rees. Es gibt 8 Tauchplätze, aber 7 Kenton-Sets. Am besten passt: Die 7 Sets sind alle Wracks außer del Ocio (zusammen 41 Fundstücke), del Ocio aus „Island Dreams“ ist ein eigener Fund mit 10 Dublonen. Für die Zeile reichen 5 Sets, für die Unterwasser-Entdeckungen brauchst du trotzdem die sechs zählenden Wracks. Nach Kapitel 1 ist Kenton eine Weile nicht da, laut einem Guide meldet er sich zwischen Kapitel 2 und 3 wieder. Tauchausrüstung legst du bei Island Dreams in Key Lento oder an Bord an; Kentons Boot Huntress liegt vor dem Laden. Du musst nicht alle Stücke eines Wracks auf einmal holen: Teilfunde kannst du verkaufen und später weitersuchen, für ein volles Set zahlt Kenton einen Bonus.",
        "en": "Kenton’s treasure hunt from “Island Dreams” (Chapter 1, Jason). Put on the dive gear at the boat, search with the metal detector and hand the finds to Kenton; the next set arrives by text. Kenton pays per item (for example doubloons at about $400, guides give different amounts) and later a bonus per full set. All wrecks are in open water near the Keys (Mariana County). Kenton’s wrecks also count as underwater discoveries, so all sets are worth doing. Trap: if your boat capsizes on the way back, a set can be lost; save first. Progress under Progress > Characters > Kenton Rees. There are 8 dive sites but 7 Kenton sets. The best fit: the 7 sets are all wrecks except del Ocio (41 treasures together), and del Ocio from “Island Dreams” is a separate find with 10 doubloons. 5 sets are enough for this row, but the underwater discoveries still need the six counting wrecks. After Chapter 1 Kenton is away for a while; according to one guide he gets back in touch between Chapters 2 and 3. You put on scuba gear at Island Dreams in Key Lento or on board; Kenton’s boat Huntress is moored in front of the shop. You do not have to collect every piece of a wreck at once: you can sell partial finds and come back later, and Kenton pays a bonus for a full set."
       },
       {
        "ab": 4,
-       "de": "Kentons Abschlussauftrag „Maritime Disputes“ folgt auf das letzte Set und ist laut Trophäenliste ein Kapitel-4-Auftrag (versteckte Trophäe „This Was No Boat Accident“). Mehr Bergungen verärgern Sir Todd, dazu gibt es einen optionalen Handlungsstrang. Nach „Maritime Disputes“ (Trophäe „This Was No Boat Accident“) steht dir zusätzlich das Boot Rugger Fortune zur Verfügung.",
+       "de": "Kentons Abschlussauftrag „Maritime Disputes“ folgt auf das letzte Set und ist laut Trophäenliste ein Kapitel-4-Auftrag (versteckte Trophäe „Das war kein Bootsunfall“). Mehr Bergungen verärgern Sir Todd, dazu gibt es einen optionalen Handlungsstrang. Nach „Maritime Disputes“ (Trophäe „Das war kein Bootsunfall“) steht dir zusätzlich das Boot Rugger Fortune zur Verfügung.",
        "en": "Kenton’s final job “Maritime Disputes” follows the last set and is a Chapter 4 job according to the trophy list (hidden trophy “This Was No Boat Accident”). More salvaging angers Sir Todd, which leads to an optional storyline. After “Maritime Disputes” (trophy “This Was No Boat Accident”) the boat Rugger Fortune is also available to you."
       }
      ],
@@ -368,7 +368,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "480 Karten in 18 Sets (12 bis 36 Karten). Nur volle Sets zählen; mit den 15 kleinsten Sets brauchst du mindestens 372 Karten. Feste Fundorte drinnen und draußen (Schränke, Tische, Theken, Garagen, Werkzeugkisten), dazu gelbe Wandkästen mit Zufallskarten und glänzende Karten mit wechselnden Orten. Duplikate bringen nichts, lassen sich aber verkaufen. Verkauf im Pfandhaus (rund 20 $ bis über 1.000 $) löscht die Karte nicht aus der Sammlung. 3 volle Sets geben die Trophäe „Don’t Touch My Deck“, alle 24 Vice City Flamingos den Filter „Bubblegum“. Manche Karten gibt es in Bronze, Silber und Gold, andere in Rot, Blau und Lila; laut games.gg zählt jede Farbe als eigener Eintrag. Verkaufspreise grob: Bronze 20 bis 50 $, Silber 100 bis 300 $, Gold 500 bis über 1.000 $. Für „Don’t Touch My Deck“ nimm die drei kleinsten Sets (12, 18 und 24 Karten), das sind nur 54 Karten.",
+       "de": "480 Karten in 18 Sets (12 bis 36 Karten). Nur volle Sets zählen; mit den 15 kleinsten Sets brauchst du mindestens 372 Karten. Feste Fundorte drinnen und draußen (Schränke, Tische, Theken, Garagen, Werkzeugkisten), dazu gelbe Wandkästen mit Zufallskarten und glänzende Karten mit wechselnden Orten. Duplikate bringen nichts, lassen sich aber verkaufen. Verkauf im Pfandhaus (rund 20 $ bis über 1.000 $) löscht die Karte nicht aus der Sammlung. 3 volle Sets geben die Trophäe „Finger weg von meinem Deck“, alle 24 Vice City Flamingos den Filter „Bubblegum“. Manche Karten gibt es in Bronze, Silber und Gold, andere in Rot, Blau und Lila; laut games.gg zählt jede Farbe als eigener Eintrag. Verkaufspreise grob: Bronze 20 bis 50 $, Silber 100 bis 300 $, Gold 500 bis über 1.000 $. Für „Finger weg von meinem Deck“ nimm die drei kleinsten Sets (12, 18 und 24 Karten), das sind nur 54 Karten.",
        "en": "480 cards in 18 sets (12 to 36 cards). Only complete sets count; with the 15 smallest sets you need at least 372 cards. Fixed spots indoors and outdoors (cabinets, tables, counters, garages, toolboxes), plus yellow wall boxes with random cards and shiny cards with changing spots. Duplicates add nothing but can be sold. Selling at a pawn shop (about $20 to over $1,000) does not remove the card from the collection. 3 complete sets give the “Don’t Touch My Deck” trophy, all 24 Vice City Flamingos cards unlock the “Bubblegum” filter. Some cards come in bronze, silver and gold, others in red, blue and purple; according to games.gg each color counts as its own entry. Rough sale prices: bronze $20 to $50, silver $100 to $300, gold $500 to over $1,000. For “Don’t Touch My Deck” go for the three smallest sets (12, 18 and 24 cards), only 54 cards."
       },
       {
@@ -499,7 +499,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Meist werden 108 Orte in fünf Kategorien genannt, einzelne Guides zählen 112; 100 sind nötig, die Gesamtzahl ist nicht gesichert. Mit der Handy-App WAiNK zu Fuß scannen (Steuerkreuz hoch halten, dann R1), ab Kapitel 1. Alles liegt draußen, verteilt über Vice City, Vice Beach und die Countys. AHOL-Street-Art und die 1010-Murals scannst du auch, sie zählen aber nicht mit, Fahrzeuge und Magazin-Cover haben eigene Zeilen. 100 Scans geben die Trophäe „You WAiNKer!“. Fortschritt unter Progress > Collections > WAiNK Locations.",
+       "de": "Meist werden 108 Orte in fünf Kategorien genannt, einzelne Guides zählen 112; 100 sind nötig, die Gesamtzahl ist nicht gesichert. Mit der Handy-App WAiNK zu Fuß scannen (Steuerkreuz hoch halten, dann R1), ab Kapitel 1. Alles liegt draußen, verteilt über Vice City, Vice Beach und die Countys. AHOL-Street-Art und die 1010-Murals scannst du auch, sie zählen aber nicht mit, Fahrzeuge und Magazin-Cover haben eigene Zeilen. 100 Scans geben die Trophäe „Du WAiNKer!“. Fortschritt unter Fortschritt > Sammlungen > WAiNK Locations.",
        "en": "Most sources give 108 locations in five categories, a few guides count 112; 100 are required and the total is not confirmed. Scan them on foot with the WAiNK phone app (hold d-pad up, then R1), from Chapter 1. Everything is outdoors, spread across Vice City, Vice Beach and the counties. You also scan AHOL street art and the 1010 murals, but they do not count here, and vehicles and magazine covers have their own rows. 100 scans give the “You WAiNKer!” trophy. Progress under Progress > Collections > WAiNK Locations."
       }
      ],
@@ -546,7 +546,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Alle 33 nötig. Zählt alles Auffällige am Meeresgrund: Kentons Wracks, Flugzeug-, Boot- und U-Boot-Wracks, Riffe, Tierkadaver, fünf BURG-Forschungsstationen, eine Kraken-Skulptur und mehr. Die Kenton-Wracks liefern nur einen Teil, den Rest findest du frei beim Tauchen. Der Zähler startet mit dem ersten Fund in „Island Dreams“ (Kapitel 1). Die Funde liegen vor allem bei den Keys, dazu vor Leonard und Kelly County und in den Gewässern um Vice City. Fortschritt unter Progress > Collections > Exploration. Der Metalldetektor blinkt grün und piept schneller, je näher du kommst; erst bei der Einblendung „Search“ gräbst du. Such jedes Wrack ganz ab, nicht nur die erste Stelle, und prüf unter Progress > Collections, welche Entdeckungen und Kenton-Sets noch fehlen.",
+       "de": "Alle 33 nötig. Zählt alles Auffällige am Meeresgrund: Kentons Wracks, Flugzeug-, Boot- und U-Boot-Wracks, Riffe, Tierkadaver, fünf BURG-Forschungsstationen, eine Kraken-Skulptur und mehr. Die Kenton-Wracks liefern nur einen Teil, den Rest findest du frei beim Tauchen. Der Zähler startet mit dem ersten Fund in „Island Dreams“ (Kapitel 1). Die Funde liegen vor allem bei den Keys, dazu vor Leonard und Kelly County und in den Gewässern um Vice City. Fortschritt unter Fortschritt > Sammlungen > Erkundung. Der Metalldetektor blinkt grün und piept schneller, je näher du kommst; erst bei der Einblendung „Search“ gräbst du. Such jedes Wrack ganz ab, nicht nur die erste Stelle, und prüf unter Fortschritt > Sammlungen, welche Entdeckungen und Kenton-Sets noch fehlen.",
        "en": "All 33 required. Everything notable on the seabed counts: Kenton’s wrecks, plane, boat and submarine wrecks, reefs, animal carcasses, five BURG research stations, a Kraken sculpture and more. Kenton’s wrecks are only part of it, you find the rest by diving freely. The counter starts with the first find in “Island Dreams” (Chapter 1). Most finds are near the Keys, plus off Leonard and Kelly County and in the waters around Vice City. Progress under Progress > Collections > Exploration. The metal detector flashes green and pings faster the closer you get; only dig when the “Search” prompt appears. Search each wreck completely, not just the first spot, and check under Progress > Collections which discoveries and Kenton sets are still missing."
       }
      ],
@@ -584,7 +584,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "34 insgesamt: 27 Magazine, Bücher und Comics plus 7 Book Swaps, die mitzählen. Duplikate zählen nicht. Sie liegen vor allem in Wohnungen, Motels, einem Fitnessstudio und draußen. Einige hängen an der Story; laut Push Square solltest du manche schon vor dem Ende von Kapitel 1, 2 oder 3 lesen. Fortschritt unter Progress > Collections > Exploration. Einzelne Fundorte schließen im Lauf der Story, die Titel liegen aber auch noch an anderen Stellen. Das Fortschrittsmenü zeigt nur die Summe, nicht welche Titel du hast: Führ am besten eine eigene Liste.",
+       "de": "34 insgesamt: 27 Magazine, Bücher und Comics plus 7 Book Swaps, die mitzählen. Duplikate zählen nicht. Sie liegen vor allem in Wohnungen, Motels, einem Fitnessstudio und draußen. Einige hängen an der Story; laut Push Square solltest du manche schon vor dem Ende von Kapitel 1, 2 oder 3 lesen. Fortschritt unter Fortschritt > Sammlungen > Erkundung. Einzelne Fundorte schließen im Lauf der Story, die Titel liegen aber auch noch an anderen Stellen. Das Fortschrittsmenü zeigt nur die Summe, nicht welche Titel du hast: Führ am besten eine eigene Liste.",
        "en": "34 in total: 27 magazines, books and comics plus 7 Book Swaps, which count too. Duplicates do not count. They are mostly found in homes, motels, a gym and outdoors. Some are tied to the story; according to Push Square you should read some before the end of Chapter 1, 2 or 3. Progress under Progress > Collections > Exploration. Some pickup spots close as the story goes on, but the titles can also be found elsewhere. The progress menu only shows the total, not which titles you have: best keep your own list."
       }
      ],
@@ -606,7 +606,7 @@
     },
     {
      "id": "meditationsplaetze",
-     "name_de": "Meditationsplätze",
+     "name_de": "Meditationen",
      "name_en": "Meditation spots",
      "art": "zaehler",
      "noetig": 15,
@@ -614,12 +614,12 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "18 Meditationen an 10 Plätzen. Außenplätze zählen je einmal für Jason und Lucia, der Gipfel-Platz nur einmal (beide meditieren zusammen), dazu Jasons Balkon. Der Balkon-Platz kommt nach „Down to Earth“ und ist nach Kapitel 1 weg: Für 100 % reichen 15, für die Trophäe „Positive Mental Attitude“ nennen Guides aber alle 18, nimm ihn darum besser mit. Plätze in Mariana, Kelly, Lummox und Leonard County. 50 Meditationen schalten den Filter „Fast Forward“ frei.",
+       "de": "18 Meditationen an 10 Plätzen. Außenplätze zählen je einmal für Jason und Lucia, der Gipfel-Platz nur einmal (beide meditieren zusammen), dazu Jasons Balkon. Der Balkon-Platz kommt nach „Boden der Tatsachen“ und ist nach Kapitel 1 weg: Für 100 % reichen 15, für die Trophäe „Positive Einstellung“ nennen Guides aber alle 18, nimm ihn darum besser mit. Plätze in Mariana, Kelly, Lummox und Leonard County. 50 Meditationen schalten den Filter „Fast Forward“ frei.",
        "en": "18 meditations at 10 spots. Outdoor spots count once each for Jason and Lucia, the summit spot only once (both meditate together), plus Jason’s balcony. The balcony spot comes after “Down to Earth” and is gone after Chapter 1: 15 is enough for 100%, but guides cite all 18 for the “Positive Mental Attitude” trophy, so take it. Spots are in Mariana, Kelly, Lummox and Leonard County. 50 meditations unlock the “Fast Forward” filter."
       },
       {
        "ab": 2,
-       "de": "Die Außenplätze öffnen ab „Coffee Break“ (Kapitel 2), sobald du die Figuren wechseln kannst; Lucia führt das Meditieren ein.",
+       "de": "Die Außenplätze öffnen ab „Kaffeepause“ (Kapitel 2), sobald du die Figuren wechseln kannst; Lucia führt das Meditieren ein.",
        "en": "Outdoor spots open from “Coffee Break” (Chapter 2) once you can switch characters; Lucia introduces meditation."
       }
      ]
@@ -634,7 +634,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "125 im ganzen Land, 100 nötig. Nur Ton-Flamingos mit schwarz-weißem Schnabel und Kokain drin zählen, gelb-schwarze Rasendeko nicht; achte auf die Meldung nach dem Zerschlagen. Schießen oder mit dem Baseballschläger zerschlagen. Die Drogen verkaufst du beim Hehler. 50 zerstörte schalten den Fahrzeug-Cheat „Inflatable Flamingo“ frei. Fortschritt unter Progress > Collections > Exploration.",
+       "de": "125 im ganzen Land, 100 nötig. Nur Ton-Flamingos mit schwarz-weißem Schnabel und Kokain drin zählen, gelb-schwarze Rasendeko nicht; achte auf die Meldung nach dem Zerschlagen. Schießen oder mit dem Baseballschläger zerschlagen. Die Drogen verkaufst du beim Hehler. 50 zerstörte schalten den Fahrzeug-Cheat „Inflatable Flamingo“ frei. Fortschritt unter Fortschritt > Sammlungen > Erkundung.",
        "en": "125 across the state, 100 required. Only pottery flamingos with a black and white beak and cocaine inside count, yellow and black lawn decorations do not; watch for the notification after smashing one. Shoot them or smash them with a baseball bat. You sell the drugs to a fence. 50 destroyed unlock the “Inflatable Flamingo” vehicle cheat. Progress under Progress > Collections > Exploration."
       }
      ]
@@ -649,7 +649,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Beide nötig. Poster mit WAiNK scannen, beide liegen in Vice City; das Handy meldet sich in der Nähe eines Posters. „The Vault“ braucht 1 Poster im gleichnamigen Club und schaltet einen geheimen Elektro-Radiosender frei. „The Sniper of La Perle“ braucht 4 Poster, meist in Läden in La Perle, und schaltet eine Playlist mit Kodak Black unter On Demand frei. Fortschritt unter Progress > Collections > Exploration.",
+       "de": "Beide nötig. Poster mit WAiNK scannen, beide liegen in Vice City; das Handy meldet sich in der Nähe eines Posters. „The Vault“ braucht 1 Poster im gleichnamigen Club und schaltet einen geheimen Elektro-Radiosender frei. „The Sniper of La Perle“ braucht 4 Poster, meist in Läden in La Perle, und schaltet eine Playlist mit Kodak Black unter On Demand frei. Fortschritt unter Fortschritt > Sammlungen > Erkundung.",
        "en": "Both required. Scan posters with WAiNK, both are in Vice City; your phone alerts you near a poster. “The Vault” needs 1 poster at the club of the same name and unlocks a secret electronic radio station. “The Sniper of La Perle” needs 4 posters, mostly in shops in La Perle, and unlocks a Kodak Black playlist under On Demand. Progress under Progress > Collections > Exploration."
       },
       {
@@ -683,7 +683,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "79 Styles: 13 Magazin-Styles für Jason, 15 für Lucia und 17 Magazin-Tattoos, die du von Magazin-Covern mit WAiNK scannst, dazu 34 Luxusuhren. Die Uhren haben ein goldenes Symbol und liegen meist in Gang Operations. 10 Uhren schalten den Cheat „Move Time Forward“ frei, 20 Uhren „Pause Time of Day“. Fortschritt unter Progress > Collections > Discovered Styles.",
+       "de": "79 Styles: 13 Magazin-Styles für Jason, 15 für Lucia und 17 Magazin-Tattoos, die du von Magazin-Covern mit WAiNK scannst, dazu 34 Luxusuhren. Die Uhren haben ein goldenes Symbol und liegen meist in Gang Operations. 10 Uhren schalten den Cheat „Move Time Forward“ frei, 20 Uhren „Pause Time of Day“. Fortschritt unter Fortschritt > Sammlungen > Discovered Styles.",
        "en": "79 styles: 13 magazine styles for Jason, 15 for Lucia and 17 magazine tattoos, which you scan from magazine covers with WAiNK, plus 34 luxury watches. The watches have a golden icon and are mostly found in gang operations. 10 watches unlock the “Move Time Forward” cheat, 20 watches “Pause Time of Day”. Progress under Progress > Collections > Discovered Styles."
       }
      ],
@@ -728,12 +728,12 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "40 Rennen in sechs Serien (blaue Symbole, Karte > Activities > Racing), 30 verschiedene Siege nötig. Die meisten Strecken liegen in Kelly County, Lummox County und Vice City. 20 verschiedene Siege geben die Trophäe „Earn Cash, Not Kudos“, 10 Siege auf Gellhorn, Mud Club oder Boone den Cheat „Repair Vehicle“.",
+       "de": "40 Rennen in sechs Serien (blaue Symbole, Karte > Aktivitäten > Racing), 30 verschiedene Siege nötig. Die meisten Strecken liegen in Kelly County, Lummox County und Vice City. 20 verschiedene Siege geben die Trophäe „Cash, nicht Kudos“, 10 Siege auf Gellhorn, Mud Club oder Boone den Cheat „Repair Vehicle“.",
        "en": "40 races in six series (blue icons, Map > Activities > Racing), 30 different wins required. Most tracks are in Kelly County, Lummox County and Vice City. 20 different wins give the “Earn Cash, Not Kudos” trophy, 10 wins at Gellhorn, the Mud Club or Boone unlock the “Repair Vehicle” cheat."
       },
       {
        "ab": 3,
-       "de": "Die Straßenrennen „Hit ’N Run VC“ laufen über Yago ab Kapitel 3, der Mud Club über Billys „Thrillbillies“ (Kapitel 2), Gellhorn nach einer Einführung, die übrigen findest du frei.",
+       "de": "Die Straßenrennen „Hit ’N Run VC“ laufen über Yago ab Kapitel 3, der Mud Club über Billys „Thrillbillys“ (Kapitel 2), Gellhorn nach einer Einführung, die übrigen findest du frei.",
        "en": "The “Hit ’N Run VC” street races run through Yago from Chapter 3, the Mud Club through Billy’s “Thrillbillies” (Chapter 2), Gellhorn after an introduction, and you find the rest freely."
       }
      ],
@@ -742,7 +742,7 @@
        "name": "Hit ’N Run VC (Straßenrennen)",
        "name_en": "Hit ’N Run VC (street races)",
        "anzahl": 9,
-       "info_de": "Über Yago, ab Kapitel 3 nach „Dealer’s Choice“; in Vice City.",
+       "info_de": "Über Yago, ab Kapitel 3 nach „Dealerempfehlung“; in Vice City.",
        "info_en": "Through Yago, from Chapter 3 after “Dealer’s Choice”; in Vice City.",
        "ab": 3
       },
@@ -755,7 +755,7 @@
       {
        "name": "Thrillbilly Mud Club",
        "anzahl": 8,
-       "info_de": "Über Billys optionale Mission „Thrillbillies“ (Kapitel 2); 6 Dirt-Track- und 2 Oval-Rennen.",
+       "info_de": "Über Billys optionale Mission „Thrillbillys“ (Kapitel 2); 6 Dirt-Track- und 2 Oval-Rennen.",
        "info_en": "Through Billy’s optional mission “Thrillbillies” (Chapter 2); 6 dirt track and 2 oval races.",
        "ab": 2
       },
@@ -789,7 +789,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "13 Medaillen-Prüfungen, getrennt von den 40 Rennen: Zeitfahren, Stunt-Läufe, ein Bergrennen und ein Sumpflauf, jeweils mit Bronze, Silber und Gold. Gold in 10 davon reicht, drei schwere kannst du auslassen. Die meisten liegen am Thrillbilly Mud Club und in Gellhorn, je eine in Ambrosia, Boone, Hamlet, Kalaga und Waning Sands. Das Symbol erscheint erst in der Nähe, manche brauchen eine Einführung. Fortschritt unter Progress > Activities > Race Challenges. Die beiden Gellhorn-Challenges öffnen erst nach Beaus Einführungsrunde (Zeitvorgabe 1:00). Am Boone Speedway kannst du für 400 $ ein passendes Fahrzeug mieten. Bei den Stunt-Läufen zählen nur Punkte, reines Durchfahren reicht nicht für Gold.",
+       "de": "13 Medaillen-Prüfungen, getrennt von den 40 Rennen: Zeitfahren, Stunt-Läufe, ein Bergrennen und ein Sumpflauf, jeweils mit Bronze, Silber und Gold. Gold in 10 davon reicht, drei schwere kannst du auslassen. Die meisten liegen am Thrillbilly Mud Club und in Gellhorn, je eine in Ambrosia, Boone, Hamlet, Kalaga und Waning Sands. Das Symbol erscheint erst in der Nähe, manche brauchen eine Einführung. Fortschritt unter Fortschritt > Aktivitäten > Race Challenges. Die beiden Gellhorn-Challenges öffnen erst nach Beaus Einführungsrunde (Zeitvorgabe 1:00). Am Boone Speedway kannst du für 400 $ ein passendes Fahrzeug mieten. Bei den Stunt-Läufen zählen nur Punkte, reines Durchfahren reicht nicht für Gold.",
        "en": "13 medal events, separate from the 40 races: time trials, stunt runs, a hill climb and a swamp run, each with bronze, silver and gold. Gold in 10 of them is enough, so you can skip three hard ones. Most are at the Thrillbilly Mud Club and in Gellhorn, one each in Ambrosia, Boone, Hamlet, Kalaga and Waning Sands. The icon only appears when you are close, some need an introduction first. Progress under Progress > Activities > Race Challenges. The two Gellhorn challenges only open after Beau’s introduction lap (target time 1:00). At Boone Speedway you can rent a suitable vehicle for $400. In the stunt runs only points count, simply riding through is not enough for gold."
       }
      ],
@@ -834,7 +834,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Alle 42 nötig. Es gibt zwei eigene Schießstände, nicht in den Ammu-Nation-Läden: Griffin Shooting Range im Nordwesten von Vice City (6 Parcours, je 3 Gold) und Rodgers Ranch in Kelly County (6 Parcours, je 4 Gold). Kauf vorher beim Kassierer den Waiver-Pass für 5 $. Zeitkurse in Griffin lieber mit Lucia, sie ist schneller. Alle 42 Gold geben die Trophäe „The Shootist“ und das Gewehr Hillinger M306 TMR bei Ammu-Nation; 25 Medaillen schalten die Munitions-Cheats frei.",
+       "de": "Alle 42 nötig. Es gibt zwei eigene Schießstände, nicht in den Ammu-Nation-Läden: Griffin Shooting Range im Nordwesten von Vice City (6 Parcours, je 3 Gold) und Rodgers Ranch in Kelly County (6 Parcours, je 4 Gold). Kauf vorher beim Kassierer den Waiver-Pass für 5 $. Zeitkurse in Griffin lieber mit Lucia, sie ist schneller. Alle 42 Gold geben die Trophäe „Der Scharfschütze“ und das Gewehr Hillinger M306 TMR bei Ammu-Nation; 25 Medaillen schalten die Munitions-Cheats frei.",
        "en": "All 42 required. There are two dedicated ranges, not inside the Ammu-Nation stores: Griffin Shooting Range in northwest Vice City (6 courses, 3 golds each) and Rodgers Ranch in Kelly County (6 courses, 4 golds each). Buy the $5 waiver pass from the clerk first. Play the timed courses at Griffin as Lucia, she is faster. All 42 golds give “The Shootist” trophy and the Hillinger M306 TMR rifle at Ammu-Nation; 25 medals unlock the ammo cheats."
       }
      ],
@@ -863,7 +863,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Jedes Spiel einmal starten und wieder beenden reicht. Tenebrae Lux, Street Trash III und Time Jackers: Rewind laufen auf der JoySystem-Konsole (in Kapitel 1 in Jasons Haus), Bang For Your Buck nur an Automaten in Bars und Läden. Die Konsole gibt es ab „Feng Shui“ (Kapitel 1), in Kapitel 2 nicht, ab Kapitel 3 wieder. Ein Spiel komplett durchspielen gibt die Trophäe „Stick Fiddler“.",
+       "de": "Jedes Spiel einmal starten und wieder beenden reicht. Tenebrae Lux, Street Trash III und Time Jackers: Rewind laufen auf der JoySystem-Konsole (in Kapitel 1 in Jasons Haus), Bang For Your Buck nur an Automaten in Bars und Läden. Die Konsole gibt es ab „Feng Shui“ (Kapitel 1), in Kapitel 2 nicht, ab Kapitel 3 wieder. Ein Spiel komplett durchspielen gibt die Trophäe „Joystickakrobat“.",
        "en": "Starting each game once and quitting is enough. Tenebrae Lux, Street Trash III and Time Jackers: Rewind run on the JoySystem console (in chapter 1 in Jason’s house), Bang For Your Buck only on arcade machines in bars and shops. The console is available from “Feng Shui” (Chapter 1), not in Chapter 2, and again from Chapter 3. Finishing one game completely gives the “Stick Fiddler” trophy."
       }
      ],
@@ -904,7 +904,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "5 von 7 Gegnern schlagen. 8-Ball gegen Stammgäste an festen Lokalen im ganzen Land: Bars, Tavernen und Cafés. Es gibt 17 Tische, nicht an jedem sitzt ein Gegner, manche kommen nur zu bestimmten Uhrzeiten. Eine Revanche kostet 5 $. Ein Lokal ist zeitweise gesperrt und später wieder offen. Fortschritt unter Progress > Activities > Sports > Pool.",
+       "de": "5 von 7 Gegnern schlagen. 8-Ball gegen Stammgäste an festen Lokalen im ganzen Land: Bars, Tavernen und Cafés. Es gibt 17 Tische, nicht an jedem sitzt ein Gegner, manche kommen nur zu bestimmten Uhrzeiten. Eine Revanche kostet 5 $. Ein Lokal ist zeitweise gesperrt und später wieder offen. Fortschritt unter Fortschritt > Aktivitäten > Sports > Pool.",
        "en": "Beat 5 of 7 opponents. 8-ball against regulars at fixed venues across the state: bars, taverns and cafes. There are 17 tables, not every one has an opponent, and some only show up at certain hours. A rematch costs $5. One venue is closed for a while and opens again later. Progress under Progress > Activities > Sports > Pool."
       }
      ]
@@ -954,7 +954,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "90 verschiedene Körbe, an jedem einmal treffen; ein zweiter Treffer am selben Korb zählt nicht. Körbe stehen in Parks, Höfen und an Häusern im ganzen Land, die meisten in den Keys. Karte > Exploration > Points of Interest > Basketball Hoops.",
+       "de": "90 verschiedene Körbe, an jedem einmal treffen; ein zweiter Treffer am selben Korb zählt nicht. Körbe stehen in Parks, Höfen und an Häusern im ganzen Land, die meisten in den Keys. Karte > Erkundung > Points of Interest > Basketball Hoops.",
        "en": "90 different hoops, score once at each; a second basket at the same hoop does not count. Hoops are in parks, yards and at houses across the state, most of them in the Keys. Map > Exploration > Points of Interest > Basketball Hoops."
       }
      ]
@@ -969,7 +969,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Alle 42 nötig: 14 Top-Fun-Drones-Standorte mit je 3 Zeitrennen. Schlag in den ersten beiden die Par-Zeit, dann öffnet sich das dritte; dort reicht Ankommen. Karte > Activities > Top Fun Drones. Deinen Stand siehst du unter Progress > Activities > Top Fun Drones. Für die Trophäe „Top Fun“ reicht ein Sieg an jedem der 14 Standorte, für 100 % brauchst du alle 42 Rennen.",
+       "de": "Alle 42 nötig: 14 Top-Fun-Drones-Standorte mit je 3 Zeitrennen. Schlag in den ersten beiden die Par-Zeit, dann öffnet sich das dritte; dort reicht Ankommen. Karte > Aktivitäten > Top Fun Drones. Deinen Stand siehst du unter Fortschritt > Aktivitäten > Top Fun Drones. Für die Trophäe „Top Fun“ reicht ein Sieg an jedem der 14 Standorte, für 100 % brauchst du alle 42 Rennen.",
        "en": "All 42 required: 14 Top Fun Drones locations with 3 time trials each. Beat par in the first two to unlock the third; there you only need to finish. Map > Activities > Top Fun Drones. You can check your progress under Progress > Activities > Top Fun Drones. For the “Top Fun” trophy one win at each of the 14 locations is enough, for 100% you need all 42 races."
       }
      ]
@@ -984,7 +984,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "300 von 397, beliebig gemischt aus vier Arten; denselben Stunt zu wiederholen bringt nichts. Fortschritt nach Regionen unter Progress > Activities > Stunts. 250 Stunts geben die Trophäe „Cunning Stunts“, 50 Stunt Jumps den Cheat „Unlimited Nitrous“, 50 Fallschirm- oder BASE-Sprünge ab 300 Fuß den Cheat „Parachute“.",
+       "de": "300 von 397, beliebig gemischt aus vier Arten; denselben Stunt zu wiederholen bringt nichts. Fortschritt nach Regionen unter Fortschritt > Aktivitäten > Stunts. 250 Stunts geben die Trophäe „Cunning Stunts“, 50 Stunt Jumps den Cheat „Unlimited Nitrous“, 50 Fallschirm- oder BASE-Sprünge ab 300 Fuß den Cheat „Parachute“.",
        "en": "300 of 397, any mix of four types; repeating the same stunt adds nothing. Progress by region under Progress > Activities > Stunts. 250 stunts give the “Cunning Stunts” trophy, 50 stunt jumps unlock the “Unlimited Nitrous” cheat, 50 skydives or BASE jumps from 300 feet the “Parachute” cheat."
       }
      ],
@@ -1017,7 +1017,7 @@
     },
     {
      "id": "challenges",
-     "name_de": "Challenges",
+     "name_de": "Herausforderungen",
      "name_en": "Challenges",
      "art": "zaehler",
      "noetig": 70,
@@ -1025,7 +1025,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "80 Challenges in 8 Gruppen zu je 10, 70 nötig, ab Spielstart verfügbar. Viele erledigen sich nebenbei, schau erst spät unter Progress > Challenges nach und lass die zehn schwersten aus. 5 und alle Challenges einer Gruppe schalten je einen Fahrzeug-Cheat frei, alle 80 den Kampfjet Hauners P-996 Lazer. 50 Challenges geben die Trophäe „One Last Thing“.",
+       "de": "80 Herausforderungen in 8 Gruppen zu je 10, 70 nötig, ab Spielstart verfügbar. Viele erledigen sich nebenbei, schau erst spät unter Fortschritt > Herausforderungen nach und lass die zehn schwersten aus. 5 und alle Herausforderungen einer Gruppe schalten je einen Fahrzeug-Cheat frei, alle 80 den Kampfjet Hauners P-996 Lazer. 50 Herausforderungen geben die Trophäe „Noch eine Sache“.",
        "en": "80 challenges in 8 groups of 10, 70 required, available from the start. Many complete themselves along the way, so check Progress > Challenges late and skip the ten hardest. 5 and all challenges of a group each unlock a vehicle cheat, all 80 the Hauners P-996 Lazer jet. 50 challenges give the “One Last Thing” trophy."
       }
      ],
@@ -1090,12 +1090,12 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "Alle 15 nötig. Kleine Tiere transportierst du im Pick-up. Das nächste Deck kommt per SMS, oft mit Hinweis aufs Verhalten des Tiers. Karte > Activities > Target Deck.",
+       "de": "Alle 15 nötig. Kleine Tiere transportierst du im Pick-up. Das nächste Deck kommt per SMS, oft mit Hinweis aufs Verhalten des Tiers. Karte > Aktivitäten > Target Deck.",
        "en": "All 15 required. Carry small animals in a pickup truck. The next deck arrives by text, often with a hint about the animal’s behavior. Map > Activities > Target Deck."
       },
       {
        "ab": 2,
-       "de": "Nur mit Jason: Bret Vogel von Killtelligence Provisions schreibt ihm ab „Coffee Break“ (Kapitel 2). Pro Deck erlegst du bestimmte Tiere, Bret nimmt nur Zustand „Pristine“ oder „Good“: passende Munition, sauberer Kopf- oder Herztreffer, Focus zeigt die Vitalpunkte. Trophäe „Fair Game“ für ein besonderes Tier für Bret.",
+       "de": "Nur mit Jason: Bret Vogel von Killtelligence Provisions schreibt ihm ab „Kaffeepause“ (Kapitel 2). Pro Deck erlegst du bestimmte Tiere, Bret nimmt nur Zustand „Pristine“ oder „Good“: passende Munition, sauberer Kopf- oder Herztreffer, Focus zeigt die Vitalpunkte. Trophäe „Freiwild“ für ein besonderes Tier für Bret.",
        "en": "Jason only: Bret Vogel of Killtelligence Provisions texts him from “Coffee Break” (Chapter 2). Each deck asks for specific animals, and Bret only accepts “Pristine” or “Good” condition: the right ammo, a clean head or heart shot, Focus shows the vitals. “Fair Game” trophy for a special animal for Bret."
       }
      ]
@@ -1117,7 +1117,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "277 Basismodelle, 200 nötig. Mit WAiNK scannen; Boote und Flugzeuge zählen, die 280 Standout-Varianten nicht. Fortschritt unter Progress > Vehicles. 100 entdeckte Fahrzeuge geben die Trophäe „Whip It Good“.",
+       "de": "277 Basismodelle, 200 nötig. Mit WAiNK scannen; Boote und Flugzeuge zählen, die 280 Standout-Varianten nicht. Fortschritt unter Fortschritt > Vehicles. 100 entdeckte Fahrzeuge geben die Trophäe „Von 0 auf 100“.",
        "en": "277 base models, 200 required. Scan them with WAiNK; boats and aircraft count, the 280 standout variants do not. Progress under Progress > Vehicles. 100 discovered vehicles give the “Whip It Good” trophy."
       }
      ]
@@ -1132,7 +1132,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "66 Standardwaffen, 50 nötig. Einmal in der Hand halten reicht, auch Waffen von Gegnern oder aus Ammu-Nation. Goldene Einzelstücke zählen nicht. Fortschritt unter Progress > Weapons.",
+       "de": "66 Standardwaffen, 50 nötig. Einmal in der Hand halten reicht, auch Waffen von Gegnern oder aus Ammu-Nation. Goldene Einzelstücke zählen nicht. Fortschritt unter Fortschritt > Weapons.",
        "en": "66 standard weapons, 50 required. Holding one once is enough, including weapons dropped by enemies or bought at Ammu-Nation. Gold unique weapons do not count. Progress under Progress > Weapons."
       }
      ],
@@ -1170,7 +1170,7 @@
      "hinweise": [
       {
        "ab": 1,
-       "de": "255 Einträge im Tier-Journal, 100 nötig. Mit dem Fernglas studieren, jagen musst du dafür nicht (nur für die Target Decks). Ob jede Hunde- und Katzenrasse einzeln zählt, ist unbestätigt. Fortschritt unter Progress > Animals.",
+       "de": "255 Einträge im Tier-Journal, 100 nötig. Mit dem Fernglas studieren, jagen musst du dafür nicht (nur für die Target Decks). Ob jede Hunde- und Katzenrasse einzeln zählt, ist unbestätigt. Fortschritt unter Fortschritt > Tiere.",
        "en": "255 entries in the animal journal, 100 required. Study them with the binoculars, no hunting needed (only for the target decks). Whether each dog and cat breed counts separately is unconfirmed. Progress under Progress > Animals."
       }
      ]

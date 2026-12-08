@@ -1,6 +1,6 @@
 {
  "stand": "2026-11-30",
- "hinweise_de": "Schwierigkeit laut Guides etwa 4 von 10, ohne echte Hürden; aufwendig sind vor allem 100 %, die 42 Schießstand-Goldmedaillen, 250 Stunts und „Gunslinger“. Bis Platin rechnen Guides mit rund 200 Stunden, die Story mit optionalen Zielen dauert laut einem Entwickler etwa 80. Ein Durchgang reicht, alles ist offline im Einzelspieler. Verpassbar ist höchstens „Positive Mental Attitude“: Lucias Balkon-Meditation in Kapitel 1 vor Kapitelende mitnehmen. Missionen lassen sich nicht wiederholen, darum zu Beginn und Ende jedes Kapitels von Hand speichern. Cheats sperren Trophäen und Speichern für die laufende Sitzung. Die deutschen Namen stammen aus zwei deutschen Listen, die übereinstimmen; ob sie wortgleich mit der deutschen Spielfassung sind, ist nicht ausdrücklich belegt.",
+ "hinweise_de": "Schwierigkeit laut Guides etwa 4 von 10, ohne echte Hürden; aufwendig sind vor allem 100 %, die 42 Schießstand-Goldmedaillen, 250 Stunts und „Revolverheld“. Bis Platin rechnen Guides mit rund 200 Stunden, die Story mit optionalen Zielen dauert laut einem Entwickler etwa 80. Ein Durchgang reicht, alles ist offline im Einzelspieler. Verpassbar ist höchstens „Positive Einstellung“: Lucias Balkon-Meditation in Kapitel 1 vor Kapitelende mitnehmen. Missionen lassen sich nicht wiederholen, darum zu Beginn und Ende jedes Kapitels von Hand speichern. Cheats sperren Trophäen und Speichern für die laufende Sitzung. Die deutschen Namen stammen aus zwei deutschen Listen, die übereinstimmen; ob sie wortgleich mit der deutschen Spielfassung sind, ist nicht ausdrücklich belegt.",
  "hinweise_en": "Guides rate difficulty about 4 out of 10 with no real skill walls; the time sinks are 100%, the 42 shooting range golds, 250 stunts and “Gunslinger”. Guides estimate about 200 hours to platinum; the story with optional objectives takes about 80 according to one developer. One playthrough is enough, everything is offline single player. The only possible missable is “Positive Mental Attitude”: take Lucia’s balcony meditation in Chapter 1 before the chapter ends. Missions cannot be replayed, so save manually at the start and end of each chapter. Cheats disable trophies and saving for the current session. German names come from two matching German lists; whether they match the German game build word for word is not explicitly confirmed.",
  "gesamt": {
   "anzahl": 55,
@@ -70,13 +70,13 @@
    "zeile": null,
    "bedingung_de": "Schalte alle anderen Trophäen frei (Spieltext sinngemäß: Glückwunsch, du bist eine Legende von Leonida).",
    "bedingung_en": "Unlock all other trophies (in-game text: “Congratulations! You’re a Leonida Legend.”).",
-   "anleitung_de": "Die Platin kommt von selbst, sobald du die übrigen 54 Trophäen hast. Alles geht offline im Einzelspieler und in einem einzigen Durchgang. Verpassbar ist höchstens „Positive Mental Attitude“ wegen der Balkon-Meditation in Kapitel 1, darum lohnt es sich, die Liste von Anfang an im Blick zu behalten. Auf der Xbox ist die Platin ein Erfolg mit 0 G.",
+   "anleitung_de": "Die Platin kommt von selbst, sobald du die übrigen 54 Trophäen hast. Alles geht offline im Einzelspieler und in einem einzigen Durchgang. Verpassbar ist höchstens „Positive Einstellung“ wegen der Balkon-Meditation in Kapitel 1, darum lohnt es sich, die Liste von Anfang an im Blick zu behalten. Auf der Xbox ist die Platin ein Erfolg mit 0 G.",
    "anleitung_en": "The platinum unlocks by itself as soon as you have the other 54 trophies. Everything can be done offline in single player and in a single playthrough. The only thing you might miss is “Positive Mental Attitude” because of the balcony meditation in Chapter 1, so it pays to keep an eye on the list from the start. On Xbox the platinum is an achievement worth 0 G.",
    "schritte_de": [
-    "In Kapitel 1 die Balkon-Meditation mit Lucia annehmen (siehe „Positive Mental Attitude“).",
+    "In Kapitel 1 die Balkon-Meditation mit Lucia annehmen (siehe „Positive Einstellung“).",
     "Zu Beginn und am Ende jedes Kapitels von Hand in einem eigenen Platz speichern, Missionen lassen sich nicht wiederholen.",
     "Die Story bis zum Abspann spielen.",
-    "Danach die 100-%-Liste unter Progress > Stats > 100% Completion abarbeiten.",
+    "Danach die 100-%-Liste unter Fortschritt > Statistiken > 100% Completion abarbeiten.",
     "Zum Schluss die Trophäenliste der Konsole mit dieser Liste abgleichen."
    ],
    "schritte_en": [
@@ -111,7 +111,7 @@
    "zeile": null,
    "bedingung_de": "Erreiche 100 % Spielfortschritt.",
    "bedingung_en": "Reach 100% completion.",
-   "anleitung_de": "Du brauchst 100 % in der Spielliste. Sie erscheint erst nach dem Abspann unter Progress > Stats > 100% Completion, zählt aber alles mit, was du vorher erledigt hast. Die Liste hat 35 Zeilen aus Story, Raubzügen, Hehlerei, Sammeln, Aktivitäten und Entdeckung; bei vielen Zeilen reicht ein Teil, zum Beispiel 300 von 397 Stunts. Verpassbare Inhalte zählen laut gta.wiki nicht mit, darum ist für 100 % laut Guides nichts endgültig verpassbar.",
+   "anleitung_de": "Du brauchst 100 % in der Spielliste. Sie erscheint erst nach dem Abspann unter Fortschritt > Statistiken > 100% Completion, zählt aber alles mit, was du vorher erledigt hast. Die Liste hat 35 Zeilen aus Story, Raubzügen, Hehlerei, Sammeln, Aktivitäten und Entdeckung; bei vielen Zeilen reicht ein Teil, zum Beispiel 300 von 397 Stunts. Verpassbare Inhalte zählen laut gta.wiki nicht mit, darum ist für 100 % laut Guides nichts endgültig verpassbar.",
    "anleitung_en": "You need 100% in the in-game list. It only appears after the credits under Progress > Stats > 100% Completion, but it counts everything you did before. The list has 35 rows covering story, robberies, fencing, collecting, activities and discovery; many rows only need a part, for example 300 of 397 stunts. According to gta.wiki, missable content does not count, which is why guides say nothing is permanently missable for 100%.",
    "schritte_de": [
     "Story: alle Kapitel bis zum Abspann, dazu 100 optionale Aufgaben (lila Marker; Hauptmissionen zählen nicht).",
@@ -160,7 +160,7 @@
     "Ein Fluggerät nehmen und zuerst die breiten Brücken über den Wasserwegen abfliegen, danach die engeren.",
     "Stunt Jumps unterwegs mit Auto oder Motorrad mitnehmen.",
     "Für Base Jumps vorher einen Fallschirm (Parachute Bag) kaufen; er teilt sich den Platz mit der Schutzweste.",
-    "Den Stand unter Progress > Activities > Stunts prüfen; R3 auf einer Art zeigt den Stand je Region.",
+    "Den Stand unter Fortschritt > Aktivitäten > Stunts prüfen; R3 auf einer Art zeigt den Stand je Region.",
     "Auf der Karte haben erledigte und offene Stunt-Orte verschiedene Farben, so vermeidest du Doppelte."
    ],
    "schritte_en": [
@@ -195,7 +195,7 @@
    "zeile": null,
    "bedingung_de": "Probiere jede Art von Aktivität einmal aus.",
    "bedingung_en": "Try each type of activity once.",
-   "anleitung_de": "Du musst jede der neun Aktivitätsarten einmal machen. Laut Guides sind das: Angeln (einen Fisch fangen), Jagen (eine Jagd abschließen; Tiere nur studieren reicht nicht), Golf oder Minigolf (eine Runde spielen), Schießstand (eine Challenge versuchen), Billard (eine Partie zu Ende spielen), Basketball (einen Korb treffen), ein Videospiel (Konsole oder Automat), ein Rennen (ein Auto-, Renn-Challenge- oder Drohnenrennen gewinnen) und ein Stunt. Den Stand je Art siehst du unter Progress > Activities.",
+   "anleitung_de": "Du musst jede der neun Aktivitätsarten einmal machen. Laut Guides sind das: Angeln (einen Fisch fangen), Jagen (eine Jagd abschließen; Tiere nur studieren reicht nicht), Golf oder Minigolf (eine Runde spielen), Schießstand (eine Challenge versuchen), Billard (eine Partie zu Ende spielen), Basketball (einen Korb treffen), ein Videospiel (Konsole oder Automat), ein Rennen (ein Auto-, Renn-Challenge- oder Drohnenrennen gewinnen) und ein Stunt. Den Stand je Art siehst du unter Fortschritt > Aktivitäten.",
    "anleitung_en": "You have to do each of the nine activity types once. According to guides these are: fishing (catch a fish), hunting (complete a hunt; just studying animals is not enough), golf or mini golf (play a round), shooting range (attempt a challenge), pool (play a game to the end), basketball (score a basket), a video game (console or arcade machine), a race (win a car race, race challenge or drone race) and a stunt. You can see the count per type under Progress > Activities.",
    "schritte_de": [
     "In Kapitel 1 geht vieles am Haus in Key Lento: Korb am Haus, ab „Feng Shui“ auch Angeln am Steg und die Konsole drinnen.",
@@ -203,7 +203,7 @@
     "Ein Top-Fun-Drohnenrennen gewinnen, das geht oft schneller als ein Autorennen.",
     "Einen Base Jump abschließen: Er ist selbst ein Stunt und deckt so beide Lesarten der neunten Art ab.",
     "Ab Kapitel 2 mit Jason eine Jagd erledigen.",
-    "Nach jeder Art unter Progress > Activities prüfen, ob ihr Zähler gestiegen ist."
+    "Nach jeder Art unter Fortschritt > Aktivitäten prüfen, ob ihr Zähler gestiegen ist."
    ],
    "schritte_en": [
     "In Chapter 1 a lot can be done at the house in Key Lento: the hoop at the house and, from “Feng Shui” on, fishing at the dock and the console inside.",
@@ -221,7 +221,7 @@
    "aufwand_en": "Nine activities, once each",
    "fallen_de": "Ein Wurf ohne Treffer, ein verlorenes Rennen oder ein abgebrochener Stunt zählen nicht. Die Guides nennen als neunte Art mal „einen Stunt“, mal „einen Base Jump“; mit einem Base Jump bist du auf der sicheren Seite. Angeln oder Golf können schon durch eine Mission angerechnet sein, schau vorher in den Zähler.",
    "fallen_en": "A missed shot, a lost race or an aborted stunt does not count. Guides name the ninth type sometimes as “a stunt” and sometimes as “a Base Jump”; a Base Jump keeps you on the safe side. Fishing or golf may already have been credited by a mission, so check the counter first.",
-   "spoiler_de": "Das Jagen startet über Bret Vogel von „Killtelligence Provisions“, der Jason nach der Mission „Coffee Break“ (Kapitel 2) schreibt; sein erster Auftrag heißt „Veteran Hunted“.",
+   "spoiler_de": "Das Jagen startet über Bret Vogel von „Killtelligence Provisions“, der Jason nach der Mission „Kaffeepause“ (Kapitel 2) schreibt; sein erster Auftrag heißt „Veteran Hunted“.",
    "spoiler_en": "Hunting starts through Bret Vogel of “Killtelligence Provisions”, who texts Jason after the mission “Coffee Break” (Chapter 2); his first job is called “Veteran Hunted”.",
    "sicherheit": "mittel"
   },
@@ -246,7 +246,7 @@
     "Vorher essen oder trinken, damit die Fokusleiste voll ist, und den Fokus für schwere Stellen aufheben.",
     "Griffin mit Lucia spielen, sie ist schneller als Jason; lieber zügig als jeden Treffer genau mittig.",
     "Auf Rodgers Ranch auf Köpfe zielen und den Multiplikator schnell aufbauen; bei Cops & Robbers nach jeder Welle nachladen.",
-    "Unter Progress > Activities > Shooting Ranges jeden Parcours aufklappen und fehlende Stufen suchen."
+    "Unter Fortschritt > Aktivitäten > Shooting Ranges jeden Parcours aufklappen und fehlende Stufen suchen."
    ],
    "schritte_en": [
     "Buy the pass (Waiver Pass) for $5 at the counter; each range has its own.",
@@ -288,7 +288,7 @@
     "Auf Geraden den linken Stick ganz nach vorn, vor engen Kurven Gas weg; ein Anstoßen kostet mehr Zeit als Bremsen.",
     "Bleibst du am selben Hindernis hängen, eine weitere Linie fliegen.",
     "Bekannte Standorte per Taxi anfahren; nach Dalton Island kommst du nur mit Boot oder Fluggerät.",
-    "Den Stand unter Progress > Activities > Top Fun Drones prüfen, gefundene Orte unter Karte > Activities > Top Fun Drones."
+    "Den Stand unter Fortschritt > Aktivitäten > Top Fun Drones prüfen, gefundene Orte unter Karte > Aktivitäten > Top Fun Drones."
    ],
    "schritte_en": [
     "Head to a location until the blue icon shows up and start the first time trial.",
@@ -329,7 +329,7 @@
     "Die 8 „Animal Crackers“-Rennen an vier Stellen in Lummox und Mariana County frei suchen.",
     "„Boone Speedway“ in Hamlet (2 Rennen) und „Ambrosia Raceway“ (2 Demolition-Rennen) mitnehmen.",
     "Die 8 Rennen im „Thrillbilly Mud Club“ in Kelly County öffnen sich über einen Kontakt in Kapitel 2, die 9 Straßenrennen „Hit ’N Run VC“ in Vice City in Kapitel 3.",
-    "Den Stand unter Progress > Activities prüfen."
+    "Den Stand unter Fortschritt > Aktivitäten prüfen."
    ],
    "schritte_en": [
     "At “Gellhorn International Raceway” south of Port Gellhorn, drive the introduction first; that opens up 11 races.",
@@ -346,7 +346,7 @@
    "aufwand_en": "20 wins; 30 of 40 for 100%",
    "fallen_de": "Ohne die beiden Serien aus der Story bleiben nach der Aufteilung 23 Rennen, das reicht nur knapp. Renn-Challenges mit Medaillen und Drohnenrennen sind eigene Listen und zählen hier vermutlich nicht.",
    "fallen_en": "Without the two story-gated series, the breakdown leaves 23 races, which is only just enough. Race challenges with medals and drone races are separate lists and probably do not count here.",
-   "spoiler_de": "Den Mud Club öffnet Billys Mission „Thrillbillies“ (Kapitel 2). Die Straßenrennen beginnen mit „Join a Street Race“, das kurz nach der Story-Mission „Dealer’s Choice“ (Kapitel 3) auftaucht.",
+   "spoiler_de": "Den Mud Club öffnet Billys Mission „Thrillbillys“ (Kapitel 2). Die Straßenrennen beginnen mit „Join a Street Race“, das kurz nach der Story-Mission „Dealerempfehlung“ (Kapitel 3) auftaucht.",
    "spoiler_en": "The Mud Club is opened by Billy’s mission “Thrillbillies” (Chapter 2). The street races begin with “Join a Street Race”, which shows up shortly after the story mission “Dealer’s Choice” (Chapter 3).",
    "sicherheit": "hoch"
   },
@@ -410,7 +410,7 @@
     "Spiel aussuchen: Ein Guide nennt „Bang For Your Buck“ mit etwa 10 bis 15 Minuten, ein anderer empfiehlt „Tenebrae Lux“, weil man dort nicht sterben kann.",
     "Konsole: am Fernseher den Controller benutzen und das Spiel wählen.",
     "Automat: zum Beispiel vor dem Kleiderladen „Bargain World“ oder rechts im Eingang von „Game Horde“, beide in Port Gellhorn.",
-    "Unter Progress > Activities nachsehen, welche Spiele schon erfasst sind."
+    "Unter Fortschritt > Aktivitäten nachsehen, welche Spiele schon erfasst sind."
    ],
    "schritte_en": [
     "Pick a game: one guide names “Bang For Your Buck” at about 10 to 15 minutes, another recommends “Tenebrae Lux” because you cannot die in it.",
@@ -467,7 +467,7 @@
    "aufwand_en": "8 complete strands with 2 to 7 jobs each",
    "fallen_de": "Ein zeitlich begrenztes Rennen in Kapitel 3 verpasst du, wenn du wartest; laut einem Guide sperrt das die Trophäe aber nicht. Zwei kleine Aufträge in Kapitel 1 sind verpassbar, zählen aber ohnehin nicht. Stränge mit eigener Trophäe zählen hier nicht mit.",
    "fallen_en": "You miss a time-limited race in Chapter 3 if you wait; according to one guide that does not lock the trophy, though. Two small jobs in Chapter 1 are missable but do not count anyway. Strands with a trophy of their own do not count here.",
-   "spoiler_de": "In mehreren Guides bestätigt: Kirk (Skunk Ape, Tree Effigies, „Mr. Mangrove“; Kapitel 1 bis 2, die erste Suche nachts, die Bildnisse auch tagsüber, das Finale nachts und nur mit Lucia), Kyle (Kapitel 2, beginnt mit „Check Out McKittrick Farm“), Yago (Kapitel 3, nach „Dealer’s Choice“; „Race Against Yago“ ist zeitlich begrenzt, zwei Rennen nur mit Jason) und Pilot Pete (Kapitel 4, nur Jason, auch nach dem Abspann). Nur von einem Teil der Guides als zählend genannt: Dr. Merle („The Final Flush“, Treffpunkt „Frank’s Waffles“), Freddie, Alvan („Missing Person“, Kapitel 2) und Papa Audacity (Kapitel 3). Zählen laut Guides nicht: Billy, Andy, Tyrone, Bret, Kenton und Randy (eigene Trophäen) sowie Shirley, Moses, Yasmani, Eddie Acosta und Cal; bei Dunk ist es offen.",
+   "spoiler_de": "In mehreren Guides bestätigt: Kirk (Skunk Ape, Tree Effigies, „Mr. Mangrove“; Kapitel 1 bis 2, die erste Suche nachts, die Bildnisse auch tagsüber, das Finale nachts und nur mit Lucia), Kyle (Kapitel 2, beginnt mit „Check Out McKittrick Farm“), Yago (Kapitel 3, nach „Dealerempfehlung“; „Race Against Yago“ ist zeitlich begrenzt, zwei Rennen nur mit Jason) und Pilot Pete (Kapitel 4, nur Jason, auch nach dem Abspann). Nur von einem Teil der Guides als zählend genannt: Dr. Merle („The Final Flush“, Treffpunkt „Frank’s Waffles“), Freddie, Alvan („Missing Person“, Kapitel 2) und Papa Audacity (Kapitel 3). Zählen laut Guides nicht: Billy, Andy, Tyrone, Bret, Kenton und Randy (eigene Trophäen) sowie Shirley, Moses, Yasmani, Eddie Acosta und Cal; bei Dunk ist es offen.",
    "spoiler_en": "Confirmed in several guides: Kirk (Skunk Ape, Tree Effigies, “Mr. Mangrove”; Chapters 1 to 2, the first search at night, the effigies also by day, the finale at night and only as Lucia), Kyle (Chapter 2, begins with “Check Out McKittrick Farm”), Yago (Chapter 3, after “Dealer’s Choice”; “Race Against Yago” is time-limited, two races only as Jason) and Pilot Pete (Chapter 4, Jason only, also after the credits). Named as counting by only some guides: Dr. Merle (“The Final Flush”, meeting point “Frank’s Waffles”), Freddie, Alvan (“Missing Person”, Chapter 2) and Papa Audacity (Chapter 3). According to guides these do not count: Billy, Andy, Tyrone, Bret, Kenton and Randy (trophies of their own) as well as Shirley, Moses, Yasmani, Eddie Acosta and Cal; Dunk is unclear.",
    "sicherheit": "mittel"
   },
@@ -487,12 +487,12 @@
    "anleitung_de": "Du musst alle 18 Meditationen machen. Sie verteilen sich auf 10 Plätze: 8 Außenplätze zählen je einmal für Jason und einmal für Lucia (16), dazu Lucias Balkon-Meditation in Jasons Haus in Kapitel 1 und zum Schluss der Gipfel des Mount Kalaga, wo beide zusammen meditieren. Die Balkon-Meditation gibt es nur in Kapitel 1; ob sie für die Trophäe zwingend ist, ist nicht bestätigt, nimm sie trotzdem mit.",
    "anleitung_en": "You have to do all 18 meditations. They are spread over 10 spots: 8 outdoor spots count once for Jason and once for Lucia (16), plus Lucia’s balcony meditation at Jason’s house in Chapter 1 and finally the summit of Mount Kalaga, where both meditate together. The balcony meditation only exists in Chapter 1; whether it is strictly required for the trophy is unconfirmed, but take it anyway.",
    "schritte_de": [
-    "Kapitel 1, nach „Down to Earth“: morgens Lucia in der Küche ansprechen (mit L2 auf sie richten), ihr auf den Balkon folgen und „Accept“ wählen.",
+    "Kapitel 1, nach „Boden der Tatsachen“: morgens Lucia in der Küche ansprechen (mit L2 auf sie richten), ihr auf den Balkon folgen und „Accept“ wählen.",
     "Vor dem Ende von Kapitel 1 von Hand in einem eigenen Platz speichern.",
     "Ab Kapitel 2, sobald du frei zwischen Jason und Lucia wechseln kannst, jeden Außenplatz mit beiden Figuren besuchen.",
     "Plätze erscheinen als lila Symbol, wenn du nah genug bist.",
     "Den Gipfel des Mount Kalaga zuletzt machen; er öffnet sich laut games.gg erst, wenn die übrigen erledigt sind.",
-    "Den Stand unter Progress > Collections > Exploration > Meditations prüfen."
+    "Den Stand unter Fortschritt > Sammlungen > Erkundung > Meditationen prüfen."
    ],
    "schritte_en": [
     "Chapter 1, after “Down to Earth”: talk to Lucia in the kitchen in the morning (aim at her with L2), follow her onto the balcony and choose “Accept”.",
@@ -502,7 +502,7 @@
     "Do the summit of Mount Kalaga last; according to games.gg it only opens once the others are done.",
     "Check your progress under Progress > Collections > Exploration > Meditations."
    ],
-   "voraussetzung_de": "Balkon-Meditation nur in Kapitel 1 nach „Down to Earth“; Außenplätze mit beiden Figuren ab Kapitel 2",
+   "voraussetzung_de": "Balkon-Meditation nur in Kapitel 1 nach „Boden der Tatsachen“; Außenplätze mit beiden Figuren ab Kapitel 2",
    "voraussetzung_en": "Balcony meditation only in Chapter 1 after “Down to Earth”; outdoor spots with both characters from Chapter 2",
    "ort_de": "Laut games.gg: Mariana County (Sandbank vor Capri, Jasons Haus), Kelly County (Buckskin Swamp, Camp Moonflower, Manifest Canyon), Lummox County (südlich von Moreau, Mount Kalaga National Park, Wasserfall bei Tallaloko, Gipfel des Mount Kalaga) und Leonard County (Strand östlich von Waning Sands)",
    "ort_en": "According to games.gg: Mariana County (sandbar off Capri, Jason’s house), Kelly County (Buckskin Swamp, Camp Moonflower, Manifest Canyon), Lummox County (south of Moreau, Mount Kalaga National Park, waterfall near Tallaloko, summit of Mount Kalaga) and Leonard County (beach east of Waning Sands)",
@@ -510,7 +510,7 @@
    "aufwand_en": "18 meditations at 10 spots; 15 are enough for 100%",
    "fallen_de": "Verpasst du die Balkon-Meditation und sie ist doch nötig, hilft nur ein älterer Spielstand aus Kapitel 1. Einzelne Quellen melden einen Ersatz in Kapitel 2 oder dass die Trophäe auch ohne Balkon kam; bestätigt ist beides nicht. Ob der Gipfel auch die Balkon-Meditation voraussetzt, ist offen. Ein Außenplatz ist erst fertig, wenn beide Figuren dort waren.",
    "fallen_en": "If you miss the balcony meditation and it turns out to be required, only an older save from Chapter 1 helps. Individual sources report a replacement in Chapter 2 or that the trophy unlocked without the balcony; neither is confirmed. Whether the summit also requires the balcony meditation is unclear. An outdoor spot is only done once both characters have been there.",
-   "spoiler_de": "Die Außenplätze mit beiden Figuren öffnen sich mit der Mission „Coffee Break“ (Kapitel 2); ab da kannst du zwischen Jason und Lucia wechseln.",
+   "spoiler_de": "Die Außenplätze mit beiden Figuren öffnen sich mit der Mission „Kaffeepause“ (Kapitel 2); ab da kannst du zwischen Jason und Lucia wechseln.",
    "spoiler_en": "The outdoor spots with both characters open up with the mission “Coffee Break” (Chapter 2); from then on you can switch between Jason and Lucia.",
    "sicherheit": "mittel"
   },
@@ -530,9 +530,9 @@
    "anleitung_de": "Du musst 3 Sammelkarten-Sets vollständig haben. Es gibt 480 Karten in 18 Sets: „Backyard Wrestling“ mit 12, „Delights Dancers“ mit 18, zehn Sets mit 24, eins mit 30 und fünf mit 36 Karten. Am günstigsten sind „Backyard Wrestling“, „Delights Dancers“ und ein beliebiges 24er-Set, zusammen 54 Karten. Karten liegen an festen Orten drinnen und draußen: Schränke, Tische, Theken, Werkzeugkisten und gelbe Kästen an Hauswänden.",
    "anleitung_en": "You need 3 complete Collectible Card sets. There are 480 cards in 18 sets: “Backyard Wrestling” with 12, “Delights Dancers” with 18, ten sets with 24, one with 30 and five with 36 cards. The cheapest route is “Backyard Wrestling”, “Delights Dancers” and any 24-card set, 54 cards in total. Cards sit at fixed spots indoors and outdoors: cabinets, tables, counters, toolboxes and yellow boxes on building walls.",
    "schritte_de": [
-    "Ab „Gone Fishing“ (Kapitel 1) kannst du Karten finden.",
+    "Ab „Angeltour“ (Kapitel 1) kannst du Karten finden.",
     "Nach jedem Fund zeigt oben rechts ein Zähler den Stand, etwa „Los Santos Panic 1 / 24“.",
-    "Unter Progress > Collections > Collectible Card Sets nachsehen, welche Karten fehlen.",
+    "Unter Fortschritt > Sammlungen > Sammelkarten nachsehen, welche Karten fehlen.",
     "Eine eigene Liste nach Set, Motiv und Farbe führen, denn jede Farbvariante zählt als eigene Karte.",
     "Doppelte Karten im Pfandhaus verkaufen (etwa 20 $ bis über 1.000 $); laut Guides löscht der Verkauf nichts aus der Sammlung."
    ],
@@ -543,7 +543,7 @@
     "Keep your own list by set, motif and color, because each color variant counts as a separate card.",
     "Sell duplicate cards at the pawn shop (about $20 to over $1,000); according to guides, selling removes nothing from the collection."
    ],
-   "voraussetzung_de": "Ab „Gone Fishing“ (Kapitel 1)",
+   "voraussetzung_de": "Ab „Angeltour“ (Kapitel 1)",
    "voraussetzung_en": "From “Gone Fishing” (Chapter 1)",
    "ort_de": "Ganz Leonida, feste Fundorte; geleerte Behälter füllen sich nicht wieder",
    "ort_en": "All of Leonida, fixed spots; emptied containers do not refill",
@@ -574,7 +574,7 @@
     "WAiNK öffnen: Steuerkreuz hoch halten, auf das Ziel richten und R1 (Xbox RB) drücken.",
     "Zu Fuß scannen und nah genug herangehen, sonst erkennt die App das Ziel nicht.",
     "Unterwegs alles Auffällige scannen; alles liegt draußen in Vice City, Vice Beach und den Countys.",
-    "Den Stand unter Progress > Collections > WAiNK Locations prüfen."
+    "Den Stand unter Fortschritt > Sammlungen > WAiNK Locations prüfen."
    ],
    "schritte_en": [
     "Open WAiNK: hold Up on the D-pad, aim at the target and press R1 (Xbox RB).",
@@ -607,14 +607,14 @@
    "zeile": "challenges",
    "bedingung_de": "Schließe 50 Challenges ab.",
    "bedingung_en": "Complete 50 challenges.",
-   "anleitung_de": "Du musst 50 der 80 Challenges schaffen. Sie stehen in 8 Gruppen zu je 10 (Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle) unter Progress > Challenges und sind ab Spielstart offen. Viele erledigen sich nebenbei; schau deshalb erst nach einer Weile nach und such dir dann die leichten aus.",
+   "anleitung_de": "Du musst 50 der 80 Challenges schaffen. Sie stehen in 8 Gruppen zu je 10 (Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle) unter Fortschritt > Herausforderungen und sind ab Spielstart offen. Viele erledigen sich nebenbei; schau deshalb erst nach einer Weile nach und such dir dann die leichten aus.",
    "anleitung_en": "You have to complete 50 of the 80 challenges. They come in 8 groups of 10 (Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle) under Progress > Challenges and are open from the start of the game. Many get done along the way, so only check after a while and then pick out the easy ones.",
    "schritte_de": [
     "Leichte zum Einstieg: einem Fitnessstudio beitreten („Gym Member“), 6 Fahrzeuge scannen („Vehicle Discovery“), 4 WAiNK-Orte scannen („WAiNK Locations“), 20 Tierarten studieren („Zoologist“).",
     "Weiter: 5 Passanten ausrauben („Mugging“), bei Ammu-Nation 3 Kurz- und 3 Langwaffen kaufen („Well Armed“), 5 Änderungen in einer Tuning-Werkstatt („Vehicle Modder“).",
     "Sport: an einem Spieltag an 3 verschiedenen Körben treffen („Basketball Rookie“).",
     "Die schwersten auslassen, zum Beispiel alle 8 einzigartigen Tiere („Legendary Hunter“) oder 1.500.000 $ auf dem Konto („Nest Egg“).",
-    "Den Stand unter Progress > Challenges prüfen."
+    "Den Stand unter Fortschritt > Herausforderungen prüfen."
    ],
    "schritte_en": [
     "Easy ones to start with: join a gym (“Gym Member”), scan 6 vehicles (“Vehicle Discovery”), scan 4 WAiNK locations (“WAiNK Locations”), study 20 animal species (“Zoologist”).",
@@ -736,7 +736,7 @@
     "Früh anfangen und im dichten Verkehr scannen.",
     "Auf dem Land nach Pick-ups schauen, an Jachthäfen und Flugplätzen nach Booten und Flugzeugen.",
     "Erkennt die App ein Fahrzeug nicht, näher herangehen.",
-    "Den Stand unter Progress > Vehicles prüfen, dort stehen die erfassten Modelle."
+    "Den Stand unter Fortschritt > Vehicles prüfen, dort stehen die erfassten Modelle."
    ],
    "schritte_en": [
     "Start early and scan in heavy traffic.",
@@ -834,7 +834,7 @@
    "aufwand_en": "One break-in",
    "fallen_de": "Tür eintreten löst den Alarm aus. Wirst du gesehen oder bleibt die Aufnahme, gibt es keine Trophäe; dann einen älteren Spielstand laden. Im freien Spiel ist der Tresorcode zufällig und kann sich beim nächsten Mal ändern. Einzelne Spieler berichten, dass die Trophäe erst beim zweiten Versuch, in einem anderen Laden oder mit Maske kam.",
    "fallen_en": "Kicking the door in sets off the alarm. If you are seen or the footage remains, there is no trophy; in that case load an older save. In free roam the safe code is random and can change next time. Some players report that the trophy only unlocked on the second attempt, in a different store or while wearing a mask.",
-   "spoiler_de": "Die Snap Gun gibt dir Yasmani. Seine Juwelier-Aufträge öffnen sich nach „Boobie Time“ (Kapitel 3); die Snap Gun bekommst du nach dem Raub in „Dubious Provenance“, laut einem Guide, wenn du ihm die Büffelschädel-Kette aus „Casa De Empeño“ bringst. Die festen Codes 6815 (Richardson) und 0104 (Donovan Banks) gelten nur während seiner Story-Aufträge.",
+   "spoiler_de": "Die Snap Gun gibt dir Yasmani. Seine Juwelier-Aufträge öffnen sich nach „Boobie Time“ (Kapitel 3); die Snap Gun bekommst du nach dem Raub in „Dubiose Herkunft“, laut einem Guide, wenn du ihm die Büffelschädel-Kette aus „Casa De Empeño“ bringst. Die festen Codes 6815 (Richardson) und 0104 (Donovan Banks) gelten nur während seiner Story-Aufträge.",
    "spoiler_en": "Yasmani gives you the Snap Gun. His jewelry jobs open up after “Boobie Time” (Chapter 3); you get the Snap Gun after the robbery in “Dubious Provenance”, according to one guide when you bring him the buffalo skull necklace from “Casa De Empeño”. The fixed codes 6815 (Richardson) and 0104 (Donovan Banks) only apply during his story jobs.",
    "sicherheit": "mittel"
   },
@@ -875,7 +875,7 @@
    "ort_en": "The 8 big banks in Vice City: at the VCIA airport, in Tequesta, two in Downtown and four in Ocean Beach",
    "aufwand_de": "5 Tresore; für 100 % alle 8; laut Guides 65.000 bis 205.000 $ in markierten Scheinen je Tresor",
    "aufwand_en": "5 vaults; all 8 for 100%; according to guides $65,000 to $205,000 in marked bills per vault",
-   "fallen_de": "Ob derselbe Tresor mehrfach zählt, ist nicht belegt: Nimm 5 verschiedene. Ohne Dye Pack Jammer macht der Farbbeutel das Geld wertlos. Bei „Busted“ oder „Wasted“ ist die Beute meist weg. Die Beute zählt auch für „Dime on the Dollar“, und der erste Tresor gibt laut gta.wiki gleich „A Classic Blitz Play“.",
+   "fallen_de": "Ob derselbe Tresor mehrfach zählt, ist nicht belegt: Nimm 5 verschiedene. Ohne Dye Pack Jammer macht der Farbbeutel das Geld wertlos. Bei „Busted“ oder „Wasted“ ist die Beute meist weg. Die Beute zählt auch für „Kleinvieh macht auch Mist“, und der erste Tresor gibt laut gta.wiki gleich „Eine klassische Blitzaktion“.",
    "fallen_en": "Whether the same vault counts more than once is not documented: pick 5 different ones. Without the Dye Pack Jammer the dye pack makes the money worthless. On “Busted” or “Wasted” the loot is usually gone. The loot also counts toward “Dime on the Dollar”, and according to gta.wiki the first vault immediately gives you “A Classic Blitz Play”.",
    "spoiler_de": "Die Mission heißt „That’s Where The Money Is… (Wait at the Cafe)“ (Kapitel 4); danach sind die Tresore wiederholbar, auch nach der Story. Yasmani verkauft dir für 10.000 $ einen Tipp, wann ein Geldtransporter liefert; der Transporter erscheint dann lila auf der Karte.",
    "spoiler_en": "The mission is called “That’s Where The Money Is… (Wait at the Cafe)” (Chapter 4); after it the vaults are repeatable, even after the story. Yasmani sells you a tip for $10,000 on when an armored truck delivers; the truck then shows up purple on the map.",
@@ -979,10 +979,10 @@
    "anleitung_de": "Du musst bei jeder der 9 Gruppen mindestens eine illegale Operation (Gang Operation) ausrauben. Eine Operation zählt erst, wenn alle wichtigen Wertsachen weg sind, meist ein Tresor, eine Einzelstück-Waffe und manchmal ein besonderes Fahrzeug; die Karteninfo zeigt dann „All key valuables found“, und das Symbol wird grau. Die neunte Gruppe heißt „Other Criminals“ und wird leicht übersehen.",
    "anleitung_en": "You have to rob at least one illegal operation (Gang Operation) from each of the 9 groups. An operation only counts once all key valuables are gone, usually a safe, a one-of-a-kind weapon and sometimes a special vehicle; the map card then shows “All key valuables found” and the icon turns gray. The ninth group is called “Other Criminals” and is easy to overlook.",
    "schritte_de": [
-    "Gelbe Raub-Symbole unter Karte > Robberies > Illegal Operations suchen; unentdeckte heißen erst „Robbery Opportunity“.",
+    "Gelbe Raub-Symbole unter Karte > Überfälle > Illegal Operations suchen; unentdeckte heißen erst „Robbery Opportunity“.",
     "Je Gruppe die leichteste Operation wählen.",
     "Vor dem Gehen den Zähler der Wertsachen in der Karteninfo prüfen.",
-    "Unter Progress > Gangs nachsehen, welche Gruppe noch bei null steht.",
+    "Unter Fortschritt > Gangs nachsehen, welche Gruppe noch bei null steht.",
     "Drogen aus den Operationen beim Hehler verkaufen, sie zählen für 100 %."
    ],
    "schritte_en": [
@@ -1041,7 +1041,7 @@
    "aufwand_en": "$250,000; the same total for 100%; one or two vaults already bring a large share",
    "fallen_de": "Ob die Trophäe den Nennwert oder die Auszahlung des Hehlers zählt, ist offen; prüf nach dem ersten Verkauf den Fortschritt. Die Hehler aus Kapitel 1 zahlen sehr wenig.",
    "fallen_en": "Whether the trophy counts the face value or the fence’s payout is unclear; check your progress after the first sale. The fences from Chapter 1 pay very little.",
-   "spoiler_de": "Den Dye Pack Jammer gibt dir Karim in „Credit Check“ (Kapitel 3). Am meisten zahlt Yasmani in Little Cuba, danach Tyrone in La Perle.",
+   "spoiler_de": "Den Dye Pack Jammer gibt dir Karim in „Kreditwürdigkeit“ (Kapitel 3). Am meisten zahlt Yasmani in Little Cuba, danach Tyrone in La Perle.",
    "spoiler_en": "Karim gives you the Dye Pack Jammer in “Credit Check” (Chapter 3). Yasmani in Little Cuba pays the most, followed by Tyrone in La Perle.",
    "sicherheit": "hoch"
   },
@@ -1113,9 +1113,9 @@
    "ort_en": "According to two guides: “Mitchell Auto Center” (Kelly County), “Persistence Road Garage” (Belville), “7th Avenue Garage” (Salton), “Store ’n’ Bolt” and “Wyatt Motors” (Ambrosia), “Vela Rota Drive Garage” (Capri), “Bonita Court Garage” (Vice Beach) and “Atlantic Court Garage” (Ocean Beach)",
    "aufwand_de": "8 Garagen für zusammen 160.000 bis 200.000 $ je nach Rabatt; die billigste 4.000 bis 5.000 $, die teuerste 40.000 bis 50.000 $",
    "aufwand_en": "8 garages for $160,000 to $200,000 in total depending on the discount; the cheapest $4,000 to $5,000, the most expensive $40,000 to $50,000",
-   "fallen_de": "Story-Garagen, die Garage für die 1010-Murals und die Bonus-Garagen der Ultimate Edition und des Vintage Vice City Pack zählen nicht. Jede gekaufte Garage gibt einen Stellplatz, den du auch für „On the Spot“ brauchst. Zeigt die App noch nicht alle acht, spiel weiter: Laut einem Guide kommt eine Garage erst im Lauf von Kapitel 3 dazu.",
+   "fallen_de": "Story-Garagen, die Garage für die 1010-Murals und die Bonus-Garagen der Ultimate Edition und des Vintage Vice City Pack zählen nicht. Jede gekaufte Garage gibt einen Stellplatz, den du auch für „Kommt sofort, Bro“ brauchst. Zeigt die App noch nicht alle acht, spiel weiter: Laut einem Guide kommt eine Garage erst im Lauf von Kapitel 3 dazu.",
    "fallen_en": "Story garages, the garage for the 1010 murals and the bonus garages of the Ultimate Edition and the Vintage Vice City Pack do not count. Every purchased garage gives you a garage space, which you also need for “On the Spot”. If the app does not show all eight yet, keep playing: according to one guide, one garage only arrives during Chapter 3.",
-   "spoiler_de": "Die App kommt nach der Mission „Daily Driver“ (Kapitel 2) für Moses.",
+   "spoiler_de": "Die App kommt nach der Mission „Alltagsfahrer“ (Kapitel 2) für Moses.",
    "spoiler_en": "The app arrives after the mission “Daily Driver” (Chapter 2) for Moses.",
    "sicherheit": "hoch"
   },
@@ -1156,7 +1156,7 @@
    "aufwand_en": "10 registrations; as an example, one guide gives $6,400 for an ’82 Ruiner",
    "fallen_de": "Autos mit Advanced Tracker lassen sich nicht registrieren, nur verkaufen. Sind alle Stellplätze voll, musst du erst ein Auto verkaufen. Ob verkaufen und neu registrieren weiterzählt, ist nicht belegt; plane lieber 10 Stellplätze ein (8 Kaufgaragen plus Story-Garagen).",
    "fallen_en": "Cars with an Advanced Tracker cannot be registered, only sold. If all garage spaces are full, you have to sell a car first. Whether selling and registering again keeps counting is not documented; it is safer to plan for 10 garage spaces (8 purchased garages plus story garages).",
-   "spoiler_de": "Die Werkstatt ist „Watkins Auto Parts“ von Moses Watkins; App und Registrierung kommen mit der Mission „Moses“ (Kapitel 2, Lucia). Autos mit Standard-Tracker gehen ab Fortschritt in Kapitel 3, dann auch bei Pay ’n’ Spray. Story-Garagen: „Port Gellhorn Station“ nach „Daily Driver“ (1 Platz) und „Thompson Court“ in Kapitel 4 (2 Plätze).",
+   "spoiler_de": "Die Werkstatt ist „Watkins Auto Parts“ von Moses Watkins; App und Registrierung kommen mit der Mission „Moses“ (Kapitel 2, Lucia). Autos mit Standard-Tracker gehen ab Fortschritt in Kapitel 3, dann auch bei Pay ’n’ Spray. Story-Garagen: „Port Gellhorn Station“ nach „Alltagsfahrer“ (1 Platz) und „Thompson Court“ in Kapitel 4 (2 Plätze).",
    "spoiler_en": "The workshop is “Watkins Auto Parts”, run by Moses Watkins; the app and registration come with the mission “Moses” (Chapter 2, Lucia). Cars with a standard tracker work once you have progressed in Chapter 3, then at Pay ’n’ Spray too. Story garages: “Port Gellhorn Station” after “Daily Driver” (1 space) and “Thompson Court” in Chapter 4 (2 spaces).",
    "sicherheit": "mittel"
   },
@@ -1185,7 +1185,7 @@
    "aufwand_en": "Comes with the story",
    "fallen_de": null,
    "fallen_en": null,
-   "spoiler_de": "Die Mission heißt „Gone Fishing“ (in der deutschen Fassung „Angeltour“): Jason sammelt mit Cal abgeworfene Pakete aus dem Wasser und holt danach Donnie aus einem Camp in Gambit Bay.",
+   "spoiler_de": "Die Mission heißt „Angeltour“: Jason sammelt mit Cal abgeworfene Pakete aus dem Wasser und holt danach Donnie aus einem Camp in Gambit Bay.",
    "spoiler_en": "The mission is called “Gone Fishing” (“Angeltour” in the German version): Jason collects dropped packages from the water with Cal and then picks up Donnie from a camp in Gambit Bay.",
    "sicherheit": "hoch"
   },
@@ -1202,7 +1202,7 @@
    "zeile": null,
    "bedingung_de": "Schließe Kapitel 1 ab.",
    "bedingung_en": "Complete Chapter 1.",
-   "anleitung_de": "Kommt automatisch, sobald du die letzte Story-Mission von Kapitel 1 abgeschlossen hast. Oft erscheint die Trophäe erst, wenn Kapitel 2 beginnt, nicht schon beim Ende der letzten Mission; das ist normal. Kapitel 1 hat 22 Story-Missionen, den „Prologue“ mitgezählt. Erledige vor der letzten Mission, was nur in Kapitel 1 geht (siehe Fallen).",
+   "anleitung_de": "Kommt automatisch, sobald du die letzte Story-Mission von Kapitel 1 abgeschlossen hast. Oft erscheint die Trophäe erst, wenn Kapitel 2 beginnt, nicht schon beim Ende der letzten Mission; das ist normal. Kapitel 1 hat 22 Story-Missionen, den „Prolog“ mitgezählt. Erledige vor der letzten Mission, was nur in Kapitel 1 geht (siehe Fallen).",
    "anleitung_en": "Unlocks automatically once you have completed the last story mission of Chapter 1. The trophy often only appears when Chapter 2 begins, not right at the end of the last mission; that is normal. Chapter 1 has 22 story missions, counting the “Prologue”. Before the last mission, take care of whatever is only possible in Chapter 1 (see the pitfalls).",
    "schritte_de": [
     "Vor der letzten Mission des Kapitels von Hand speichern (Options > Game > Save Game), am besten in einem eigenen Platz.",
@@ -1220,9 +1220,9 @@
    "ort_en": null,
    "aufwand_de": "22 Story-Missionen in Kapitel 1",
    "aufwand_en": "22 story missions in Chapter 1",
-   "fallen_de": "Lucias Meditation auf dem Balkon in Jasons Haus (nach „Down to Earth“) zählt möglicherweise für „Positive Mental Attitude“ und ist nach Kapitel 1 eventuell weg. Shirleys zwei Nachbarschaftsaufträge verschwinden mit dem Start von „Tourist Trap“, sie sind aber für keine Trophäe nötig. Kenton ist nach Kapitel 1 eine Weile nicht erreichbar.",
+   "fallen_de": "Lucias Meditation auf dem Balkon in Jasons Haus (nach „Boden der Tatsachen“) zählt möglicherweise für „Positive Einstellung“ und ist nach Kapitel 1 eventuell weg. Shirleys zwei Nachbarschaftsaufträge verschwinden mit dem Start von „Touristenfalle“, sie sind aber für keine Trophäe nötig. Kenton ist nach Kapitel 1 eine Weile nicht erreichbar.",
    "fallen_en": "Lucia’s meditation on the balcony at Jason’s house (after “Down to Earth”) may count toward “Positive Mental Attitude” and may be gone after Chapter 1. Shirley’s two neighborhood jobs disappear when “Tourist Trap” starts, but they are not needed for any trophy. Kenton cannot be reached for a while after Chapter 1.",
-   "spoiler_de": "Die letzte Mission von Kapitel 1 heißt „Discharge Time“.",
+   "spoiler_de": "Die letzte Mission von Kapitel 1 heißt „Gegen ärztlichen Rat“.",
    "spoiler_en": "The last mission of Chapter 1 is called “Discharge Time”.",
    "sicherheit": "hoch"
   },
@@ -1259,7 +1259,7 @@
    "aufwand_en": "11 to 13 story missions in Chapter 2 (gta.wiki 11, Push Square 13)",
    "fallen_de": "Für Trophäen geht hier nichts verloren. Für 100 % schließen mit dem Kapitelende einzelne Sammelkarten-Fundorte im „Starlet Motel“ und in Port Gellhorn; hol sie vorher.",
    "fallen_en": "Nothing is lost here for trophies. For 100%, individual collectible card spots at the “Starlet Motel” and in Port Gellhorn close when the chapter ends; grab them first.",
-   "spoiler_de": "Die letzte Mission von Kapitel 2 heißt „Checking Out“; danach ist das „Starlet Motel“ als Unterschlupf zu. Push Square zählt „Thrillbillies“ und „Twist Wrist, Smash, Grab“ aus Billys Reihe zu den Story-Missionen, gta.wiki nicht.",
+   "spoiler_de": "Die letzte Mission von Kapitel 2 heißt „Check-out“; danach ist das „Starlet Motel“ als Unterschlupf zu. Push Square zählt „Thrillbillys“ und „Losbrettern, plattmachen, ausnehmen“ aus Billys Reihe zu den Story-Missionen, gta.wiki nicht.",
    "spoiler_en": "The last mission of Chapter 2 is called “Checking Out”; after it the “Starlet Motel” is closed as a safehouse. Push Square counts “Thrillbillies” and “Twist Wrist, Smash, Grab” from Billy’s strand among the story missions, gta.wiki does not.",
    "sicherheit": "hoch"
   },
@@ -1294,9 +1294,9 @@
    "ort_en": null,
    "aufwand_de": "26 Story-Missionen in Kapitel 3",
    "aufwand_en": "26 story missions in Chapter 3",
-   "fallen_de": "Ein Straßenrennen aus einer Strangers-&-Freaks-Reihe in Kapitel 3 ist laut gta.wiki verpassbar und nur mit Jason spielbar, Push Square nennt es zeitlich begrenzt; fahr es, sobald es auftaucht. Für „Strangers & Freaks“ reichen 8 Reihen, darum bleibt die Trophäe laut Guides trotzdem erreichbar.",
+   "fallen_de": "Ein Straßenrennen aus einer Strangers-&-Freaks-Reihe in Kapitel 3 ist laut gta.wiki verpassbar und nur mit Jason spielbar, Push Square nennt es zeitlich begrenzt; fahr es, sobald es auftaucht. Für „Fremde & Freaks“ reichen 8 Reihen, darum bleibt die Trophäe laut Guides trotzdem erreichbar.",
    "fallen_en": "According to gta.wiki, a street race from a Strangers & Freaks strand in Chapter 3 is missable and playable only as Jason; Push Square calls it time-limited, so race it as soon as it shows up. “Strangers & Freaks” only needs 8 strands, so according to guides the trophy stays obtainable anyway.",
-   "spoiler_de": "Die letzte Mission von Kapitel 3 heißt „The Cartel Heist“ und gibt zugleich „Break the Bank“. Das zeitlich begrenzte Rennen ist „Race Against Yago“.",
+   "spoiler_de": "Die letzte Mission von Kapitel 3 heißt „Der Kartellüberfall“ und gibt zugleich „Sprenge die Bank“. Das zeitlich begrenzte Rennen ist „Race Against Yago“.",
    "spoiler_en": "The last mission of Chapter 3 is called “The Cartel Heist” and also awards “Break the Bank”. The time-limited race is “Race Against Yago”.",
    "sicherheit": "hoch"
   },
@@ -1329,9 +1329,9 @@
    "ort_en": null,
    "aufwand_de": "25 bis 26 Story-Missionen in Kapitel 4 (Push Square 25, gta.wiki 26)",
    "aufwand_en": "25 to 26 story missions in Chapter 4 (Push Square 25, gta.wiki 26)",
-   "fallen_de": "In Kapitel 4 öffnet ein optionaler Auftrag die Tresorräume (wichtig für „Maximum Withdrawal“ und 100 %). Laut Guides ist für 100 % nichts endgültig verpassbar, du kannst das also auch nach der Story erledigen.",
+   "fallen_de": "In Kapitel 4 öffnet ein optionaler Auftrag die Tresorräume (wichtig für „Maximale Abhebung“ und 100 %). Laut Guides ist für 100 % nichts endgültig verpassbar, du kannst das also auch nach der Story erledigen.",
    "fallen_en": "In Chapter 4 an optional job opens the vaults (important for “Maximum Withdrawal” and 100%). According to guides nothing is permanently missable for 100%, so you can also do this after the story.",
-   "spoiler_de": "Die letzte Mission von Kapitel 4 heißt „Starting From Zero“. Der optionale Auftrag für die Tresorräume heißt „That’s Where the Money Is…“.",
+   "spoiler_de": "Die letzte Mission von Kapitel 4 heißt „Alles auf Null“. Der optionale Auftrag für die Tresorräume heißt „That’s Where the Money Is…“.",
    "spoiler_en": "The last mission of Chapter 4 is called “Starting From Zero”. The optional job for the vaults is called “That’s Where the Money Is…”.",
    "sicherheit": "hoch"
   },
@@ -1397,7 +1397,7 @@
    "aufwand_en": null,
    "fallen_de": null,
    "fallen_en": null,
-   "spoiler_de": "Mission „Breakfast Run“ (in der deutschen Fassung „Frühstück to go“; Kapitel 2, achte Mission).",
+   "spoiler_de": "Mission „Frühstück to go“ (Kapitel 2, achte Mission).",
    "spoiler_en": "Mission “Breakfast Run” (“Frühstück to go” in the German version; Chapter 2, eighth mission).",
    "sicherheit": "hoch"
   },
@@ -1426,7 +1426,7 @@
    "aufwand_en": null,
    "fallen_de": null,
    "fallen_en": null,
-   "spoiler_de": "Mission „The Cartel Heist“ (in der deutschen Fassung „Der Kartellüberfall“; letzte Mission von Kapitel 3). Kurz darauf folgt „Vice City, Baby!“.",
+   "spoiler_de": "Mission „Der Kartellüberfall“ (letzte Mission von Kapitel 3). Kurz darauf folgt „Vice City, Baby!“.",
    "spoiler_en": "Mission “The Cartel Heist” (“Der Kartellüberfall” in the German version; last mission of Chapter 3). “Vice City, Baby!” follows shortly after.",
    "sicherheit": "hoch"
   },
@@ -1455,7 +1455,7 @@
    "aufwand_en": null,
    "fallen_de": null,
    "fallen_en": null,
-   "spoiler_de": "Mission „Child’s Play“ (in der deutschen Fassung „Kinderspiel“; Kapitel 4, Mission 17 von 25). Die nächste Mission gibt „DWNFALL“.",
+   "spoiler_de": "Mission „Kinderspiel“ (Kapitel 4, Mission 17 von 25). Die nächste Mission gibt „DWNFALL“.",
    "spoiler_en": "Mission “Child’s Play” (“Kinderspiel” in the German version; Chapter 4, mission 17 of 25). The next mission awards “DWNFALL”.",
    "sicherheit": "hoch"
   },
@@ -1484,7 +1484,7 @@
    "aufwand_en": null,
    "fallen_de": null,
    "fallen_en": null,
-   "spoiler_de": "Mission „Headliners“ (Kapitel 4, Mission 18 von 25). Die Mission davor gibt „Family Matters“.",
+   "spoiler_de": "Mission „Headliners“ (Kapitel 4, Mission 18 von 25). Die Mission davor gibt „Familienangelegenheiten“.",
    "spoiler_en": "Mission “Headliners” (Chapter 4, mission 18 of 25). The mission before it awards “Family Matters”.",
    "sicherheit": "hoch"
   },
@@ -1513,7 +1513,7 @@
    "aufwand_en": null,
    "fallen_de": null,
    "fallen_en": null,
-   "spoiler_de": "Mission „VCIA Takedown“ (in der deutschen Fassung „VCIA-Showdown“; Kapitel 4, Mission 23 von 25). Sie zählt nicht für „Catch Me If You Can“.",
+   "spoiler_de": "Mission „VCIA-Showdown“ (Kapitel 4, Mission 23 von 25). Sie zählt nicht für „Catch Me If You Can“.",
    "spoiler_en": "Mission “VCIA Takedown” (“VCIA-Showdown” in the German version; Chapter 4, mission 23 of 25). It does not count toward “Catch Me If You Can”.",
    "sicherheit": "hoch"
   },
@@ -1542,7 +1542,7 @@
    "aufwand_en": null,
    "fallen_de": null,
    "fallen_en": null,
-   "spoiler_de": "Mission „Operation Savage Glory“ (Kapitel 5, Mission 5 von 7).",
+   "spoiler_de": "Mission „Operation: Savage Glory“ (Kapitel 5, Mission 5 von 7).",
    "spoiler_en": "Mission “Operation Savage Glory” (Chapter 5, mission 5 of 7).",
    "sicherheit": "hoch"
   },
@@ -1581,9 +1581,9 @@
    "ort_en": "Starts at Andy’s new apartment in Belville (Leonard County); the other locations get marked",
    "aufwand_de": "5 Aufträge; der letzte bringt laut einem Guide 10.000 $",
    "aufwand_en": "5 jobs; according to one guide the last one pays $10,000",
-   "fallen_de": "Mit Jason taucht die Reihe nicht auf. Meldet sich Andy nicht, spiel zuerst die Story in Kapitel 3 als Lucia weiter. Die Reihe zählt nicht für „Strangers & Freaks“.",
+   "fallen_de": "Mit Jason taucht die Reihe nicht auf. Meldet sich Andy nicht, spiel zuerst die Story in Kapitel 3 als Lucia weiter. Die Reihe zählt nicht für „Fremde & Freaks“.",
    "fallen_en": "The strand does not show up as Jason. If Andy does not get in touch, keep playing the Chapter 3 story as Lucia first. The strand does not count toward “Strangers & Freaks”.",
-   "spoiler_de": "Meist freigeschaltet nach „Mami Knows Best“ und „Car Service“ (Kapitel 3); laut games.gg ist das nur ein Richtwert. Die Aufträge heißen „Climbing the Cellerichain“, „Pay the Cellerica Fee“, „Peach!“, „Read the Label“ und „Puff Puff Pass“; Andy wirbt Lucia für die Firma Cellerica an. Die Trophäe kommt mit „Puff Puff Pass“, das an einer Lagerhalle beginnt.",
+   "spoiler_de": "Meist freigeschaltet nach „Mami weiß es am besten“ und „Fahrdienst“ (Kapitel 3); laut games.gg ist das nur ein Richtwert. Die Aufträge heißen „Climbing the Cellerichain“, „Pay the Cellerica Fee“, „Peach!“, „Read the Label“ und „Puff Puff Pass“; Andy wirbt Lucia für die Firma Cellerica an. Die Trophäe kommt mit „Puff Puff Pass“, das an einer Lagerhalle beginnt.",
    "spoiler_en": "Usually unlocked after “Mami Knows Best” and “Car Service” (Chapter 3); according to games.gg that is only a rough guide. The jobs are called “Climbing the Cellerichain”, “Pay the Cellerica Fee”, “Peach!”, “Read the Label” and “Puff Puff Pass”; Andy recruits Lucia for the company Cellerica. The trophy comes with “Puff Puff Pass”, which begins at a warehouse.",
    "sicherheit": "hoch"
   },
@@ -1606,7 +1606,7 @@
     "„Island Dreams“ in Kapitel 1 abschließen; Tauchausrüstung und Metalldetektor kommen von Kenton.",
     "Auf Kentons SMS mit dem nächsten Tauchplatz warten.",
     "Jedes Wrack ganz absuchen und die Fundstücke bei Kenton abgeben.",
-    "Fortschritt unter Progress > Collections > Kenton’s Treasures prüfen.",
+    "Fortschritt unter Fortschritt > Sammlungen > Kenton’s Treasures prüfen.",
     "Kentons abschließenden Auftrag annehmen und abschließen."
    ],
    "schritte_en": [
@@ -1663,9 +1663,9 @@
    "ort_en": "Starts at the “Thrillbilly Mud Club” near Frogswater (Kelly County)",
    "aufwand_de": "5 Aufträge; der letzte bringt laut Guides 10.000 $",
    "aufwand_en": "5 jobs; according to guides the last one pays $10,000",
-   "fallen_de": "Siehst du keinen neuen Auftrag, schau in die Nachrichten im Handy: Der vierte kommt erst nach deiner Antwort, zwischen den Aufträgen vergehen oft einige Spieltage. Die Reihe zählt nicht für „Strangers & Freaks“.",
+   "fallen_de": "Siehst du keinen neuen Auftrag, schau in die Nachrichten im Handy: Der vierte kommt erst nach deiner Antwort, zwischen den Aufträgen vergehen oft einige Spieltage. Die Reihe zählt nicht für „Fremde & Freaks“.",
    "fallen_en": "If you do not see a new job, check the messages on your phone: the fourth only comes after your reply, and several in-game days often pass between jobs. The strand does not count toward “Strangers & Freaks”.",
-   "spoiler_de": "Start nach „Coffee Break“ (Kapitel 2). Die Aufträge heißen „Thrillbillies“, „Twist Wrist, Smash, Grab“, „Mall Rats“, „The Impaler“ und „Hometown Heroes“. „The Impaler“ erscheint nach Billys Anruf und einer SMS von Wyman, auf die du antworten musst; „Hometown Heroes“ kommt einige Spieltage später per SMS von Billy (ob du antworten musst, ist offen). Im letzten Auftrag dient der gestohlene Polizei-Impaler bei einem Raub am „Ambrosia Raceway“.",
+   "spoiler_de": "Start nach „Kaffeepause“ (Kapitel 2). Die Aufträge heißen „Thrillbillys“, „Losbrettern, plattmachen, ausnehmen“, „Mall Rats“, „The Impaler“ und „Hometown Heroes“. „The Impaler“ erscheint nach Billys Anruf und einer SMS von Wyman, auf die du antworten musst; „Hometown Heroes“ kommt einige Spieltage später per SMS von Billy (ob du antworten musst, ist offen). Im letzten Auftrag dient der gestohlene Polizei-Impaler bei einem Raub am „Ambrosia Raceway“.",
    "spoiler_en": "Starts after “Coffee Break” (Chapter 2). The jobs are called “Thrillbillies”, “Twist Wrist, Smash, Grab”, “Mall Rats”, “The Impaler” and “Hometown Heroes”. “The Impaler” appears after Billy’s call and a text from Wyman that you have to reply to; “Hometown Heroes” comes a few in-game days later by text from Billy (whether you have to reply is unclear). In the last job the stolen police Impaler is used in a robbery at “Ambrosia Raceway”.",
    "sicherheit": "hoch"
   },
@@ -1686,7 +1686,7 @@
    "anleitung_en": "Randy is a car fence in Balsero (Vice City) whom you meet in Chapter 3. After a specific job in Chapter 3 you have the Key Cloner and Randy’s wish list: expensive sports cars that you steal and deliver undamaged to his garage. Through the deliveries Randy unlocks new locations and jobs of his own; the trophy comes with his last job. No source says how many deliveries that takes.",
    "schritte_de": [
     "Story in Kapitel 3 bis zu Randys Auftrag mit dem Key Cloner spielen.",
-    "Die Liste unter Karte > Robberies > Randy’s Wish List öffnen.",
+    "Die Liste unter Karte > Überfälle > Randy’s Wish List öffnen.",
     "Markierte Autos holen oder unterwegs mit WAiNK prüfen, ob ein Auto auf der Liste steht.",
     "Die Autos ohne Schaden zur grünen RK-Garage in Balsero bringen.",
     "Randys Folgeaufträge annehmen, bis die Reihe endet."
@@ -1706,7 +1706,7 @@
    "aufwand_en": "16 to 18 cars on the list (sources disagree), about $30,000 per car in good condition",
    "fallen_de": "Schäden senken die Bezahlung. Die Liste ist endlich und lässt sich nicht wiederholen. Fehlende Fundorte schickt dir Randy, wenn du ihm über die Erinnerungen im Handy schreibst.",
    "fallen_en": "Damage lowers the payout. The list is finite and cannot be repeated. Randy sends you missing locations if you text him through the reminders on your phone.",
-   "spoiler_de": "Die Liste kommt mit der Mission „Clonin’ Keys, Makin’ Gs“ (auf der Karte „Steal the Zorrusso for Randy“). Zu Randys Reihe gehören laut Push Square und gta.wiki die Aufträge „¡Dale Mamba!“, „Mansion Thrax“ und „Delivery Day“, gta.wiki nennt dazu „Collect the Tempesta“. Welcher davon die Trophäe auslöst, ist nicht sicher: laut einem Guide ist „Delivery Day“ der letzte Auftrag (nicht bestätigt), bloxodes verbindet die Trophäe mit dem Abschluss der Wunschliste.",
+   "spoiler_de": "Die Liste kommt mit der Mission „Clonin’ Keys, Makin’ Gs“ (auf der Karte „Stiehl den Zorrusso für Randy“). Zu Randys Reihe gehören laut Push Square und gta.wiki die Aufträge „¡Dale Mamba!“, „Mansion Thrax“ und „Delivery Day“, gta.wiki nennt dazu „Collect the Tempesta“. Welcher davon die Trophäe auslöst, ist nicht sicher: laut einem Guide ist „Delivery Day“ der letzte Auftrag (nicht bestätigt), bloxodes verbindet die Trophäe mit dem Abschluss der Wunschliste.",
    "spoiler_en": "The list comes with the mission “Clonin’ Keys, Makin’ Gs” (on the map “Steal the Zorrusso for Randy”). According to Push Square and gta.wiki, Randy’s strand includes the jobs “¡Dale Mamba!”, “Mansion Thrax” and “Delivery Day”, and gta.wiki also names “Collect the Tempesta”. Which of them triggers the trophy is not certain: according to one guide “Delivery Day” is the last job (not confirmed), while bloxodes ties the trophy to completing the wish list.",
    "sicherheit": "mittel"
   },
@@ -1745,9 +1745,9 @@
    "ort_en": "Labs spread across Vice City and the surrounding area, the first one in Balsero according to one guide; the final job starts at a motel",
    "aufwand_de": "Laut einem Guide 15 zerstörte Labore bis zum Anruf (nicht gesichert); der Abschluss bringt 10.000 $",
    "aufwand_en": "According to one guide 15 destroyed labs before the call (not confirmed); the final job pays $10,000",
-   "fallen_de": "Ruft Tyrone nicht an, prüf Jasons Nachrichten und den Fortschritt der Aktivität. In den Laboren warten Bewaffnete, manche Labore fangen Feuer; halt Abstand von Explosionen. Die Reihe zählt nicht für „Strangers & Freaks“.",
+   "fallen_de": "Ruft Tyrone nicht an, prüf Jasons Nachrichten und den Fortschritt der Aktivität. In den Laboren warten Bewaffnete, manche Labore fangen Feuer; halt Abstand von Explosionen. Die Reihe zählt nicht für „Fremde & Freaks“.",
    "fallen_en": "If Tyrone does not call, check Jason’s messages and the activity’s progress. Armed guards wait in the labs and some labs catch fire; keep your distance from explosions. The strand does not count toward “Strangers & Freaks”.",
-   "spoiler_de": "Freigeschaltet nach „Tyrone“ und „Here, Kitty Kitty“ (Kapitel 3). Die Droge heißt Kitty Litter, die Labor-Aufträge „Take Out Kitty Litter“, der Abschluss „Spin On This“. Danach ruft Dook Jason zu Tyrones Wohnung, dort liegt eine goldene W-10-Maschinenpistole als Belohnung.",
+   "spoiler_de": "Freigeschaltet nach „Tyrone“ und „Hier, Katzi, Katzi!“ (Kapitel 3). Die Droge heißt Kitty Litter, die Labor-Aufträge „Take Out Kitty Litter“, der Abschluss „Spin On This“. Danach ruft Dook Jason zu Tyrones Wohnung, dort liegt eine goldene W-10-Maschinenpistole als Belohnung.",
    "spoiler_en": "Unlocked after “Tyrone” and “Here, Kitty Kitty” (Chapter 3). The drug is called Kitty Litter, the lab jobs “Take Out Kitty Litter”, the final job “Spin On This”. Afterwards Dook calls Jason to Tyrone’s apartment, where a golden W-10 submachine gun waits as a reward.",
    "sicherheit": "hoch"
   },
@@ -1788,7 +1788,7 @@
    "aufwand_en": "One animal if the first one-off animal counts; otherwise up to the 13th Target Deck",
    "fallen_de": "Bret nimmt nur Tiere im Zustand „Pristine“ oder „Good“: passende Waffe und ein sauberer Treffer. Lucia bekommt die Aufträge nicht. Welches Tier genau zählt, ist nicht einheitlich belegt: gta.wiki nennt das erste Einzeltier aus Brets SMS, ein Guide (nicht bestätigt) jedes einzigartige Tier aus den letzten drei Target Decks, andere Angaben das Ende der Target Decks.",
    "fallen_en": "Bret only accepts animals in “Pristine” or “Good” condition: a suitable weapon and a clean hit. Lucia does not get the jobs. Which animal exactly counts is not consistently documented: gta.wiki names the first one-off animal from Bret’s texts, one guide (not confirmed) any unique animal from the last three Target Decks, other reports the end of the Target Decks.",
-   "spoiler_de": "Brets SMS kommt nach „Coffee Break“ (Kapitel 2), die erste Jagd heißt „Veteran Hunted“. Besondere Einzeltiere laut gta.wiki: ein Hirsch nordöstlich von Grayson, ein Alligator tief im Buckskin Swamp, ein Schwarzbär südlich von Hamlet, ein Wildschwein beim alten Radar auf Wild Hog Point, ein Alligator auf dem Golfplatz „Leaf Links“ und ein Krokodil zwischen Wetman Bay und Cottonmouth Lake. Die letzten drei Target Decks verlangen einen Panther auf Belpoint Island, einen Kojoten nördlich von Belville und einen weißen Fuchs bei „Howe Dairy“.",
+   "spoiler_de": "Brets SMS kommt nach „Kaffeepause“ (Kapitel 2), die erste Jagd heißt „Veteran Hunted“. Besondere Einzeltiere laut gta.wiki: ein Hirsch nordöstlich von Grayson, ein Alligator tief im Buckskin Swamp, ein Schwarzbär südlich von Hamlet, ein Wildschwein beim alten Radar auf Wild Hog Point, ein Alligator auf dem Golfplatz „Leaf Links“ und ein Krokodil zwischen Wetman Bay und Cottonmouth Lake. Die letzten drei Target Decks verlangen einen Panther auf Belpoint Island, einen Kojoten nördlich von Belville und einen weißen Fuchs bei „Howe Dairy“.",
    "spoiler_en": "Bret’s text comes after “Coffee Break” (Chapter 2); the first hunt is called “Veteran Hunted”. Special one-off animals according to gta.wiki: a deer northeast of Grayson, an alligator deep in Buckskin Swamp, a black bear south of Hamlet, a wild boar at the old radar on Wild Hog Point, an alligator on the “Leaf Links” golf course and a crocodile between Wetman Bay and Cottonmouth Lake. The last three Target Decks require a panther on Belpoint Island, a coyote north of Belville and a white fox near “Howe Dairy”.",
    "sicherheit": "mittel"
   },
@@ -1829,7 +1829,7 @@
    "aufwand_en": null,
    "fallen_de": "Sobald du den Sperrbereich betrittst, rückt die Polizei an; halt dich nicht mit Kämpfen auf, sondern geh direkt zum Flugzeug. Nur einsteigen oder losrollen reicht nicht.",
    "fallen_en": "As soon as you enter the restricted area, the police move in; do not waste time fighting, go straight to the plane. Just boarding or starting to taxi is not enough.",
-   "spoiler_de": "Die Story-Mission „VCIA Takedown“ (Kapitel 4) gibt die Trophäe „Hi-Jacked“, nicht diese.",
+   "spoiler_de": "Die Story-Mission „VCIA-Showdown“ (Kapitel 4) gibt die Trophäe „Hi-Jacked“, nicht diese.",
    "spoiler_en": "The story mission “VCIA Takedown” (Chapter 4) awards the trophy “Hi-Jacked”, not this one.",
    "sicherheit": "hoch"
   },
@@ -1926,33 +1926,33 @@
    "zeile": null,
    "bedingung_de": "Schlag dich aus einem Autohaus heraus.",
    "bedingung_en": "Smash your way out of a vehicle showroom.",
-   "anleitung_de": "Der Spieltext meint: Fahr mit einem Ausstellungswagen „im klassischen Stil“ durch die Scheibe aus einem Autohaus hinaus. Laut zwei Quellen zählt nur ein bestimmtes Auto in einem bestimmten Autohaus im Süden von Vice City; welches, steht im Spoiler. Laut zwei Guides, die wohl auf dieselbe Vorlage zurückgehen, brauchst du dafür den Key Cloner, den du in Kapitel 3 bekommst.",
-   "anleitung_en": "The in-game text means: drive a showroom car “in classic style” out of a dealership through the window. According to two sources only one specific car in one specific dealership in southern Vice City counts; which one is in the spoiler. According to two guides that probably go back to the same original, you need the Key Cloner for this, which you get in Chapter 3.",
+   "anleitung_de": "Der Spieltext meint: Fahr mit einem Ausstellungswagen „im klassischen Stil“ durch die Scheibe aus einem Autohaus hinaus. Der Weg ist inzwischen von mehreren Seiten bestätigt: ein bestimmtes Auto in einem bestimmten Autohaus im Süden von Vice City, welches, steht im Spoiler. Du brauchst dafür den Key Cloner, den dir Randy in Kapitel 3 gibt.",
+   "anleitung_en": "The in-game text means: drive a showroom car “in classic style” out of a dealership through the window. The method is now confirmed by several outlets: one specific car in one specific dealership in southern Vice City; which one is in the spoiler. You need the Key Cloner, which Randy gives you in Chapter 3.",
    "schritte_de": [
     "Key Cloner besorgen (Kapitel 3).",
     "Zum Autohaus aus dem Spoiler fahren.",
     "In den genannten Ausstellungswagen steigen.",
     "Mit Anlauf durch die Schaufensterscheibe nach draußen fahren.",
-    "Danach ein Stück die Straße hinunterfahren; die Trophäe kommt laut einem Guide erst verzögert (nicht bestätigt)."
+    "Danach ein Stück die Straße hinunterfahren; die Trophäe kann mit kurzer Verzögerung kommen."
    ],
    "schritte_en": [
     "Get the Key Cloner (Chapter 3).",
     "Drive to the dealership from the spoiler.",
     "Get into the named showroom car.",
     "Take a run-up and drive out through the showroom window.",
-    "Then drive a little way down the street; according to one guide the trophy only unlocks after a delay (not confirmed)."
+    "Then drive a little way down the street; the trophy can unlock after a short delay."
    ],
-   "voraussetzung_de": "Key Cloner aus Kapitel 3 (laut zwei Guides)",
-   "voraussetzung_en": "Key Cloner from Chapter 3 (according to two guides)",
+   "voraussetzung_de": "Key Cloner aus Kapitel 3 (von Randy)",
+   "voraussetzung_en": "Key Cloner from Chapter 3 (from Randy)",
    "ort_de": "Ein Autohaus im Süden von Vice City (genau im Spoiler)",
    "ort_en": "A dealership in southern Vice City (exact spot in the spoiler)",
    "aufwand_de": null,
    "aufwand_en": null,
-   "fallen_de": "Andere Autos oder andere Autohäuser zählen nach bisherigem Stand nicht. Rechne nach dem Ausbruch mit Polizei. Einige große Guides führen die Methode noch als unbestätigt.",
-   "fallen_en": "As far as is known, other cars or other dealerships do not count. Expect police after the breakout. Some major guides still list the method as unconfirmed.",
+   "fallen_de": "Ob auch andere Autos zählen, ist offen: Ein Guide sagt ja, ein anderer nennt nur dieses eine. Rechne nach dem Ausbruch mit Polizei.",
+   "fallen_en": "Whether other cars count is open: one guide says yes, another names only this one. Expect police after the breakout.",
    "spoiler_de": "Nimm den blauen Bravado Banshee aus „Sunrise Premium Autos“ am „El Joven Boulevard“ in Southside und fahr durch die Scheibe hinaus (gta.wiki).",
    "spoiler_en": "Take the blue Bravado Banshee from “Sunrise Premium Autos” on “El Joven Boulevard” in Southside and drive out through the window (gta.wiki).",
-   "sicherheit": "mittel"
+   "sicherheit": "hoch"
   },
   {
    "id": "e-50",
@@ -1989,7 +1989,7 @@
    "ort_en": "“Kingpin Bowling”, Port Gellhorn (Kelly County)",
    "aufwand_de": null,
    "aufwand_en": null,
-   "fallen_de": "Ohne alle drei Wertsachen zählt die Operation nicht als ausgeraubt. Safe-Codes sind laut keengamer zufällig, verlass dich nicht auf Codes aus dem Netz. Fehlt dir etwas, kommt die Operation nach einer Wartezeit wieder, die Trophäe ist also nicht verpassbar. Die Bowlingbahn zählt zugleich für „Pest Control“.",
+   "fallen_de": "Ohne alle drei Wertsachen zählt die Operation nicht als ausgeraubt. Safe-Codes sind laut keengamer zufällig, verlass dich nicht auf Codes aus dem Netz. Fehlt dir etwas, kommt die Operation nach einer Wartezeit wieder, die Trophäe ist also nicht verpassbar. Die Bowlingbahn zählt zugleich für „Schädlingsbekämpfung“.",
    "fallen_en": "Without all three valuables the operation does not count as robbed. According to keengamer safe codes are random, so do not rely on codes from the web. If you are missing something, the operation returns after a waiting period, so the trophy is not missable. The bowling alley also counts toward “Pest Control”.",
    "spoiler_de": "Laut gta.wiki ist es der optionale Auftrag „Hit Kingpin Bowling“ in Kapitel 2.",
    "spoiler_en": "According to gta.wiki it is the optional job “Hit Kingpin Bowling” in Chapter 2.",
@@ -2030,7 +2030,7 @@
    "aufwand_en": "Several in-game days with one full session per character each; no source gives an exact number",
    "fallen_de": "Training der einen Figur zählt nicht für die andere, außer beim gemeinsamen Training im Studio. Lässt du Trainingsfenster verstreichen, sinkt der Fortschritt wieder.",
    "fallen_en": "Training one character does not count for the other, except when training together at the gym. If you let training windows pass, your progress drops again.",
-   "spoiler_de": "Gemeint ist die Kraft (Strength): Bring sie bei Jason und Lucia auf die höchste Stufe 4 von 4. Hältst du danach beide 5 Spieltage am Stück auf Stufe 4, ist auch die Challenge „Strength Regime“ erledigt. Die Geräte in Key Lento gibt es nur in Kapitel 1: Nach „Home Sweet Home“ ist das Haus nicht mehr zugänglich (gta.wiki). Laut einem Guide geht die Trophäe ab „Coffee Break“ (Kapitel 2), das ist aber nicht bestätigt.",
+   "spoiler_de": "Gemeint ist die Kraft (Strength): Bring sie bei Jason und Lucia auf die höchste Stufe 4 von 4. Hältst du danach beide 5 Spieltage am Stück auf Stufe 4, ist auch die Challenge „Strength Regime“ erledigt. Die Geräte in Key Lento gibt es nur in Kapitel 1: Nach „Trautes Heim“ ist das Haus nicht mehr zugänglich (gta.wiki). Laut einem Guide geht die Trophäe ab „Kaffeepause“ (Kapitel 2), das ist aber nicht bestätigt.",
    "spoiler_en": "It refers to Strength: bring it to the top level, 4 of 4, for both Jason and Lucia. If you then keep both at level 4 for 5 in-game days in a row, the challenge “Strength Regime” is done too. The equipment in Key Lento only exists in Chapter 1: after “Home Sweet Home” the house is no longer accessible (gta.wiki). According to one guide the trophy is possible from “Coffee Break” (Chapter 2), but that is not confirmed.",
    "sicherheit": "hoch"
   },
@@ -2088,7 +2088,7 @@
    "aufwand_en": null,
    "fallen_de": "Ob es wirklich ein zweiter Überfall auf denselben Laden sein muss, ist nicht eindeutig; gta.wiki nennt nur den Überfall mit der richtigen Flucht. Einige große Guides führen die Trophäe noch als ungelöst. Vorher speichern.",
    "fallen_en": "Whether it really has to be a second robbery of the same store is not clear; gta.wiki only names the robbery with the right escape. Some major guides still list the trophy as unsolved. Save beforehand.",
-   "spoiler_de": "Raub als Lucia den „Payday Loans Store“ in Little Cuba aus und entkomm zu Fuß, ohne in ein Fahrzeug zu steigen (gta.wiki; ein Guide sagt ausdrücklich „ein weiteres Mal“). Payday-Loans-Überfälle gibt es nach der Story-Mission „Credit Check“ in Kapitel 3. Laut einem Guide (nicht bestätigt) gehst du allein hin, und die Trophäe kommt verzögert: Verlass zuerst das Suchgebiet der Polizei. Klappt es nicht, versuch es bei einem späteren Überfall auf denselben Laden noch einmal.",
+   "spoiler_de": "Raub als Lucia den „Payday Loans Store“ in Little Cuba aus und entkomm zu Fuß, ohne in ein Fahrzeug zu steigen (gta.wiki; ein Guide sagt ausdrücklich „ein weiteres Mal“). Payday-Loans-Überfälle gibt es nach der Story-Mission „Kreditwürdigkeit“ in Kapitel 3. Laut einem Guide (nicht bestätigt) gehst du allein hin, und die Trophäe kommt verzögert: Verlass zuerst das Suchgebiet der Polizei. Klappt es nicht, versuch es bei einem späteren Überfall auf denselben Laden noch einmal.",
    "spoiler_en": "As Lucia, rob the “Payday Loans Store” in Little Cuba and escape on foot without getting into a vehicle (gta.wiki; one guide explicitly says “once more”). Payday loan robberies become available after the story mission “Credit Check” in Chapter 3. According to one guide (not confirmed) you go alone, and the trophy unlocks late: leave the police search area first. If it does not work, try again on a later robbery of the same store.",
    "sicherheit": "mittel"
   },
