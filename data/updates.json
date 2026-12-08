@@ -226,9 +226,90 @@
    "id": "uq45",
    "titel": "EZG",
    "url": "https://www.ezg.com/blog/gta-6-money-glitch-still-works-november-30"
+  },
+  {
+   "id": "uq46",
+   "titel": "Vice",
+   "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/"
+  },
+  {
+   "id": "uq47",
+   "titel": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here"
+  },
+  {
+   "id": "uq48",
+   "titel": "Pure Xbox",
+   "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed"
+  },
+  {
+   "id": "uq49",
+   "titel": "PlayStation LifeStyle",
+   "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
+  },
+  {
+   "id": "uq50",
+   "titel": "Kotaku",
+   "url": "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155"
+  },
+  {
+   "id": "uq51",
+   "titel": "Windows Forum",
+   "url": "https://windowsforum.com/news/gta-6-december-8-update-fixes-mission-blockers-and-autosaves-on-ps5-and-xbox-series-x-s.455911/"
+  },
+  {
+   "id": "uq52",
+   "titel": "Vice",
+   "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/"
+  },
+  {
+   "id": "uq53",
+   "titel": "Insider Gaming",
+   "url": "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/"
+  },
+  {
+   "id": "uq54",
+   "titel": "Playday",
+   "url": "https://playday.one/2026/12/08/gta-6-money-glitch-patched-december-8-update/"
+  },
+  {
+   "id": "uq55",
+   "titel": "EnosTech",
+   "url": "https://www.enostech.com/gta-6-money-glitch-patched-rockstar/"
   }
  ],
  "updates": [
+  {
+   "id": "upd-1208",
+   "name": "Update vom 8. Dezember (1.003.001)",
+   "name_en": "Update of 8 December (1.003.001)",
+   "datum": "2026-12-08",
+   "fassungen": {
+    "ps5": "01.003.001",
+    "xbox": "1.0.3.1"
+   },
+   "groesse_de": {
+    "ps5": "rund 600 MB",
+    "xbox": "rund 1,77 GB"
+   },
+   "groesse_en": {
+    "ps5": "about 600 MB",
+    "xbox": "about 1.77 GB"
+   },
+   "punkte_offiziell": 13,
+   "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+   "kurz_de": "Kleines Reparatur-Update mit 13 Korrekturen: drei Missionen, die nicht weitergingen, dazu automatisches Speichern, Hitzeflimmern, verschmolzene oder unsichtbare Figuren, Fahndungslevel, aufploppende Details und Texte. Rockstar gibt ihm keine eigene Nummer und führt es mit dem Datum 8. Dezember im Artikel zum Title Update 930.087.001; die Presse nennt es 1.003.001 (PS5) und 1.0.3.1 (Xbox). Laut Presse kommt es über den Tag verteilt an. Neue Inhalte gibt es nicht. Der Geldtrick mit Stash Bags scheint seitdem nicht mehr zu gehen, in Rockstars Notes steht dazu nichts.",
+   "kurz_en": "Small repair update with 13 fixes: three missions that would not progress, plus autosaves, heat haze, merged or invisible characters, Wanted levels, detail pop-in and text. Rockstar gives it no number of its own and lists it under the date 8 December in the article for Title Update 930.087.001; the press calls it 1.003.001 (PS5) and 1.0.3.1 (Xbox). According to the press it rolls out over the course of the day. There is no new content. The Stash Bag money trick appears to have stopped working since, and Rockstar’s notes say nothing about it.",
+   "quellen": [
+    "uq9",
+    "uq46",
+    "uq47",
+    "uq48",
+    "uq49",
+    "uq50",
+    "uq51"
+   ]
+  },
   {
    "id": "upd-1130",
    "name": "Title Update 930.087.001",
@@ -338,6 +419,237 @@
   }
  ],
  "eintraege": [
+  {
+   "id": "up-1208-001",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "geschichte",
+   "text_de": "Die Mission „Cateringservice“ erscheint nicht mehr doppelt in der Missionsliste und stürzt beim Abschluss nicht mehr ab.",
+   "text_en": "The mission “Fully Catered” no longer appears twice in the mission list and no longer crashes on completion.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 4,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-002",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "geschichte",
+   "text_de": "In „Machtspiel“ lassen sich die gesuchten Gegenstände wieder fotografieren und die Tafel lässt sich wieder umdrehen.",
+   "text_en": "In “Power Play” you can photograph the objective items and flip the whiteboard again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 4,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-003",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "geschichte",
+   "text_de": "In „Der Kartellüberfall“ fehlen die Sprengstofftaschen im Transporter nicht mehr, wenn du in der Mission gestorben bist.",
+   "text_en": "In “The Cartel Heist” the explosive bags are no longer missing from the van after you die during the mission.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 3,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-004",
+   "update": "upd-1208",
+   "art": "besser",
+   "bereich": "stabilitaet",
+   "text_de": "Das automatische Speichern arbeitet zuverlässiger; Fälle, in denen es nicht wie erwartet lief, sind verbessert.",
+   "text_en": "Autosaving is more reliable; cases where it did not work as expected have been improved.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-005",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Ein Grafikfehler beim Hitzeflimmern ist behoben.",
+   "text_en": "A graphics issue with the heat haze effect has been fixed.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-006",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Spielfiguren erscheinen nicht mehr ineinander verschmolzen.",
+   "text_en": "Player models no longer appear merged into each other.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-007",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "figur",
+   "text_de": "Spielfiguren werden nicht mehr unsichtbar.",
+   "text_en": "Player models no longer turn invisible.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-008",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Du bleibst nicht mehr in Joey’s Mod Shop stecken.",
+   "text_en": "You no longer get stuck in Joey’s Mod Shop.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-009",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "welt",
+   "text_de": "Beim Benutzen des Handys rutschst du nicht mehr durch die Karte.",
+   "text_en": "You no longer clip through the map while using your in-game phone.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-010",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "polizei",
+   "text_de": "Fahndungslevel werden wieder richtig vergeben.",
+   "text_en": "Wanted levels are applied correctly again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-011",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Die Kacheln der Store-Seite führen wieder zu den richtigen Zielen.",
+   "text_en": "Tiles on the Store Page link to the right destinations again.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-012",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "grafik",
+   "text_de": "Fehler behoben, durch die Objekte beim Wechsel der Detailstufe (LOD) aufploppten.",
+   "text_en": "Fixed issues that made objects pop when switching level of detail (LOD).",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-013",
+   "update": "upd-1208",
+   "art": "behoben",
+   "bereich": "bedienung",
+   "text_de": "Mehrere Textfehler im Spiel in den unterstützten Sprachen behoben.",
+   "text_en": "Fixed multiple in-game text issues across the supported languages.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq9"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-b01",
+   "update": "upd-1208",
+   "art": "geaendert",
+   "bereich": "wirtschaft",
+   "text_de": "Der Geldtrick mit Stash Bags (volle Tasche hockend ablegen und wieder aufnehmen) scheint still geschlossen zu sein. Insider Gaming konnte ihn nach dem Update auf der Xbox Series X nicht mehr auslösen, am Tag davor ging er noch, und die Updates vom 23.11. und 30.11. hatte er überstanden. Laut Vice lässt sich die Tasche weiter ablegen und aufheben, Geld, Drogen und Schmuck vermehren sich aber nicht mehr. Rockstars Notes nennen das nicht und Rockstar hat nichts bestätigt; für die PS5 gibt es noch keinen eigenen Test.",
+   "text_en": "The Stash Bag money trick (dropping a full bag while crouched and picking it up again) appears to have been closed quietly. Insider Gaming could no longer trigger it on Xbox Series X after the update, though it still worked the day before and had survived the 23 and 30 November updates. According to Vice you can still drop and pick up the bag, but cash, drugs and jewelry no longer multiply. Rockstar’s notes do not mention it and Rockstar has confirmed nothing; there is no separate test on PS5 yet.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq53",
+    "uq52",
+    "uq54",
+    "uq55",
+    "uq21",
+    "uq37",
+    "uq45"
+   ],
+   "sicher": "einzelquelle"
+  },
+  {
+   "id": "up-1208-b02",
+   "update": "upd-1208",
+   "art": "geaendert",
+   "bereich": "fahrzeuge",
+   "text_de": "Laut Vice schließt die Korrektur zum Handy auch einen Trick: Mit dem Handy ließ sich durch geschlossene Garagentore gehen und so ein Truffade Thrax holen, ohne die zugehörige Auftragsreihe zu spielen. Das soll nicht mehr gehen, den Wagen gibt es weiter auf dem normalen Weg. Getestet hat das sonst niemand nachweislich.",
+   "text_en": "According to Vice, the phone fix also closes a trick: using the phone let you walk through closed garage doors and take a Truffade Thrax without playing the related string of jobs. That reportedly no longer works, and the car is still available the regular way. No one else is known to have tested this.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq52"
+   ],
+   "sicher": "einzelquelle"
+  },
   {
    "id": "up-1130-001",
    "update": "upd-1130",
@@ -2461,18 +2773,6 @@
    "sicher": "unbestaetigt"
   },
   {
-   "id": "up-offen-06",
-   "text_de": "Ob der Absturz in „Cateringservice“ bei der Zwischensequenz zur Lieferung behoben ist, bleibt offen: Rockstar nennt nur den Neustart als Hilfe bei doppelt erscheinender Mission, ein Fan-Tracker zählt 228 Meldungen zum Absturz.",
-   "text_en": "Whether the crash in “Fully Catered” at the delivery cutscene is fixed remains unclear: Rockstar only offers a restart for the duplicated mission, and a fan tracker counts 228 reports of the crash.",
-   "plattform": "alle",
-   "offiziell": false,
-   "ab_kapitel": 4,
-   "quellen": [
-    "uq27"
-   ],
-   "sicher": "unbestaetigt"
-  },
-  {
    "id": "up-offen-07",
    "text_de": "Ein Spieler meldet, dass nach den AudaCity-Missionen eine Baustelle die Rampe von Stuntsprung Nr. 65 in La Perle versperrt, sodass sich nicht alle 130 Stuntsprünge schaffen lassen. Ob das Update vom 30.11. daran etwas ändert, ist offen.",
    "text_en": "One player reports that after the AudaCity missions a construction site blocks the ramp of Stunt Jump 65 in La Perle, so not all 130 stunt jumps can be completed. Whether the 30 November update changes this is unclear.",
@@ -2499,20 +2799,6 @@
   }
  ],
  "unveraendert": [
-  {
-   "id": "up-gleich-01",
-   "text_de": "Der Geldtrick mit Stash Bags geht weiter: Eine volle Tasche hockend ablegen und wieder aufnehmen vermehrt den Inhalt. Nach Tests von The Nerd Stash und Insider Gaming hat das Update daran nichts geändert. Laut Berichten ging er auch Anfang Dezember noch, aber nicht in jeder Sitzung.",
-   "text_en": "The Stash Bag money trick still works: dropping a full bag while crouched and picking it up again multiplies the contents. Tests by The Nerd Stash and Insider Gaming show the update did not change this. According to reports it still worked in early December, though not in every session.",
-   "plattform": "alle",
-   "offiziell": false,
-   "ab_kapitel": 1,
-   "quellen": [
-    "uq21",
-    "uq37",
-    "uq45"
-   ],
-   "sicher": "belegt"
-  },
   {
    "id": "up-gleich-02",
    "text_de": "Die Geldschleife an der roten Scheune nordöstlich von Hamlet (Taschen in den Kofferraum laden, speichern, neu laden, bei Hehlern verkaufen, bis zu 10.000 $ je Runde) hat das Update vom 23.11. laut Presse nicht angetastet; selbst getestet hat das niemand nachweislich.",
@@ -2542,13 +2828,13 @@
  "ohne_fund": [
   {
    "id": "up-leer-01",
-   "text_de": "Messungen zu Bildrate, Auflösung oder Bildqualität nach einem der beiden Updates: keine. Es gibt weiter nur Digital Foundrys Test zum Release (alle Konsolen 30 Bilder pro Sekunde, kein Leistungsmodus) und keinen unabhängigen Vorher-nachher-Vergleich.",
-   "text_en": "Measurements of frame rate, resolution or image quality after either update: none. There is still only Digital Foundry’s launch test (30 frames per second on every console, no performance mode) and no independent before-and-after comparison."
+   "text_de": "Messungen zu Bildrate, Auflösung oder Bildqualität nach einem der drei Updates seit dem Release: keine. Es gibt weiter nur Digital Foundrys Test zum Release (alle Konsolen 30 Bilder pro Sekunde, kein Leistungsmodus) und keinen unabhängigen Vorher-nachher-Vergleich.",
+   "text_en": "Measurements of frame rate, resolution or image quality after any of the three updates since release: none. There is still only Digital Foundry’s launch test (30 frames per second on every console, no performance mode) and no independent before-and-after comparison."
   },
   {
    "id": "up-leer-02",
-   "text_de": "Neue Inhalte, Einstellungen oder Menüpunkte: keine. Beide Updates beheben nur Fehler.",
-   "text_en": "New content, settings or menu items: none. Both updates only fix bugs."
+   "text_de": "Neue Inhalte, Einstellungen oder Menüpunkte: keine. Alle drei Updates seit dem Release beheben nur Fehler.",
+   "text_en": "New content, settings or menu items: none. All three updates since release only fix bugs."
   },
   {
    "id": "up-leer-03",
@@ -2557,8 +2843,8 @@
   },
   {
    "id": "up-leer-04",
-   "text_de": "Geschlossene Geld- oder Duplizier-Tricks: keiner, außer dass es in einer Mission nicht mehr unbegrenzt Zombix gibt (offiziell, 30.11.). Was weiter geht, steht unter „Unverändert“.",
-   "text_en": "Closed money or duplication tricks: none, except that one mission no longer hands out unlimited Zombix (official, 30 November). What still works is listed under “Unchanged”."
+   "text_de": "Offiziell geschlossene Geld- oder Duplizier-Tricks: keiner, außer dass es in einer Mission nicht mehr unbegrenzt Zombix gibt (30.11.). Dass der Trick mit Stash Bags seit dem 8.12. offenbar nicht mehr geht, steht als Beobachtung beim Update vom 8. Dezember. Was weiter geht, steht unter „Unverändert“.",
+   "text_en": "Officially closed money or duplication tricks: none, except that one mission no longer hands out unlimited Zombix (30 November). That the Stash Bag trick apparently stopped working on 8 December is listed as an observation with the 8 December update. What still works is listed under “Unchanged”."
   },
   {
    "id": "up-leer-05",
@@ -2572,8 +2858,8 @@
   },
   {
    "id": "up-leer-07",
-   "text_de": "Weitere Fassungen oder Hotfixes nach dem 30. November: keine. Rockstars Hilfeseiten führten am 8. Dezember weiter das Title Update 930.087.001 als neuestes.",
-   "text_en": "Further versions or hotfixes after 30 November: none. On 8 December Rockstar’s support pages still listed Title Update 930.087.001 as the latest."
+   "text_de": "Weitere Fassungen oder Hotfixes nach dem Update vom 8. Dezember: keine. Rockstars Hilfeseite trug am 8. Dezember trotz des neuen Abschnitts weiter den Vermerk „Last Updated: November 30, 2026“.",
+   "text_en": "Further versions or hotfixes after the 8 December update: none. On 8 December Rockstar’s support page still read “Last Updated: November 30, 2026” despite the new section."
   },
   {
    "id": "up-leer-08",
