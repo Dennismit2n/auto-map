@@ -123,7 +123,7 @@ html.karte-voll .buehne { z-index: 3000; }
    in einer Zeile, darunter die Karte bis zum unteren Rand des Schirms, darunter die Bereiche. Das Handy bleibt, wie es ist.
    --kopf-h setzt js/app.js aus der echten Höhe des Kopfes. */
 @media (pointer: coarse) and (min-width: 700px) and (min-height: 600px) {
-  .seite-kopf { display: grid; grid-template-columns: auto minmax(180px, 1fr); gap: 10px 12px; margin: 10px 16px 0; padding: 12px 18px 12px; }
+  .seite-kopf { display: grid; grid-template-columns: auto minmax(180px, 1fr) auto; gap: 10px 12px; margin: 10px 16px 0; padding: 12px 18px 12px; }
   .marke { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 16px; min-width: 0; }
   .logo { flex: none; white-space: nowrap; font-size: 1.4rem; overflow-wrap: normal; }
   .marke p { margin: 0; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -131,6 +131,7 @@ html.karte-voll .buehne { z-index: 3000; }
   .kopf-steuer select { min-width: 0; max-width: 11rem; text-overflow: ellipsis; }
   .suche { max-width: none; }
   .suche input { padding-top: 9px; padding-bottom: 9px; }
+  #aktualisieren { grid-row: 2; grid-column: 3; margin-left: 0; }
   .buehne { grid-template-columns: minmax(0, 1fr); gap: 16px; margin: 12px 16px 16px; }
   .karte-rahmen { position: relative; top: 0; height: calc(100vh - var(--kopf-h, 120px) - 38px); height: calc(100dvh - var(--kopf-h, 120px) - 38px); min-height: 360px; }
   .tabfeld { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); align-items: start; }
@@ -143,7 +144,7 @@ html.karte-voll .buehne { z-index: 3000; }
 }
 /* Tablet bis 1199 Punkte: Die Suche ist in der Zeile schmal und legt sich beim Tippen deckend über die ganze Zeile */
 @media (pointer: coarse) and (min-width: 700px) and (min-height: 600px) and (max-width: 1199px) {
-  .seite-kopf { grid-template-columns: auto minmax(48px, 1fr); }
+  .seite-kopf { grid-template-columns: auto minmax(48px, 1fr) auto; }
   .kopf-steuer { grid-row: 2; grid-column: 1; }
   .suche { grid-row: 2; grid-column: 2; }
   .suche:focus-within, .suche:has(#suche-liste:not([hidden])) { grid-column: 1 / -1; z-index: 2; }
@@ -303,7 +304,12 @@ textarea { width: 100%; resize: vertical; }
 
 /* Suche im Kopf: ein Feld für alles, in jedem Reiter erreichbar. Die Trefferliste klappt über Karte und Reiter. */
 .seite-kopf { z-index: 5; }
-.suche { position: relative; flex: 1 1 100%; min-width: 0; max-width: 760px; }
+.suche { position: relative; flex: 1 1 calc(100% - 84px); min-width: 0; max-width: 760px; }
+/* Aktualisieren: Symbol-Knopf in der Zeile der Suche ganz rechts, so hoch wie das Suchfeld. Die Kopfzeile wird dadurch nicht höher. */
+#aktualisieren { flex: none; align-self: stretch; aspect-ratio: 1; min-width: 49px; margin-left: auto; padding: 0; display: grid; place-items: center; }
+#aktualisieren[aria-busy="true"] svg { animation: aktualisieren-dreh .9s linear infinite; }
+@keyframes aktualisieren-dreh { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { #aktualisieren[aria-busy="true"] svg { animation: none; } }
 .suche input {
   width: 100%; padding: 11px 12px 11px 40px; font-size: 1rem; border-radius: var(--vc-radius-knopf);
   background: rgba(28, 0, 44, .88) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c9b6dc' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") 12px center / 18px no-repeat;

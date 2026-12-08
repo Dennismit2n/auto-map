@@ -1506,6 +1506,7 @@ function steuerungVerdrahten() {
   $('#ganze-karte').addEventListener('click', () => ganzeKarte(k));
   vollbildVerdrahten();
   $('#cheats-knopf').addEventListener('click', () => cheatsZeigen());
+  $('#aktualisieren').addEventListener('click', aktualisieren);
   $('#pin-modus').addEventListener('click', () => setzmodus(!zustand.setzmodus));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && zustand.setzmodus) setzmodus(false); });
   $('#pins-teilen').addEventListener('click', pinsTeilen);
@@ -1566,6 +1567,20 @@ function steuerungVerdrahten() {
     if (!angebot) return; angebot.prompt(); await angebot.userChoice; angebot = null; $('#installieren').hidden = true;
   });
   window.addEventListener('appinstalled', () => { $('#installieren').hidden = true; speicherHinweis(); });
+}
+
+// Knopf „Aktualisieren“: In der installierten App gibt es keinen Knopf zum Neuladen. Sucht eine neue Fassung; ist eine da, lädt die Seite neu,
+// sobald sie übernommen hat (controllerchange unten), sonst gleich. Ohne Netz kommt die Seite aus dem Speicher. Haken liegen in IndexedDB und bleiben.
+async function aktualisieren(ev) {
+  const knopf = ev.currentTarget; knopf.disabled = true; knopf.setAttribute('aria-busy', 'true');
+  let wartet = false;
+  try {
+    const r = await navigator.serviceWorker?.getRegistration();
+    await r?.update();
+    wartet = Boolean(navigator.serviceWorker?.controller && (r?.installing || r?.waiting));
+  } catch { /* kein Netz oder kein Service Worker: einfach neu laden */ }
+  // kommt die neue Fassung nicht binnen acht Sekunden an, trotzdem neu laden
+  setTimeout(() => location.reload(), wartet ? 8000 : 0);
 }
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
