@@ -415,6 +415,15 @@ textarea { width: 100%; resize: vertical; }
 /* Herausgezoomt: Pins kleiner, damit die Karte lesbar bleibt */
 #karte[data-stufe="0"] .pin { transform: rotate(-45deg) scale(.72); box-shadow: -2px 3px 5px rgba(0, 0, 0, .6); }
 #karte[data-stufe="1"] .pin { transform: rotate(-45deg) scale(.86); }
+/* Eigener Pin mit farbigem Ring (RING_FARBEN): bleibt auch abgehakt und herausgezoomt stehen */
+#karte .pin.ring { box-shadow: 0 0 0 3px var(--ring), 0 0 10px 3px var(--ring); }
+/* Auswahl der Ringfarbe im Fenster eines eigenen Pins */
+.popup .ring-kopf { margin: 8px 0 2px; font-size: .8rem; }
+.ring-wahl { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 6px; }
+.ring-knopf { width: 32px; height: 32px; padding: 0; border-radius: 50%; border: 5px solid var(--ring); background: var(--vc-grund-nacht); cursor: pointer; }
+.ring-knopf.ohne { border: 1.5px dashed var(--vc-text-leise); }
+.ring-knopf[aria-pressed="true"] { outline: 2px solid var(--vc-text-haupt); outline-offset: 2px; }
+@media (pointer: coarse) { .ring-knopf { width: 40px; height: 40px; } }
 
 /* Community-Orte: Name beim Darüberfahren, Quellenangabe in der Karte */
 .leaflet-tooltip.punkt-name { background: var(--vc-grund-flaeche); color: var(--vc-text-haupt); border: 1px solid var(--vc-glas-rand); box-shadow: var(--vc-schatten-klein); font: 600 12px/1.3 var(--vc-schrift-text); }

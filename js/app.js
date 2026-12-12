@@ -2,7 +2,7 @@ import { ladeDaten, versteckVon } from './daten.js';
 import {
   neuesProfil, umschalten, istGefunden, setzeZaehler, zaehlerWert, zeileStand, checklisteStand, istVerborgen, missionsName, kapitelStand, sichtbareHinweise,
   passtZumFilter, zaehlen, zaehlenJeCounty, naechstesOffenes, neuerPin, exportieren, einlesen, importieren, pinsZusammenfuehren,
-  pinsNeuheiten, pinsVerpacken, pinsAuspacken, nachschlagenSicht, nachschlagenStand
+  pinsNeuheiten, pinsVerpacken, pinsAuspacken, nachschlagenSicht, nachschlagenStand, RING_FARBEN
 } from './fortschritt.js';
 import { planquadrat, entfernungText, countyVon, innerhalb } from './geo.js';
 import * as speicher from './speicher.js';
@@ -64,6 +64,23 @@ const stand = () => kapitelStand(aktiv(), zustand.daten.missionen);
 const kategorie = (id) => zustand.daten.orte.kategorien.find((x) => x.id === id);
 const county = (id) => zustand.daten.karte.countys.find((c) => c.id === id);
 const pinArt = (id) => pinArten.find((a) => a.id === id) ?? pinArten.at(-1);
+// Farbiger Ring um eigene Pins: Kennung am Pin (RING_FARBEN), Farbe aus den Tokens
+const RING_TOKEN = { rot: '--vc-signal-rot', orange: '--vc-ort-gellhorn', gelb: '--vc-art-sammeln', gruen: '--vc-signal-gruen', blau: '--vc-art-dienst', magenta: '--vc-verlauf-magenta', weiss: '--vc-text-haupt' };
+const ringName = (id) => t(id ? `ring_${id}` : 'ringOhne');
+// Zeile zum Wählen der Ringfarbe („Ohne“ zuerst); die Überschrift nennt die gewählte Farbe beim Namen
+function ringWahl(aktuell, wahl) {
+  const kopf = el('p', { class: 'ring-kopf leise-text' });
+  const knoepfe = [null, ...RING_FARBEN].map((id) => el('button', {
+    type: 'button', class: `ring-knopf${id ? '' : ' ohne'}`, 'aria-label': ringName(id), title: ringName(id), style: id ? `--ring:var(${RING_TOKEN[id]})` : null,
+    onclick: () => { setzen(id); wahl(id); }
+  }));
+  const setzen = (id) => {
+    kopf.textContent = `${t('pinRing')}: ${ringName(id)}`;
+    knoepfe.forEach((b, i) => b.setAttribute('aria-pressed', String((i ? RING_FARBEN[i - 1] : null) === id)));
+  };
+  setzen(RING_FARBEN.includes(aktuell) ? aktuell : null);
+  return [kopf, el('div', { class: 'ring-wahl', role: 'group', 'aria-label': t('pinRing') }, knoepfe)];
+}
 // Fundorte der Sammelobjekte (data/fundorte.json, js/fundorte.js)
 const fundKat = (id) => zustand.daten.fundorte.kategorien.find((x) => x.id === id);
 const fundSicht = () => sichtbareFundorte(zustand.daten.fundorte, zustand.spoilerfrei, stand());
@@ -188,6 +205,7 @@ function allesZeichnen() {
       const art = artMit(x.artIds?.[0]);      // feste Orte mit bekannter Art tragen deren Piktogramm statt des Buchstabens
       return {
         ...x, zeichen: kategorie(x.kat).zeichen, farbe: county(x.county)?.farbe ?? '--vc-akzent-lavendel', popup: (zu) => pinPopup(x, zu),
+        ...(x.kat === 'eigen' && RING_TOKEN[x.ring] ? { ringFarbe: RING_TOKEN[x.ring] } : {}),
         ...(art ? { bild: zeichenSvg(art.id, `var(${artFarbe(art.id)})`, DUNKEL, 26), artFarbe: artFarbe(art.id), leuchten: art.leuchten === true } : {})
       };
     }).concat(fundAuf.map((x) => {
@@ -1092,8 +1110,16 @@ function pinPopup(pin, schliessen) {
     el('p', { class: 'leise-text', text: `${eigen ? pinArt(pin.art)[sprache] : feld(kategorie(pin.kat), 'name')} · ${county(pin.county)?.name ?? t('ohneCounty')} · ${t('planquadrat')} ${planquadrat(pin.x, pin.y, karte.gitter)}` }),
     fotoTeil(zustand.daten.fotos.orte[pin.id], t('fotoAlt', { name: pin.name }), t('fotoVorbildOrt'))
   ];
-  if (eigen) { if (pin.notiz) teile.push(el('p', { text: pin.notiz })); }
-  else {
+  if (eigen) {
+    if (pin.notiz) teile.push(el('p', { text: pin.notiz }));
+    // Ringfarbe ändern: sofort speichern, neu zeichnen und das Fenster des Pins wieder öffnen
+    teile.push(...ringWahl(pin.ring, (ring) => setTimeout(async () => {
+      const { ring: _alt, ...rest } = zustand.pins.find((x) => x.id === pin.id);
+      const neu = { ...rest, ...(ring ? { ring } : {}), zeit: Date.now() };
+      zustand.pins = zustand.pins.map((x) => (x.id === neu.id ? neu : x)); await speicher.pinSpeichern(neu);
+      allesZeichnen(); k.nachId.get(neu.id)?.openPopup();
+    }, 0)));
+  } else {
     const plaetze = pin.kat === 'garage' ? /\d+ (Stellpl[a-zä]+|spaces?)/.exec(feld(pin, 'text')) : null;
     if (plaetze) teile.push(el('p', {}, el('strong', { text: `${t('eigeneGarage')} · ${plaetze[0]}` })));
     teile.push(el('p', { text: feld(pin, 'text') }));
@@ -1194,14 +1220,16 @@ function kartenKlick(pos, latlng) {
   const art = el('select', { id: 'pin-art' }, pinArten.map((a) => new Option(a[sprache], a.id)));
   const name = el('input', { id: 'pin-name', type: 'text', maxlength: '60', autocomplete: 'off' });
   const notiz = el('textarea', { id: 'pin-notiz', rows: '2', maxlength: '240' });
+  let ring = null;
   const inhalt = el('div', { class: 'popup' },
     el('p', { class: 'leise-text', text: `${t('planquadrat')} ${planquadrat(pos.x, pos.y, karte.gitter)}` }),
     el('label', { for: 'pin-art', text: t('pinArt') }), art,
     el('label', { for: 'pin-name', text: t('pinName') }), name,
     el('label', { for: 'pin-notiz', text: t('pinNotiz') }), notiz,
+    ringWahl(null, (id) => { ring = id; }),
     el('div', { class: 'reihe' },
       popupKnopf(t('pinSpeichern'), async () => {
-        const pin = neuerPin({ ...pos, art: art.value, name: name.value, notiz: notiz.value, county: countyVon(pos.x, pos.y, karte.labels) });
+        const pin = neuerPin({ ...pos, art: art.value, name: name.value, notiz: notiz.value, ring, county: countyVon(pos.x, pos.y, karte.labels) });
         zustand.pins.push(pin); await speicher.pinSpeichern(pin); k.karte.closePopup(); allesZeichnen();
       }),
       popupKnopf(t('pinPosition'), () => positionSetzen(pos), 'knopf leise')));
@@ -1278,7 +1306,7 @@ function suchEintraege() {
   }));
   const pins = sichtbarePins().map((x) => ({
     gruppe: 'karte', art: 'pin', id: x.id, kat: x.kat, name: x.name, x: x.x, y: x.y, county: x.county, gewicht: 2,
-    zusatz: `${x.kat === 'eigen' ? `${pinArt(x.art)[sprache]} ${x.notiz || ''}` : `${feld(kategorie(x.kat), 'name')} ${feld(x, 'lage') ?? ''} ${feld(x, 'text') ?? ''} ${zustand.spoilerfrei ? '' : (feld(x, 'geheim') ?? '')} ${artWorte(x.arten)} ${artNamen(x.artIds)}`} ${KATWORTE[x.kat] ?? ''} ${x.versteck ? VERSTECKWORTE : ''} ${county(x.county)?.name ?? ''}`
+    zusatz: `${x.kat === 'eigen' ? `${pinArt(x.art)[sprache]} ${x.notiz || ''} ${RING_TOKEN[x.ring] ? ringName(x.ring) : ''}` : `${feld(kategorie(x.kat), 'name')} ${feld(x, 'lage') ?? ''} ${feld(x, 'text') ?? ''} ${zustand.spoilerfrei ? '' : (feld(x, 'geheim') ?? '')} ${artWorte(x.arten)} ${artNamen(x.artIds)}`} ${KATWORTE[x.kat] ?? ''} ${x.versteck ? VERSTECKWORTE : ''} ${county(x.county)?.name ?? ''}`
   }));
   const gtadb = sichtbareCommunity().map((o) => ({
     gruppe: 'karte', art: 'gtadb', id: o.id, kat: o.kat, name: o.name, suchname: o.namenlos ? '' : undefined, x: o.x, y: o.y, county: o.county, gewicht: o.namenlos ? 0 : 1,

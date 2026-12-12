@@ -107,7 +107,7 @@ export function pinsZeichnen(k, { pins, profil, zielId }) {
     const gefunden = istGefunden(profil, p.id);
     const icon = L.divIcon({
       className: '',
-      html: `<div class="pin${gefunden ? ' gefunden' : ''}${p.id === zielId ? ' ziel' : ''}${p.kat === 'eigen' ? ' eigen' : ''}" style="--ort:var(${p.farbe})"><b>${gefunden ? '✓' : p.zeichen}</b></div>`,
+      html: `<div class="pin${gefunden ? ' gefunden' : ''}${p.id === zielId ? ' ziel' : ''}${p.kat === 'eigen' ? ' eigen' : ''}${p.ringFarbe ? ' ring' : ''}" style="--ort:var(${p.farbe})${p.ringFarbe ? `;--ring:var(${p.ringFarbe})` : ''}"><b>${gefunden ? '✓' : p.zeichen}</b></div>`,
       iconSize: [22, 22], iconAnchor: [11, 22], popupAnchor: [0, -22],
       // Orte mit bekannter Art: ihr Piktogramm statt der Nadel, auf Wunsch mit Leuchten (Schießstände)
       ...(p.bild ? {

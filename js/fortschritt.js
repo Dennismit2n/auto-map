@@ -142,10 +142,13 @@ export function naechstesOffenes(pins, profil, filter, position) {
 }
 
 // ---- Eigene Pins ----
-export function neuerPin({ x, y, art, name, notiz, county }, zeit = Date.now(), id = `pin-${zeit.toString(36)}-${Math.random().toString(36).slice(2, 7)}`) {
+// Farbiger Ring um einen eigenen Pin: Am Pin steht nur die Kennung, die Farbe dazu kennt die Oberfläche (RING_TOKEN in app.js).
+export const RING_FARBEN = ['rot', 'orange', 'gelb', 'gruen', 'blau', 'magenta', 'weiss'];
+export function neuerPin({ x, y, art, name, notiz, county, ring }, zeit = Date.now(), id = `pin-${zeit.toString(36)}-${Math.random().toString(36).slice(2, 7)}`) {
   return {
     id, kat: 'eigen', art: String(art || 'sonstiges').slice(0, 40), name: String(name || '').trim().slice(0, 60),
-    notiz: String(notiz || '').trim().slice(0, 240), x: Math.round(x), y: Math.round(y), county: county || null, erstellt: zeit, zeit
+    notiz: String(notiz || '').trim().slice(0, 240), x: Math.round(x), y: Math.round(y), county: county || null, erstellt: zeit, zeit,
+    ...(RING_FARBEN.includes(ring) ? { ring } : {})
   };
 }
 
@@ -264,7 +267,7 @@ export async function pinsVerpacken(pins) {
   // Erst die sichtbaren Pins, dann die Löschvermerke: Reicht der Platz nicht, fallen Vermerke weg, keine Pins.
   // Von einem gelöschten Pin reist nur der Vermerk (ID und Zeit) mit, nicht Name, Notiz oder Lage.
   const zeilen = [...pins.filter((p) => !p.geloescht), ...pins.filter((p) => p.geloescht)].slice(0, PINS_HOECHSTENS)
-    .map((p) => (p.geloescht ? [p.id, '', '', '', 0, 0, null, p.erstellt, p.zeit, 1] : [p.id, p.art, p.name, p.notiz, p.x, p.y, p.county, p.erstellt, p.zeit, 0]));
+    .map((p) => (p.geloescht ? [p.id, '', '', '', 0, 0, null, p.erstellt, p.zeit, 1] : [p.id, p.art, p.name, p.notiz, p.x, p.y, p.county, p.erstellt, p.zeit, 0, ...(p.ring ? [p.ring] : [])]));
   const gepackt = await durchStrom(new TextEncoder().encode(JSON.stringify(zeilen)), new CompressionStream('deflate-raw'));
   let s = ''; for (const b of gepackt) s += String.fromCharCode(b);
   return `${PINS_KENNUNG}.${btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')}`;
@@ -281,6 +284,6 @@ export async function pinsAuspacken(text) {
   } catch { throw new Error('Pin-Link ist beschädigt'); }
   if (!Array.isArray(zeilen) || zeilen.length > PINS_HOECHSTENS) throw new Error('Pin-Link ist beschädigt');
   return zeilen.map((z) => (Array.isArray(z)
-    ? pruefePin({ id: z[0], art: z[1], name: z[2], notiz: z[3], x: z[4], y: z[5], county: z[6], erstellt: z[7], zeit: z[8], geloescht: z[9] === 1 })
+    ? pruefePin({ id: z[0], art: z[1], name: z[2], notiz: z[3], x: z[4], y: z[5], county: z[6], erstellt: z[7], zeit: z[8], geloescht: z[9] === 1, ring: z[10] })
     : null)).filter(Boolean);
 }

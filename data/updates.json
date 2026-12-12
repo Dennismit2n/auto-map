@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-12",
  "release": "2026-11-19",
  "quellen": [
   {
@@ -276,6 +276,41 @@
    "id": "uq55",
    "titel": "EnosTech",
    "url": "https://www.enostech.com/gta-6-money-glitch-patched-rockstar/"
+  },
+  {
+   "id": "uq56",
+   "titel": "Vice",
+   "url": "https://www.vice.com/en/article/gta-6-money-glitch-after-patch/"
+  },
+  {
+   "id": "uq57",
+   "titel": "GamesRadar",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off/"
+  },
+  {
+   "id": "uq58",
+   "titel": "GamePro",
+   "url": "https://www.gamepro.de/artikel/neuer-money-glitch-in-gta-6-wir-zeigen-wie-es-geht,3464854.html"
+  },
+  {
+   "id": "uq59",
+   "titel": "GTA6BUGS",
+   "url": "https://gta6bugs.com/news/gta-6-drone-race-money-glitch-player-reported-it-december-4"
+  },
+  {
+   "id": "uq60",
+   "titel": "GTA6BUGS",
+   "url": "https://gta6bugs.com/news/gta-6-no-rain-after-update-01-003-001-player-data"
+  },
+  {
+   "id": "uq61",
+   "titel": "Rockstar Newswire",
+   "url": "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online"
+  },
+  {
+   "id": "uq62",
+   "titel": "Rockstar Games, GTA+",
+   "url": "https://www.rockstargames.com/gta-plus"
   }
  ],
  "updates": [
@@ -649,6 +684,38 @@
     "uq52"
    ],
    "sicher": "einzelquelle"
+  },
+  {
+   "id": "up-1208-b03",
+   "update": "upd-1208",
+   "art": "schlechter",
+   "bereich": "wirtschaft",
+   "text_de": "Einen Tag nach dem Update tauchte ein neuer Geldtrick mit Stash Bags auf. Jason und Lucia stehen zusammen an einer Deckung (Wand oder Auto). Du wählst „Tasche übergeben“ (Steuerkreuz rechts), gehst sofort in Deckung (R1 oder RB) und wählst die Übergabe noch einmal, bevor die Tasche weg ist. Sitzt das Timing, ist der Wert der Tasche nach dem Wechsel zur anderen Figur verdoppelt. Vice hat den Trick am 9.12. beschrieben, GamesRadar hat ihn am 10.12. selbst ausprobiert und bestätigt, nennt das Timing aber knifflig. Rockstar hat sich nicht geäußert.",
+   "text_en": "One day after the update a new Stash Bag money trick turned up. Jason and Lucia stand together next to cover (a wall or a car). You pick “Hand Over Bag” (D-pad right), take cover at once (R1 or RB) and pick the hand-over again before the bag is gone. If the timing is right, the bag is worth twice as much after you switch to the other character. Vice described the trick on 9 December, GamesRadar tried it on 10 December and confirmed it, but calls the timing awkward. Rockstar has not commented.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq56",
+    "uq57"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-1208-b04",
+   "update": "upd-1208",
+   "art": "schlechter",
+   "bereich": "aktivitaeten",
+   "text_de": "Unbestätigt: Ein zweiter Geldtrick soll das Update überstanden haben. Startest du als Jason an der Station von Top Fun Drones in Balsero ein Drohnenrennen genau in dem Moment, in dem dich ein Passant anrempelt, hängt das Spiel in einem kaputten Zustand: kein Handy, kein Waffenrad, keine Missionen, keine Polizei, du kannst nicht sterben, und Banken lassen sich ohne Polizeieinsatz ausrauben. Heraus kommst du laut Bericht über die Reparatur an einer weit entfernten Tankstelle, die Beute bleibt. Alles geht auf ein einziges YouTube-Video vom 9.12. zurück; GamePro und der Fan-Tracker GTA6BUGS geben es wieder, nachweislich getestet hat es sonst niemand. Ein Xbox-Spieler hatte denselben kaputten Zustand schon am 4.12. gemeldet.",
+   "text_en": "Unconfirmed: a second money trick is said to have survived the update. If you start a drone race as Jason at the Top Fun Drones station in Balsero at the very moment a passer-by bumps into you, the game hangs in a broken state: no phone, no weapon wheel, no missions, no police, you cannot die, and banks can be robbed without a police response. According to the report you get out through the repair option at a distant gas station and keep the loot. It all goes back to a single YouTube video dated 9 December; GamePro and the fan tracker GTA6BUGS relay it, and nobody else is known to have tested it. An Xbox player had already reported the same broken state on 4 December.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq58",
+    "uq59"
+   ],
+   "sicher": "unbestaetigt"
   },
   {
    "id": "up-1130-001",
@@ -2814,13 +2881,14 @@
   },
   {
    "id": "up-gleich-03",
-   "text_de": "Die Wetter-Korrektur vom 23.11. hat laut Berichten nicht gewirkt, das Wetter blieb weiter hängen. Das Update vom 30.11. geht die Wetterfehler deshalb erneut an.",
-   "text_en": "According to reports, the weather fix of 23 November did not work and the weather kept getting stuck. The 30 November update therefore tackles the weather bugs again.",
+   "text_de": "Die Wetter-Korrektur vom 23.11. hat laut Berichten nicht gewirkt, das Wetter blieb weiter hängen. Das Update vom 30.11. geht die Wetterfehler deshalb erneut an. Auch nach dem Update vom 8.12. melden einzelne Spieler in einem Fan-Tracker, dass es in Kapitel 4 und 5 nie regnet; andere sagen, das Wetter laufe inzwischen. Die Stichprobe ist klein (neun Bewertungen), Rockstars Notes vom 8.12. nennen das Wetter nicht.",
+   "text_en": "According to reports, the weather fix of 23 November did not work and the weather kept getting stuck. The 30 November update therefore tackles the weather bugs again. Even after the 8 December update a few players report in a fan tracker that it never rains in Chapters 4 and 5; others say the weather now works. The sample is small (nine ratings), and Rockstar’s 8 December notes do not mention the weather.",
    "plattform": "alle",
    "offiziell": false,
    "ab_kapitel": 1,
    "quellen": [
-    "uq40"
+    "uq40",
+    "uq60"
    ],
    "sicher": "einzelquelle"
   }
@@ -2843,8 +2911,8 @@
   },
   {
    "id": "up-leer-04",
-   "text_de": "Offiziell geschlossene Geld- oder Duplizier-Tricks: keiner, außer dass es in einer Mission nicht mehr unbegrenzt Zombix gibt (30.11.). Dass der Trick mit Stash Bags seit dem 8.12. offenbar nicht mehr geht, steht als Beobachtung beim Update vom 8. Dezember. Was weiter geht, steht unter „Unverändert“.",
-   "text_en": "Officially closed money or duplication tricks: none, except that one mission no longer hands out unlimited Zombix (30 November). That the Stash Bag trick apparently stopped working on 8 December is listed as an observation with the 8 December update. What still works is listed under “Unchanged”."
+   "text_de": "Offiziell geschlossene Geld- oder Duplizier-Tricks: keiner, außer dass es in einer Mission nicht mehr unbegrenzt Zombix gibt (30.11.). Dass der Trick mit Stash Bags seit dem 8.12. offenbar nicht mehr geht, steht als Beobachtung beim Update vom 8. Dezember. Seit dem 9.12. kursiert ein neuer Trick mit Stash Bags, auch er steht dort. Was weiter geht, steht unter „Unverändert“.",
+   "text_en": "Officially closed money or duplication tricks: none, except that one mission no longer hands out unlimited Zombix (30 November). That the Stash Bag trick apparently stopped working on 8 December is listed as an observation with the 8 December update. A new Stash Bag trick has been making the rounds since 9 December; it is listed there too. What still works is listed under “Unchanged”."
   },
   {
    "id": "up-leer-05",
@@ -2858,14 +2926,28 @@
   },
   {
    "id": "up-leer-07",
-   "text_de": "Weitere Fassungen oder Hotfixes nach dem Update vom 8. Dezember: keine. Rockstars Hilfeseite trug am 8. Dezember trotz des neuen Abschnitts weiter den Vermerk „Last Updated: November 30, 2026“.",
-   "text_en": "Further versions or hotfixes after the 8 December update: none. On 8 December Rockstar’s support page still read “Last Updated: November 30, 2026” despite the new section."
+   "text_de": "Weitere Fassungen oder Hotfixes nach dem Update vom 8. Dezember: keine. Rockstars Hilfeseite trug am 8. Dezember trotz des neuen Abschnitts weiter den Vermerk „Last Updated: November 30, 2026“. Am 12. Dezember erneut geprüft: Die Hilfeseite zeigt jetzt „Last Updated: December 8, 2026“, der neueste Abschnitt ist der vom 8.12., und die Übersichten von Push Square und Insider Gaming nennen weiter 01.003.001 als neueste Fassung.",
+   "text_en": "Further versions or hotfixes after the 8 December update: none. On 8 December Rockstar’s support page still read “Last Updated: November 30, 2026” despite the new section. Checked again on 12 December: the support page now reads “Last Updated: December 8, 2026”, the newest section is the one from 8 December, and the overviews at Push Square and Insider Gaming still list 01.003.001 as the latest version."
   },
   {
    "id": "up-leer-08",
-   "text_de": "Ankündigungen von Rockstar zu kommenden Updates, Terminen oder Inhalten: keine. Eine Liste bekannter Probleme führt Rockstar für GTA VI nicht.",
-   "text_en": "Announcements from Rockstar about upcoming updates, dates or content: none. Rockstar keeps no known issues list for GTA VI."
+   "text_de": "Ankündigungen von Rockstar zu kommenden Updates, zu GTA Online für GTA VI, einer PC-Fassung oder Feiertags-Inhalten: keine (Newswire und Pressemitteilungen von Take-Two am 12. Dezember geprüft). Am 11.12. erschien nur das Album mit der Musik von Justice zum Spiel, das ändert am Spiel nichts. Eine Liste bekannter Probleme führt Rockstar für GTA VI nicht.",
+   "text_en": "Announcements from Rockstar about upcoming updates, GTA Online for GTA VI, a PC version or holiday content: none (Newswire and Take-Two press releases checked on 12 December). On 11 December only the album with Justice’s score for the game came out, which changes nothing in the game. Rockstar keeps no known issues list for GTA VI."
   }
  ],
- "angekuendigt": []
+ "angekuendigt": [
+  {
+   "id": "up-plan-01",
+   "text_de": "Rockstars Newswire-Beitrag vom 10.12. zu den GTA+-Vorteilen im Dezember erwähnt „besondere Boni in Grand Theft Auto VI“ für GTA+-Mitglieder, nennt aber keine Einzelheiten. Auf der GTA+-Seite stehen weiter nur die bekannten Vorteile: ein getunter Wagen und eine Garage im späteren Verlauf der Geschichte, dazu Rabatte und Boni bei Transport und Läden.",
+   "text_en": "Rockstar’s Newswire post of 10 December on the December GTA+ benefits mentions “special bonuses in Grand Theft Auto VI” for GTA+ Members but gives no details. The GTA+ page still lists only the known benefits: a tuned car and a garage later in the story, plus transit bonuses and store discounts.",
+   "plattform": "alle",
+   "offiziell": true,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq61",
+    "uq62"
+   ],
+   "sicher": "belegt"
+  }
+ ]
 }

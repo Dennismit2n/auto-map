@@ -124,8 +124,9 @@
    "text_en": "Moses gives it to you by text shortly after the mission “Daily Driver” in chapter 2. It lies north of his workshop. 1 space, does not count for the “Little Boxes” trophy. Delights Cabaret lies to its east.",
    "ab_kapitel": 2,
    "spoiler": false,
-   "x": 400,
-   "y": 729
+   "x": 420,
+   "y": 722,
+   "genau": true
   },
   {
    "id": "garage-thompson-court",
@@ -139,8 +140,9 @@
    "text_en": "Comes free in chapter 4 after the mission “Company Cars”, and you pick two cars to go with it. 2 spaces.",
    "ab_kapitel": 4,
    "spoiler": true,
-   "x": 1263,
-   "y": 1083
+   "x": 1265,
+   "y": 1052,
+   "genau": true
   },
   {
    "id": "garage-ne-15th-street",
@@ -154,8 +156,9 @@
    "text_en": "Comes free in chapter 5 with the mission “Operation Savage Glory”. It lies in Stockyard south of the Decor District. 2 spaces.",
    "ab_kapitel": 5,
    "spoiler": true,
-   "x": 1062,
-   "y": 926
+   "x": 1060,
+   "y": 922,
+   "genau": true
   },
   {
    "id": "garage-pegassi-residences",
@@ -201,8 +204,9 @@
    "text_en": "For $7,600 in the “Vice City Real Estate” app from “Daily Driver” (chapter 2). In western Belville, north of Vice City. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $9,500.",
    "ab_kapitel": 2,
    "spoiler": false,
-   "x": 959,
-   "y": 811
+   "x": 921,
+   "y": 827,
+   "genau": true
   },
   {
    "id": "garage-7th-avenue",
@@ -216,8 +220,9 @@
    "text_en": "For $12,000 in the “Vice City Real Estate” app from “Daily Driver” (chapter 2). One guide places it in Salton, two others east of VCIA airport on the main road. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $15,000.",
    "ab_kapitel": 2,
    "spoiler": false,
-   "x": 917,
-   "y": 1122
+   "x": 952,
+   "y": 1166,
+   "genau": true
   },
   {
    "id": "garage-store-n-bolt",
@@ -231,8 +236,9 @@
    "text_en": "For $16,800 in the “Vice City Real Estate” app from “Daily Driver” (chapter 2). In northern Ambrosia next to the big monument, northwest of Wyatt Motors. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $21,000.",
    "ab_kapitel": 2,
    "spoiler": false,
-   "x": 814,
-   "y": 728
+   "x": 798,
+   "y": 667,
+   "genau": true
   },
   {
    "id": "garage-wyatt-motors",
@@ -246,8 +252,9 @@
    "text_en": "For $21,600 in the “Vice City Real Estate” app from “Daily Driver” (chapter 2). In central Ambrosia on Route 35, right next to a Pay ’n’ Spray. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $27,000.",
    "ab_kapitel": 2,
    "spoiler": false,
-   "x": 796,
-   "y": 763
+   "x": 822,
+   "y": 686,
+   "genau": true
   },
   {
    "id": "garage-vela-rota-driver",
@@ -261,8 +268,9 @@
    "text_en": "For $24,000 in the “Vice City Real Estate” app from “Daily Driver” (chapter 2). In the middle of Capri. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $30,000.",
    "ab_kapitel": 2,
    "spoiler": false,
-   "x": 395,
-   "y": 1093
+   "x": 398,
+   "y": 1094,
+   "genau": true
   },
   {
    "id": "garage-bonita-court",
@@ -276,8 +284,9 @@
    "text_en": "For $34,000 in the “Vice City Real Estate” app from “Daily Driver” (chapter 2). In the middle of Washington Island, north of Washington Beach and southeast of the Leaf Links golf club. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $42,500.",
    "ab_kapitel": 2,
    "spoiler": false,
-   "x": 1238,
-   "y": 891
+   "x": 1249,
+   "y": 888,
+   "genau": true
   },
   {
    "id": "garage-atlantic-court",
@@ -291,8 +300,9 @@
    "text_en": "The most expensive garage: $40,000 in the “Vice City Real Estate” app from “Daily Driver” (chapter 2). In Ocean Beach south of the Y Hotel. 1 space. That price is with BuckMe Gold (20% off garages); without it the garage costs $50,000.",
    "ab_kapitel": 2,
    "spoiler": false,
-   "x": 1278,
-   "y": 1083
+   "x": 1281,
+   "y": 993,
+   "genau": true
   },
   {
    "id": "garage-crosstown",
@@ -310,12 +320,32 @@
    "y": 1027
   },
   {
+   "id": "garage-del-rio-boulevard",
+   "kat": "garage",
+   "name": "Del Rio Boulevard Garage",
+   "county": "vicedale",
+   "anker": "La Perle",
+   "gtadb": "g-l4610",
+   "gtadb_selbst": true,
+   "lage_de": "La Perle, Del Rio Boulevard, im Hof hinter den Häusern gegenüber dem Tattoo-Laden, nahe Auntie’s Place",
+   "lage_en": "La Perle, Del Rio Boulevard, in the yard behind the houses across from the tattoo shop, near Auntie’s Place",
+   "text_de": "Kostenlose Garage ab Kapitel 3, das Spiel markiert sie nicht. Kleine graue Garage am Ende des Hofs mit einer pinken Schleife als Graffiti über dem Tastenfeld. Den Code bekommst du über ein Rätsel am Laptop im Schlafzimmer der Wohnung aus Kapitel 3. Drinnen steht ein pinker Pfister Growler; laut einem Guide gehören dir danach Garage und Wagen ohne Gebühr. Die Zahl der Stellplätze ist nicht belegt. Laut einer Quelle lässt sich das Rätsel nach Kapitel 3 nicht mehr lösen, also lieber gleich holen.",
+   "text_en": "Free garage from Chapter 3, not marked by the game. A small grey garage at the end of the yard with a pink bow painted above the keypad. You get the code from a puzzle on the laptop in the bedroom of the Chapter 3 apartment. Inside is a pink Pfister Growler; according to one guide the garage and the car are then yours at no charge. The number of spaces is not confirmed. According to one source the puzzle can no longer be solved after Chapter 3, so get it right away.",
+   "geheim_de": "Lösung: Das Passwort des Laptops ergibt sich aus drei Hinweisen in der Wohnung (Foto des Hundes Muffins, Zeichnung eines Hundes mit Krone, „Class of ’15“ auf der Rückseite) und lautet MuffinsQueen15. Im Chat steht der Garagencode 92665 (zwei Guides).",
+   "geheim_en": "Solution: the laptop password follows from three clues in the apartment (a photo of the dog Muffins, a drawing of a dog with a crown, “Class of ’15” on the back) and is MuffinsQueen15. The chat gives the garage code 92665 (two guides).",
+   "ab_kapitel": 3,
+   "spoiler": false,
+   "x": 996,
+   "y": 957,
+   "genau": true
+  },
+  {
    "id": "garage-paradise",
    "kat": "garage",
    "name": "Paradise Garage",
    "county": "mariana",
    "anker": "Watson Bay",
-   "gtadb": "g-l4483",
+   "gtadb": "g-l1495",
    "gtadb_selbst": true,
    "lage_de": "Watson Bay (Nordosten), Rand der Grassrivers, nordwestlich von Hamlet",
    "lage_en": "northeastern Watson Bay, edge of the Grassrivers, northwest of Hamlet",
@@ -324,7 +354,7 @@
    "ab_kapitel": 2,
    "spoiler": false,
    "x": 689,
-   "y": 1402,
+   "y": 1401,
    "genau": true
   },
   {
@@ -339,8 +369,9 @@
    "text_en": "Part of the Vintage Vice City Pack (pre-order) from chapter 3: it only unlocks once you get into the ’55 Vapid Stanier at the Ocean View Hotel. 1 space with a weapon locker and a stash for stolen goods.",
    "ab_kapitel": 3,
    "spoiler": false,
-   "x": 1293,
-   "y": 1083
+   "x": 1294,
+   "y": 1010,
+   "genau": true
   },
   {
    "id": "ort-jacobs-tavern",
@@ -482,7 +513,7 @@
    "ab_kapitel": null,
    "spoiler": false,
    "x": 1298,
-   "y": 1217
+   "y": 1237
   },
   {
    "id": "ort-vcia",
@@ -568,8 +599,8 @@
    "text_en": "Sugar refinery in Ambrosia, turf of a biker gang and a Top Fun Drones course.",
    "ab_kapitel": null,
    "spoiler": false,
-   "x": 788,
-   "y": 755,
+   "x": 787,
+   "y": 754,
    "genau": true
   },
   {
@@ -679,8 +710,9 @@
     "carshop",
     "modshop"
    ],
-   "x": 812,
-   "y": 1745
+   "x": 780,
+   "y": 1770,
+   "genau": true
   },
   {
    "id": "ort-rideout-customs",
@@ -723,7 +755,7 @@
     "modshop"
    ],
    "x": 908,
-   "y": 520,
+   "y": 521,
    "genau": true
   },
   {
@@ -743,8 +775,8 @@
    "arten": [
     "clothes"
    ],
-   "x": 1062,
-   "y": 917,
+   "x": 1060,
+   "y": 916,
    "genau": true
   },
   {
@@ -766,7 +798,7 @@
     "carshop"
    ],
    "x": 439,
-   "y": 761,
+   "y": 762,
    "genau": true
   },
   {
@@ -847,7 +879,7 @@
     "stripclub"
    ],
    "x": 1026,
-   "y": 975,
+   "y": 974,
    "genau": true
   },
   {
@@ -987,8 +1019,8 @@
    "arten": [
     "restaurant"
    ],
-   "x": 812,
-   "y": 1023,
+   "x": 820,
+   "y": 1016,
    "genau": true
   },
   {
@@ -1079,7 +1111,7 @@
    "name_en": "Dunk (fence)",
    "county": "kelly",
    "anker": "Port Gellhorn",
-   "gtadb": "g-l3957",
+   "gtadb": "g-l3956",
    "gtadb_selbst": true,
    "lage_de": "Port Gellhorn, Dunk’s Trailer",
    "lage_en": "Port Gellhorn, Dunk’s Trailer",
@@ -1090,8 +1122,8 @@
    "arten": [
     "fence"
    ],
-   "x": 439,
-   "y": 717,
+   "x": 440,
+   "y": 719,
    "genau": true
   },
   {
@@ -1260,8 +1292,9 @@
     "carshop",
     "bikeshop"
    ],
-   "x": 540,
-   "y": 431
+   "x": 533,
+   "y": 387,
+   "genau": true
   },
   {
    "id": "ort-electric-fang-tattoo",
@@ -1302,7 +1335,7 @@
     "hair"
    ],
    "x": 835,
-   "y": 1444,
+   "y": 1443,
    "genau": true
   },
   {
@@ -1704,18 +1737,22 @@
    "kat": "ort",
    "name": "Griffin Shooting Range",
    "county": "vicedale",
-   "anker": "Rockridge",
-   "lage_de": "Nordwesten von Vice City",
-   "lage_en": "Northwest Vice City",
-   "text_de": "Schießstand mit 6 Parcours. Beim Personal kaufst du für 5 $ den Haftungsverzicht (Waiver Pass), dann öffnen die Challenges. Hier gibt es 18 der 42 Goldmedaillen (je Parcours 3); diese Aufteilung nennt bisher nur eine Quelle. Zeitkurse lieber mit Lucia. Die genaue Stelle ist nicht belegt, der Pin steht am Ortsnamen.",
-   "text_en": "Shooting range with 6 courses. Buy the liability waiver (Waiver Pass) from the staff for $5 and the challenges open up. 18 of the 42 gold medals are here (3 per course); only one source gives this split so far. Timed courses are easier with Lucia. The exact spot is not confirmed, the pin sits at the place name.",
+   "anker": "Balsero",
+   "lage_de": "Balsero im Nordwesten von Vice City, westlich von Rockridge",
+   "lage_en": "Balsero in northwest Vice City, west of Rockridge",
+   "text_de": "Schießstand mit 6 Parcours (3-Point, Hook, Loop, Maze, Compound, Villa), dazu eine Free-Fire-Bahn zum Ausprobieren, die nicht zählt. Beim Personal kaufst du für 5 $ den Haftungsverzicht (Waiver Pass), dann öffnen die Challenges. Hier gibt es 18 der 42 Goldmedaillen (je Parcours 3). Zeitkurse lieber mit Lucia. Die Anlage liegt in Balsero, laut einem Guide nahe dem Waffenladen Black Eagle; Straße und Nachbargebäude sind nicht belegt, der Punkt steht bei den Parcours und ist nur ungefähr.",
+   "text_en": "Shooting range with 6 courses (3-Point, Hook, Loop, Maze, Compound, Villa) plus a free-fire lane for practice that does not count. Buy the liability waiver (Waiver Pass) from the staff for $5 and the challenges open up. 18 of the 42 gold medals are here (3 per course). Timed courses are easier with Lucia. The range is in Balsero, near the Black Eagle gun store according to one guide; street and neighbouring buildings are not confirmed, so the point sits with the courses and is only approximate.",
    "ab_kapitel": null,
    "spoiler": false,
    "arten": [
     "shootingrange"
    ],
-   "x": 966,
-   "y": 1029
+   "x": 868,
+   "y": 1000,
+   "fest": [
+    868,
+    1000
+   ]
   },
   {
    "id": "ort-rodgers-ranch-shooting-range",
@@ -1723,20 +1760,44 @@
    "name": "Rodgers Ranch & Shooting Range",
    "county": "kelly",
    "anker": "Port Gellhorn",
-   "lage_de": "Bei Port Gellhorn",
-   "lage_en": "Near Port Gellhorn",
-   "text_de": "Schießstand mit 6 Parcours. Beim Personal kaufst du für 5 $ den Haftungsverzicht (Waiver Pass), dann öffnen die Challenges. Hier gibt es 24 der 42 Goldmedaillen (je Parcours 4); diese Aufteilung nennt bisher nur eine Quelle. Die genaue Stelle ist nicht belegt: Der Pin steht nur beim Ortsnamen Port Gellhorn, die Anlage liegt laut Guides nordöstlich der Stadt. Die Medaillen aller Schießstände schalten Cheats frei: 25 in Bronze oder besser Max Ammo, 25 in Silber oder besser Infinite Ammo, 25 in Gold No Reload.",
-   "text_en": "Shooting range with 6 courses. Buy the liability waiver (Waiver Pass) from the staff for $5 and the challenges open up. 24 of the 42 gold medals are here (4 per course); only one source gives this split so far. The exact spot is not confirmed: the pin only sits near the place name Port Gellhorn, guides put the range northeast of the town. Medals from all ranges unlock cheats: 25 at bronze or better for Max Ammo, 25 at silver or better for Infinite Ammo, 25 at gold for No Reload.",
+   "lage_de": "Nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße",
+   "lage_en": "Northeast of Port Gellhorn, Kelly County, on a country road",
+   "text_de": "Schießstand mit 6 Parcours (Market, Zombie, Hunting, Saloon, Cops & Robbers, Alien). Beim Personal kaufst du für 5 $ den Haftungsverzicht (Waiver Pass), dann öffnen die Challenges. Hier gibt es 24 der 42 Goldmedaillen (je Parcours 4). Die Anlage liegt nordöstlich von Port Gellhorn; Straße und Nachbargebäude sind nicht belegt, der Punkt steht bei den Parcours und ist nur ungefähr. Die Medaillen aller Schießstände schalten Cheats frei: 25 in Bronze oder besser Max Ammo, 25 in Silber oder besser Infinite Ammo, 25 in Gold No Reload.",
+   "text_en": "Shooting range with 6 courses (Market, Zombie, Hunting, Saloon, Cops & Robbers, Alien). Buy the liability waiver (Waiver Pass) from the staff for $5 and the challenges open up. 24 of the 42 gold medals are here (4 per course). The range lies northeast of Port Gellhorn; street and neighbouring buildings are not confirmed, so the point sits with the courses and is only approximate. Medals from all ranges unlock cheats: 25 at bronze or better for Max Ammo, 25 at silver or better for Infinite Ammo, 25 at gold for No Reload.",
    "ab_kapitel": null,
    "spoiler": false,
    "arten": [
     "shootingrange"
    ],
-   "x": 445,
-   "y": 746
+   "x": 480,
+   "y": 690,
+   "fest": [
+    480,
+    690
+   ]
+  },
+  {
+   "id": "geheimnis-platypus-iv",
+   "kat": "geheimnis",
+   "name": "Frachtschiff Platypus IV",
+   "name_en": "Cargo ship Platypus IV",
+   "county": "lummox",
+   "anker": "Millport",
+   "fest": [
+    1024,
+    392
+   ],
+   "lage_de": "Millport, Frachtdocks an der Ostseite des Hafens bei den Verladehöfen, westlich vom Millport Basin",
+   "lage_en": "Millport, cargo docks on the east side of the port by the loading yards, west of Millport Basin",
+   "text_de": "Am Kai liegt das Containerschiff Platypus IV. Am Heck stehen „Liberty City“ und die Zahl 290428. Der Name spielt auf das Schiff an, mit dem Niko Bellic in GTA IV ankommt; Spieler lesen die Zahl als 29.04.2028, den 20. Jahrestag von GTA IV. Rockstar hat keine Deutung bestätigt. Entdeckt um den 9. Dezember 2026. Die Lage am Kai ist nur ungefähr.",
+   "text_en": "The container ship Platypus IV is moored at the quay. Its stern reads “Liberty City” and the number 290428. The name nods to the ship Niko Bellic arrives on in GTA IV; players read the number as 29 April 2028, the 20th anniversary of GTA IV. Rockstar has confirmed no reading. Found around 9 December 2026. The position at the quay is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 1024,
+   "y": 392
   }
  ],
- "stand": "2026-11-29",
+ "stand": "2026-12-12",
  "ketten": [
   {
    "id": "wissen-kleidung",
