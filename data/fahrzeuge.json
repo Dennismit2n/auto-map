@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-12",
  "hinweise_de": "So zeigt das Spiel die Werte: Jede Fahrzeugkarte (WAiNK-Scan, Info beim Fahren, Tuning-Werkstatt) nennt Tempo, Beschleunigung, Handling auf Asphalt, Offroad und Stärke auf einer Skala von 0 bis 10, dazu eine Straßen- und eine Offroad-Wertung. Eine Höchstgeschwindigkeit in km/h zeigt GTA VI nicht, und bis zum 29.11.2026 hat niemand belastbare Messfahrten veröffentlicht. Kursierende km/h- und mph-Zahlen sind Schätzungen oder Werte aus GTA V und stehen deshalb nicht hier. Eine Höhengrenze für Flugzeuge und Hubschrauber ist für GTA VI noch nicht dokumentiert (in GTA V lag sie bei rund 2.470 m), das Spiel zeigt die Höhe beim Fliegen in Fuß. Boote und Luftfahrzeuge haben keine Werte. Die Klassen der Autos sind die des Spiels, die der übrigen Fahrzeuge sind nach Art vergeben. Boote und Luftfahrzeuge kannst du nicht kaufen oder registrieren.",
  "hinweise_en": "How the game shows stats: every vehicle card (WAiNK scan, info while driving, tuning shop) lists speed, acceleration, asphalt handling, off-road and strength on a scale from 0 to 10, plus a road and an off-road rating. GTA VI does not show a top speed in km/h or mph, and as of 29 November 2026 nobody has published reliable speed tests. Circulating km/h and mph figures are estimates or GTA V values, so they are not listed here. An altitude limit for planes and helicopters is not documented for GTA VI yet (in GTA V it was about 2,470 m); the game shows your altitude in feet while flying. Boats and aircraft have no stats. Car classes are the game’s own, the other vehicles are grouped by type. You cannot buy or register boats and aircraft.",
  "quellen": [
@@ -9728,9 +9728,9 @@
    "wertung": null,
    "bewaffnet": false,
    "standout": true,
-   "erhalt_de": "In einem Container auf einer Baustelle in Port Gellhorn. Zum Öffnen brauchst du ein Schneidwerkzeug, das du erst spät in der Story bekommst.",
-   "erhalt_en": "Inside a container at a construction site in Port Gellhorn. You need a cutting tool that you only get late in the story.",
-   "ab_kapitel": null,
+   "erhalt_de": "In einem gelben SCOOP-Container auf einer Baustelle im Sperrgebiet von Port Gellhorn. Zum Öffnen brauchst du das Cut-Off Tool, das du in Kapitel 3 bekommst.",
+   "erhalt_en": "Inside a yellow SCOOP container at a construction site in the restricted zone of Port Gellhorn. You need the Cut-Off Tool, which you get in Chapter 3.",
+   "ab_kapitel": 3,
    "besonderheit_de": null,
    "besonderheit_en": null,
    "quellen": [
@@ -10824,7 +10824,7 @@
   },
   {
    "id": "fz-tommy-vercettis-motorrad",
-   "name": "Tommy Vercettis Motorrad",
+   "name": "Malibu Zombie Bobber",
    "hersteller": null,
    "bereich": "land",
    "klasse": "Motorcycles",
@@ -10842,17 +10842,17 @@
    "erhalt_de": "Belohnung für das Vice-City-Easter-Egg mit dem Portal im T. H. Power Station (nur nachts zwischen 19 und 6 Uhr).",
    "erhalt_en": "Reward for the Vice City Easter egg with the portal in the T. H. Power Station (only at night between 7 PM and 6 AM).",
    "ab_kapitel": null,
-   "besonderheit_de": "Ingame-Name umstritten: Dexerto nennt „Biker Angel“, eine Fanseite „American Glory“.",
-   "besonderheit_en": "In-game name disputed: Dexerto calls it “Biker Angel”, a fan site calls it “American Glory”.",
+   "besonderheit_de": "Tommy Vercettis Motorrad. Es heißt im Spiel laut mehreren Berichten „Malibu Zombie Bobber“ (frühe Namen wie „Biker Angel“ stimmen nicht); die komplette Sammlung Throwback schaltet die Lackierung American Glory frei.",
+   "besonderheit_en": "Tommy Vercetti’s motorcycle. According to several reports it is called “Malibu Zombie Bobber” in game (early names such as “Biker Angel” are wrong); completing the Throwback set unlocks the American Glory livery.",
    "quellen": [
     "q29",
     "q30",
     "q31",
     "q22"
    ],
-   "sicherheit": "niedrig",
+   "sicherheit": "mittel",
    "geheim": true,
-   "name_en": "Tommy Vercetti’s motorcycle"
+   "name_en": "Malibu Zombie Bobber"
   },
   {
    "id": "fz-calder-torlan",

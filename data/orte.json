@@ -1406,8 +1406,8 @@
    "text_en": "From chapter 2 at night, most reliably around 2 a.m.: a car with open doors and hazard lights stands at the roadside. Follow the trail into the woods, free the floating woman, and the UFO grabs you on the way back. It does not spawn every night. The story continues at the alien research facility.",
    "ab_kapitel": 2,
    "spoiler": true,
-   "x": 417,
-   "y": 747
+   "x": 424,
+   "y": 746
   },
   {
    "id": "geheimnis-ufo-haus",
@@ -1451,8 +1451,8 @@
    "anker": "Washington Island",
    "lage_de": "Washington Island, Vice Beach",
    "lage_en": "Washington Island, Vice Beach",
-   "text_de": "Verschlossene Eckwohnung in den „Trinity Apartments“, kein Zutritt. Auf dem Dach steht ein Werkzeugkasten mit Betäubungsspritzen, am Steg liegt das Boot „Slice of Life“.",
-   "text_en": "Locked corner apartment in the “Trinity Apartments”, no entry. A toolbox with tranquilizer syringes sits on the roof, and the boat “Slice of Life” lies at the jetty.",
+   "text_de": "Verschlossene Eckwohnung in den „Trinity Apartments“, kein Zutritt. Auf dem Dach steht ein Werkzeugkasten mit Betäubungsspritzen, am Steg liegt das Boot „Slice of Life“. Laut einem Bericht kommst du schon nach dem Prolog hin: Es ist die letzte Eckwohnung am Westende des Laubengangs im zweiten Stock eines hellblauen Hauses mit Wendeltreppe. Auf dem Dach liegen außerdem ein Messer zum Mitnehmen und etwas Geld. Ob das Boot wirklich so heißt, ist zwischen den Quellen strittig.",
+   "text_en": "Locked corner apartment in the “Trinity Apartments”, no entry. A toolbox with tranquilizer syringes sits on the roof, and the boat “Slice of Life” lies at the jetty. According to one report you can already get there after the prologue: it is the last corner apartment at the west end of the walkway on the second floor of a light blue building with a spiral staircase. The roof also holds a knife you can take and some cash. Whether the boat really has that name is disputed between sources.",
    "ab_kapitel": 3,
    "spoiler": true,
    "x": 1251,
@@ -1695,7 +1695,7 @@
    "text_en": "At a yard sale in southern Port Gellhorn the “Genuine Cowboy Hat” lies on a white couch, Arthur Morgan’s hat from Red Dead Redemption 2. Buy it and wear it.",
    "ab_kapitel": null,
    "spoiler": true,
-   "x": 430,
+   "x": 437,
    "y": 746
   },
   {
@@ -1795,6 +1795,728 @@
    "spoiler": true,
    "x": 1024,
    "y": 392
+  },
+  {
+   "id": "geheimnis-satan-in-the-hell-hole",
+   "kat": "geheimnis",
+   "name": "Satan im Hell Hole",
+   "name_en": "Satan in the Hell Hole",
+   "county": "kelly",
+   "anker": "Port Gellhorn",
+   "fest": [
+    446,
+    650
+   ],
+   "lage_de": "Nördliches Port Gellhorn, Gellhorn Avenue nahe der Draper Bay, gleich nördlich eines Verstecks von Kolt & Associates",
+   "lage_en": "Northern Port Gellhorn, Gellhorn Avenue near Draper Bay, just north of a Kolt & Associates stash house",
+   "text_de": "Im Norden von Port Gellhorn steht ein Eckhaus mit „Welcome to the Hell hole“ an der Front. Komm allein zwischen Mitternacht und 4 Uhr, dann glüht die Garage rot und zwei Metal-Fans namens Beelzebub und Dave sprechen dich an. Steig danach in ihren Van, schau am Lager im Wald ins Feuer und kämpf dich durch die Hölle bis zu Satan. Belohnung: mehr maximale Gesundheit, die Schrotflinte Hellspawn Comshot 12, ein Oberteil „Circles of Hell“ und ein Tattoo-Motiv. Lösung: Auf die Frage nach ihrer Musik „It’s Good“ wählen. Satan nur treffen, wenn sein Lebensbalken rot ist; scheiterst du, geht es am Thron im Lager weiter. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "In northern Port Gellhorn a corner house has “Welcome to the Hell hole” painted on its front. Come alone between midnight and 4 AM and the garage glows red, where two metalheads called Beelzebub and Dave talk to you. Ride in their van, look into the fire at their camp in the woods and fight through Hell to Satan. Rewards: higher max health, the Hellspawn Comshot 12 shotgun, a Circles of Hell top and a tattoo design. Solution: Pick “It’s Good” when they ask about their music. Only shoot Satan while his health bar is red; if you fail, retry from the throne at the camp. The position on the map is only approximate.",
+   "ab_kapitel": 2,
+   "spoiler": true,
+   "x": 446,
+   "y": 650
+  },
+  {
+   "id": "geheimnis-scarface-chainsaw-scene",
+   "kat": "geheimnis",
+   "name": "Scarface: Kettensägen-Szene",
+   "name_en": "Scarface chainsaw scene",
+   "county": "vicedale",
+   "anker": "Ocean Beach",
+   "fest": [
+    1292,
+    1055
+   ],
+   "fest_genau": true,
+   "lage_de": "Ocean Beach, Shore Drive, Sunlite Motel im selben Gebäude wie die Bar Bobby Hurricane’s",
+   "lage_en": "Ocean Beach, Shore Drive, Sunlite Motel in the same building as Bobby Hurricane’s bar",
+   "text_de": "Nachstellung der Kettensägen-Szene aus „Scarface“ (1983) im Sunlite Motel. Komm allein zwischen etwa 12 und 13 Uhr, versuch die erste Tür oben zu öffnen und geh über die hintere Treppe zurück zur Straße, dann läuft die Schießerei ab. Danach ist das Zimmer offen: Geld, Drogen, die blutige Badewanne und die schallgedämpfte MP Little Friend W-10.",
+   "text_en": "A recreation of the chainsaw scene from Scarface (1983) at the Sunlite Motel. Come alone between about 12 and 1 PM, try the first door upstairs and walk back to the street via the rear stairs, and the shootout plays out. Afterwards the room is open: cash, drugs, the bloody bathroom and the silenced Little Friend W-10 SMG.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 1292,
+   "y": 1055,
+   "genau": true
+  },
+  {
+   "id": "geheimnis-tony-montanas-car-and-shirt",
+   "kat": "geheimnis",
+   "name": "Tony Montanas Auto und Hemd",
+   "name_en": "Tony Montana’s car and shirt",
+   "county": "vicedale",
+   "anker": "Waxman Island",
+   "fest": [
+    1141,
+    1082
+   ],
+   "lage_de": "Waxman Island, Steg direkt südlich vom Restaurant The Savannah",
+   "lage_en": "Waxman Island, docks directly south of The Savannah restaurant",
+   "text_de": "Am Steg auf Waxman Island parkt tagsüber ein roter Albany Cereza Manana, nachgebaut nach Tony Montanas Cabrio aus „Scarface“. Im Kofferraum liegt sein rotes Hawaiihemd, das Jason und Lucia tragen können. Laut VGC erscheint das Auto erst nach der Kettensägen-Szene im Sunlite Motel.",
+   "text_en": "A red Albany Cereza Manana modeled on Tony Montana’s convertible from Scarface is parked by the dock on Waxman Island during the day. His red Hawaiian shirt is in the trunk, wearable by Jason and Lucia. VGC says the car only appears after the Sunlite Motel chainsaw scene.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 1141,
+   "y": 1082
+  },
+  {
+   "id": "geheimnis-pennywise-in-the-elevator",
+   "kat": "geheimnis",
+   "name": "Pennywise im Aufzug",
+   "name_en": "Pennywise in the elevator",
+   "county": "vicedale",
+   "anker": "Starfish Island",
+   "fest": [
+    1222,
+    1041
+   ],
+   "fest_genau": true,
+   "lage_de": "Ocean Beach, Haymarket an der Portside Lane, von der Rezeption links zu den Aufzügen",
+   "lage_en": "Ocean Beach, Haymarket on Portside Lane, left from reception to the elevators",
+   "text_de": "Anspielung auf Stephen Kings „Es“: Im Haymarket-Gebäude hängt am linken Aufzug ein „Out of Order“-Schild mit rotem Luftballon. Ruf den rechten Aufzug, er kommt voller Ballons, schließ die Türen: Das Licht geht aus und ein Clown taucht kurz auf. Laut The Loadout klappt es nur von 22 bis 2 Uhr, dort ist von einem Angriff mit Machete und einem Carnival Ticket als Belohnung die Rede; Dexerto nennt keine Belohnung.",
+   "text_en": "A nod to Stephen King’s IT: in the Haymarket building the left elevator has an Out of Order sign with a red balloon. Call the right elevator, it arrives full of balloons; close the doors and the lights go out while a clown briefly appears. The Loadout says it only works from 10 PM to 2 AM and mentions a machete attack and a Carnival Ticket reward; Dexerto lists no reward.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 1222,
+   "y": 1041,
+   "genau": true
+  },
+  {
+   "id": "geheimnis-christine",
+   "kat": "geheimnis",
+   "name": "Christine",
+   "county": "leonard",
+   "anker": "North Leonard County",
+   "fest": [
+    881,
+    485
+   ],
+   "lage_de": "North Leonard County, Farmhaus mit kleiner Garage gegenüber; genaue Straße nicht belegt",
+   "lage_en": "North Leonard County, farmhouse with a small garage opposite; exact road not documented",
+   "text_de": "Stephen Kings Killerauto steht als Albany Driveshaft Devanity in der kleinen Garage gegenüber einem Farmhaus der Witwe Butter Collins. Garage öffnen, das Auto gehört dann dir. Es hat rote Scheinwerfer und das Kennzeichen „P05 ESD“ (possessed). Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "Stephen King’s killer car waits as the Albany Driveshaft Devanity in the small garage opposite a farmhouse belonging to the widow Butter Collins. Open the garage and the car is yours. It has red headlights and the plate “P05 ESD” (possessed). Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 881,
+   "y": 485
+  },
+  {
+   "id": "geheimnis-dom-torettos-car",
+   "kat": "geheimnis",
+   "name": "Dom Torettos Auto",
+   "name_en": "Dom Toretto’s car",
+   "county": "mariana",
+   "anker": "Capri",
+   "fest": [
+    395,
+    1073
+   ],
+   "lage_de": "Westliches Capri, Haus mit Supersportwagen in der Einfahrt; genaue Straße nicht belegt",
+   "lage_en": "Western Capri, house with a supercar in the driveway; exact street not documented",
+   "text_de": "Ein schwarz-roter Declasse ’74 Vamos, nachgebaut nach Dominic Torettos Chevelle aus „Fast & Furious“, steht in der Garage eines Hauses mit Supersportwagen in der Einfahrt. Garagentor aufbrechen, Auto knacken und in einer Werkstatt anmelden. Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "A black and red Declasse ’74 Vamos, modeled on Dominic Toretto’s Chevelle from Fast & Furious, sits in the garage of a house with a supercar in the driveway. Break open the garage door, get into the car and register it at a workshop. Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 395,
+   "y": 1073
+  },
+  {
+   "id": "geheimnis-super-mario-block",
+   "kat": "geheimnis",
+   "name": "Super-Mario-Block",
+   "name_en": "Super Mario block",
+   "county": "lummox",
+   "anker": "MacAlister Gold Mine",
+   "fest": [
+    687,
+    340
+   ],
+   "lage_de": "Südlich von Moreau, Ruine der Lawton Co. Paper Mill am Adler Creek, nördlich vom Mount Kalaga National Park",
+   "lage_en": "South of Moreau, Lawton Co. Paper Mill ruins on Adler Creek, north of Mount Kalaga National Park",
+   "text_de": "In der Ruine der Lawton Co. Paper Mill liegt eine Bong auf einer lila Plane, daneben eine Kassette mit rund 400 $. Nach einem Zug schwebt ein Würfel über den Ruinen: hochklettern, darunter stellen und springen. Mit einer Melodie zerplatzt er und lässt zwei Kappen mit „J“ und „L“ für Jason und Lucia fallen.",
+   "text_en": "In the ruins of the Lawton Co. Paper Mill a bong sits on a purple tarp, with a lock box holding about $400 next to it. After a hit a cube floats above the ruins: climb up, stand under it and jump. It bursts with a jingle and drops two caps marked “J” and “L” for Jason and Lucia.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 687,
+   "y": 340
+  },
+  {
+   "id": "geheimnis-teenage-mutant-ninja-turtles",
+   "kat": "geheimnis",
+   "name": "Teenage Mutant Ninja Turtles",
+   "county": "lummox",
+   "anker": "Millport",
+   "fest": [
+    972,
+    405
+   ],
+   "lage_de": "Nördlich von Millport, Kanalzugang am Tallaloko River unterhalb vom Lake Tallaloko",
+   "lage_en": "North of Millport, sewer access on the Tallaloko River below Lake Tallaloko",
+   "text_de": "Nachts sitzen an einer Wasseraufbereitung vier Schildkröten und eine Ratte bei Pizzakartons, grüner Schleim läuft ins Wasser. Schau mit dem Fernglas hin, sonst flieht die Ratte. Den Riss in der Wand kannst du als WAiNK-Kuriosität „Intriguing Substance“ scannen, in der Nähe liegt eine Ratster-Sammelkarte.",
+   "text_en": "At night four turtles and a rat sit by pizza boxes at a water treatment site while green ooze runs into the water. Use binoculars, or the rat runs off. You can scan the crack in the wall as the WAiNK curiosity Intriguing Substance, and a Ratster collectible card is nearby.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 972,
+   "y": 405
+  },
+  {
+   "id": "geheimnis-mushroom-trip-backrooms",
+   "kat": "geheimnis",
+   "name": "Pilz-Trip (Backrooms)",
+   "name_en": "Mushroom trip (Backrooms)",
+   "county": "lummox",
+   "anker": "Lake Tallaloko",
+   "fest": [
+    953,
+    386
+   ],
+   "lage_de": "Baustelle mit Grillplatz am Südostufer des Lake Tallaloko, gleich nördlich von Millport",
+   "lage_en": "Construction site with a barbecue camp on the southeast shore of Lake Tallaloko, just north of Millport",
+   "text_de": "In einem offenen orangen Container auf einer Baustelle liegt auf der Werkbank ein Gericht mit „???“. Wer es isst, landet in einem Labyrinth aus schwebenden Containern im Stil der Backrooms. Findest du hinaus, bekommt diese Figur dauerhaft mehr Ausdauer und das Tattoo-Motiv „Mind Maze Left Leg Award“. Lösung: Hebel am Ende ziehen, durch die hängenden Stämme, rechts in den Gang mit rosa Licht, rechts in den roten Gang, in der großen Halle über die schwebenden Teile zum Loch mit blauem Licht, zurück und links zum Exit-Schild, im gefluteten Tunnel abtauchen (kein Luftmangel) und zum rot-grünen Licht. „Give Up“ nicht wählen. Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "An open orange container at a construction site holds a “???” snack on its workbench. Whoever eats it ends up in a Backrooms-style maze of floating containers. Find the way out and that character gets a permanent stamina boost plus the Mind Maze Left Leg Award tattoo design. Solution: Pull the lever at the dead end, push through the hanging logs, go right into the pink-lit hallway, right into the red hallway, climb the floating objects in the big room to the blue-lit hole, back and left to the exit sign, dive through the flooded tunnel (no air limit) to the red and green light. Don’t pick Give Up. Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 953,
+   "y": 386
+  },
+  {
+   "id": "geheimnis-immortal-man",
+   "kat": "geheimnis",
+   "name": "Immortal Man",
+   "county": "mariana",
+   "anker": "Key Lento",
+   "fest": [
+    835,
+    1741
+   ],
+   "lage_de": "Key Lento, Häuser bei Donnies Wohnwagen; vom Turm in der Nähe mit dem Scharfschützengewehr die Terrassen absuchen",
+   "lage_en": "Key Lento, houses near Donnie’s trailer; scan the decks from the nearby tower with a sniper rifle",
+   "text_de": "Auf der Terrasse eines Hauses steht ein Mann in hellblauem Hemd und weißen Shorts. Siehst du ihn durchs Zielfernrohr an, schaut er zurück und macht eine Halsabschneider-Geste. Kugeln töten ihn nicht, er verfolgt dich und tötet dich mit einem Schlag. Er wurde auch an anderen Orten gesehen. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "A man in a light blue shirt and white shorts stands on a house deck. Look at him through a sniper scope and he stares back with a throat-slitting gesture. Bullets don’t kill him; he follows you and kills you with one punch. He has been reported in other places too. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 835,
+   "y": 1741
+  },
+  {
+   "id": "geheimnis-dexters-kill-room",
+   "kat": "geheimnis",
+   "name": "Dexters Tötungsraum",
+   "name_en": "Dexter’s kill room",
+   "county": "mariana",
+   "anker": "Key Lento",
+   "fest": [
+    816,
+    1750
+   ],
+   "lage_de": "Südwestliches Key Lento, Surfside Drive nahe dem Crastenburg Hotel, rund 1 km südwestlich von Jasons Haus",
+   "lage_en": "Southwestern Key Lento, Surfside Drive near the Crastenburg Hotel, about 1 km southwest of Jason’s house",
+   "text_de": "In der Garage eines Strandhauses ist ein Tötungsraum wie in der Serie „Dexter“ aufgebaut: mit Folie verhängte Wände, OP-Tisch, Messer, Hämmer und blutige Müllsäcke. Wähl am Garagentor „Break In“.",
+   "text_en": "The garage of a beach house holds a kill room like in the series Dexter: plastic-covered walls, a surgical table, knives, hammers and bloody trash bags. Choose Break In at the garage door.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 816,
+   "y": 1750
+  },
+  {
+   "id": "geheimnis-robot-doll-warehouse",
+   "kat": "geheimnis",
+   "name": "Halle der Roboterpuppen",
+   "name_en": "Robot doll warehouse",
+   "county": "vicedale",
+   "anker": "Stockyard",
+   "fest": [
+    1076,
+    890
+   ],
+   "fest_genau": true,
+   "lage_de": "Decor District, Vice City, Halle mit Schild „Vice Noveltease“ nordöstlich vom Stockyard Speedshop",
+   "lage_en": "Decor District, Vice City, warehouse with a Vice Noveltease sign northeast of Stockyard Speedshop",
+   "text_de": "Nachts leuchtet die Halle von Vice Noveltease rosa, dann kommst du hinein. Drinnen stehen zurückgerufene Sexpuppen-Roboter, die nach und nach erwachen und angreifen; Hämmer und Brecheisen liegen am Boden. Am Ausgang packen dich einige, dann Taste hämmern. Auf dem Tisch am Ausgang liegt die Sammelkarte „Chastity“.",
+   "text_en": "At night the Vice Noveltease warehouse glows pink and you can get in. Inside are recalled sex doll robots that wake up one by one and attack; hammers and crowbars lie on the floor. Some grab you at the exit, so mash the button. The Chastity collectible card is on the desk by the exit.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 1076,
+   "y": 890,
+   "genau": true
+  },
+  {
+   "id": "geheimnis-looney-tunes-tunnel",
+   "kat": "geheimnis",
+   "name": "Looney-Tunes-Tunnel",
+   "name_en": "Looney Tunes tunnel",
+   "county": "vicedale",
+   "anker": "Decor District",
+   "fest": [
+    1073,
+    881
+   ],
+   "lage_de": "Decor District, rund 160 m südöstlich vom Laden Fufu Richtung Tankstelle",
+   "lage_en": "Decor District, about 160 m southeast of the Fufu store towards the gas station",
+   "text_de": "Ein Wandbild zeigt eine Straße, die unter einer Brücke weiterläuft, wie der gemalte Tunnel von Wile E. Coyote. Es ist eine feste Wand: Wer hineinfährt, kracht frontal dagegen. Keine Belohnung. Bisher nennt das nur eine Quelle.",
+   "text_en": "A mural shows a road continuing under a bridge, like Wile E. Coyote’s painted tunnel. It’s a solid wall: drive into it and you crash head-on. No reward. Only one source reports this so far.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 1073,
+   "y": 881
+  },
+  {
+   "id": "geheimnis-braithwaite-manor-dog-house",
+   "kat": "geheimnis",
+   "name": "Hundehütte Braithwaite Manor",
+   "name_en": "Braithwaite Manor dog house",
+   "county": "mariana",
+   "anker": "Capri",
+   "fest": [
+    368,
+    1082
+   ],
+   "lage_de": "Capri, gelbe Villa am Coconut Cove Court, Hundehütte im Garten",
+   "lage_en": "Capri, yellow villa on Coconut Cove Court, dog house in the backyard",
+   "text_de": "Im Garten einer Villa steht die Hundehütte der Pudeldame Gertrude, gebaut wie Braithwaite Manor aus Red Dead Redemption 2 mit grünen Fensterläden und drei Gauben. Oben auf der Hütte liegt eine Ratface-Sammelkarte. Bisher nennt das nur eine Quelle.",
+   "text_en": "A villa’s backyard has the dog house of a poodle called Gertrude, built like Braithwaite Manor from Red Dead Redemption 2 with green shutters and three dormers. A Ratface collectible card sits on top of it. Only one source reports this so far.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 368,
+   "y": 1082
+  },
+  {
+   "id": "geheimnis-spongebobs-pineapple",
+   "kat": "geheimnis",
+   "name": "SpongeBobs Ananas",
+   "name_en": "SpongeBob’s pineapple",
+   "county": "vicedale",
+   "anker": "Boone Speedway",
+   "fest": [
+    829,
+    1449
+   ],
+   "lage_de": "Cicada Avenue in Hamlet, nahe Bluegrass, am Straßenrand mit Haltestellenschild",
+   "lage_en": "Cicada Avenue in Hamlet near Bluegrass, at the roadside with a bus stop sign",
+   "text_de": "Eine Bushaltestelle in Form einer gelben Ananas mit rundem Fenster und Bank, wie SpongeBobs Haus. Du kannst hineingehen, mehr passiert nicht. Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "A bus stop shaped like a yellow pineapple with a round window and a bench, like SpongeBob’s house. You can walk in, nothing more happens. Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 829,
+   "y": 1449
+  },
+  {
+   "id": "geheimnis-demon-summoning-ritual",
+   "kat": "geheimnis",
+   "name": "Dämonenritual",
+   "name_en": "Demon summoning ritual",
+   "county": "mariana",
+   "anker": "Fortune Lake",
+   "fest": [
+    432,
+    1061
+   ],
+   "lage_de": "Capri, verlassenes Gebäude am Südufer des Tortoise Lake",
+   "lage_en": "Capri, abandoned building on the south side of Tortoise Lake",
+   "text_de": "In einem verlassenen Gebäude ist ein okkulter Altar mit einem Pentagramm aus Blut. Leg einen bewusstlosen oder toten Körper darauf, dann erscheint ein Dämon. Kugeln helfen nicht, er stirbt nur durch Feuer. Lösung: Körper aufs Pentagramm legen, Dämon mit Feuer (etwa Molotow) erledigen. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "An abandoned building holds an occult altar with a blood pentagram. Lay an unconscious or dead body on it and a demon appears. Bullets don’t work; only fire kills it. Solution: Place a body on the pentagram and kill the demon with fire (e.g. a Molotov). The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 432,
+   "y": 1061
+  },
+  {
+   "id": "geheimnis-the-swamp-witch",
+   "kat": "geheimnis",
+   "name": "Die Sumpfhexe",
+   "name_en": "The Swamp Witch",
+   "county": "mariana",
+   "anker": "Cottonmouth Lake",
+   "fest": [
+    741,
+    1584
+   ],
+   "lage_de": "Östliche Straße durch den Sumpf am Cottonmouth Lake, Grassrivers",
+   "lage_en": "Eastern road through the Cottonmouth Lake swamp, Grassrivers",
+   "text_de": "Fährst du nachts durch den Sumpf, hörst du eine Frau heulen. Sie hält am Wasser ein Ritual ab, redet von Mutter Natur und bittet dich, in ein paar Tagen wiederzukommen. Es gibt drei Treffen, beim zweiten gibt sie dir Sumpfwasser zu trinken. Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "Drive through the swamp at night and you hear a woman howling. She holds a ritual by the water, talks about Mother Nature and asks you to come back in a few days. There are three meetings; at the second she gives you swamp water to drink. Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 741,
+   "y": 1584
+  },
+  {
+   "id": "geheimnis-mutant-crocodile",
+   "kat": "geheimnis",
+   "name": "Mutiertes Krokodil",
+   "name_en": "Mutant crocodile",
+   "county": "mariana",
+   "anker": "Cottonmouth Lake",
+   "fest": [
+    741,
+    1584
+   ],
+   "lage_de": "Südosten des Sumpfs am Cottonmouth Lake, Grassrivers",
+   "lage_en": "Southeast of the Cottonmouth Lake swamp, Grassrivers",
+   "text_de": "Im Sumpf, wo radioaktiver Müll abgeladen wird, lebt ein Krokodil mit einer kleinen fünften Hand zwischen den Beinen. Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "In the swamp where radioactive waste gets dumped lives a crocodile with a small fifth hand between its legs. Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 741,
+   "y": 1584
+  },
+  {
+   "id": "geheimnis-birds-arent-real-shrine",
+   "kat": "geheimnis",
+   "name": "Schrein „Birds Aren’t Real“",
+   "name_en": "Birds Aren’t Real shrine",
+   "county": "mariana",
+   "anker": "Riquezas Keys",
+   "fest": [
+    268,
+    1790
+   ],
+   "lage_de": "Riquezas Keys, direkt neben der Radarkuppel (Riquezas Keys Radome)",
+   "lage_en": "Riquezas Keys, right next to the Riquezas Keys Radome",
+   "text_de": "Ein umzäuntes Gelände ist mit Parolen gegen Vögel beschmiert. In einer Hütte voller Plastikflamingos steht ein Kerzenschrein unter einem Schild, das Vögel zum Schwindel erklärt, bewacht von einem Skelett mit Geweih. Schieß auf den Flamingo, der mit Kokain gefüllt ist. Bisher nennt das nur eine Quelle.",
+   "text_en": "A fenced compound is daubed with slogans against birds. In a hut ringed by plastic flamingos stands a candlelit shrine under a sign calling birds a hoax, watched by an antlered skeleton. Shoot the cocaine-packed flamingo. Only one source reports this so far.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 268,
+   "y": 1790
+  },
+  {
+   "id": "geheimnis-ufo-snipers",
+   "kat": "geheimnis",
+   "name": "UFO-Scharfschützen",
+   "name_en": "UFO snipers",
+   "county": "vicedale",
+   "anker": "Washington Island",
+   "fest": [
+    1248,
+    829
+   ],
+   "lage_de": "Washington Beach, oberstes Deck des Parkhauses bei den Aichi Condominiums",
+   "lage_en": "Washington Beach, top deck of the car park by the Aichi Condominiums",
+   "text_de": "Nachts wird oben auf einem Parkhaus ein Mann neben einem blauen Cabrio von einem unsichtbaren Schützen getroffen, während ein UFO vorbeifliegt. Auf drei Dächern in der Nähe liegt je ein toter Scharfschütze mit einem besonderen Gewehr, ein Handy zeigt, wie der letzte in weißem Licht verschwindet. Lösung: Die drei Gewehre: IAA SMS-01, Internal Affairs FF-SR und FIB SM-69. Bisher nennt das nur eine Quelle.",
+   "text_en": "At night, on the top deck of a car park, a man by a blue convertible is shot by an unseen sniper as a UFO passes. Three nearby rooftops each hold a dead sniper with a unique rifle, and a phone shows the last one vanishing in white light. Solution: The three rifles: IAA SMS-01, Internal Affairs FF-SR and FIB SM-69. Only one source reports this so far.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 1248,
+   "y": 829
+  },
+  {
+   "id": "geheimnis-the-voice-in-the-tall-grass",
+   "kat": "geheimnis",
+   "name": "Die Stimme im hohen Gras",
+   "name_en": "The voice in the tall grass",
+   "county": "leonard",
+   "anker": "Belville",
+   "fest": [
+    974,
+    791
+   ],
+   "lage_de": "Zuckerrohrfeld nördlich von Belville",
+   "lage_en": "Cane field north of Belville",
+   "text_de": "Anspielung auf „In the Tall Grass“ von Stephen King und Joe Hill: Etwa zwischen 3:30 und 4:30 Uhr ruft im Zuckerrohr ein Kind um Hilfe. Die Stimme kreist um dich und bittet dich zu folgen, sagt dann „Don’t look“ und wird feindselig oder verstummt. Keine Belohnung. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "A nod to Stephen King and Joe Hill’s In the Tall Grass: between about 3:30 and 4:30 AM a child cries for help in the sugar cane. The voice circles you and asks you to follow, then says “Don’t look” and turns hostile or falls silent. No reward. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 974,
+   "y": 791
+  },
+  {
+   "id": "geheimnis-leviathan-skeleton",
+   "kat": "geheimnis",
+   "name": "Leviathan-Skelett",
+   "name_en": "Leviathan skeleton",
+   "county": "mariana",
+   "anker": "Bobcat Key",
+   "fest": [
+    459,
+    1317
+   ],
+   "lage_de": "Meeresgrund westlich der Sandzunge von Bobcat Key",
+   "lage_en": "Seabed west of Bobcat Key’s sand spit",
+   "text_de": "Ein Graffito in einem Lagerraum bei Southwind behauptet, der Leviathan sei echt. Tauch mit Ausrüstung westlich von Bobcat Key zum Meeresgrund: Dort liegt das Skelett eines riesigen Seeungeheuers mit Brustkorb, flügelartigen Knochen und Zähnen im Schädel. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "Graffiti in a storage room near Southwind claims the Leviathan is real. Dive with scuba gear to the seabed west of Bobcat Key: the skeleton of a huge sea monster lies there, with a ribcage, wing-shaped bones and teeth in its skull. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 459,
+   "y": 1317
+  },
+  {
+   "id": "geheimnis-ufo-rooftop-sighting",
+   "kat": "geheimnis",
+   "name": "UFO-Sichtung auf dem Dach",
+   "name_en": "UFO rooftop sighting",
+   "county": "kelly",
+   "anker": "Ambrosia Rodeo Association",
+   "fest": [
+    752,
+    682
+   ],
+   "lage_de": "Westliches Ambrosia nahe dem Schnapsladen, Haus mit Mondlandefähre auf dem Dach",
+   "lage_en": "Western Ambrosia near the liquor store, house with a lunar lander on the roof",
+   "text_de": "Am Haus mit der Raumfähre auf dem Dach führt hinten eine Leiter aufs Dach. Setz dich nach 2 Uhr nachts auf den Stuhl mit Blick über den Ort: Die Lichter gehen aus und ein UFO rast vorbei. Auf dem Grundstück läuft eine Französische Bulldogge im Alienkostüm herum. Bisher nennt das nur eine Quelle.",
+   "text_en": "At the house with the space shuttle on its roof, a ladder at the back leads up. Sit on the chair overlooking the town after 2 AM: the lights go out and a UFO speeds past. A French bulldog in an alien onesie roams the property. Only one source reports this so far.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 752,
+   "y": 682
+  },
+  {
+   "id": "geheimnis-ghosts-exposed-parkland",
+   "kat": "geheimnis",
+   "name": "Ghosts Exposed Parkland",
+   "county": "mariana",
+   "anker": "Capri",
+   "fest": [
+    418,
+    1091
+   ],
+   "fest_genau": true,
+   "lage_de": "Capri, Fortuna Street südlich vom Tortoise Lake, Halloween-Haus",
+   "lage_en": "Capri, Fortuna Street south of Tortoise Lake, Halloween house",
+   "text_de": "In der Einfahrt des Halloween-Hauses mit dem Riesenskelett auf dem Dach steht ein ’71 Declasse Parkland, selbst bemalt nach einer Geisterjäger-Doku: eine Anspielung auf das Ghostbusters-Auto. Es ist ein Einzelstück, das du mitnehmen kannst.",
+   "text_en": "The driveway of the Halloween house with the giant skeleton on the roof holds a ’71 Declasse Parkland with a DIY paint job inspired by a ghost hunting documentary, a nod to the Ghostbusters car. It’s a one-off standout vehicle you can take.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 418,
+   "y": 1091,
+   "genau": true
+  },
+  {
+   "id": "geheimnis-breaking-bad-fumigation-house",
+   "kat": "geheimnis",
+   "name": "Breaking-Bad-Haus unter dem Begasungszelt",
+   "name_en": "Breaking Bad fumigation house",
+   "county": "mariana",
+   "anker": "Capri",
+   "fest": [
+    419,
+    1109
+   ],
+   "lage_de": "Südöstliches Capri, Azalea Street, östlich vom Stadion und südlich vom Tortoise Lake",
+   "lage_en": "Southeastern Capri, Azalea Street, east of the stadium and south of Tortoise Lake",
+   "text_de": "Ein Haus unter grün-gelbem Begasungszelt mit Schild „Leonida Pest Control“ und Bugstars-Van davor erinnert an die Tarnung von Vamonos Pest aus „Breaking Bad“. Von hinten kannst du ins Zelt schlüpfen, die Chemikalien ziehen dir aber langsam Gesundheit ab. Laut GTA-Wiki ist das Innere im Stil von Walter White eingerichtet.",
+   "text_en": "A house under a green and yellow fumigation tent with a Leonida Pest Control sign and a Bugstars van outside recalls the Vamonos Pest cover from Breaking Bad. You can slip into the tent from the back, but the chemicals slowly drain your health. The GTA wiki says the interior is styled after Walter White.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 419,
+   "y": 1109
+  },
+  {
+   "id": "geheimnis-breaking-bad-pizza",
+   "kat": "geheimnis",
+   "name": "Breaking-Bad-Pizza",
+   "name_en": "Breaking Bad pizza",
+   "county": "kelly",
+   "anker": "Ambrosia Rodeo Association",
+   "fest": [
+    774,
+    651
+   ],
+   "lage_de": "Westrand von Ambrosia, geschwungene Wohnstraße westlich vom Waffenladen, südwestlich vom Rodeo; Pizza links auf dem Dach eines grünen Hauses",
+   "lage_en": "Western edge of Ambrosia, curved residential street west of the gun store, southwest of the rodeo; pizza on the left side of a green house’s roof",
+   "text_de": "Auf dem Dach eines grünen Hauses liegt eine Pizza, wie Walter White sie in „Breaking Bad“ aufs Dach wirft. Schau am besten von der Straße, tagsüber werden die Bewohner sonst wütend. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "A pizza lies on the roof of a green house, like the one Walter White throws onto his roof in Breaking Bad. Look from the street; in daytime the residents get angry otherwise. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 774,
+   "y": 651
+  },
+  {
+   "id": "geheimnis-deep-roots-memorial-sanctuary",
+   "kat": "geheimnis",
+   "name": "Deep Roots Memorial Sanctuary",
+   "county": "vicedale",
+   "anker": "Hamlet",
+   "fest": [
+    822,
+    1411
+   ],
+   "lage_de": "Gleich nördlich von Hamlet; genaue Stelle nicht belegt",
+   "lage_en": "Just north of Hamlet; exact spot not documented",
+   "text_de": "An einer Gedenkwand stehen Namen verstorbener Angehöriger von Rockstar-Entwicklern. Mehrere Entwickler haben bestätigt, dass dort Mutter, Vater oder Kinder von ihnen verewigt sind. Kein Auftrag nötig, du kannst einfach hingehen. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "A memorial wall carries names of late relatives of Rockstar developers. Several developers have confirmed that their mother, father or children are honored there. No mission needed; just walk up to it. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 822,
+   "y": 1411
+  },
+  {
+   "id": "geheimnis-niko-bellic",
+   "kat": "geheimnis",
+   "name": "Niko Bellic",
+   "county": "vicedale",
+   "anker": "Tequesta Retreat",
+   "fest": [
+    1095,
+    1194
+   ],
+   "lage_de": "Tequesta Retreat, Vice City, Pegassi Residences East Tower (Schauplatz der Mission)",
+   "lage_en": "Tequesta Retreat, Vice City, Pegassi Residences East Tower (mission location)",
+   "text_de": "Der Held aus GTA IV hat in der Mission „Ein schmutziges Geschäft“ einen Auftritt in zwei Zwischensequenzen, im Abspann als „The Hitman“. Er ist nicht spielbar. Der erste Auftritt spielt bei Giorgio Gallo in dessen Penthouse.",
+   "text_en": "The GTA IV protagonist appears in two cutscenes of the mission Taking Liberties, credited as The Hitman. He is not playable. The first scene takes place with Giorgio Gallo at his penthouse.",
+   "ab_kapitel": 5,
+   "spoiler": true,
+   "x": 1095,
+   "y": 1194
+  },
+  {
+   "id": "geheimnis-frampton-island-bunker",
+   "kat": "geheimnis",
+   "name": "Bunker auf Frampton Island",
+   "name_en": "Frampton Island bunker",
+   "county": "lummox",
+   "anker": "Frampton Islands",
+   "fest": [
+    952,
+    258
+   ],
+   "lage_de": "Nördliche Insel der Frampton Islands vor der Partridge Bay, Nordhang; nur per Boot, Flugzeug oder schwimmend",
+   "lage_en": "Northern island of the Frampton Islands off Partridge Bay, north slope; reachable only by boat, aircraft or swimming",
+   "text_de": "Am Nordhang der nördlichen Frampton-Insel ist eine halb zugewachsene Metalltür mit Tastenfeld. Dahinter führen ein Betongang mit Schild „Water Analysis and Testing“ und eine Leiter zu einem Abwasserauslass mit Leichen. Nach „The Final Flush“ liegen dort Körper, die deiner Figur und Dr. Merle gleichen; ob es Klone sind, ist nicht bestätigt. Keine Beute. Lösung: Türcode 3612 (steht während „The Final Flush“ auch auf einem Whiteboard im Labor). Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "On the north slope of the northern Frampton island is a half-overgrown metal door with a keypad. Behind it a concrete passage with a Water Analysis and Testing sign and a ladder lead to a sewage outlet with bodies. After The Final Flush there are bodies resembling your character and Dr. Merle; whether they’re clones is unconfirmed. No loot. Solution: Door code 3612 (also written on a whiteboard in the lab during The Final Flush). Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": 3,
+   "spoiler": true,
+   "x": 952,
+   "y": 258
+  },
+  {
+   "id": "geheimnis-we-came-together",
+   "kat": "geheimnis",
+   "name": "We Came Together",
+   "county": "kelly",
+   "anker": "Port Gellhorn",
+   "fest": [
+    447,
+    700
+   ],
+   "fest_genau": true,
+   "lage_de": "Port Gellhorn, Game Horde in der Crossroad Park Minimall",
+   "lage_en": "Port Gellhorn, Game Horde in the Crossroad Park Minimall",
+   "text_de": "Im Elektronikladen Game Horde steht ein JoySystem-Spiel „We Came Together“, im Stil von „The Last of Us“. Der Untertitel spottet über die vielen Remaster und Remakes der Reihe. Bisher nennt das nur eine Quelle.",
+   "text_en": "The Game Horde electronics store stocks a JoySystem game called We Came Together, styled after The Last of Us. Its subtitle mocks the series’ many remasters and remakes. Only one source reports this so far.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 447,
+   "y": 700,
+   "genau": true
+  },
+  {
+   "id": "geheimnis-big-smoke-cigar-co",
+   "kat": "geheimnis",
+   "name": "Big Smoke Cigar Co.",
+   "county": "vicedale",
+   "anker": "Vice Beach",
+   "fest": [
+    1267,
+    973
+   ],
+   "fest_genau": true,
+   "lage_de": "Ocean Beach, Vice Beach",
+   "lage_en": "Ocean Beach, Vice Beach",
+   "text_de": "Ein Zigarrenladen in Ocean Beach, dessen Name doppeldeutig auf Big Smoke aus GTA San Andreas anspielt. Bisher nennt das nur eine Quelle.",
+   "text_en": "A cigar shop in Ocean Beach whose name doubles as a nod to Big Smoke from GTA San Andreas. Only one source reports this so far.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 1267,
+   "y": 973,
+   "genau": true
+  },
+  {
+   "id": "geheimnis-the-hollow-earther",
+   "kat": "geheimnis",
+   "name": "The Hollow Earther",
+   "county": "kelly",
+   "anker": "Gellhorn",
+   "fest": [
+    496,
+    901
+   ],
+   "lage_de": "Zeltlager auf dem Land im Gebiet Gellhorn, Kelly County; genaue Stelle nicht belegt",
+   "lage_en": "Countryside camp in the Gellhorn area, Kelly County; exact spot not documented",
+   "text_de": "Ein Mann zeltet auf dem Land, erklärt dir, dass die Erde hohl sei, und verkauft ein einmaliges T-Shirt. Kommst du später zurück, ist sein ganzes Lager in einem Erdloch versunken. Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "A man camping in the countryside explains that the Earth is hollow and sells a one-off T-shirt. Come back later and his whole camp has sunk into a sinkhole. Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 496,
+   "y": 901
+  },
+  {
+   "id": "geheimnis-scarlet-sun",
+   "kat": "geheimnis",
+   "name": "Scarlet Sun",
+   "county": "lummox",
+   "anker": "Grayson",
+   "fest": [
+    540,
+    411
+   ],
+   "lage_de": "Grayson, Stand mit Regenbogenschirm auf einem Parkplatz (zwei mögliche Stellen)",
+   "lage_en": "Grayson, stall with a rainbow umbrella in a car park (two possible spots)",
+   "text_de": "Eine Wahrsagerin liest unter einem Regenbogenschirm auf einem Parkplatz gegen Spende Auren. Danach schreibt sie dir; kommst du allein zu einer zweiten, kostenlosen Lesung, blickt sie am Ende direkt in die Kamera, schreit und rast davon. In ihrer Spendendose liegen rund 30 $. Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "A psychic reads auras for a donation under a rainbow umbrella in a car park. She keeps texting you; come back alone for a second, free reading and at the end she looks straight into the camera, screams and speeds off. Her tip jar holds about $30. Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 540,
+   "y": 411
+  },
+  {
+   "id": "geheimnis-the-man-in-the-sewer",
+   "kat": "geheimnis",
+   "name": "Der Mann im Gully",
+   "name_en": "The man in the sewer",
+   "county": "vicedale",
+   "anker": "La Perle",
+   "fest": [
+    1009,
+    938
+   ],
+   "lage_de": "Gullys in La Perle und Vice Beach",
+   "lage_en": "Drain grates in La Perle and Vice Beach",
+   "text_de": "Aus einem Gully kommt eine Stimme: Ein Anhänger der No Flushers lebt in der Kanalisation, sucht seine weggespülte DNA und verlangt seinen Anwalt. Später triffst du ihn unter anderen Gittern wieder. Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "A voice comes from a drain: a No Flushers believer lives in the sewer, searches for the DNA he flushed away and demands his lawyer. Later he turns up under other grates. Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 1009,
+   "y": 938
+  },
+  {
+   "id": "geheimnis-bud-the-ufo-believer",
+   "kat": "geheimnis",
+   "name": "Bud, der UFO-Gläubige",
+   "name_en": "Bud the UFO believer",
+   "county": "kelly",
+   "anker": "Port Gellhorn",
+   "fest": [
+    422,
+    709
+   ],
+   "lage_de": "Landstraßen rund um Port Gellhorn (zwölf mögliche Stellen)",
+   "lage_en": "Country roads around Port Gellhorn (twelve possible spots)",
+   "text_de": "Nachts steht Bud auf seinem Pick-up, johlt in den Himmel und schimpft über Area 69. Beim zweiten Treffen lädt er dich auf ein Bier ein, und diesmal stürzt wirklich ein Satellit auf einen Hügel. Folg ihm zur Absturzstelle. Bisher nennt das nur eine Quelle. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "At night Bud stands on his pickup whooping at the sky and ranting about Area 69. At the second meeting he invites you for a beer, and this time a satellite really crashes into a hill. Follow him to the crash site. Only one source reports this so far. The position on the map is only approximate.",
+   "ab_kapitel": null,
+   "spoiler": true,
+   "x": 422,
+   "y": 709
+  },
+  {
+   "id": "geheimnis-haunted-car-la-llorona",
+   "kat": "geheimnis",
+   "name": "Spukauto (La Llorona)",
+   "name_en": "Haunted car (La Llorona)",
+   "county": "lummox",
+   "anker": "Moreau",
+   "fest": [
+    811,
+    334
+   ],
+   "lage_de": "Kurvige Bergstraße nördlich von Killtelligence Provisions, unter einer Bahnüberführung westlich vom Lake Tallaloko; am besten zwischen 1 und 4 Uhr",
+   "lage_en": "Winding mountain road north of Killtelligence Provisions, under a railway overpass west of Lake Tallaloko; best between 1 and 4 AM",
+   "text_de": "Kein festes Fahrzeug, sondern ein Zustand: Bist du nachts allein (Partner mit Split Up heimschicken), ohne Fahndung und in einem eigenen Auto unterwegs, bleibt der Motor liegen und die Geisterfrau erscheint. Danach spukt es in genau diesem Auto weiter, etwa auf der Rückbank oder im Kofferraum. Loswerden: Auto verkaufen oder zerstören lassen und über Scooter Bros zurückholen. Die Lage auf der Karte ist nur ungefähr.",
+   "text_en": "Not a fixed vehicle but a state: drive alone at night (send your partner home with Split Up), with no wanted level and in your own car, the engine dies and the ghost woman appears. Afterwards that car stays haunted, with scares from the back seat or the boot. To get rid of it, sell the car or let it be destroyed and recover it through Scooter Bros. The position on the map is only approximate.",
+   "ab_kapitel": 2,
+   "spoiler": true,
+   "x": 811,
+   "y": 334
   }
  ],
  "stand": "2026-12-12",

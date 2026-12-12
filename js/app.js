@@ -854,6 +854,8 @@ function fundortPopup(f, schliessen) {
     el('p', { class: 'leise-text', text: [feld(kat, 'name'), ug ? feld(ug, 'name') : null, county(f.county)?.name ?? t('ohneCounty'), `${t('planquadrat')} ${planquadrat(f.x, f.y, karte.gitter)}`].filter(Boolean).join(' · ') }),
     el('p', { text: feld(f, 'lage') }),
     feld(f, 'hinweis') ? el('p', {}, el('strong', { text: `${t('fundHinweis')}: ` }), feld(f, 'hinweis')) : null,
+    // Lösungen (Codes, Passwörter) wie bei den Geheimnissen nur, wenn Spoilerfrei aus ist; sonst ein Satz, dass es eine gibt
+    feld(f, 'loesung') ? el('p', {}, el('strong', { text: `${t('fundLoesung')}: ` }), zustand.spoilerfrei ? t('fundLoesungVerborgen') : feld(f, 'loesung')) : null,
     el('p', { class: 'leise-text', text: [f.ab_kapitel ? `${t('ab')} ${f.ab_kapitel}` : null, t('fundGenau_' + f.genau)].filter(Boolean).join(' · ') }),
     el('div', { class: 'reihe' },
       popupKnopf(an ? t('zuruecknehmen') : t('abhaken'), () => { schliessen(); abhaken(f.id); }),

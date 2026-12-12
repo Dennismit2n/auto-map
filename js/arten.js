@@ -118,6 +118,9 @@ export const ZEICHEN = {
 
 // Piktogramme der Fundorte (data/fundorte.json, Feld zeichen der Kategorien), gleiche Formensprache, eigene Zeichnungen
 export const FUND_ZEICHEN = {
+  // besondere Fahrzeuge: der Wagen der Autohändler; SCOOP-Container: Schiffscontainer mit Rippen
+  sonderwagen: ZEICHEN.autohaendler,
+  container: { f: 'M2 6.5h20v11.5H2z', d: 'M4.6 8.6h1.7v7.3H4.6z M8 8.6h1.7v7.3H8z M11.4 8.6h1.7v7.3h-1.7z M14.8 8.6h1.7v7.3h-1.7z M18.2 8.6h1.2v7.3h-1.2z' },
   waink: { f: 'M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z', d: `M8 4.5h8V17H8z ${KREIS(12, 10.7, 2.6)} M11 19h2v1.2h-2z` },
   flamingo: { f: `${KREIS(8, 4.2, 2.1)} M6.2 3.9L3.2 6.6l3.3-.9z M6.6 5.4c-1.7 2.6-1.4 4.8 1.4 6l1-1.6c-1.6-.8-1.9-2.1-1-3.8z M8.4 9.6c2.2-2 7.3-2.4 10.3-.6 1.4.8 2.2 2 2.5 3.6-2.4-.4-3.6 1.5-6.6 2.4-3 .8-5.6-1.4-6.2-5.4z M13 14.3h1.3V22H13z M13.2 18.2l-3.1 2 .7 1 2.6-1.7z` },
   // zwei gefächerte Karten mit Stern, damit sie neben dem Handy der WAiNK-Orte nicht wie ein Rechteck aussehen
