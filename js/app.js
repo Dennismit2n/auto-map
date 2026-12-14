@@ -227,6 +227,8 @@ function allesZeichnen() {
 function bereinigt(f) {
   // bis 08.12.2026 gab es die Arten gangops und gangs, seitdem ist jede Gang eine eigene Art
   if (f.sammeln.has('gangops') || f.sammeln.has('gangs')) for (const x of zustand.daten.fundorte.kategorien) if (x.gruppe === 'gangs') f.sammeln.add(x.id);
+  // bis 12.12.2026 gab es die eine Art sonderfahrzeuge, seitdem ist jede Besonderheit eine eigene Art (Wagen in SCOOP-Containern: scoop-fahrzeuge)
+  if (f.sammeln.has('sonderfahrzeuge')) for (const x of zustand.daten.fundorte.kategorien) if (x.gruppe === 'fahrzeuge' || x.id === 'scoop-fahrzeuge') f.sammeln.add(x.id);
   for (const id of [...f.kategorien]) {
     const kat = kategorie(id);
     if (!kat || (zustand.spoilerfrei && kat.spoiler)) f.kategorien.delete(id);

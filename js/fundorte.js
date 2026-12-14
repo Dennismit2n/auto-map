@@ -38,10 +38,10 @@ export function fundorteSortiert(liste, kat) {
 // bei Sets (sets: true) zählt jede Untergruppe, deren Fundorte alle abgehakt sind. katPraefix statt kat: alle Arten mit diesem Anfang
 // (jede Gang ist eine eigene Art, ihre Gang Operations zählen zusammen in einer Zeile). ugs: nur diese Untergruppen,
 // ohne: diese nicht, praefix: nur Untergruppen mit diesem Anfang, auch: zusätzlich Fundorte einer anderen Art (die vier
-// Peewees-Werbetafeln sind eine eigene Aufgabe im Spielmenü und zählen trotzdem als WAiNK-Scans). Der Zähler der Zeile ist dann der größere Wert aus
+// Peewees-Werbetafeln sind eine eigene Aufgabe im Spielmenü und zählen trotzdem als WAiNK-Scans, ebenso die 15 No Flusher Tags). Der Zähler der Zeile ist dann der größere Wert aus
 // dem, was von Hand gezählt wurde, und den Haken (so geht nichts verloren, was vorher mit Plus gezählt war).
 export const ZEILE_ZAEHLT = {
-  'waink-orte': { kat: 'waink', ohnePraefix: 'playlist-', auch: [{ kat: 'peewees', ugs: ['peewees-billboards'] }] },
+  'waink-orte': { kat: 'waink', ohnePraefix: 'playlist-', auch: [{ kat: 'noflusher', ugs: ['no-flusher-tags'] }, { kat: 'peewees', ugs: ['peewees-billboards'] }] },
   'unique-playlists': { kat: 'waink', praefix: 'playlist-', sets: true },
   'cocaine-flamingos': { kat: 'flamingos' },
   'sammelkarten-sets': { kat: 'karten', sets: true },
