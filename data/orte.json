@@ -1552,14 +1552,14 @@
    "name_en": "Alien research facility",
    "county": "mariana",
    "anker": "Pelican Valley",
-   "lage_de": "Pelican Valley, südlich von Hamlet",
-   "lage_en": "Pelican Valley, south of Hamlet",
+   "lage_de": "Südlich von Hamlet am Nordende der Landebahn von Southpoint Airfield, östlich der Piste und westlich der Schnellstraße nach Key Lento: umzäunte Anlage mit hohem Funkturm",
+   "lage_en": "South of Hamlet at the north end of the Southpoint Airfield runway, east of the strip and west of the highway to Key Lento: fenced compound with a tall radio tower",
    "text_de": "Fortsetzung der UFO-Entführung: Weiterschlafen, in den Träumen das Raumschiff-Rätsel lösen und dir den Keypad-Code merken (er ist je Spielstand anders). Dann zur umzäunten Anlage im Sumpf westlich der Hauptstraße von Key Lento nach Norden, mit großem Fahrzeug über den Stacheldraht. Belohnung: dauerhaft mehr Gesundheit, Ausdauer und Focus für beide, dazu die Trophäe „Die Wahrheit ist da draußen“.",
    "text_en": "Continuation of the UFO abduction: keep sleeping, solve the spaceship puzzle in your dreams and note the keypad code (it differs per save). Then head to the fenced compound in the swamp west of the main road north from Key Lento, using a large vehicle to get over the barbed wire. Reward: permanently more health, stamina and focus for both, plus the trophy “The Truth Is Out There”.",
    "ab_kapitel": 2,
    "spoiler": true,
-   "x": 754,
-   "y": 1530
+   "x": 825,
+   "y": 1521
   },
   {
    "id": "geheimnis-krabbenlabor",
@@ -2067,8 +2067,8 @@
    "county": "mariana",
    "anker": "Capri",
    "fest": [
-    368,
-    1082
+    333,
+    1059
    ],
    "lage_de": "Capri, gelbe Villa am Coconut Cove Court, Hundehütte im Garten",
    "lage_en": "Capri, yellow villa on Coconut Cove Court, dog house in the backyard",
@@ -2076,8 +2076,8 @@
    "text_en": "A villa’s backyard has the dog house of a poodle called Gertrude, built like Braithwaite Manor from Red Dead Redemption 2 with green shutters and three dormers. A Ratface collectible card sits on top of it. Only one source reports this so far.",
    "ab_kapitel": null,
    "spoiler": true,
-   "x": 368,
-   "y": 1082
+   "x": 333,
+   "y": 1059
   },
   {
    "id": "geheimnis-spongebobs-pineapple",
