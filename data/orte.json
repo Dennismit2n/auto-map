@@ -1568,14 +1568,14 @@
    "name_en": "Crab lab",
    "county": "mariana",
    "anker": "Pelican Valley",
-   "lage_de": "Pelican Valley (Südwesten, Sumpfkanäle)",
-   "lage_en": "Pelican Valley (southwest, swamp canals)",
+   "lage_de": "Westliches Pelican Valley, kleine Insel mit ein paar Bauten mitten in den Sumpfkanälen südwestlich vom Gullet Marsh",
+   "lage_en": "Western Pelican Valley, a small island with a few buildings deep in the swamp channels southwest of Gullet Marsh",
    "text_de": "Verlassene Krabben-Forschungsstation in den Sumpfkanälen von Pelican Valley mit drei Schlössern: Strom im Haupthaus an, Passwort am Computer, Tresor, dann das Keypad im Bootshaus am Steg. Belohnung: die MP Crabshack VF5, Bargeld und ein Jetski. Eine virale Szene mit Riesenkrabbe spielt hier, ob sie am Rätsel hängt, ist offen.",
    "text_en": "Abandoned crab research station in the swamp channels of Pelican Valley with three locks: power on in the main house, password at the computer, the safe, then the keypad in the boathouse at the dock. Reward: the Crabshack VF5 SMG, cash and a jet ski. A viral giant crab scene happens here, whether it is tied to the puzzle is open.",
    "ab_kapitel": null,
    "spoiler": true,
-   "x": 769,
-   "y": 1530
+   "x": 693,
+   "y": 1512.6
   },
   {
    "id": "geheimnis-geisterschiff-am-st-lucia-lighthouse",
