@@ -3835,7 +3835,7 @@
    "lage_en": "Bayside, The Sumerian, giant chessboard on the fifth floor terrace",
    "hinweis_de": "Liegt hoch oben auf dem Hotel, nicht auf Straßenhöhe.",
    "hinweis_en": "High up on the hotel, not at street level.",
-   "x": 1066.6,
+   "x": 1066,
    "y": 1011.8,
    "county": "vicedale",
    "genau": "genau"
@@ -17665,8 +17665,8 @@
    "lage_en": "Crosstown Police Station parking garage, NW 9th Street, level 7",
    "hinweis_de": "Unentdeckt hinein: gelber Hebelift an der Seite des Parkhauses, dann Treppe bis Ebene 7. Laut einer Quelle ist das Auto ein verdeckter Polizeiwagen und das Tor öffnet mit dem Code 5270. Raus über die Ausfahrt oder per Sprung von der Dachrampe (dort ist auch ein Stuntsprung). Hat einen Advanced Tracker.",
    "hinweis_en": "Get in unseen: yellow lift on the side of the garage, then the stairs to level 7. One source says the car is an undercover police car and the gate code is 5270. Leave by the exit or jump off the rooftop ramp (a stunt jump is up there too). Has an Advanced Tracker.",
-   "x": 1010.1,
-   "y": 1016.1,
+   "x": 1009.8,
+   "y": 1015.8,
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 3
@@ -17985,8 +17985,8 @@
    "lage_en": "Car park behind the Dalton Island Club, opposite Spa Spendido",
    "hinweis_de": "Letztes Auto, Randy ruft erst an, wenn alles andere und ¡Dale Mamba! erledigt sind. Fähre ab dem Terminal auf Waxman Island, Randy schickt ein Foto, mit WAiNK das richtige Auto finden (grün, ein Wachmann daneben, Südwestseite). Mit dem Auto zurück auf die Fähre, auf dem Festland wartet die Polizei (drei Sterne). Abgabe in der Bayside Drive Garage (eigener Punkt).",
    "hinweis_en": "Final car; Randy only calls once everything else and ¡Dale Mamba! are done. Ferry from the Waxman Island terminal; Randy sends a photo, use WAiNK to find the right car (green, a guard beside it, southwest side). Take it back on the ferry; police wait on the mainland (three stars). Deliver it to Bayside Drive Garage (separate marker).",
-   "x": 1299.5,
-   "y": 1217.3,
+   "x": 1298.7,
+   "y": 1217.2,
    "county": "vicedale",
    "genau": "ungefaehr",
    "ab_kapitel": 4
@@ -19715,8 +19715,8 @@
    "lage_en": "Northern edge of La Perle near the riverbank, at the junction south-east of Fwo A Botanica, with the fire station just to the north-east: the bike sits in a garage off the back yard, a low building with a roller door and a water tower behind it",
    "hinweis_de": "Western Sovereign 107 mit Hot-Rod-Umbauten und eigener Lackierung. Zu Schloss, Alarmanlage oder Tracker nennt keine Quelle etwas.",
    "hinweis_en": "Western Sovereign 107 with hot rod mods and a bespoke livery. No source says anything about locks, alarm or tracker.",
-   "x": 1011.6,
-   "y": 923.2,
+   "x": 1011.5,
+   "y": 923,
    "county": "vicedale",
    "genau": "genau"
   },
@@ -29906,8 +29906,8 @@
    "lage_en": "Dalton Island, Vice City, reachable only by boat or aircraft (building on the island not documented)",
    "hinweis_de": "Tisch ohne festen Gegner, frei spielbar. Zählt nicht für die 100 % (dort nur die 7 Gegner); auf der Karte zeigt ein 8-Ball-Symbol den Tisch, wenn du mit dem Cursor über das Gebäude fährst.",
    "hinweis_en": "Table without a fixed opponent, free to play. Does not count for 100% (only the 7 opponents do); the map shows an 8-ball icon when you hover over the building.",
-   "x": 1296.5,
-   "y": 1216.7,
+   "x": 1297.3,
+   "y": 1216.8,
    "county": "vicedale",
    "genau": "ungefaehr"
   },
@@ -30850,14 +30850,14 @@
    "nr": 2,
    "name": "Saputka River Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Erdhügel am Rand eines Feldes bei Frogswater, Sprung über die SR-32",
-   "lage_en": "Dirt mound at the edge of a field near Frogswater, jumping SR-32",
+   "lage_de": "Erdhügel am Feldrand südlich der Landstraße westlich von Frogswater, Sprung über die Straße",
+   "lage_en": "Dirt mound at the edge of a field south of the country road west of Frogswater, jumping the road",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über 50 mph mit 3 Sternen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: over 50 mph with 3 stars.",
-   "x": 668,
-   "y": 622,
+   "x": 593,
+   "y": 657,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-003",
@@ -30869,10 +30869,10 @@
    "lage_en": "Ramp-shaped building by the canal on the west shore of Lake Leonida",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem JoBuilt Rubble.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a JoBuilt Rubble.",
-   "x": 859,
-   "y": 616,
+   "x": 835,
+   "y": 605,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-004",
@@ -30895,14 +30895,14 @@
    "nr": 5,
    "name": "Gellhorn Hilltop Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Östlich von Port Gellhorn am Ende einer Quad-Strecke, über eine Müllgrube",
-   "lage_en": "East of Port Gellhorn where an ATV track ends, over a trash pit",
+   "lage_de": "Oben an einer tropfenförmigen Wegschleife südöstlich von Port Gellhorn, westlich der Schnellstraße",
+   "lage_en": "Top of a teardrop-shaped trail loop southeast of Port Gellhorn, west of the highway",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem Mer-Can Outlaw.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a Mer-Can Outlaw.",
-   "x": 500,
-   "y": 716,
+   "x": 489,
+   "y": 787,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-006",
@@ -30914,10 +30914,10 @@
    "lage_en": "Edge of a building site beside the storage facility on the east side of VCIA, jumping El Joven Blvd",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem Van.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in any van.",
-   "x": 920,
-   "y": 1236,
+   "x": 935,
+   "y": 1221,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-007",
@@ -30944,10 +30944,10 @@
    "lage_en": "Building site in Bayside: through the ground floor of the shell and out over NE 3rd Ave",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Partner im Auto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: with your partner along.",
-   "x": 1073,
-   "y": 958,
+   "x": 1057,
+   "y": 969,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-009",
@@ -30955,14 +30955,14 @@
    "nr": 9,
    "name": "Interstate 404 Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Schotterhügel an der Interstate 404, kurz nordöstlich vom VCIA",
-   "lage_en": "Gravel hill beside Interstate 404, a little northeast of VCIA",
+   "lage_de": "Schotterhügel am Südrand der Interstate 404 nordwestlich vom VCIA, östlich der Nord-Süd-Straße am Gelände mit den verschlungenen Wegen",
+   "lage_en": "Gravel mound on the south edge of Interstate 404 north-west of VCIA, east of the north-south road by the area with winding paths",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Rückwärtssalto über die I-404.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: backflip across I-404.",
-   "x": 862,
-   "y": 1118,
+   "x": 736,
+   "y": 1069,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-010",
@@ -30974,10 +30974,10 @@
    "lage_en": "Closed, broken bridge over the river on the West Vice-Dale and South Kelly County line",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem gestohlenen Fahrzeug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a stolen vehicle.",
-   "x": 598.6,
-   "y": 1075.1,
+   "x": 588,
+   "y": 1082,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-011",
@@ -31004,10 +31004,10 @@
    "lage_en": "Dirt pile on an unfinished stretch of the I-97 bridge in Richard Barebone State Park, oncoming side",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über 70 mph und Rückwärtssalto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: over 70 mph and a backflip.",
-   "x": 1080,
-   "y": 530,
+   "x": 1049,
+   "y": 512,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-013",
@@ -31019,10 +31019,10 @@
    "lage_en": "Large dirt mound at the edge of the Schlott site between West Vice-Dale County and Buckskin Swamp, over the river",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: weiter als 250 ft.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: more than 250 ft.",
-   "x": 670,
-   "y": 1030,
+   "x": 680,
+   "y": 1049,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-014",
@@ -31030,14 +31030,14 @@
    "nr": 14,
    "name": "County Route 62 Roadworks Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Großer Erdhügel neben der County Route 62 im Norden von Emerald Springs, über den Fluss",
-   "lage_en": "Large dirt mound beside County Route 62 in northern Emerald Springs, over the river",
+   "lage_de": "Erdhügel an der Schnellstraße nördlich von Tucker’s Farmshop, wo die Zufahrt einmündet, über den Fluss",
+   "lage_en": "Dirt mound by the highway north of Tucker’s Farmshop where the access road joins, over the river",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über 75 mph mit einem Pickup.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: over 75 mph in a pickup.",
-   "x": 664,
-   "y": 816,
+   "x": 726,
+   "y": 779,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-015",
@@ -31064,10 +31064,10 @@
    "lage_en": "East part of the abandoned Saltrock Bridge between Abismo Key and Mile Zero Air Station",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Saltrock Bridge West verketten.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain it with Saltrock Bridge West.",
-   "x": 559.7,
-   "y": 1815,
+   "x": 532,
+   "y": 1834.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-017",
@@ -31079,10 +31079,10 @@
    "lage_en": "Building yard by Cargo Rd in southeast VCIA, over a small river",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Cabrio mit offenem Dach.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: convertible with the roof down.",
-   "x": 893,
-   "y": 1240,
+   "x": 920,
+   "y": 1256,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-018",
@@ -31094,10 +31094,10 @@
    "lage_en": "Corner of the Mastodon U.S.A cement works by NE 14th St in northern Vice City, through a billboard onto I-97",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Rückwärtssalto durch das Black-Holes-Schild.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: backflip through the Black Holes sign.",
-   "x": 1035,
+   "x": 1043,
    "y": 924,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-019",
@@ -31109,10 +31109,10 @@
    "lage_en": "Short slope between the park and Vice Beach Marina in southern Ocean Beach, jumping the water",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Partner im Auto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: with your partner along.",
-   "x": 1238.4,
-   "y": 1111.5,
+   "x": 1247,
+   "y": 1124,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-020",
@@ -31124,10 +31124,10 @@
    "lage_en": "Dirt hill on the building site where SW 4th Ave ends, over the river under the rail bridge",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: auf dem LPL-Parkplatz landen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: land in the LPL parking lot.",
-   "x": 993.1,
-   "y": 1210.6,
+   "x": 995,
+   "y": 1177,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-021",
@@ -31139,10 +31139,10 @@
    "lage_en": "West part of the abandoned Saltrock Bridge between Abismo Key and Mile Zero Air Station",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Saltrock Bridge East verketten.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain it with Saltrock Bridge East.",
-   "x": 475.7,
-   "y": 1787,
+   "x": 476.5,
+   "y": 1808.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-022",
@@ -31154,10 +31154,10 @@
    "lage_en": "Broken bridge over the river that feeds Cottonmouth Lake, Grassrivers",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem Quad.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: on a quad bike.",
-   "x": 742,
-   "y": 1556,
+   "x": 766,
+   "y": 1596,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-023",
@@ -31169,10 +31169,10 @@
    "lage_en": "Far end of the DTH warehouse roof car park in southeast VCIA, across to the Sahara warehouse roof",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: unteres Dach überspringen mit 4 Sternen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear the lower roof with 4 stars.",
-   "x": 888,
-   "y": 1226,
+   "x": 915,
+   "y": 1224,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-024",
@@ -31184,10 +31184,10 @@
    "lage_en": "West part of the abandoned Key Lento Bridge between Abismo Key and Key Lento",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Key Lento Bridge East verketten.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain it with Key Lento Bridge East.",
-   "x": 715.5,
-   "y": 1803.5,
+   "x": 707,
+   "y": 1814,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-025",
@@ -31199,10 +31199,10 @@
    "lage_en": "East part of the abandoned Key Lento Bridge between Abismo Key and Key Lento",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Key Lento Bridge West verketten.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain it with Key Lento Bridge West.",
-   "x": 767.5,
-   "y": 1775.5,
+   "x": 722,
+   "y": 1806,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-026",
@@ -31214,10 +31214,10 @@
    "lage_en": "Large dirt mound beside US-183 in eastern Port Gellhorn, over the building site",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: doppelter Rückwärtssalto auf einer Maibatsu Sanchez.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: double backflip on a Maibatsu Sanchez.",
-   "x": 466,
-   "y": 691.4,
+   "x": 532,
+   "y": 721,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-027",
@@ -31244,10 +31244,10 @@
    "lage_en": "Roof edge of the Gator parking garage in central VCIA, small gap to the Manatee garage roof",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über 40 mph im gelben Taxi.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: over 40 mph in a yellow taxi.",
-   "x": 880,
-   "y": 1162,
+   "x": 874,
+   "y": 1177,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-029",
@@ -31259,10 +31259,10 @@
    "lage_en": "By the southern perimeter road of Mile Zero Air Station, over the barbed fence onto a helipad",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: 4 Sterne und ein Mammoth Patriot. Der Zaun der Basis lässt sich nicht durchbrechen, dieser Sprung ist der einzige Weg über Land zu den Panzern; mit einem langsamen Wagen die linke Seite der Rampe nehmen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: 4 stars and a Mammoth Patriot. The base fence cannot be broken; this is the only ground route to the tanks, take the left side of the ramp in a slow vehicle.",
-   "x": 382.4,
-   "y": 1787.9,
+   "x": 361,
+   "y": 1825,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-030",
@@ -31274,10 +31274,10 @@
    "lage_en": "By the southeastern perimeter road of Mile Zero Air Station, over the fence onto the airfield",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: The Chamber 106.6 im Radio. Schneller Weg in die Basis zu den Kampfjets.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: The Chamber 106.6 on the radio. Quick way into the base to reach the fighter jets.",
-   "x": 400.4,
-   "y": 1783.9,
+   "x": 417,
+   "y": 1808,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-031",
@@ -31285,14 +31285,14 @@
    "nr": 31,
    "name": "Nehrling River Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Wasserkante im Steinbruch in North Mariana County, über eine schmale Stelle des Nehrling River",
-   "lage_en": "Water’s edge inside the quarry in North Mariana County, over a narrow stretch of the Nehrling River",
+   "lage_de": "Nordostecke des Sees am Nehrling River, Westspitze der Landzunge am schmalen Seitenarm; Sprung über den Seitenarm",
+   "lage_en": "North-east corner of the lake on the Nehrling River, western tip of the strip of land at the narrow side channel; jump across the channel",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: weiter als 150 ft.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: more than 150 ft.",
-   "x": 505,
-   "y": 1150,
+   "x": 583,
+   "y": 1124,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-032",
@@ -31300,14 +31300,14 @@
    "nr": 32,
    "name": "West Kalaga Logging Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Straßenrand am Forest Mill Rd an der Ostflanke des Mount Kalaga, über eine Schlucht zurück auf die Straße",
-   "lage_en": "Roadside on Forest Mill Rd on the east face of Mount Kalaga, over a ravine back onto the road",
+   "lage_de": "Kreuzung in den Serpentinen nördlich vom Mount Kalaga National Park, westlich vom Besucherzentrum",
+   "lage_en": "Junction in the switchbacks north of Mount Kalaga National Park, west of the visitor center",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Vorwärtssalto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: front flip.",
-   "x": 773.8,
-   "y": 446.6,
+   "x": 735,
+   "y": 401,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-033",
@@ -31319,10 +31319,10 @@
    "lage_en": "Up the collapsed roof where Prairie Ct ends in Port Gellhorn, down into the backyards",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: 2 Sterne, auf einer Maibatsu Sanchez.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: 2 stars, on a Maibatsu Sanchez.",
-   "x": 426,
-   "y": 713,
+   "x": 433,
+   "y": 708,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-034",
@@ -31334,10 +31334,10 @@
    "lage_en": "Slanted rock at the end of a forest trail beside the main trail near a lookout in eastern Mount Kalaga National Park, off the cliff",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit The Free State of Henry Perculay verketten.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain it with The Free State of Henry Perculay.",
-   "x": 812,
-   "y": 472,
+   "x": 828,
+   "y": 485,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-035",
@@ -31349,10 +31349,10 @@
    "lage_en": "Broken US-35 bridge over the river between Ambrosia and Emerald Springs",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: 3 Sterne in einem Muscle-Car.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: 3 stars in a muscle car.",
-   "x": 770,
-   "y": 788,
+   "x": 775,
+   "y": 796,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-036",
@@ -31364,10 +31364,10 @@
    "lage_en": "Big rock pile beside a road in the middle of Breakwater Quarry",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Rückwärtssalto mit Partner.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: backflip with your partner.",
-   "x": 651,
-   "y": 1191,
+   "x": 689,
+   "y": 1210,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-037",
@@ -31377,12 +31377,12 @@
    "untergruppe": "stunt-jumps",
    "lage_de": "Spitze der Skulptur Big Entrance in der Mitte von Dalton Island, Richtung Ivory Towers",
    "lage_en": "Tip of the Big Entrance sculpture in central Dalton Island, facing the Ivory Towers",
-   "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: weiter als 350 ft mit Dirty South Classics.",
-   "hinweis_en": "The jump itself is enough for 100%. Challenge: more than 350 ft with Dirty South Classics on.",
-   "x": 1298,
-   "y": 1217,
+   "hinweis_de": "Dalton Island erreichst du mit der Fähre von Waxman Island. Für 100 % reicht der Sprung selbst. Challenge: weiter als 350 ft mit Dirty South Classics.",
+   "hinweis_en": "Reach Dalton Island with the ferry from Waxman Island. The jump itself is enough for 100%. Challenge: further than 350 ft with Dirty South Classics on.",
+   "x": 1284,
+   "y": 1233,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-038",
@@ -31390,14 +31390,14 @@
    "nr": 38,
    "name": "Gellhorn Pylons Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Feldweg zwischen zwei Strommasten im Norden von South Kelly County, über einen anderen Feldweg",
-   "lage_en": "Dirt path between two power pylons in northern South Kelly County, over another dirt road",
+   "lage_de": "Feldweg zwischen den Strommasten östlich der Rennstrecke, südwestlich vom Watch Tower",
+   "lage_en": "Dirt path between the pylons east of the raceway, southwest of the Watch Tower",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem Pickup.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a pickup.",
-   "x": 555,
-   "y": 960,
+   "x": 476,
+   "y": 973,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-039",
@@ -31409,10 +31409,10 @@
    "lage_en": "Big dirt mound in the middle of the new road works north of US-183 near Port Gellhorn, landing on US-183",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: 2 Sterne, auf einer Maibatsu Sanchez.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: 2 stars, on a Maibatsu Sanchez.",
-   "x": 440,
-   "y": 676,
+   "x": 488,
+   "y": 694,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-040",
@@ -31442,7 +31442,7 @@
    "x": 862,
    "y": 986,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-042",
@@ -31454,10 +31454,10 @@
    "lage_en": "Lower, unfinished bridge beneath the raised Mariner’s Highway between Downtown and Port Vice City",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: auf dem Mariner’s Highway landen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: land on the Mariner’s Highway.",
-   "x": 1118,
-   "y": 1108,
+   "x": 1095,
+   "y": 1148.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-043",
@@ -31469,10 +31469,10 @@
    "lage_en": "End of the hill by the car park behind the Shoreline Park amphitheater, Downtown, through a billboard onto Catalan Way",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem Declasse Burrito.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a Declasse Burrito.",
-   "x": 1068,
-   "y": 1108,
+   "x": 1080,
+   "y": 1114,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-044",
@@ -31499,10 +31499,10 @@
    "lage_en": "Ramp-shaped building by the canal in southwest Lake Leonida",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: beide Sprünge südlich des Sees verketten.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain both jumps south of the lake.",
-   "x": 865,
-   "y": 640,
+   "x": 851,
+   "y": 673,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-046",
@@ -31529,10 +31529,10 @@
    "lage_en": "Ramp-shaped building by the canal on the south shore of Lake Leonida",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: beide Sprünge südlich des Sees verketten.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain both jumps south of the lake.",
-   "x": 891,
-   "y": 646,
+   "x": 874,
+   "y": 687,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-048",
@@ -31559,10 +31559,10 @@
    "lage_en": "Ramp-shaped building by the canal on the east shore of Lake Leonida",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem Interstate Yankee.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in an Interstate Yankee.",
-   "x": 925,
-   "y": 616,
+   "x": 953,
+   "y": 623,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-050",
@@ -31574,10 +31574,10 @@
    "lage_en": "Roof corner of the Vice-Dale Police garage in Crosstown, over the train tracks onto NW 8th St",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: im Polizeifahrzeug über einen Zug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear a train in a police vehicle.",
-   "x": 1008.9,
-   "y": 1015.1,
+   "x": 1008.6,
+   "y": 1014.9,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-051",
@@ -31585,14 +31585,14 @@
    "nr": 51,
    "name": "Goliath Global Quarry Railroad Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Kleiner Hügel an den Gleisen neben einem Feldweg im Süden des Breakwater Quarry",
-   "lage_en": "Small hill by the train tracks next to a dirt trail in southern Breakwater Quarry",
+   "lage_de": "Kleiner Hügel an den Gleisen am Südrand des Breakwater Quarry, wo die Bahn die Straße nördlich des Sahara Network Data Center kreuzt",
+   "lage_en": "Small hill by the tracks on the southern edge of Breakwater Quarry, where the railway crosses the road north of the Sahara Network Data Center",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem gestohlenen Bravado Bison.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a stolen Bravado Bison.",
-   "x": 631,
-   "y": 1215,
+   "x": 682,
+   "y": 1264,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-052",
@@ -31600,14 +31600,14 @@
    "nr": 52,
    "name": "US Route 82 Construction Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Baustelle am Ende eines Feldwegs an der US-82, Grenze North Mariana County und Grassrivers",
-   "lage_en": "Building site at the end of a dirt road by US-82, North Mariana County and Grassrivers line",
+   "lage_de": "Baustelle westlich der US-82 gegenüber dem Bahnhof am Sahara Network Data Center, Nordrand von Grassrivers",
+   "lage_en": "Construction site west of US-82 opposite the train station at the Sahara Network Data Center, northern edge of Grassrivers",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über die Brücke springen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear the bridge.",
-   "x": 635,
-   "y": 1320,
+   "x": 646,
+   "y": 1296,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-053",
@@ -31619,10 +31619,10 @@
    "lage_en": "Large dirt mound under the I-97 bridge at Lake Bonner, over the water",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: auf der Interstate 97 landen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: land on Interstate 97.",
-   "x": 1115.3,
-   "y": 740.7,
+   "x": 1108,
+   "y": 763,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-054",
@@ -31630,14 +31630,14 @@
    "nr": 54,
    "name": "Kalaga Pond Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Kuppe eines Erdhügels neben einem Weg durch den Mount Kalaga National Park",
-   "lage_en": "Top of a dirt hill beside a path down through Mount Kalaga National Park",
+   "lage_de": "Neben dem kleinen Teich in den Serpentinen nördlich vom Mount Kalaga National Park, östlich vom Woodlands Store",
+   "lage_en": "Next to the small pond in the switchbacks north of Mount Kalaga National Park, east of the Woodlands Store",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem Pickup.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a pickup.",
-   "x": 730,
-   "y": 439,
+   "x": 729,
+   "y": 395,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-055",
@@ -31675,14 +31675,14 @@
    "nr": 57,
    "name": "Waste Transfer Services Lake Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Erdhügel an einer Ecke der Zufahrt am See bei Waste Transfer Services, über den Fluss",
-   "lage_en": "Dirt mound at a corner of the service road by the lake at Waste Transfer Services, over the river",
+   "lage_de": "Ecke der Uferstraße am Nordostufer des Sees östlich von Waste Transfer Services, über den Kanal",
+   "lage_en": "Corner of the shore road on the northeast bank of the lake east of Waste Transfer Services, over the canal",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit eigenem Fahrzeug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in your personal vehicle.",
-   "x": 843.8,
-   "y": 829.7,
+   "x": 897,
+   "y": 838,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-058",
@@ -31694,10 +31694,10 @@
    "lage_en": "Dirt hill on the canal edge by the boat ramp in northwest Lake Leonida, landing on I-27",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: auf der Interstate 27 landen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: land on Interstate 27.",
-   "x": 838,
-   "y": 583,
+   "x": 836.5,
+   "y": 569,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-059",
@@ -31709,10 +31709,10 @@
    "lage_en": "Dirt between the I-97 lanes at the new bridge in Richard Barebone State Park",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über 70 mph in einem Muscle-Car.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: over 70 mph in a muscle car.",
-   "x": 1082,
-   "y": 548,
+   "x": 1057,
+   "y": 533,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-060",
@@ -31720,14 +31720,14 @@
    "nr": 60,
    "name": "Kalaga Ridge Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Ende eines Feldwegs bei Ruinen im Westen des Mount Kalaga National Park, über die Klippe und eine Bergstraße",
-   "lage_en": "End of a dirt path near ruins in western Mount Kalaga National Park, off the cliff over a mountain road",
+   "lage_de": "Wegbiegung im Westen des Mount Kalaga National Park, östlich der Schnellstraße, nordwestlich vom Stone Hills Watch Tower",
+   "lage_en": "Bend in the track in the west of Mount Kalaga National Park, east of the highway, northwest of Stone Hills Watch Tower",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Partner im Auto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: with your partner along.",
-   "x": 700,
-   "y": 429,
+   "x": 641,
+   "y": 413,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-061",
@@ -31754,10 +31754,10 @@
    "lage_en": "Green container where a coastal building site ends in southern Corsair Key, landing on Ocean Sound Rd",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über 70 mph auf dem Motorrad.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: over 70 mph on a motorcycle.",
-   "x": 973.6,
-   "y": 1564.4,
+   "x": 954,
+   "y": 1581,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-063",
@@ -31765,14 +31765,14 @@
    "nr": 63,
    "name": "Anderson Murphy Construction Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Wasserkante neben einer Baustelle an einem Feldweg zwischen South Vice-Dale und Hamlet, über den Fluss",
-   "lage_en": "Water’s edge by a building site on a dirt road between South Vice-Dale and Hamlet, over the river",
+   "lage_de": "Feldweg südlich der Autobahn in South Vice-Dale, östlich vom Fuzzard Drain Canal und nördlich der rechteckigen Becken",
+   "lage_en": "Dirt track south of the highway in South Vice-Dale, east of Fuzzard Drain Canal and north of the rectangular basins",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über ein Boot springen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear a boat.",
-   "x": 866,
-   "y": 1404,
+   "x": 891,
+   "y": 1375,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-064",
@@ -31780,14 +31780,14 @@
    "nr": 64,
    "name": "Peregrine Bay Coastal Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Feldweg auf einer Baustelle südlich vom Tortoise Head Power Plant, über einen Bauwagen",
-   "lage_en": "Dirt road inside a building site south of the Tortoise Head Power Plant, over a site trailer",
+   "lage_de": "Sandstreifen südlich der Bootsstege, an der Wendeschleife am Westende der Uferstraße südwestlich vom Tortoise Head Power Plant",
+   "lage_en": "Sand strip south of the boat docks, at the turning loop at the western end of the shore road south-west of Tortoise Head Power Plant",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über einen HVY Bulldozer.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear an HVY Bulldozer.",
-   "x": 935.4,
-   "y": 1486.9,
+   "x": 910,
+   "y": 1505,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-065",
@@ -31814,10 +31814,10 @@
    "lage_en": "Small hill by the abandoned radio station on Wild Hog Point, down to Wild Hog Airfield",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Vorwärtssalto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: front flip.",
-   "x": 333.5,
-   "y": 760.7,
+   "x": 337.5,
+   "y": 758.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-067",
@@ -31829,10 +31829,10 @@
    "lage_en": "Large sand pile in the corner of a brick wall in western Breakwater Quarry",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem gestohlenen Bravado Bison.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a stolen Bravado Bison.",
-   "x": 601,
-   "y": 1191,
+   "x": 618,
+   "y": 1200,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-068",
@@ -31844,10 +31844,10 @@
    "lage_en": "Red and white ramp at right angles to the runway in southwest VCIA, by the Go Postal freight warehouse",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über 100 mph.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: over 100 mph.",
-   "x": 800,
-   "y": 1214,
+   "x": 764,
+   "y": 1197,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-069",
@@ -31859,10 +31859,10 @@
    "lage_en": "Small hill between SW 3rd Ave and the Vice-Dale water and sewage plant, over the river",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über ein Boot springen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear a boat.",
-   "x": 782,
-   "y": 1292,
+   "x": 881,
+   "y": 1293,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-070",
@@ -31874,10 +31874,10 @@
    "lage_en": "Dirt pile at the end of a dirt road in southwest North Kelly County, over a ravine full of trash",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem Pickup.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a pickup.",
-   "x": 680,
-   "y": 575,
+   "x": 659,
+   "y": 593,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-071",
@@ -31889,10 +31889,10 @@
    "lage_en": "Top of the fallen walkway on the Dock Coal Company grounds in south Moreau, near US-628",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Rückwärtssalto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: backflip.",
-   "x": 750,
-   "y": 325,
+   "x": 767,
+   "y": 332,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-072",
@@ -31900,14 +31900,14 @@
    "nr": 72,
    "name": "La Perle Parking Lot Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Ecke des obersten Parkdecks an einem blauen Container im Westen von La Perle, Landung auf der Saltbank Rd",
-   "lage_en": "Corner of a garage top floor by a blue container in western La Perle, landing on Saltbank Rd",
+   "lage_de": "Nordwestecke des obersten Parkdecks am Südende der Brücke über den S-17 Canal im Westen von La Perle",
+   "lage_en": "North-west corner of the top parking deck at the southern end of the bridge over the S-17 Canal in western La Perle",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Partner im gestohlenen Fahrzeug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: with your partner in a stolen vehicle.",
-   "x": 995,
-   "y": 940,
+   "x": 1003,
+   "y": 922,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-073",
@@ -31919,10 +31919,10 @@
    "lage_en": "Roof corner of a garage over shops in Ocean Beach, across Grape St into the alley",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem gestohlenen Fahrzeug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a stolen vehicle.",
-   "x": 1280,
-   "y": 995,
+   "x": 1279,
+   "y": 1020,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-074",
@@ -31949,10 +31949,10 @@
    "lage_en": "Stack of metal sheets beside a dirt road climbing a cliff in central Breakwater Quarry",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: weiter als 80 ft.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: more than 80 ft.",
-   "x": 663,
-   "y": 1197,
+   "x": 661,
+   "y": 1219,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-076",
@@ -31979,10 +31979,10 @@
    "lage_en": "End of a dirt road north of Forest Mill Rd in western Millport, over the road",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über ein Wohnmobil.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear a motorhome.",
-   "x": 940,
-   "y": 425,
+   "x": 904,
+   "y": 442,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-078",
@@ -31994,10 +31994,10 @@
    "lage_en": "Beside the main road at Bonanza Harbor, over the water onto the fishing hut roof",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über die Fischerhütte.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear the fishing hut.",
-   "x": 700,
-   "y": 241,
+   "x": 683,
+   "y": 233,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-079",
@@ -32009,10 +32009,10 @@
    "lage_en": "Broken bridge on the coastal road in northern Moreau, over the water",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Partner und Back Country Radio.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: with your partner and Back Country Radio on.",
-   "x": 770,
-   "y": 262,
+   "x": 745.5,
+   "y": 246.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-080",
@@ -32039,10 +32039,10 @@
    "lage_en": "Big dirt mound in the middle of the West Vice-Dale County landfill near VCIA, over the fence onto Cargo Rd",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über die Cargo Road.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear Cargo Road.",
-   "x": 760,
-   "y": 1128,
+   "x": 712,
+   "y": 1095,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-082",
@@ -32065,14 +32065,14 @@
    "nr": 83,
    "name": "Waste Transfer Services Pond Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Kleiner Erdhügel an einem Teich hinter einem Bagger, auf dem Feld vor dem Werk Waste Transfer Services",
-   "lage_en": "Small dirt hill by a pond behind an excavator, in the field facing the Waste Transfer Services works",
+   "lage_de": "Kleiner Erdhügel am Teich im Park südlich vom Werk Waste Transfer Services",
+   "lage_en": "Small dirt mound by the pond in the park south of the Waste Transfer Services plant",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit dem North-Sprung verketten.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain it with the North jump.",
-   "x": 865.8,
-   "y": 823.7,
+   "x": 849,
+   "y": 856,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-084",
@@ -32080,14 +32080,14 @@
    "nr": 84,
    "name": "Peacock Estate Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Kleiner Erdhügel am Wasser in einer Ecke der Baustelle am Ende einer Sackgasse, Peacock Estates",
-   "lage_en": "Small dirt hill at the water’s edge in a corner of the building site at the end of a cul-de-sac, Peacock Estates",
+   "lage_de": "Südostspitze der westlichen Halbinsel von Peacock Estates am Ende der Sackgasse, am Wasser",
+   "lage_en": "South-east tip of the western peninsula of Peacock Estates at the end of the cul-de-sac, by the water",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über ein Boot springen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear a boat.",
-   "x": 981,
-   "y": 1359,
+   "x": 964,
+   "y": 1360,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-085",
@@ -32099,10 +32099,10 @@
    "lage_en": "Dirt mound on the south side of Gellhorn International Raceway near I-404",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Rückwärtssalto über die Rennstrecke.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: backflip over the raceway.",
-   "x": 452,
-   "y": 975,
+   "x": 456,
+   "y": 965,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-086",
@@ -32114,10 +32114,10 @@
    "lage_en": "Roof edge of the garage attached to the Saint Malo II Resort, Tequesta Retreat",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Partner im gestohlenen Fahrzeug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: with your partner in a stolen vehicle.",
-   "x": 1085,
-   "y": 1211,
+   "x": 1074,
+   "y": 1199,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-087",
@@ -32144,10 +32144,10 @@
    "lage_en": "Edge of level 3 of the Port Vice City garage, down to Basin Dr",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: 3 Sterne im gestohlenen Fahrzeug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: 3 stars in a stolen vehicle.",
-   "x": 1205,
-   "y": 1135,
+   "x": 1116,
+   "y": 1147,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-089",
@@ -32204,10 +32204,10 @@
    "lage_en": "Corner of the fifth level of the garage in southern Downtown, under the I-97 bridge",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit eigenem Fahrzeug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in your personal vehicle.",
-   "x": 1040,
-   "y": 1135,
+   "x": 999,
+   "y": 1148,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-093",
@@ -32249,10 +32249,10 @@
    "lage_en": "Metal opening at the edge of the garage top deck where SE 2nd St ends, Downtown",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Partner im eigenen Fahrzeug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: with your partner in your personal vehicle.",
-   "x": 1050,
-   "y": 1140,
+   "x": 1051,
+   "y": 1150,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-096",
@@ -32279,10 +32279,10 @@
    "lage_en": "Small dirt hill by Rockledge Rd and a service road near the rail tunnel south of Grayson, over the train tracks",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über einen Zug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: clear a train.",
-   "x": 527,
-   "y": 468,
+   "x": 541,
+   "y": 428,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-098",
@@ -32290,14 +32290,14 @@
    "nr": 98,
    "name": "Kalaga Ramp Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Holzrampe auf halber Höhe eines Feldwegs im Norden des Mount Kalaga National Park",
-   "lage_en": "Wooden ramp partway down a dirt path in northern Mount Kalaga National Park",
+   "lage_de": "Holzrampe an einem Feldweg südwestlich der Stone Hills Sawmill, westlich vom Bach, im Norden des Mount Kalaga National Park",
+   "lage_en": "Wooden ramp on a dirt track southwest of Stone Hills Sawmill, west of the creek, in the north of Mount Kalaga National Park",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: doppelter Rückwärtssalto auf einer Maibatsu Sanchez.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: double backflip on a Maibatsu Sanchez.",
-   "x": 735,
-   "y": 399,
+   "x": 684,
+   "y": 412,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-099",
@@ -32309,10 +32309,10 @@
    "lage_en": "Small dirt mound in a corner of the top deck at the Harrison Harbor building, Ocean Beach",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Polizeifahrzeug mit Sirene.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: police vehicle with the siren on.",
-   "x": 1270,
-   "y": 1072,
+   "x": 1237,
+   "y": 1067,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-100",
@@ -32320,14 +32320,14 @@
    "nr": 100,
    "name": "North Kelly County Railroad Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Erdhügel am Rand des Feldwegs durch den Süden von North Kelly County, Landung auf den Gleisen",
-   "lage_en": "Dirt mound on the shoulder of the dirt road across southern North Kelly County, landing on the tracks",
+   "lage_de": "Unten in der U-Kurve der Straße südlich vom „Mount Mountain“, Landung auf den Gleisen darunter",
+   "lage_en": "Bottom of the road’s U-bend south of “Mount Mountain”, landing on the tracks below",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Vorwärtssalto über einen Zug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: front flip over a train.",
-   "x": 712,
-   "y": 565,
+   "x": 630,
+   "y": 601,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-101",
@@ -32354,10 +32354,10 @@
    "lage_en": "Wooden board on a corner of the Nolan Center garage top deck in Ocean Beach, landing on Cabega St",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit 7777 Ocean Beach verketten, Honey FM an.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain it with 7777 Ocean Beach, Honey FM on.",
-   "x": 1246,
+   "x": 1241,
    "y": 974,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-103",
@@ -32369,10 +32369,10 @@
    "lage_en": "Open east edge of the Valdemar on the River garage top deck, Little Cuba, landing on West Royale St",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit eigenem Fahrzeug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in your personal vehicle.",
-   "x": 986,
-   "y": 1084,
+   "x": 986.5,
+   "y": 1125,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-104",
@@ -32395,14 +32395,14 @@
    "nr": 105,
    "name": "Vice City Parking Department Salton Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Holzbrett an einer Ecke des Oberdecks im Parkhaus in Salton",
-   "lage_en": "Wooden board on a corner of the garage top deck in Salton",
+   "lage_de": "Nordwestecke des Oberdecks im Parkhaus gleich östlich der Autobahn an der SW 7th Ave, östlich vom VCIA",
+   "lage_en": "North-west corner of the top deck of the parking garage just east of the highway on SW 7th Ave, east of VCIA",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: auf der US-35 landen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: land on US-35.",
-   "x": 921,
-   "y": 1098,
+   "x": 949,
+   "y": 1201,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-106",
@@ -32414,10 +32414,10 @@
    "lage_en": "Wooden board on the second highest deck of the Urban Edge Tower garage in northern Ocean Beach, landing on the Nolan Center garage roof",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Nolan Center verketten, Honey FM an.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain it with Nolan Center, Honey FM on.",
-   "x": 1249,
-   "y": 968,
+   "x": 1240,
+   "y": 966,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-107",
@@ -32470,14 +32470,14 @@
    "nr": 110,
    "name": "US Route 628 Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Großer Erdhaufen an der Rockledge Rd kurz vor der US-628, zwischen Moreau und Mount Kalaga National Park",
-   "lage_en": "Large dirt pile beside Rockledge Rd just before US-628, between Moreau and Mount Kalaga National Park",
+   "lage_de": "Ostende des Industriegeländes östlich von Moreau, kurz vor der Anschlussstelle der US-628",
+   "lage_en": "East end of the industrial yard east of Moreau, just before the US-628 junction",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: auf den Gleisen gegenüber landen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: land on the opposite tracks.",
-   "x": 720,
-   "y": 345,
+   "x": 785,
+   "y": 307,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-111",
@@ -32489,10 +32489,10 @@
    "lage_en": "Open north edge of the Valdemar on the River garage top deck, Little Cuba, landing on West Royale St",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: auf der West Royale Street landen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: land on West Royale Street.",
-   "x": 986,
-   "y": 1078,
+   "x": 984,
+   "y": 1124,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-112",
@@ -32504,10 +32504,10 @@
    "lage_en": "Small dirt hill past a flower field where Magnolia Rd ends between Ambrosia and Frogswater, over the Kelly River",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: über 80 mph im eigenen Fahrzeug.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: over 80 mph in your personal vehicle.",
-   "x": 700,
-   "y": 700,
+   "x": 735.5,
+   "y": 777,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-113",
@@ -32530,14 +32530,14 @@
    "nr": 114,
    "name": "Gellhorn Campsite Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Große Holzrampe an der Klippe eines Campingplatzes bei Gellhorn, über die CR 62",
-   "lage_en": "Large wooden ramp at the cliff edge of a campsite near Gellhorn, over CR 62",
+   "lage_de": "Hang östlich der Schnellstraße am „Kelly Hill“, südöstlich von Port Gellhorn, Sprung über die Schnellstraße",
+   "lage_en": "Slope east of the highway at “Kelly Hill”, southeast of Port Gellhorn, jumping the highway",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Vorwärtssalto mit Symphony FM.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: front flip with Symphony FM on.",
-   "x": 496,
-   "y": 901,
+   "x": 521,
+   "y": 795,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-115",
@@ -32545,14 +32545,14 @@
    "nr": 115,
    "name": "Interstate 97 West Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Seite der Verbindungsrampe zwischen I-97 und US-10 in La Perle",
-   "lage_en": "Side of the ramp linking I-97 and US-10 in La Perle",
+   "lage_de": "Seite der Verbindungsrampe am Westrand des Autobahnkreuzes von I-97 und US-10, am Südostufer des Flusses in La Perle",
+   "lage_en": "Side of the connecting ramp on the western edge of the I-97 and US-10 interchange, on the south-east bank of the river in La Perle",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Vorwärtssalto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: front flip.",
-   "x": 1001,
-   "y": 926,
+   "x": 1028,
+   "y": 883,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-116",
@@ -32564,10 +32564,10 @@
    "lage_en": "End of the railroad in the northern national park toward Moreau, over the broken bridge above US-628",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: auf den Gleisen gegenüber landen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: land on the opposite tracks.",
-   "x": 730,
-   "y": 335,
+   "x": 789,
+   "y": 315.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-117",
@@ -32575,14 +32575,14 @@
    "nr": 117,
    "name": "Interstate 97 East Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Seite der Rampe von der I-97 zur US-10 in La Perle, mitten in der Kurve",
-   "lage_en": "Side of the I-97 to US-10 ramp in La Perle, halfway round the curve",
+   "lage_de": "Seite der Rampe von der I-97 zur US-10 im Nordwestwinkel des Autobahnkreuzes in La Perle, mitten in der Kurve",
+   "lage_en": "Side of the ramp from I-97 to US-10 in the north-west corner of the interchange in La Perle, in the middle of the curve",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: auf der Interstate 97 landen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: land on Interstate 97.",
-   "x": 1010.9,
-   "y": 921.8,
+   "x": 1036,
+   "y": 886,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-118",
@@ -32594,10 +32594,10 @@
    "lage_en": "Dirt mound beside Tallaloko Lake Rd near I-297 in North Leonard County",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Vorwärtssalto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: front flip.",
-   "x": 812,
-   "y": 512,
+   "x": 822,
+   "y": 510,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-119",
@@ -32609,10 +32609,10 @@
    "lage_en": "Backyard of a rundown house on Vine St in Hamlet, facing the LPL substation",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: auf dem LPL-Parkplatz landen.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: land in the LPL parking lot.",
-   "x": 826,
+   "x": 795,
    "y": 1415,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-120",
@@ -32624,10 +32624,10 @@
    "lage_en": "Dirt mound by the trail in southern Manifest Canyon near US-70, over a dirt road",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Trail West verketten.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain it with Trail West.",
-   "x": 576,
-   "y": 597,
+   "x": 564,
+   "y": 600,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-121",
@@ -32639,10 +32639,10 @@
    "lage_en": "Dirt mound by the trail at the US-70 bend in southern Manifest Canyon, over the highway",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit Trail East verketten.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: chain it with Trail East.",
-   "x": 550,
-   "y": 601,
+   "x": 549,
+   "y": 607,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-122",
@@ -32654,10 +32654,10 @@
    "lage_en": "Beside a trail above a lookout in central Manifest Canyon, off the cliff over Moonstone Hwy",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Vorwärtssalto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: front flip.",
-   "x": 566,
-   "y": 575,
+   "x": 550.5,
+   "y": 569,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-123",
@@ -32669,10 +32669,10 @@
    "lage_en": "Large coal mound by the tracks near US-628 in eastern Moreau",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: Rückwärtssalto über die Gleise.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: backflip over the tracks.",
-   "x": 784,
-   "y": 299,
+   "x": 775,
+   "y": 310,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-124",
@@ -32702,7 +32702,7 @@
    "x": 334,
    "y": 590,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-126",
@@ -32714,10 +32714,10 @@
    "lage_en": "Roadside on the approach to the Axiom House car park, Draper Island",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem Mer-Can Blast.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a Mer-Can Blast.",
-   "x": 324,
-   "y": 596,
+   "x": 307.5,
+   "y": 573,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-127",
@@ -32729,10 +32729,10 @@
    "lage_en": "Dirt hill behind cones on the VCIA Circular beside the concourse, upper level of VCIA",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: im gelben Taxi.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: in a yellow taxi.",
-   "x": 862,
-   "y": 1170,
+   "x": 904,
+   "y": 1189,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-128",
@@ -32744,10 +32744,10 @@
    "lage_en": "Left side of the trail up the big hill east of the MacAlister Gold Mine, coming from Rockledge Rd",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: doppelter Rückwärtssalto.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: double backflip.",
-   "x": 695,
-   "y": 308,
+   "x": 707,
+   "y": 287,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-129",
@@ -32770,14 +32770,14 @@
    "nr": 130,
    "name": "The Hog House Stunt Jump",
    "untergruppe": "stunt-jumps",
-   "lage_de": "Beim Hog House in Kelly County; die genaue Stelle der Rampe ist nicht beschrieben, der Punkt steht am gleichnamigen Ort",
-   "lage_en": "At the Hog House in Kelly County; the exact ramp spot is not described, the pin sits at the place of that name",
+   "lage_de": "Nordseite der Schnellstraße, rund 100 m nordwestlich vom Hog House",
+   "lage_en": "North side of the highway, about 100 m northwest of the Hog House",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge nicht beschrieben.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge not described.",
-   "x": 544.7,
-   "y": 977.5,
+   "x": 535,
+   "y": 974,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-131",
@@ -32785,12 +32785,12 @@
    "nr": 131,
    "name": "Positano Towers Knife Flight",
    "untergruppe": "knife-flights",
-   "lage_de": "Zwischen den beiden Türmen von Positano Towers im Süden von Vice Beach",
-   "lage_en": "Between the two Positano Towers buildings in southern Vice Beach",
-   "x": 1292,
-   "y": 1110,
+   "lage_de": "Zwischen den beiden Türmen von Positano Towers im Süden von Vice Beach, im Block nördlich des großen Parks an der Südspitze",
+   "lage_en": "Between the two Positano Towers buildings in southern Vice Beach, in the block north of the large park at the southern tip",
+   "x": 1285,
+   "y": 1119,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-132",
@@ -32798,12 +32798,12 @@
    "nr": 132,
    "name": "Harrison Harbor Knife Flight",
    "untergruppe": "knife-flights",
-   "lage_de": "Zwischen den zwei Türmen des Harrison-Harbor-Gebäudes im Westen von Ocean Beach",
-   "lage_en": "Between the two towers of the Harrison Harbor building in western Ocean Beach",
-   "x": 1268,
-   "y": 1070,
+   "lage_de": "Zwischen den zwei Türmen des Harrison-Harbor-Gebäudes am Westufer von Ocean Beach, gleich nördlich des Damms",
+   "lage_en": "Between the two towers of the Harrison Harbor building on the west shore of Ocean Beach, just north of the causeway",
+   "x": 1230,
+   "y": 1067,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-133",
@@ -32946,7 +32946,7 @@
    "x": 1030,
    "y": 1228,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-144",
@@ -33201,12 +33201,12 @@
    "nr": 163,
    "name": "Tidemark Knife Flight",
    "untergruppe": "knife-flights",
-   "lage_de": "Zwischen dem Tidemark und dem Wohnhaus daneben über einer Gasse, Mitte von Bayside",
-   "lage_en": "Between the Tidemark and the apartments beside it over an alley, central Bayside",
-   "x": 1069,
-   "y": 954,
+   "lage_de": "Zwischen dem Tidemark und dem Wohnhaus daneben über einer Gasse, Mitte von Bayside, gleich westlich des Grünstreifens am Ufer",
+   "lage_en": "Between the Tidemark and the apartments beside it over an alley, central Bayside, just west of the green strip along the shore",
+   "x": 1058.5,
+   "y": 953.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-164",
@@ -33425,14 +33425,14 @@
    "nr": 179,
    "name": "Providence Canyon Antenna Mast Base Jump",
    "untergruppe": "base-jumps",
-   "lage_de": "Offener Absatz oben am Funkmast im Providence Canyon, Kelly County; welcher Mast genau, ist offen, der Punkt steht am Manifest Canyon",
-   "lage_en": "Open ledge at the top of the Providence Canyon radio mast, Kelly County; which mast is unclear, the pin sits at Manifest Canyon",
+   "lage_de": "Oben am Funkmast auf der Bergkuppe nördlich des Manifest Canyon, am Ende einer Stichstraße mit Haarnadelkurve, Kelly County",
+   "lage_en": "Top of the radio mast on the hilltop north of Manifest Canyon, at the end of a spur road with a hairpin bend, Kelly County",
    "hinweis_de": "Zwischen den zwei gelben Kegeln abspringen und durch die Ringe fallen, jeder verpasste Ring kostet 10 Sekunden. Bestzeit 0:59, für 100 % zählt jede Landung.",
    "hinweis_en": "Jump between the two yellow cones and fall through the rings; each missed ring adds 10 seconds. Par time 0:59, any finish counts for 100%.",
-   "x": 554,
-   "y": 575,
+   "x": 561,
+   "y": 525,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-180",
@@ -33455,14 +33455,14 @@
    "nr": 181,
    "name": "Maven Residences Base Jump",
    "untergruppe": "base-jumps",
-   "lage_de": "Ecke des Hubschrauberlandeplatzes auf den Maven Residences, Vice City; die Lage ist nirgends beschrieben, nach der Listenreihenfolge zwischen Bayside und Downtown",
-   "lage_en": "Helipad corner on the Maven Residences roof, Vice City; no source describes the spot, the list order puts it between Bayside and Downtown",
+   "lage_de": "Ecke des Hubschrauberlandeplatzes auf den Maven Residences in Downtown, gleich südlich der Stadtautobahn und einen Block westlich der Sahara Arena",
+   "lage_en": "Helipad corner on the Maven Residences roof in Downtown, just south of the freeway and one block west of the Sahara Arena",
    "hinweis_de": "Zwischen den zwei gelben Kegeln abspringen und durch die Ringe fallen, jeder verpasste Ring kostet 10 Sekunden. Bestzeit 0:41, für 100 % zählt jede Landung.",
    "hinweis_en": "Jump between the two yellow cones and fall through the rings; each missed ring adds 10 seconds. Par time 0:41, any finish counts for 100%.",
-   "x": 1040,
-   "y": 1047,
+   "x": 1043,
+   "y": 1042,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-182",
@@ -33530,14 +33530,14 @@
    "nr": 186,
    "name": "Valdemar on the River Base Jump",
    "untergruppe": "base-jumps",
-   "lage_de": "Kleiner vorstehender Geländerabschnitt auf dem Dach von Valdemar on the River, am Vice City River in Little Cuba nahe der West Royale St",
-   "lage_en": "Small jutting section of railing on the roof of Valdemar on the River, by the Vice City River in Little Cuba near West Royale St",
+   "lage_de": "Kleiner vorstehender Geländerabschnitt auf dem Dach von Valdemar on the River, am Ostufer des Vice City River gleich südlich der schrägen Brücke, zwischen Fluss und Stadtautobahn",
+   "lage_en": "Small jutting section of railing on the roof of Valdemar on the River, on the east bank of the Vice City River just south of the angled bridge, between the river and the freeway",
    "hinweis_de": "Zwischen den zwei gelben Kegeln abspringen und durch die Ringe fallen, jeder verpasste Ring kostet 10 Sekunden. Bestzeit 0:32, für 100 % zählt jede Landung.",
    "hinweis_en": "Jump between the two yellow cones and fall through the rings; each missed ring adds 10 seconds. Par time 0:32, any finish counts for 100%.",
-   "x": 978.1,
-   "y": 1116.2,
+   "x": 982,
+   "y": 1125,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-187",
@@ -33575,14 +33575,14 @@
    "nr": 189,
    "name": "The Sumerian Base Jump",
    "untergruppe": "base-jumps",
-   "lage_de": "Obere Dachkante von The Sumerian nahe einer Leiter; der Punkt steht am Turm in Bayside, es gibt auch ein Sumerian Hotel in Ocean Beach",
-   "lage_en": "Upper roof ledge of The Sumerian near a ladder; the pin sits at the tower in Bayside, there is also a Sumerian Hotel in Ocean Beach",
+   "lage_de": "Obere Dachkante von The Sumerian nahe einer Leiter, Turm am Wasser in Bayside nördlich der Panos Plaza",
+   "lage_en": "Upper roof ledge of The Sumerian near a ladder, waterfront tower in Bayside north of Panos Plaza",
    "hinweis_de": "Zwischen den zwei gelben Kegeln abspringen und durch die Ringe fallen, jeder verpasste Ring kostet 10 Sekunden. Bestzeit 0:36, für 100 % zählt jede Landung.",
    "hinweis_en": "Jump between the two yellow cones and fall through the rings; each missed ring adds 10 seconds. Par time 0:36, any finish counts for 100%.",
-   "x": 1065.2,
-   "y": 1011.4,
+   "x": 1065.4,
+   "y": 1010.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-190",
