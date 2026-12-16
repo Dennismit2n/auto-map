@@ -2377,10 +2377,10 @@
    "lage_en": "Giant tree in northwest Ambrosia",
    "hinweis_de": "Kreuzung Magnolia Rd und Sycamore Ave.",
    "hinweis_en": "Crossing of Magnolia Rd and Sycamore Ave.",
-   "x": 762,
-   "y": 657,
+   "x": 755,
+   "y": 664.5,
    "county": "kelly",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2423,10 +2423,10 @@
    "untergruppe": "landmarks",
    "lage_de": "Große Holzfigur auf einem bewaldeten Hügel im Süden von Bonanza",
    "lage_en": "Large wooden statue on a wooded hill in southern Bonanza",
-   "x": 690,
-   "y": 275,
+   "x": 675.2,
+   "y": 265.5,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -2497,12 +2497,12 @@
    "nr": 10,
    "name": "IAA’s Friends Of Freedom",
    "untergruppe": "landmarks",
-   "lage_de": "Gedenkwand neben Länderschildern in einem kleinen Park am Catalan Blvd, Mitte von Downtown",
-   "lage_en": "Memorial wall beside country displays in a small park on Catalan Blvd, central Downtown",
-   "x": 1041,
-   "y": 1093,
+   "lage_de": "Gedenkwand auf der kleinen Grünfläche zwischen den Straßen am Nordende des großen Uferparks, Ostrand von Downtown",
+   "lage_en": "Memorial wall on the small green between the roads at the north end of the big waterfront park, eastern edge of Downtown",
+   "x": 1058,
+   "y": 1104.5,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2585,14 +2585,14 @@
    "nr": 16,
    "name": "Pelican Valley Observation Tower",
    "untergruppe": "landmarks",
-   "lage_de": "Aussichtsturm im Osten der Grassrivers",
-   "lage_en": "Observation tower in the eastern Grassrivers",
+   "lage_de": "Runder Aussichtsturm an einem Rundsteg im Südosten der Grassrivers, gleich westlich vom Marshland Animal Park",
+   "lage_en": "Round observation tower on a circular walkway in the southeastern Grassrivers, just west of Marshland Animal Park",
    "hinweis_de": "Vom Steg aus scannen, der zum Turm führt (abseits der Sweetbay Rd).",
    "hinweis_en": "Scan it from the walkway leading to it (off Sweetbay Rd).",
-   "x": 778,
-   "y": 1515,
+   "x": 714.5,
+   "y": 1370.8,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2605,10 +2605,10 @@
    "lage_en": "Rock stack on a hilltop in Mount Kalaga National Park",
    "hinweis_de": "Die Kuppe ist von vier Nebenstraßen umgeben.",
    "hinweis_en": "The hilltop is ringed by four side roads.",
-   "x": 700,
-   "y": 420,
+   "x": 662.5,
+   "y": 450,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -2617,14 +2617,14 @@
    "nr": 18,
    "name": "Kalaga Lookout",
    "untergruppe": "landmarks",
-   "lage_de": "Felsen mit Graffiti unter einem Vorsprung zwischen Ruinen in den Bergen",
-   "lage_en": "Graffiti-covered rock below a ledge among mountain ruins",
+   "lage_de": "Felsen mit Graffiti unter einem Vorsprung zwischen Ruinen, an einem Waldweg südöstlich vom Stone Hills Watch Tower, Mount Kalaga National Park",
+   "lage_en": "Graffiti-covered rock below a ledge among ruins, on a forest trail southeast of Stone Hills Watch Tower, Mount Kalaga National Park",
    "hinweis_de": "In der Nähe ist ein Wandbild mit einem Astronauten.",
    "hinweis_en": "There is a wall painting of an astronaut nearby.",
-   "x": 745,
-   "y": 440,
+   "x": 675,
+   "y": 442.5,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2635,10 +2635,10 @@
    "untergruppe": "landmarks",
    "lage_de": "Hoher Betonturm auf der Westseite von Key Lento, gegenüber von Donnies Trailer am Sunset Dr",
    "lage_en": "Tall concrete tower on the west side of Key Lento, across from Donnie’s trailer on Sunset Dr",
-   "x": 825,
-   "y": 1705,
+   "x": 823.5,
+   "y": 1711,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2665,10 +2665,10 @@
    "untergruppe": "landmarks",
    "lage_de": "Reste einer Papierfabrik am Adler Creek, gleich nördlich der 247-Tankstelle West Kalaga, Südwesten von Moreau",
    "lage_en": "Remains of a paper mill by Adler Creek, just north of the West Kalaga 247 gas station, south-west Moreau",
-   "x": 687,
-   "y": 340,
+   "x": 678,
+   "y": 343.5,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2721,10 +2721,10 @@
    "untergruppe": "landmarks",
    "lage_de": "Gestrandetes Schiff an der Südküste der südöstlichen Permit-Keys-Insel",
    "lage_en": "Beached vessel on the south shore of the southeastern Permit Keys island",
-   "x": 515,
-   "y": 1755,
+   "x": 529.5,
+   "y": 1780.5,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2737,10 +2737,10 @@
    "lage_en": "Ferris wheel in the abandoned fair on Shore Dr, north of the Oyster Point Gas Stop, southern Port Gellhorn",
    "hinweis_de": "Laut gta.wiki in der Nähe von Moses’ Werkstatt.",
    "hinweis_en": "gta.wiki places it near Moses’ workshop.",
-   "x": 440,
-   "y": 772,
+   "x": 430,
+   "y": 767,
    "county": "kelly",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2751,10 +2751,10 @@
    "untergruppe": "landmarks",
    "lage_de": "Radarkuppel am Südrand der südlichsten Riquezas-Insel",
    "lage_en": "Radome on the south edge of the southernmost Riquezas island",
-   "x": 268,
-   "y": 1790,
+   "x": 271.5,
+   "y": 1788.5,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2823,10 +2823,10 @@
    "untergruppe": "sculptures",
    "lage_de": "Hand-Skulptur mit Vogel im Uferpark von Bayside",
    "lage_en": "Hand sculpture with a bird in the Bayside waterfront park",
-   "x": 1071,
-   "y": 977,
+   "x": 1060,
+   "y": 958.5,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -2835,14 +2835,14 @@
    "nr": 33,
    "name": "Buckskin Swamp Totem",
    "untergruppe": "sculptures",
-   "lage_de": "Geschnitzter Pfahl auf einer Lichtung einer runden Insel mit drei Teichen, nördlich der Insel mit dem Kowaachobee Cafe & Bar, Buckskin Swamp",
-   "lage_en": "Carved pole in a sandy clearing on a round island with three ponds, north of the Kowaachobee Cafe & Bar island, Buckskin Swamp",
+   "lage_de": "Geschnitzter Pfahl auf einer Lichtung einer runden Insel mit mehreren Teichen im Südwesten vom Buckskin Swamp, gleich nördlich der Insel mit Bootssteg und Brücke zur Autobahn",
+   "lage_en": "Carved pole in a clearing on a round island with several ponds in southwestern Buckskin Swamp, just north of the island with the boat dock and the bridge to the highway",
    "hinweis_de": "Durchs Schilf nach Norden waten; der Pfahl steht direkt hinter einer Tafel.",
    "hinweis_en": "Wade north through the reeds; the pole stands right behind a plaque.",
-   "x": 703.6,
-   "y": 949.8,
+   "x": 673.4,
+   "y": 975.6,
    "county": "kelly",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -2871,10 +2871,10 @@
    "lage_en": "Metal marlin in shallow water off a small waterfront car park beside the road bridge, southern Corsair Key",
    "hinweis_de": "Über die Steine am Wasser gehen.",
    "hinweis_en": "Walk over the rocks by the water.",
-   "x": 968,
-   "y": 1568,
+   "x": 944.5,
+   "y": 1575.5,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2929,10 +2929,10 @@
    "lage_en": "Stepped tower with a flag on a hilltop just east of Port Gellhorn, Gellhorn",
    "hinweis_de": "Dem Feldweg von Süden bergauf folgen.",
    "hinweis_en": "Follow the dirt trail uphill from the south.",
-   "x": 500,
-   "y": 905,
+   "x": 491.4,
+   "y": 729.5,
    "county": "kelly",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -2941,14 +2941,14 @@
    "nr": 40,
    "name": "Junkyard T-Rex",
    "untergruppe": "sculptures",
-   "lage_de": "Dinosaurier aus Radkappen auf einem Farm-Schrottplatz nördlich der Eisenbahnbrücke an der Sassafrass Rd, nördlich vom Kalaga Reservoir",
-   "lage_en": "Hubcap dinosaur in a farm junkyard north of the rail bridge off Sassafrass Rd, north of Kalaga Reservoir",
+   "lage_de": "Dinosaurier aus Radkappen auf einem Farm-Schrottplatz mit kleinem Teich, gleich nördlich der Eisenbahnbrücke über den Kalaga River, östlich von Moreau",
+   "lage_en": "Hubcap dinosaur in a farm junkyard with a small pond, just north of the rail bridge over the Kalaga River, east of Moreau",
    "hinweis_de": "Vom Hof am Zaun aus etwa 10 m Abstand scannen, bei Tag leichter zu sehen. In der Nähe können Hippies sein.",
    "hinweis_en": "Scan from the yard by the fence at about 10 m, easier in daylight. Hippies may be nearby.",
-   "x": 800,
-   "y": 386,
+   "x": 826.5,
+   "y": 329.6,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3029,10 +3029,10 @@
    "untergruppe": "sculptures",
    "lage_de": "Bronzestatue in Felsform auf einem Kreisverkehr an Marina Vista Cir und South Vice Ave, einige Blocks südlich von Donovan Banks & Co., Peacock Bay",
    "lage_en": "Rock-shaped bronze statue on a roundabout at Marina Vista Cir and South Vice Ave, a few blocks south of Donovan Banks & Co., Peacock Bay",
-   "x": 995,
-   "y": 1300,
+   "x": 977,
+   "y": 1292.3,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3159,10 +3159,10 @@
    "untergruppe": "curiosities",
    "lage_de": "Kadaver an der Südküste von Abismo Key",
    "lage_en": "Creature carcass on the south shore of Abismo Key",
-   "x": 620,
-   "y": 1845,
+   "x": 635.5,
+   "y": 1855,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3171,12 +3171,12 @@
    "nr": 56,
    "name": "Anti Sugar Residence",
    "untergruppe": "curiosities",
-   "lage_de": "Einzelnes Haus in einer Baustelle westlich von Ambrosia",
-   "lage_en": "Lone house in a construction zone west of Ambrosia",
-   "x": 737.5,
-   "y": 672.6,
+   "lage_de": "Einzelnes Haus am Ende einer kurzen Stichstraße in einer Baustelle mit zwei langen Teichen, Südwestrand von Ambrosia",
+   "lage_en": "Lone house at the end of a short dead-end road in a construction zone with two long ponds, southwestern edge of Ambrosia",
+   "x": 768,
+   "y": 715,
    "county": "kelly",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3189,10 +3189,10 @@
    "lage_en": "Lunar lander on a roof, western Ambrosia",
    "hinweis_de": "Ecke Maple Ln und Cedar St.",
    "hinweis_en": "Corner of Maple Ln and Cedar St.",
-   "x": 752,
-   "y": 682,
+   "x": 768.5,
+   "y": 680.5,
    "county": "kelly",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3205,10 +3205,10 @@
    "lage_en": "Snake-shaped topiary in the white house’s backyard on Harmony Dr",
    "hinweis_de": "Süden von Belville.",
    "hinweis_en": "Southern Belville.",
-   "x": 970,
-   "y": 830,
+   "x": 977.5,
+   "y": 830.5,
    "county": "leonard",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3251,10 +3251,10 @@
    "lage_en": "Plaque under the Big Entrance sculpture, middle of Dalton Island",
    "hinweis_de": "Die Treppe unter der goldenen Skulptur hinuntergehen, die Tafel hängt an der Wand.",
    "hinweis_en": "Go down the stairs below the golden sculpture, the plaque is on the wall.",
-   "x": 1298.7,
-   "y": 1217.2,
+   "x": 1284.5,
+   "y": 1237,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3267,10 +3267,10 @@
    "lage_en": "Green ooze on the wall below the stairs to a sewer access by the Tallaloko River, southern East Lummox County near Millport",
    "hinweis_de": "Süden von East Lummox County.",
    "hinweis_en": "Southern East Lummox County.",
-   "x": 972.1,
-   "y": 405,
+   "x": 960.5,
+   "y": 392.5,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3283,10 +3283,10 @@
    "lage_en": "Camp Moonflower sign on Emerald Springs Dr",
    "hinweis_de": "Zwischen Emerald Springs und Buckskin Swamp.",
    "hinweis_en": "Between Emerald Springs and Buckskin Swamp.",
-   "x": 690,
-   "y": 920,
+   "x": 680,
+   "y": 903,
    "county": "kelly",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3325,12 +3325,12 @@
    "nr": 66,
    "name": "C0-B8 Debris",
    "untergruppe": "curiosities",
-   "lage_de": "Vergrabene Raketentrümmer auf einer kleinen Insel in der Mitte der Kette",
-   "lage_en": "Buried rocket debris on a small island mid-chain",
-   "x": 528,
-   "y": 262,
+   "lage_de": "Vergrabene Raketentrümmer auf einem kleinen Inselchen in der Bucht an der Westseite der westlichen Featherstone-Insel",
+   "lage_en": "Buried rocket debris on a small islet in the bay on the west side of the western Featherstone island",
+   "x": 498.5,
+   "y": 304,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3341,10 +3341,10 @@
    "untergruppe": "curiosities",
    "lage_de": "Raketenverkleidung im Boden, Westküste der großen Ostinsel",
    "lage_en": "Rocket fairing stuck in the ground, west coast of the large eastern island",
-   "x": 543,
-   "y": 316,
+   "x": 543.5,
+   "y": 297,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3381,12 +3381,12 @@
    "nr": 70,
    "name": "Dead Sharks",
    "untergruppe": "curiosities",
-   "lage_de": "Tote Haie an der Küste der langen Insel in der Wetman Bay, bei den Fischerhütten westlich vom Cottonmouth Lake",
-   "lage_en": "Dead sharks on the coast of the long island in Wetman Bay, by the fishing shacks west of Cottonmouth Lake",
-   "x": 640,
-   "y": 1560,
+   "lage_de": "Tote Haie an einer kleinen Bucht der Westküste der langen Nord-Süd-Insel in der Wetman Bay, westlich vom Cottonmouth Lake",
+   "lage_en": "Dead sharks at a small cove on the west shore of the long north-south island in Wetman Bay, west of Cottonmouth Lake",
+   "x": 674.5,
+   "y": 1588,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3395,14 +3395,14 @@
    "nr": 71,
    "name": "No Flusher Homestead",
    "untergruppe": "curiosities",
-   "lage_de": "Hauptgebäude des Gehöfts auf einer Y-förmigen Insel in der Wetman Bay",
-   "lage_en": "Main building of the homestead on a Y-shaped island in Wetman Bay",
+   "lage_de": "Hauptgebäude des Gehöfts auf einer Y-förmigen Insel im Nordwesten der Wetman Bay, nordwestlich der Fishing Shacks",
+   "lage_en": "Main building of the homestead on a Y-shaped island in northwestern Wetman Bay, northwest of the Fishing Shacks",
    "hinweis_de": "Am Toten auf der Toilette erkennst du die Stelle; das Hauptgebäude scannen.",
    "hinweis_en": "Look for the corpse on a toilet, then scan the main building.",
-   "x": 660,
-   "y": 1595,
+   "x": 603.5,
+   "y": 1527.5,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3411,12 +3411,12 @@
    "nr": 72,
    "name": "Vibrant Pond",
    "untergruppe": "curiosities",
-   "lage_de": "Warnschild „Swimming Is Not Recommended“ am Teich mit toten Fischen am Longneck Trl, südlichste Insel der Gullet Marsh, Süden der Grassrivers",
-   "lage_en": "“Swimming Is Not Recommended” sign by the pond with dead fish on Longneck Trl, southernmost Gullet Marsh island, southern Grassrivers",
-   "x": 780,
-   "y": 1565,
+   "lage_de": "Warnschild „Swimming Is Not Recommended“ am Teich mit toten Fischen am Longneck Trl, innerhalb der Ringstraße auf der östlichen der beiden Inseln südlich vom Cottonmouth Lake",
+   "lage_en": "“Swimming Is Not Recommended” sign by the pond with dead fish on Longneck Trl, inside the ring road on the eastern of the two islands south of Cottonmouth Lake",
+   "x": 752.5,
+   "y": 1622.8,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3427,10 +3427,10 @@
    "untergruppe": "curiosities",
    "lage_de": "Kadaver am Südstrand einer Insel in der Mitte der Wetman Bay",
    "lage_en": "Creature carcass on the south beach of a central Wetman Bay island",
-   "x": 650,
-   "y": 1578,
+   "x": 632,
+   "y": 1566,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3456,9 +3456,9 @@
    "lage_de": "Kleiner Tierfriedhof an der SR-73, Süden von Grayson",
    "lage_en": "Small pet cemetery by SR-73, southern Grayson",
    "x": 525,
-   "y": 425,
+   "y": 422,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3483,12 +3483,12 @@
    "nr": 77,
    "name": "Lovers Lookout",
    "untergruppe": "curiosities",
-   "lage_de": "Holzbogen an einer Klippe im Wald, Südwesten des Mount Kalaga National Park",
-   "lage_en": "Wooden arch at a cliff edge, southwest Mount Kalaga National Park",
-   "x": 660,
-   "y": 450,
+   "lage_de": "Holzbogen an einer Klippe im Wald, Südwesten des Mount Kalaga National Park, gleich östlich der großen Autobahnkurve nördlich der Flugpiste",
+   "lage_en": "Wooden arch at a cliff edge in the woods, southwest Mount Kalaga National Park, just east of the big highway bend north of the airstrip",
+   "x": 602,
+   "y": 494,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3513,12 +3513,12 @@
    "nr": 79,
    "name": "Plunge Masters Deep Sea Chalet",
    "untergruppe": "curiosities",
-   "lage_de": "Wandbild an der Rückwand der Tauchschule Plunge-Masters am Sunset Dr, Süden von Key Lento",
-   "lage_en": "Mural on the back wall of the Plunge-Masters dive center on Sunset Dr, southern Key Lento",
-   "x": 785,
-   "y": 1768,
+   "lage_de": "Wandbild an der Rückwand der Tauchschule Plunge-Masters an der Nordwestküste von Key Lento, an der kleinen Bucht nordwestlich vom Wonder Whale",
+   "lage_en": "Mural on the back wall of the Plunge-Masters dive center on the northwest shore of Key Lento, by the small cove northwest of the Wonder Whale",
+   "x": 794.5,
+   "y": 1742.5,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3527,12 +3527,12 @@
    "nr": 80,
    "name": "C0-B8 Engine",
    "untergruppe": "curiosities",
-   "lage_de": "Vergrabenes Raketentriebwerk in den Bergen westlich der MacAlister Gold Mine",
-   "lage_en": "Buried rocket engine in the mountains west of MacAlister Gold Mine",
-   "x": 655,
-   "y": 316,
+   "lage_de": "Vergrabenes Raketentriebwerk in den Bergen bei der MacAlister Gold Mine, im Hang zwischen der Ringstraße um den Berg und der Straße weiter westlich",
+   "lage_en": "Buried rocket engine in the mountains at MacAlister Gold Mine, on the slope between the ring road around the mountain and the road further west",
+   "x": 669,
+   "y": 309,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3541,12 +3541,12 @@
    "nr": 81,
    "name": "Fossilized Prints",
    "untergruppe": "curiosities",
-   "lage_de": "Versteinerte Fußspuren im Tal unter der Brücke, Südwesten von Moreau",
-   "lage_en": "Fossilized footprints in the valley below the bridge, southwest Moreau",
-   "x": 745,
-   "y": 342,
+   "lage_de": "Versteinerte Fußspuren an einer Schleife des Adler Creek gleich unter der Eisenbahnbrücke, westlich vom Grayson Motel",
+   "lage_en": "Fossilized footprints at a bend of Adler Creek just below the rail bridge, west of the Grayson Motel",
+   "x": 644.5,
+   "y": 343,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 1
   },
   {
@@ -3555,12 +3555,12 @@
    "nr": 82,
    "name": "Goose Key Carcass",
    "untergruppe": "curiosities",
-   "lage_de": "Kadaver an der Nordküste der Mile Zero Air Station",
-   "lage_en": "Creature carcass on the north shore of Mile Zero Air Station",
-   "x": 400,
-   "y": 1677,
+   "lage_de": "Kadaver an der Nordostküste der Mile Zero Air Station, zwischen Küstenstraße und Wasser",
+   "lage_en": "Creature carcass on the northeast shore of Mile Zero Air Station, between the coast road and the water",
+   "x": 416,
+   "y": 1684,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3585,8 +3585,8 @@
    "untergruppe": "curiosities",
    "lage_de": "Holzhütte mit orangem Fizzazz-Schild neben dem Steg an der Ostküste der mittleren Permit-Keys-Insel",
    "lage_en": "Wooden hut with an orange Fizzazz sign by the dock on the east coast of the central Permit Keys island",
-   "x": 493.2,
-   "y": 1723.5,
+   "x": 493.1,
+   "y": 1724.3,
    "county": "mariana",
    "genau": "genau",
    "ab_kapitel": 1
@@ -3625,12 +3625,12 @@
    "nr": 87,
    "name": "Desert Island Piano",
    "untergruppe": "curiosities",
-   "lage_de": "Einsames Klavier mitten auf dem westlichsten Inselchen der Shoeless Keys, südlich vom Cottonmouth Lake",
-   "lage_en": "Lone piano in the middle of the westernmost islet of the Shoeless Keys, south of Cottonmouth Lake",
-   "x": 795,
-   "y": 1612,
+   "lage_de": "Einsames Klavier auf einem winzigen Inselchen im offenen Wasser südlich vom Cottonmouth Lake, westlich der Gambit Bay",
+   "lage_en": "Lone piano on a tiny islet in open water south of Cottonmouth Lake, west of Gambit Bay",
+   "x": 705.5,
+   "y": 1660.5,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3639,12 +3639,12 @@
    "nr": 88,
    "name": "Fairy Lane",
    "untergruppe": "curiosities",
-   "lage_de": "Rotes Feenhaus mit offenen Türen zwischen zwei Waldbögen",
-   "lage_en": "Red fairy house with open doors between two forest arches",
-   "x": 570,
-   "y": 440,
+   "lage_de": "Rotes Feenhaus mit offenen Türen zwischen zwei Waldbögen, im Wald gleich südlich von Grayson",
+   "lage_en": "Red fairy house with open doors between two forest arches, in the woods just south of Grayson",
+   "x": 535,
+   "y": 425.5,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -3657,10 +3657,10 @@
    "lage_en": "UFO-shaped animal barn behind the light-blue house on Kingston Rd",
    "hinweis_de": "Norden von Watson Bay.",
    "hinweis_en": "Northern Watson Bay.",
-   "x": 610,
-   "y": 1422,
+   "x": 606,
+   "y": 1396,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 1
   },
   {
@@ -4188,12 +4188,12 @@
    "nr": 32,
    "name": "Flamingo 029",
    "untergruppe": "vice-beach",
-   "lage_de": "Vespucci Island, Felsen unter dem Geländer an der Baustelle im Süden",
-   "lage_en": "Vespucci Island, rocks below the railing at the southern construction site",
-   "x": 1152.9,
-   "y": 980.7,
+   "lage_de": "Vespucci Island, Felsen unter dem Geländer am Südostufer der Inselspitze, bei der Baustelle; gegenüber liegt die kleine grüne Insel",
+   "lage_en": "Vespucci Island, rocks below the railing on the southeast shore of the island’s tip, by the construction site, facing the small green island",
+   "x": 1161.5,
+   "y": 990.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-033",
@@ -4206,7 +4206,7 @@
    "x": 1246,
    "y": 878,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-034",
@@ -4214,12 +4214,12 @@
    "nr": 34,
    "name": "Flamingo 031",
    "untergruppe": "leonida-keys",
-   "lage_de": "Belpoint, Steg an der Südostspitze bei den Strandhäusern",
-   "lage_en": "Belpoint, dock at the southeast tip by the beach houses",
-   "x": 284,
-   "y": 1150,
+   "lage_de": "Belpoint, Steg an der Ostküste gleich östlich der Straßenschleife am Leuchtturm",
+   "lage_en": "Belpoint, jetty on the east coast just east of the road loop by the lighthouse",
+   "x": 292.5,
+   "y": 1147.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-035",
@@ -4227,12 +4227,12 @@
    "nr": 35,
    "name": "Flamingo 032",
    "untergruppe": "leonida-keys",
-   "lage_de": "Belpoint, vor dem großen weißen Haus in der Häusergruppe im Südosten, wo Flamingos brennen",
-   "lage_en": "Belpoint, in front of the large white house in the southeast cluster where flamingos are burning",
-   "x": 277,
-   "y": 1142,
+   "lage_de": "Belpoint, vor dem großen Stelzenhaus an der Straßenschleife beim Leuchtturm, wo Flamingos brennen",
+   "lage_en": "Belpoint, in front of the large stilt house at the road loop by the lighthouse, where flamingos are burning",
+   "x": 282,
+   "y": 1149,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-036",
@@ -4240,14 +4240,14 @@
    "nr": 36,
    "name": "Flamingo 033",
    "untergruppe": "leonida-keys",
-   "lage_de": "Belpoint, an der Ecke des kleinen weißen Hauses in derselben Gruppe",
-   "lage_en": "Belpoint, at the corner of the small white house in the same cluster",
+   "lage_de": "Belpoint, an der Ecke des kleinen Hauses gleich westlich der Häusergruppe beim Leuchtturm",
+   "lage_en": "Belpoint, at the corner of the small house just west of the group of houses by the lighthouse",
    "hinweis_de": "Nicht der vor dem großen Haus, sondern an der Hausecke.",
    "hinweis_en": "Not the one in front of the large house, it sits at the corner.",
-   "x": 281,
-   "y": 1138,
+   "x": 280,
+   "y": 1145.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-037",
@@ -4262,7 +4262,7 @@
    "x": 202,
    "y": 1082,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-038",
@@ -4275,7 +4275,7 @@
    "x": 203,
    "y": 1085,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-039",
@@ -4287,10 +4287,10 @@
    "lage_en": "Belpoint, on top of the yellow container in the shallow water off the beach",
    "hinweis_de": "Vom Strand aus Richtung Wasser schauen.",
    "hinweis_en": "Look out to sea from the beach.",
-   "x": 192,
+   "x": 196.5,
    "y": 1083,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-040",
@@ -4317,10 +4317,10 @@
    "lage_en": "Belpoint, among the flamingos by the sunken ship on the inner shore",
    "hinweis_de": "Fokus lässt den richtigen aufleuchten.",
    "hinweis_en": "Focus makes the right one light up.",
-   "x": 240,
-   "y": 1128,
+   "x": 243,
+   "y": 1128.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-042",
@@ -4328,12 +4328,12 @@
    "nr": 42,
    "name": "Flamingo 039",
    "untergruppe": "leonida-keys",
-   "lage_de": "Nördliches Belpoint, unter einem Steg",
-   "lage_en": "Northern Belpoint, under a dock",
-   "x": 200,
-   "y": 1050,
+   "lage_de": "Nördliches Belpoint, unter dem Steg am Pfahlhaus am Nordende der Straße",
+   "lage_en": "Northern Belpoint, under the jetty by the stilt house at the north end of the road",
+   "x": 202.5,
+   "y": 1044.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-043",
@@ -4341,14 +4341,14 @@
    "nr": 43,
    "name": "Flamingo 040",
    "untergruppe": "leonida-keys",
-   "lage_de": "Nördliches Belpoint, nasser Boden an einer roten Kiste in der Steg-Siedlung",
-   "lage_en": "Northern Belpoint, wet ground by a red crate at the dock settlement",
+   "lage_de": "Nördliches Belpoint, nasser Boden am Wasser gleich südöstlich vom Pfahlhaus am Nordende der Straße",
+   "lage_en": "Northern Belpoint, wet ground at the water just southeast of the stilt house at the north end of the road",
    "hinweis_de": "Bei verstreuten Containern.",
    "hinweis_en": "Near scattered containers.",
-   "x": 203,
-   "y": 1053,
+   "x": 204.5,
+   "y": 1046,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-044",
@@ -4356,12 +4356,12 @@
    "nr": 44,
    "name": "Flamingo 041",
    "untergruppe": "leonida-keys",
-   "lage_de": "Nördliches Key Lento, umgekippt am Straßenrand gleich östlich von The Rusty Anchor, zwischen zwei Bäumen links vom Hydranten",
-   "lage_en": "Northern Key Lento, knocked over at the roadside just east of The Rusty Anchor, between two trees left of the fire hydrant",
+   "lage_de": "Nördliches Key Lento, Rasen zwischen Palmen gleich nördlich der Arrow Gas Station, westlich der Schnellstraße",
+   "lage_en": "Northern Key Lento, lawn between palm trees just north of the Arrow Gas Station, west of the highway",
    "hinweis_de": "Liegt flach im Gras zwischen etwas Müll. Mit Fokus leuchtet er auf.",
    "hinweis_en": "Lies flat in the grass among some litter. Focus makes it light up.",
-   "x": 874.3,
-   "y": 1634.4,
+   "x": 879.5,
+   "y": 1625.5,
    "county": "mariana",
    "genau": "nah"
   },
@@ -4371,14 +4371,14 @@
    "nr": 45,
    "name": "Flamingo 042",
    "untergruppe": "leonida-keys",
-   "lage_de": "Key Lento, Surfside Dr, Ecke des weißen Hauses gleich südlich vom Laden Key Lento Kahuna",
-   "lage_en": "Key Lento, Surfside Dr, corner of the white house just south of the Key Lento Kahuna shop",
-   "hinweis_de": "Key Lento Kahuna fehlt in den Kartendaten.",
-   "hinweis_en": "Key Lento Kahuna is missing from the map data.",
-   "x": 788,
-   "y": 1768,
+   "lage_de": "Key Lento, Nordostteil an der Surfside Dr südöstlich der Schnellstraße, Ecke des weißen Hauses gleich westlich der Pfahlhäuser am Wasser",
+   "lage_en": "Key Lento, northeast part on Surfside Dr southeast of the highway, corner of the white house just west of the stilt houses on the water",
+   "hinweis_de": "Die Figur steht an der Hausecke neben dem Briefkasten.",
+   "hinweis_en": "The figure stands at the corner of the house next to the mailbox.",
+   "x": 872.5,
+   "y": 1686.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-046",
@@ -4386,14 +4386,14 @@
    "nr": 46,
    "name": "Flamingo 043",
    "untergruppe": "leonida-keys",
-   "lage_de": "Key Lento, Sunset Dr, Vorgarten mit Vogelbad neben dem Haus mit Seefahrt-Deko, westlich von Nifty Threads Island Wear",
-   "lage_en": "Key Lento, Sunset Dr, front yard with a birdbath next to the house with nautical decor, west of Nifty Threads Island Wear",
-   "hinweis_de": "Vor dem Zaun stehen mehrere Deko-Flamingos, nur einer hat den schwarz-weißen Schnabel. Nifty Threads steht nicht genau in den Kartendaten.",
-   "hinweis_en": "Several decorative flamingos stand by the fence, only one has the black-and-white beak. Nifty Threads is not pinned in the map data.",
-   "x": 840,
-   "y": 1676,
+   "lage_de": "Key Lento, Inselmitte an der Uferstraße zur Nordwestbucht, Vorgarten am Holzzaun eines Hauses auf der Wasserseite, rund 70 m westnordwestlich vom Fleeca",
+   "lage_en": "Key Lento, middle of the island on the shore road along the northwest bay, front yard by the wooden fence of a house on the water side, about 70 m west-northwest of the Fleeca",
+   "hinweis_de": "Vor dem Zaun stehen mehrere Deko-Flamingos, nur einer hat den schwarz-weißen Schnabel.",
+   "hinweis_en": "Several decorative flamingos stand in front of the fence; only one has the black-and-white beak.",
+   "x": 814,
+   "y": 1720,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-047",
@@ -4405,10 +4405,10 @@
    "lage_en": "Key Lento, rocks north of the Wonder Whale, among floating flamingos",
    "hinweis_de": "Der aufrecht stehende zählt.",
    "hinweis_en": "The upright one counts.",
-   "x": 795.5,
-   "y": 1740.2,
+   "x": 791.5,
+   "y": 1741,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-048",
@@ -4416,14 +4416,14 @@
    "nr": 48,
    "name": "Flamingo 045",
    "untergruppe": "leonida-keys",
-   "lage_de": "Key Lento, Surfside Dr, Vorgarten voller Tierfiguren gleich südlich vom Wonder Whale, Veranda mit lila Licht",
-   "lage_en": "Key Lento, Surfside Dr, front yard full of animal figures just south of the Wonder Whale, porch with purple light",
+   "lage_de": "Key Lento, Vorgarten voller Tierfiguren an der Nordseite der Strandstraße südöstlich vom Wonder Whale, nordöstlich von Cal’s House; Veranda mit lila Licht",
+   "lage_en": "Key Lento, front yard full of animal figures on the north side of the beach road southeast of the Wonder Whale, northeast of Cal’s House; porch with purple light",
    "hinweis_de": "Zwei Flamingos, schieß auf den rechten; geht von der Straße aus.",
    "hinweis_en": "Two flamingos, shoot the right one; works from the street.",
-   "x": 796.1,
-   "y": 1754.3,
+   "x": 799,
+   "y": 1764,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-050",
@@ -4431,14 +4431,14 @@
    "nr": 49,
    "name": "Flamingo 047",
    "untergruppe": "leonida-keys",
-   "lage_de": "Corsair Key, Südspitze, im Flachwasser zwischen echten Flamingos",
-   "lage_en": "Corsair Key, southern tip, in the shallows among real flamingos",
+   "lage_de": "Corsair Key, Südspitze: Lagune im Westteil der Insel westlich der Schnellstraße, im Flachwasser zwischen echten Flamingos",
+   "lage_en": "Corsair Key, southern tip: lagoon in the western part of the island west of the highway, in the shallows among real flamingos",
    "hinweis_de": "Die echten Vögel fliegen weg, die Plastikfigur bleibt stehen. Mit Fokus findest du sie schneller.",
    "hinweis_en": "The real birds fly off, the plastic figure stays put. Focus helps you spot it.",
-   "x": 968,
-   "y": 1565,
+   "x": 933,
+   "y": 1592,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-051",
@@ -4461,14 +4461,14 @@
    "nr": 51,
    "name": "Flamingo 049",
    "untergruppe": "leonida-keys",
-   "lage_de": "Mile Zero Air Station, auf dem Tisch in der kleinen Hütte an der kaputten Brücke",
-   "lage_en": "Mile Zero Air Station, on the table inside the little shack by the broken bridge",
-   "hinweis_de": "Sperrgebiet, Soldaten melden dich. Die Hütte steht an der Auffahrt der stillgelegten Brücke; die Quellen nennen mal Osten (Marina Goose Key), mal Südwesten der Basis.",
-   "hinweis_en": "Restricted area, soldiers will report you. The shack stands at the approach of the disused bridge; sources say east (Goose Key marina) or southwest of the base.",
-   "x": 430,
-   "y": 1758,
+   "lage_de": "Mile Zero Air Station, Hütte am Südufer kurz vor dem Ende der alten Straße, wo die kaputte Brücke beginnt; auf dem Tisch",
+   "lage_en": "Mile Zero Air Station, hut on the south shore just before the end of the old road where the broken bridge begins; on the table",
+   "hinweis_de": "Die Hütte steht zwischen der alten Straße und dem Ufer, südlich der Schnellstraße.",
+   "hinweis_en": "The hut stands between the old road and the shore, south of the highway.",
+   "x": 467,
+   "y": 1807.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-053",
@@ -4480,10 +4480,10 @@
    "lage_en": "Mile Zero Air Station, below the same shack in the sand by the damaged wall, far right",
    "hinweis_de": "Vom Tisch-Flamingo raus, geradeaus zur kaputten Wand, dann ganz nach rechts schauen.",
    "hinweis_en": "From the table one walk out, head straight to the damaged wall and look far right.",
-   "x": 431.5,
-   "y": 1759.5,
+   "x": 467.5,
+   "y": 1810,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-054",
@@ -4495,10 +4495,10 @@
    "lage_en": "Permit Keys, the narrow island chain east of Goose Key, in the beach party camp",
    "hinweis_de": "Tief zielen zwischen gelber Tür und blauer Tonne der Hütte mit blauer Platte und Reifen.",
    "hinweis_en": "Aim low between the yellow door and blue barrel of the hut with the blue panel and leaning tire.",
-   "x": 493,
-   "y": 1725.1,
+   "x": 491.5,
+   "y": 1723.5,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-055",
@@ -4510,10 +4510,10 @@
    "lage_en": "Riquezas Keys, large island west of the air station, building just east of the radar dome (D-207)",
    "hinweis_de": "Durch die Tür mit Graffiti, im Raum mit Kerzen am Waschbecken.",
    "hinweis_en": "Through the graffiti-marked door, by the sink in the candlelit room.",
-   "x": 284,
-   "y": 1768,
+   "x": 274.5,
+   "y": 1787,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-056",
@@ -4521,14 +4521,14 @@
    "nr": 55,
    "name": "Flamingo 053",
    "untergruppe": "grassrivers-hamlet",
-   "lage_de": "Cottonmouth Lake, Westufer der kleinen Insel westlich der breiten Sandbank südlich des Sees",
-   "lage_en": "Cottonmouth Lake, west beach of the small island west of the broad sandbar south of the lake",
-   "hinweis_de": "Boot oder Sumpfboot nehmen. GTASide beschreibt die Stelle als „südwestlich vom Cottonmouth Lake, Westseite der abgebrannten Häuser“; such dort weiter, wenn am Sandbank-Ufer nichts steht.",
-   "hinweis_en": "Take a boat or airboat. GTASide describes the spot as “southwest of Cottonmouth Lake, west side of the burned houses”; search there if nothing stands on the sandbar shore.",
-   "x": 706,
-   "y": 1615,
+   "lage_de": "Sandbank südwestlich vom Cottonmouth Lake, Nordende westlich der abgebrannten Häuser am Ende der Straße",
+   "lage_en": "Sandbar southwest of Cottonmouth Lake, northern end west of the burned-down houses at the end of the road",
+   "hinweis_de": "Die Straße von Osten führt bis auf die Sandbank; die Figur liegt zwischen Trümmern neben einem Autowrack.",
+   "hinweis_en": "The road from the east leads onto the sandbar; the figure lies among debris next to a car wreck.",
+   "x": 700.5,
+   "y": 1603,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-057",
@@ -4536,12 +4536,12 @@
    "nr": 56,
    "name": "Flamingo 054",
    "untergruppe": "grassrivers-hamlet",
-   "lage_de": "Nördliche Gullet Marsh, treibende Deko-Flamingos am Schilf, einer liegt im Flachwasser",
-   "lage_en": "Northern Gullet Marsh, floating ornaments by the reeds, one lying in shallow water",
-   "x": 718.7,
-   "y": 1455,
+   "lage_de": "Nördliche Gullet Marsh, rund 400 m westlich vom Boone Speedway nahe den langen Nord-Süd-Kanälen, treibende Deko-Flamingos am Schilf; einer liegt im Flachwasser",
+   "lage_en": "Northern Gullet Marsh, about 400 m west of Boone Speedway near the long north-south channels, floating decorative flamingos by the reeds; one lies in the shallows",
+   "x": 741.5,
+   "y": 1440,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-058",
@@ -4549,14 +4549,14 @@
    "nr": 57,
    "name": "Flamingo 055",
    "untergruppe": "grassrivers-hamlet",
-   "lage_de": "Nördliche Gullet Marsh, auf einer Holzkiste bei den Deko-Flamingos",
-   "lage_en": "Northern Gullet Marsh, on a wooden crate near the ornaments",
+   "lage_de": "Nördliche Gullet Marsh, rund 400 m westlich vom Boone Speedway nahe den langen Nord-Süd-Kanälen, auf einer Holzkiste bei den Deko-Flamingos",
+   "lage_en": "Northern Gullet Marsh, about 400 m west of Boone Speedway near the long north-south channels, on a wooden crate by the decorative flamingos",
    "hinweis_de": "Die aufrecht stehenden haben Kokain.",
    "hinweis_en": "The upright ones contain cocaine.",
-   "x": 722,
-   "y": 1457,
+   "x": 743.5,
+   "y": 1441.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-059",
@@ -4581,10 +4581,10 @@
    "lage_en": "Watson Bay, Kingston Road in the north, east corner of the run-down house next to the house with Chip’s card",
    "hinweis_de": "Im Nachbarhaus liegt eine Sammelkarte; die Quellen nennen sie unterschiedlich (Chip’s Standard oder Delights Dancers).",
    "hinweis_en": "The house next door holds a collectible card; sources name it differently (Chip’s Standard or Delights Dancers).",
-   "x": 582,
-   "y": 1408,
+   "x": 593,
+   "y": 1400,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-061",
@@ -4592,12 +4592,12 @@
    "nr": 60,
    "name": "Flamingo 058",
    "untergruppe": "grassrivers-hamlet",
-   "lage_de": "Grassrivers, kleine Höhle an der Straße nördlich von Watson Bay, zwischen zwei kleinen Teichen",
-   "lage_en": "Grassrivers, small cave by the road north of Watson Bay, between two small ponds",
-   "x": 586,
-   "y": 1398,
+   "lage_de": "Grassrivers, rund 450 m nördlich von Watson Bay: kleine Höhle mit Wasser gleich nördlich der Querstraße nach Osten, zwischen zwei kleinen Teichen",
+   "lage_en": "Grassrivers, about 450 m north of Watson Bay: small water-filled cave just north of the side road heading east, between two small ponds",
+   "x": 611,
+   "y": 1340,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-062",
@@ -4620,10 +4620,10 @@
    "untergruppe": "grassrivers-hamlet",
    "lage_de": "Nördliches Hamlet, leeres Grundstück voller Müll mit Hütte, westlich vom Start des Hamlet BMX Stunt Run",
    "lage_en": "Northern Hamlet, empty lot full of trash with a shack, west of the Hamlet BMX Stunt Run start",
-   "x": 806,
-   "y": 1415,
+   "x": 813.5,
+   "y": 1411.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-064",
@@ -4631,14 +4631,14 @@
    "nr": 63,
    "name": "Flamingo 061",
    "untergruppe": "grassrivers-hamlet",
-   "lage_de": "Watson Bay, Vorgarten des weißen Hauses mit Fahnen am Balkon nördlich von Jim’s Mini Mart, Beet neben der Treppe",
-   "lage_en": "Watson Bay, front yard of the white house with flags on the balcony north of Jim’s Mini Mart, bed beside the steps",
-   "hinweis_de": "Annahme: Jim’s Mini Mart ist der Mini Mart in Watson Bay.",
-   "hinweis_en": "Assumption: Jim’s Mini Mart is the Mini Mart in Watson Bay.",
-   "x": 570,
-   "y": 1412,
+   "lage_de": "Watson Bay, Vorgarten des weißen Hauses mit Fahnen am Balkon an der Kreuzung, wo die Straße nach Norden zur Brücke abzweigt; Beet neben der Treppe",
+   "lage_en": "Watson Bay, front yard of the white house with flags on the balcony at the junction where the road branches north to the bridge; flower bed next to the stairs",
+   "hinweis_de": "Die Figur steht im Beet gleich neben der Treppe zur Haustür.",
+   "hinweis_en": "The figure stands in the flower bed right next to the stairs to the front door.",
+   "x": 585.5,
+   "y": 1404.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-065",
@@ -4648,10 +4648,10 @@
    "untergruppe": "grassrivers-hamlet",
    "lage_de": "Hamlet, östliches L-förmiges Haus einer Dreiergruppe westlich von Ramon’s Groceries",
    "lage_en": "Hamlet, eastern L-shaped house in a group of three west of Ramon’s Groceries",
-   "hinweis_de": "Ramon’s Groceries steht inzwischen in den Kartendaten, der Punkt sitzt knapp westlich davon.",
-   "hinweis_en": "Ramon’s Groceries is now in the map data; the pin sits just west of it.",
-   "x": 828.4,
-   "y": 1431.5,
+   "hinweis_de": "Die Dreiergruppe liegt an der Nordseite der Straße, rund 100 m westlich von Ramon’s Groceries.",
+   "hinweis_en": "The group of three houses lies on the north side of the street, about 100 m west of Ramon’s Groceries.",
+   "x": 821,
+   "y": 1430,
    "county": "vicedale",
    "genau": "nah"
   },
@@ -4661,14 +4661,14 @@
    "nr": 65,
    "name": "Flamingo 119",
    "untergruppe": "grassrivers-hamlet",
-   "lage_de": "Watson Bay, kleine Grube bei Baumwurzeln und einem Leitkegel hinter dem vernagelten Haus südöstlich von Globe Oil",
-   "lage_en": "Watson Bay, small pit by tree roots and a traffic cone behind the boarded up house southeast of Globe Oil",
-   "hinweis_de": "Globe Oil fehlt in den Kartendaten, nur der Ort ist sicher.",
-   "hinweis_en": "Globe Oil is missing from the map data, only the town is certain.",
-   "x": 590,
-   "y": 1425,
+   "lage_de": "Watson Bay, Ostrand südlich der Hauptstraße beim Platz mit den Verkehrsinseln: Grube mit Baumwurzeln hinter einem vernagelten Haus am Wasser",
+   "lage_en": "Watson Bay, eastern edge south of the main road by the square with traffic islands: pit with tree roots behind a boarded-up house at the water",
+   "hinweis_de": "Die Figur steht unten in der kleinen Grube zwischen den Baumwurzeln.",
+   "hinweis_en": "The figure stands down in the small pit between the tree roots.",
+   "x": 613,
+   "y": 1444,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-067",
@@ -4676,14 +4676,14 @@
    "nr": 66,
    "name": "Flamingo 120",
    "untergruppe": "grassrivers-hamlet",
-   "lage_de": "Watson Bay, Holzdeck am Ende einer schmalen Lücke zwischen zwei Häusern westlich von Pay ’n’ Spray",
-   "lage_en": "Watson Bay, wooden deck at the far end of a narrow gap between houses west of Pay ’n’ Spray",
-   "hinweis_de": "Der Pay ’n’ Spray von Watson Bay fehlt in den Kartendaten.",
-   "hinweis_en": "The Watson Bay Pay ’n’ Spray is missing from the map data.",
-   "x": 595,
-   "y": 1431,
+   "lage_de": "Watson Bay, Südwestecke an der Hafenschleife der Longship Drive: schmale Gasse zwischen zwei Häusern, Holzdeck am Ende",
+   "lage_en": "Watson Bay, southwest corner at the harbor loop of Longship Drive: narrow alley between two houses, wooden deck at the end",
+   "hinweis_de": "Geh durch die schmale Gasse zwischen den Häusern bis zum Holzdeck.",
+   "hinweis_en": "Walk through the narrow alley between the houses to the wooden deck.",
+   "x": 567,
+   "y": 1452,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-068",
@@ -4691,12 +4691,12 @@
    "nr": 67,
    "name": "Flamingo 121",
    "untergruppe": "grassrivers-hamlet",
-   "lage_de": "Watson Bay, erhöhte Veranda eines kleinen weißen Hauses an der Nordseite der Straße, neben Haustür und Geländer",
-   "lage_en": "Watson Bay, raised porch of a small white house on the north side of the road, by the front door and railing",
-   "x": 585,
-   "y": 1435,
+   "lage_de": "Watson Bay, Old Slipway Rd im Norden: erhöhte Veranda eines kleinen weißen Hauses an der Nordseite der Straße, neben Haustür und Geländer",
+   "lage_en": "Watson Bay, Old Slipway Rd in the north: raised porch of a small white house on the north side of the road, next to the front door and railing",
+   "x": 599,
+   "y": 1392.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-069",
@@ -4706,12 +4706,12 @@
    "untergruppe": "grassrivers-hamlet",
    "lage_de": "Sumpf westlich der Tortoise Head Power Plant, rosa Deko am Wasser am Nordende des sechsten Marschstreifens von Osten",
    "lage_en": "Marsh west of the Tortoise Head Power Plant, pink ornaments by the water at the north end of the sixth marsh strip from the east",
-   "hinweis_de": "Achte auf Alligatoren. Welcher Streifen der sechste ist, lässt sich aus den Kartendaten nicht ablesen.",
-   "hinweis_en": "Watch out for alligators. Which strip is the sixth cannot be read from the map data.",
-   "x": 894,
-   "y": 1490,
+   "hinweis_de": "Achte auf Alligatoren.",
+   "hinweis_en": "Watch out for alligators.",
+   "x": 895,
+   "y": 1487,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-070",
@@ -4734,14 +4734,14 @@
    "nr": 70,
    "name": "Flamingo 064",
    "untergruppe": "capri",
-   "lage_de": "Nordwestliches Capri am Wasser, hinter dem Grill",
-   "lage_en": "Northwestern Capri waterfront, behind the grill",
+   "lage_de": "Capri, Nordwesten: Spitze der Landzunge gleich nordwestlich der Zugbrücke, Garten am knallbunt bespritzten Haus, hinter dem Grill",
+   "lage_en": "Capri, northwest: tip of the spit just northwest of the drawbridge, yard of the brightly splattered house, behind the grill",
    "hinweis_de": "Die Figur steht hinter dem Grill. GTASide beschreibt den sechsten Capri-Flamingo als „Westseite des knallbunt gestrichenen Hauses westlich der LTD-Tankstelle“; vermutlich dieselbe Stelle.",
    "hinweis_en": "The figure stands behind the grill. GTASide describes the sixth Capri flamingo as “west side of the brightly painted house west of the LTD station”; probably the same spot.",
-   "x": 362,
-   "y": 1040,
+   "x": 365,
+   "y": 1032.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-072",
@@ -4764,14 +4764,14 @@
    "nr": 72,
    "name": "Flamingo 066",
    "untergruppe": "capri",
-   "lage_de": "Capri, Garten des blauen Hauses westlich von Volcano Coffee Co., mitten in einer großen Flamingo-Gruppe",
-   "lage_en": "Capri, garden of the blue house west of Volcano Coffee Co., in the middle of a large flamingo group",
-   "hinweis_de": "Volcano Coffee Co. fehlt in den Kartendaten. Der echte steht in der Mitte.",
-   "hinweis_en": "Volcano Coffee Co. is missing from the map data. The real one stands in the centre.",
-   "x": 400,
-   "y": 1076,
+   "lage_de": "Capri, Nordwesten an der Clovis Way: Rasen mit großer Flamingo-Gruppe südöstlich vom Teich, gleich nördlich des Hauses mit kleinem Pool",
+   "lage_en": "Capri, northwest on Clovis Way: lawn with a large flamingo group southeast of the pond, just north of the house with a small pool",
+   "hinweis_de": "Der echte steht in der Mitte der Gruppe.",
+   "hinweis_en": "The real one stands in the middle of the group.",
+   "x": 370.5,
+   "y": 1049.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-074",
@@ -4779,14 +4779,14 @@
    "nr": 73,
    "name": "Flamingo 067",
    "untergruppe": "capri",
-   "lage_de": "Capri, Reihe geschlossener Läden westlich der LTD-Tankstelle, vor dem Laden mit „Fine Art and Sculptures“",
-   "lage_en": "Capri, row of closed shops west of the LTD gas station, outside the shop with a Fine Art and Sculptures sign",
-   "hinweis_de": "Die LTD-Tankstelle in Capri fehlt in den Kartendaten.",
-   "hinweis_en": "The Capri LTD gas station is missing from the map data.",
-   "x": 410,
-   "y": 1100,
+   "lage_de": "Capri, Nordrand: Ladenzeile an der Nordseite der Hauptstraße gleich östlich der Zugbrücke, zwischen Blumentöpfen vor dem Schaufenster",
+   "lage_en": "Capri, northern edge: row of shops on the north side of the main road just east of the drawbridge, between flower pots in front of the shop window",
+   "hinweis_de": "Die Figur steht zwischen den Blumentöpfen vor dem Laden mit dem Schild „Big Sale“.",
+   "hinweis_en": "The figure stands between the flower pots in front of the shop with the “Big Sale” sign.",
+   "x": 378.5,
+   "y": 1035.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-075",
@@ -4794,12 +4794,12 @@
    "nr": 74,
    "name": "Flamingo 068",
    "untergruppe": "capri",
-   "lage_de": "Capri, felsiger Boden an einem Betonpfeiler unter der Nordostecke der Brücke westlich der LTD-Tankstelle",
-   "lage_en": "Capri, rocky ground by a concrete support under the northeast corner of the bridge west of the LTD gas station",
-   "x": 404,
-   "y": 1108,
+   "lage_de": "Capri, Nordrand: felsiger Boden an einem Betonpfeiler unter der Nordostecke der Zugbrücke",
+   "lage_en": "Capri, northern edge: rocky ground at a concrete pillar under the northeast corner of the drawbridge",
+   "x": 371,
+   "y": 1035,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-076",
@@ -4822,10 +4822,10 @@
    "nr": 76,
    "name": "Flamingo 070",
    "untergruppe": "buckskin-swamp",
-   "lage_de": "Buckskin Swamp, altes Boot neben einem Zelt am Sumpf-Zeltplatz nordöstlich vom Kowaachobee Cafe & Bar",
-   "lage_en": "Buckskin Swamp, old boat beside a tent at the marsh campsite northeast of Kowaachobee Cafe & Bar",
-   "x": 712,
-   "y": 970,
+   "lage_de": "Buckskin Swamp, altes Boot neben einem Zelt am verwüsteten Zeltplatz an der Nordwestspitze der Insel, rund 200 m nördlich vom Kowaachobee Cafe & Bar",
+   "lage_en": "Buckskin Swamp, old boat next to a tent at the wrecked campsite on the island’s northwest tip, about 200 m north of the Kowaachobee Cafe & Bar",
+   "x": 703.5,
+   "y": 959.5,
    "county": "kelly",
    "genau": "nah"
   },
@@ -4867,12 +4867,12 @@
    "untergruppe": "port-gellhorn",
    "lage_de": "Port Gellhorn, Wohnwagenpark östlich vom La Cascara Motel, an der kleinen weißen Hütte, die der Bahnbrücke am nächsten steht",
    "lage_en": "Port Gellhorn, trailer park east of the La Cascara Motel, at the small white shack closest to the rail bridge",
-   "hinweis_de": "Trailer Park, Autokino und Flohmarkt liegen dicht beieinander; eine der zwölf Port-Gellhorn-Stellen ist wahrscheinlich doppelt.",
-   "hinweis_en": "Trailer park, drive-in and flea market are close together; one of the twelve Port Gellhorn spots is probably a duplicate.",
-   "x": 403.4,
-   "y": 693.5,
+   "hinweis_de": "Wohnwagenpark und Autokino sind zwei getrennte Fundorte, rund 350 m voneinander entfernt.",
+   "hinweis_en": "The trailer park and the drive-in are two separate spots, about 350 m apart.",
+   "x": 407.2,
+   "y": 695.9,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-081",
@@ -4884,10 +4884,10 @@
    "lage_en": "Westernmost houses of Port Gellhorn, Ignatius Rd, in the empty blue pool across from the house with balloons",
    "hinweis_de": "Gegenüber dem Haus mit Luftballon-Deko am Westrand.",
    "hinweis_en": "Opposite the balloon-decorated home on the western edge.",
-   "x": 412,
-   "y": 700,
+   "x": 387,
+   "y": 716.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-082",
@@ -4897,12 +4897,12 @@
    "untergruppe": "port-gellhorn",
    "lage_de": "Port Gellhorn, altes Autokino mit Flohmarkt, langes Gebäude in der Mitte der Ostseite, hinter einer blauen Plane",
    "lage_en": "Port Gellhorn, old drive-in with flea market, long building in the middle of the east side, behind a blue tarp",
-   "hinweis_de": "Trailer Park, Autokino und Flohmarkt liegen dicht beieinander; eine der zwölf Port-Gellhorn-Stellen ist wahrscheinlich doppelt.",
-   "hinweis_en": "Trailer park, drive-in and flea market are close together; one of the twelve Port Gellhorn spots is probably a duplicate.",
-   "x": 430.1,
-   "y": 690,
+   "hinweis_de": "Autokino und Wohnwagenpark am Westufer sind zwei getrennte Fundorte, rund 350 m voneinander entfernt.",
+   "hinweis_en": "The drive-in and the trailer park on the west shore are two separate spots, about 350 m apart.",
+   "x": 440.8,
+   "y": 682.3,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-083",
@@ -4912,10 +4912,10 @@
    "untergruppe": "port-gellhorn",
    "lage_de": "Port Gellhorn, Tanglewood Ln, vor dem lila geschmückten Wohnwagen westlich von Dunk’s Trailer, zwischen den Pflanzen",
    "lage_en": "Port Gellhorn, Tanglewood Ln, in front of the decorated purple trailer west of Dunk’s Trailer, among the plants",
-   "x": 435.3,
-   "y": 719.3,
+   "x": 431.8,
+   "y": 717.5,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-084",
@@ -4925,10 +4925,10 @@
    "untergruppe": "port-gellhorn",
    "lage_de": "Port Gellhorn, Ecke des kleinen grünen Bungalows nördlich von Moses’ Werkstatt (Watkins Auto Parts) und Burnout Scooters",
    "lage_en": "Port Gellhorn, corner of the small green bungalow north of Moses’ shop (Watkins Auto Parts) and Burnout Scooters",
-   "x": 437,
-   "y": 748,
+   "x": 436,
+   "y": 752.5,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-085",
@@ -4938,12 +4938,10 @@
    "untergruppe": "port-gellhorn",
    "lage_de": "Port Gellhorn, Orchard Ave, blassrosa Haus nordwestlich von Dirt Merchants, rechts neben der Haustür",
    "lage_en": "Port Gellhorn, Orchard Ave, pale pink house northwest of Dirt Merchants, right of the front door",
-   "hinweis_de": "Dirt Merchants fehlt in den Kartendaten.",
-   "hinweis_en": "Dirt Merchants is missing from the map data.",
-   "x": 428,
-   "y": 735,
+   "x": 437.4,
+   "y": 807.6,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-086",
@@ -4966,14 +4964,14 @@
    "nr": 86,
    "name": "Flamingo 081",
    "untergruppe": "port-gellhorn",
-   "lage_de": "Kleine Müllinsel südwestlich von Draper Island, westlich der Stadt, oben auf dem Müllberg unter einem umgekippten Kühlschrank",
-   "lage_en": "Small garbage island southwest of Draper Island, west of town, on top of the garbage mound under a toppled fridge",
+   "lage_de": "Müllinsel mit Serpentinenstraße in der Draper Bay südwestlich von Draper Island, oben auf dem Müllberg in der Inselmitte unter einem umgekippten Kühlschrank",
+   "lage_en": "Landfill island with a winding road in Draper Bay southwest of Draper Island, on top of the trash mound in the middle of the island under a toppled fridge",
    "hinweis_de": "Den Müllberg hochklettern.",
    "hinweis_en": "Climb the rubbish heap.",
-   "x": 382,
-   "y": 713,
+   "x": 272.7,
+   "y": 658,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-089",
@@ -4983,10 +4981,10 @@
    "untergruppe": "port-gellhorn",
    "lage_de": "Nordöstlicher Rand von Port Gellhorn an der Grenze zum Manifest Canyon, Schlammbank im Saputka River beim Schilf, mit Deko-Flamingos",
    "lage_en": "Northeastern edge of Port Gellhorn at the Manifest Canyon border, mud bank in the Saputka River by the reeds, with decoys",
-   "x": 466,
-   "y": 628,
+   "x": 504,
+   "y": 600,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-090",
@@ -4994,12 +4992,12 @@
    "nr": 88,
    "name": "Flamingo 083",
    "untergruppe": "ambrosia-belville",
-   "lage_de": "Südliches Ambrosia hinter dem Bahnhof, Westkante der Betonplatte unter der Bahnbrücke am Wasser",
-   "lage_en": "Southern Ambrosia past the train yard, western edge of the concrete slab under the railway bridge by the water",
-   "x": 843,
-   "y": 721,
+   "lage_de": "Südrand von Ambrosia unterhalb der Zuckerfabrik Allied Crystal, Betonplatte am Kanal gleich westlich der Brücke der Schnellstraße",
+   "lage_en": "Southern edge of Ambrosia below the Allied Crystal sugar mill, concrete slab by the canal just west of the highway bridge",
+   "x": 803.4,
+   "y": 794.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-091",
@@ -5007,14 +5005,12 @@
    "nr": 89,
    "name": "Flamingo 084",
    "untergruppe": "ambrosia-belville",
-   "lage_de": "Ambrosia, Ecke eines blauen Farmhauses östlich der Top-Fun-Drones-Station, am Maschendrahtzaun",
-   "lage_en": "Ambrosia, corner of a blue farmhouse east of the Top Fun Drones stop, by a wire fence",
-   "hinweis_de": "Die Drohnen-Station fehlt in den Kartendaten.",
-   "hinweis_en": "The drone stop is missing from the map data.",
-   "x": 830,
-   "y": 690,
+   "lage_de": "Felder südöstlich von Ambrosia östlich der Bahnlinie, Ecke eines blauen Farmhauses an der Ringzufahrt neben der großen Scheune, am Maschendrahtzaun",
+   "lage_en": "Fields southeast of Ambrosia east of the railway, corner of a blue farmhouse on the loop driveway next to the large barn, by the chain-link fence",
+   "x": 862,
+   "y": 754.3,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-092",
@@ -5022,12 +5018,12 @@
    "nr": 90,
    "name": "Flamingo 085",
    "untergruppe": "ambrosia-belville",
-   "lage_de": "Mit Flaggen geschmückte Markthalle westlich von The Thirsty Wolf, auf einer Standtheke",
-   "lage_en": "Flag-decorated indoor market west of The Thirsty Wolf, on a stall counter",
-   "x": 880,
-   "y": 698,
+   "lage_de": "Ambrosia, mit Flaggen geschmückte Markthalle gleich nördlich von Ambrosia Station zwischen den beiden Kanälen, westlich von The Thirsty Wolf, auf einer Standtheke",
+   "lage_en": "Ambrosia, flag-decorated market hall just north of Ambrosia Station between the two canals, west of The Thirsty Wolf, on a stall counter",
+   "x": 856.5,
+   "y": 710,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-093",
@@ -5039,10 +5035,10 @@
    "lage_en": "Front corner of a porch beside a garage with a Buddy Krever flag, southeast of Captain Starlings",
    "hinweis_de": "Captain Starlings ist der Friseur an der US-35; das Haus mit der Flagge steht südöstlich davon.",
    "hinweis_en": "Captain Starlings is the barber shop on US-35; the house with the flag is southeast of it.",
-   "x": 815,
-   "y": 656.5,
+   "x": 821.5,
+   "y": 658,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-094",
@@ -5052,10 +5048,10 @@
    "untergruppe": "ambrosia-belville",
    "lage_de": "Ambrosia, Vordertreppe eines Hauses gegenüber dem Rundbogenbau der Biker, südlich von Biff’s Gun Supply",
    "lage_en": "Ambrosia, front steps of a house opposite the arched biker building, south of Biff’s Gun Supply",
-   "x": 760,
-   "y": 673,
+   "x": 757.9,
+   "y": 686.8,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-095",
@@ -5065,10 +5061,10 @@
    "untergruppe": "ambrosia-belville",
    "lage_de": "Ambrosia, Rasen vor den grünen Reihenhäusern an der Ostseite der gebogenen Straße, südwestlich von Biff’s",
    "lage_en": "Ambrosia, front lawn of the green townhouses on the east side of the curved street, southwest of Biff’s",
-   "x": 752,
-   "y": 671,
+   "x": 745.8,
+   "y": 672.9,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-096",
@@ -5078,10 +5074,10 @@
    "untergruppe": "ambrosia-belville",
    "lage_de": "Belville, Garten hinter einem Haus südlich der Druthers State Bank, am weißen Zaun",
    "lage_en": "Belville, rear garden south of Druthers State Bank, beside a white fence",
-   "x": 953,
-   "y": 820,
+   "x": 951.2,
+   "y": 820.9,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-097",
@@ -5091,10 +5087,10 @@
    "untergruppe": "ambrosia-belville",
    "lage_de": "Belville, großer Rasen eines Anwesens nördlich von Empowered, zwischen Pilzen und Flamingos",
    "lage_en": "Belville, broad lawn of a large house north of Empowered, among mushrooms and flamingos",
-   "x": 962,
-   "y": 792,
+   "x": 963.5,
+   "y": 792.5,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-098",
@@ -5102,14 +5098,14 @@
    "nr": 96,
    "name": "Flamingo 091",
    "untergruppe": "waning-sands",
-   "lage_de": "Südlich von Waning Sands an der Küste, in der Garage hinter dem geparkten Auto",
-   "lage_en": "South of Waning Sands on the coast, inside the garage behind the parked car",
+   "lage_de": "Südende der Nehrung östlich von Waning Sands, Haus gleich südlich der Anlage mit Innenhof, in der Garage hinter dem geparkten Auto",
+   "lage_en": "Southern end of the barrier island east of Waning Sands, house just south of the courtyard complex, in the garage behind the parked car",
    "hinweis_de": "An der Rückwand der Garage, hinter dem geparkten Auto. Laut GTASide liegt in derselben Garage eine Sammelkarte; welches rosa Haus das ist, ist strittig.",
    "hinweis_en": "On the back wall of the garage, behind the parked car. GTASide says a trading card lies in the same garage; which pink house it is remains disputed.",
-   "x": 1140,
-   "y": 706,
+   "x": 1179.5,
+   "y": 740.3,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-099",
@@ -5119,10 +5115,10 @@
    "untergruppe": "waning-sands",
    "lage_de": "Waning Sands, schlammiges Flussufer südlich des großen Wohnviertels, am Schilf",
    "lage_en": "Waning Sands, muddy riverbank south of the large neighbourhood, by the reeds",
-   "x": 1100,
-   "y": 725,
+   "x": 1104.5,
+   "y": 761,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-100",
@@ -5132,10 +5128,10 @@
    "untergruppe": "waning-sands",
    "lage_de": "Waning Sands, Rand eines abgedeckten Pools im Garten, südwestlich vom Teich des Viertels",
    "lage_en": "Waning Sands, edge of a covered pool in a rear garden, southwest of the neighbourhood pond",
-   "x": 1072,
-   "y": 692,
+   "x": 1096,
+   "y": 747.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-101",
@@ -5145,10 +5141,10 @@
    "untergruppe": "waning-sands",
    "lage_de": "Waning Sands, gleiches Pool-Grundstück, an der Rückmauer bei Vogelbad und Beet",
    "lage_en": "Waning Sands, same pool property, by the rear wall beside a birdbath and planted border",
-   "x": 1074,
-   "y": 693,
+   "x": 1095,
+   "y": 749.3,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-102",
@@ -5156,12 +5152,12 @@
    "nr": 100,
    "name": "Flamingo 095",
    "untergruppe": "waning-sands",
-   "lage_de": "Waning Sands, Vorgarten in der Mitte der östlichen Häuserreihe, südöstlich von Alpha Sports",
-   "lage_en": "Waning Sands, front garden midway along the eastern row of houses, southeast of Alpha Sports",
-   "x": 1124,
-   "y": 664,
+   "lage_de": "Waning Sands, Vorgarten etwa in der Mitte der östlichen Reihenhauszeile westlich der Schnellstraße",
+   "lage_en": "Waning Sands, front yard roughly in the middle of the eastern row of townhouses west of the highway",
+   "x": 1107.3,
+   "y": 707.3,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-103",
@@ -5169,12 +5165,12 @@
    "nr": 101,
    "name": "Flamingo 096",
    "untergruppe": "waning-sands",
-   "lage_de": "Waning Sands, rosa Blütenbüsche hinter dem rosa Haus an der Küste, bei zwei Gartenstühlen",
-   "lage_en": "Waning Sands, pink flower bushes behind the pink coastal house, beside two garden chairs",
-   "x": 1144,
-   "y": 690,
+   "lage_de": "Südende der Nehrung östlich von Waning Sands, rosa Blütenbüsche hinter dem rosa Haus am Strand östlich der Anlage mit Innenhof, bei zwei Gartenstühlen",
+   "lage_en": "Southern end of the barrier island east of Waning Sands, pink flowering bushes behind the pink house by the beach east of the courtyard complex, near two garden chairs",
+   "x": 1186.6,
+   "y": 737.7,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-104",
@@ -5202,7 +5198,7 @@
    "x": 559.1,
    "y": 271.6,
    "county": "lummox",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-106",
@@ -5215,7 +5211,7 @@
    "x": 561,
    "y": 273,
    "county": "lummox",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-107",
@@ -5223,14 +5219,14 @@
    "nr": 105,
    "name": "Flamingo 100",
    "untergruppe": "lummox-county",
-   "lage_de": "Featherstone Islands, Weststrand westlich der gestrandeten Container, zwischen Deko am Wasser",
-   "lage_en": "Featherstone Islands, western beach west of the stranded containers, among ornaments by the water",
+   "lage_de": "Featherstone Islands, Nordstrand der östlichen Insel gleich westlich vom Wrack der Meerwunder, zwischen Deko am Wasser",
+   "lage_en": "Featherstone Islands, north beach of the eastern island just west of the Meerwunder wreck, among decorations at the water",
    "hinweis_de": "Den stehenden zerstören.",
    "hinweis_en": "Destroy the standing one.",
-   "x": 543,
-   "y": 282,
+   "x": 551.6,
+   "y": 272.6,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-108",
@@ -5238,12 +5234,12 @@
    "nr": 106,
    "name": "Flamingo 101",
    "untergruppe": "lummox-county",
-   "lage_de": "Featherstone Islands, gleiche Stranddeko im Westen, stehender Flamingo an der Wasserlinie bei Holzpfählen",
-   "lage_en": "Featherstone Islands, same western beach group, standing flamingo at the waterline near wooden posts",
-   "x": 541,
-   "y": 284,
+   "lage_de": "Featherstone Islands, dieselbe Stranddeko westlich vom Wrack der Meerwunder, stehender Flamingo an der Wasserlinie bei Holzpfählen",
+   "lage_en": "Featherstone Islands, same beach decorations west of the Meerwunder wreck, standing flamingo at the waterline by wooden posts",
+   "x": 550,
+   "y": 274.2,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-109",
@@ -5251,12 +5247,12 @@
    "nr": 107,
    "name": "Flamingo 102",
    "untergruppe": "lummox-county",
-   "lage_de": "Featherstone Islands, Nordinsel, nördlichster Strand",
-   "lage_en": "Featherstone Islands, northern island, northernmost beach",
-   "x": 532,
-   "y": 233,
+   "lage_de": "Featherstone Islands, Nordostspitze der langen Sandbank, die von der Nordinsel nach Nordosten zieht, am zerfransten Südrand kurz vor der Spitze",
+   "lage_en": "Featherstone Islands, northeastern tip of the long sandbar running northeast from the north island, on the ragged southern edge just before the tip",
+   "x": 664.2,
+   "y": 138.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-110",
@@ -5266,10 +5262,10 @@
    "untergruppe": "lummox-county",
    "lage_de": "Featherstone Islands, Nordinsel, Südostufer an einer geschützten Bucht",
    "lage_en": "Featherstone Islands, northern island, southeast shoreline around a sheltered inlet",
-   "x": 536,
-   "y": 256,
+   "x": 540.6,
+   "y": 247.8,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-111",
@@ -5279,10 +5275,10 @@
    "untergruppe": "lummox-county",
    "lage_de": "Featherstone Islands, Nordinsel, Südstrand",
    "lage_en": "Featherstone Islands, northern island, southern beach",
-   "x": 518.3,
-   "y": 257,
+   "x": 544,
+   "y": 258.6,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-112",
@@ -5292,10 +5288,10 @@
    "untergruppe": "lummox-county",
    "lage_de": "Richard Barebone State Park, Wrack am Ostufer, Felsen gleich nördlich vom Rumpf",
    "lage_en": "Richard Barebone State Park, wreck on the eastern shore, rock just north of the hull",
-   "x": 1090,
-   "y": 493,
+   "x": 1095,
+   "y": 487.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-113",
@@ -5305,10 +5301,10 @@
    "untergruppe": "lummox-county",
    "lage_de": "Richard Barebone State Park, im offenen Rumpf desselben Wracks zwischen den Holzspanten",
    "lage_en": "Richard Barebone State Park, between the wooden ribs inside the exposed hull of the same wreck",
-   "x": 1090,
-   "y": 496,
+   "x": 1095.3,
+   "y": 489.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-114",
@@ -5333,10 +5329,10 @@
    "untergruppe": "lummox-county",
    "lage_de": "Grayson, neben der Veranda eines verwitterten Holzhauses nordöstlich der Ledford Motorcycle Workshop",
    "lage_en": "Grayson, beside the porch of a weathered wooden house northeast of Ledford Motorcycle Workshop",
-   "x": 548,
-   "y": 424,
+   "x": 538,
+   "y": 385.6,
    "county": "lummox",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-116",
@@ -5344,14 +5340,12 @@
    "nr": 114,
    "name": "Flamingo 112",
    "untergruppe": "lummox-county",
-   "lage_de": "Moreau, flacher Fels am Nordufer nordöstlich der 24/7-Tankstelle, bei weggeworfenen Geräten",
-   "lage_en": "Moreau, flat rock on the north bank northeast of the 24/7 gas station, beside discarded appliances",
-   "hinweis_de": "Die 24/7-Tankstelle in Moreau fehlt in den Kartendaten.",
-   "hinweis_en": "The Moreau 24/7 gas station is missing from the map data.",
-   "x": 760,
-   "y": 291,
+   "lage_de": "Bach südlich der Bahnlinie östlich der Straßenbrücke südlich vom Mount Lummox, flacher Fels am Nordufer bei weggeworfenen Geräten",
+   "lage_en": "Creek south of the railway east of the road bridge south of Mount Lummox, flat rock on the north bank near discarded appliances",
+   "x": 707,
+   "y": 335.8,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-117",
@@ -5359,12 +5353,12 @@
    "nr": 115,
    "name": "Flamingo 113",
    "untergruppe": "lummox-county",
-   "lage_de": "Moreau, an einer Feuerstelle mit Stühlen und Betonblöcken nordwestlich der Zugwaggons",
-   "lage_en": "Moreau, beside a fire pit with chairs and concrete blocks northwest of the train carriages",
-   "x": 745,
-   "y": 295,
+   "lage_de": "Zwischen Bahnlinie und Bach gleich östlich der Straßenbrücke südlich vom Mount Lummox, Feuerstelle mit Stühlen und Betonblöcken",
+   "lage_en": "Between the railway and the creek just east of the road bridge south of Mount Lummox, fire pit with chairs and concrete blocks",
+   "x": 703.5,
+   "y": 335.2,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-118",
@@ -5372,12 +5366,12 @@
    "nr": 116,
    "name": "Flamingo 114",
    "untergruppe": "lummox-county",
-   "lage_de": "Moreau, Deko auf dem Steinstrand hinter der Rangerstation, östlich vom Buck Creek Country Store",
-   "lage_en": "Moreau, ornaments on the stony beach beyond the ranger station, east of Buck Creek Country Store",
-   "x": 784.3,
-   "y": 279.7,
+   "lage_de": "Steinstrand an der Nordküste östlich vom Moreau Pass State Park, nördlich der Uferstraße, Deko am Wasser",
+   "lage_en": "Rocky beach on the north coast east of Moreau Pass State Park, north of the shore road, decorations by the water",
+   "x": 834.5,
+   "y": 273,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-119",
@@ -5385,12 +5379,12 @@
    "nr": 117,
    "name": "Flamingo 115",
    "untergruppe": "lummox-county",
-   "lage_de": "Saint Attaway Islands, Südinsel, gleich im Eingang der Höhle an der Westseite",
-   "lage_en": "Saint Attaway Islands, southern island, just inside the entrance of the west-side cave",
-   "x": 768,
-   "y": 238,
+   "lage_de": "Saint Attaway Islands, schmale Südostinsel, gleich im Eingang der Höhle an der Westseite beim südlichen Sandfleck",
+   "lage_en": "Saint Attaway Islands, narrow southeastern island, right at the entrance of the cave on the west side by the southern sand patch",
+   "x": 783.5,
+   "y": 242.3,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-120",
@@ -5398,12 +5392,12 @@
    "nr": 118,
    "name": "Flamingo 116",
    "untergruppe": "lummox-county",
-   "lage_de": "Saint Attaway Islands, dieselbe Höhle weiter hinten unter einem Haufen Plastikvögel",
-   "lage_en": "Saint Attaway Islands, same cave further in, beneath a pile of plastic birds",
-   "x": 770,
-   "y": 239,
+   "lage_de": "Saint Attaway Islands, Südostinsel, dieselbe Höhle weiter hinten unter einem Haufen Plastikvögel",
+   "lage_en": "Saint Attaway Islands, southeastern island, same cave further in under a pile of plastic birds",
+   "x": 785.4,
+   "y": 241.6,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-flamingos-121",
@@ -5413,10 +5407,10 @@
    "untergruppe": "lummox-county",
    "lage_de": "Nordwestlich von Bonanza, Felsen am Pier gegenüber dem Raubüberfall-Ort",
    "lage_en": "Northwest of Bonanza, pier rocks opposite the robbery location",
-   "x": 686,
-   "y": 236,
+   "x": 680.6,
+   "y": 226,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-122",
@@ -5424,12 +5418,12 @@
    "nr": 120,
    "name": "Flamingo 118",
    "untergruppe": "lummox-county",
-   "lage_de": "Kleines Inselchen südwestlich von Bonanza, Westspitze abseits vom großen Deko-Haufen",
-   "lage_en": "Small islet southwest of Bonanza, western tip away from the main ornament pile",
-   "x": 662,
-   "y": 262,
+   "lage_de": "Kleines Inselchen vor der Westküste östlich der Featherstone Islands, westsüdwestlich von Bonanza, Westspitze abseits vom großen Deko-Haufen",
+   "lage_en": "Small islet off the west coast east of the Featherstone Islands, west-southwest of Bonanza, western tip away from the big pile of decorations",
+   "x": 616.1,
+   "y": 279,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-123",
@@ -5437,12 +5431,12 @@
    "nr": 121,
    "name": "Flamingo 105",
    "untergruppe": "leonard-county",
-   "lage_de": "Kleine runde Insel am Nordufer des Lake Leonida, bei einem umgedrehten Boot und Brennholz",
-   "lage_en": "Small round island near the north shore of Lake Leonida, beside an overturned boat and firewood",
-   "x": 846,
-   "y": 576,
+   "lage_de": "Kleine runde Insel im Nordteil des Lake Leonida, östlich der langen schmalen Landzunge, bei einem umgedrehten Boot und Brennholz",
+   "lage_en": "Small round island in the northern part of Lake Leonida, east of the long narrow spit, near an upturned boat and firewood",
+   "x": 886,
+   "y": 577,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-124",
@@ -5452,10 +5446,10 @@
    "untergruppe": "leonard-county",
    "lage_de": "Little Hardin Island, kleine Felsmulde südlich des nördlichen Leuchtturms",
    "lage_en": "Little Hardin Island, small hollow in the rocks south of the northern lighthouse",
-   "x": 1162,
-   "y": 462,
+   "x": 1159.8,
+   "y": 475.6,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-flamingos-125",
@@ -5465,10 +5459,10 @@
    "untergruppe": "leonard-county",
    "lage_de": "Little Hardin Island, Felswand am Wasser in der nächsten Mulde nördlich davon",
    "lage_en": "Little Hardin Island, rock wall near the water in the next hollow to the north",
-   "x": 1162,
-   "y": 458,
+   "x": 1160.4,
+   "y": 473.6,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-karten-001",
@@ -11794,8 +11788,8 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "Port Gellhorn, Trailerpark nordwestlich von Dunk’s Trailer, offener Wohnwagen in der Mitte, Schlafzimmer",
    "lage_en": "Port Gellhorn, trailer park northwest of Dunk’s Trailer, open trailer in the middle, bedroom",
-   "x": 402,
-   "y": 692.8,
+   "x": 402.2,
+   "y": 693,
    "county": "kelly",
    "genau": "nah"
   },
@@ -14146,8 +14140,8 @@
    "lage_en": "Wooden dock next to the lookout tower in the middle of Buckskin Swamp",
    "hinweis_de": "Am schnellsten mit dem Airboat. Im Sumpf lauern Alligatoren. Zählt einzeln für Jason.",
    "hinweis_en": "Fastest by airboat. Watch out for alligators. Counts separately for Jason.",
-   "x": 702.7,
-   "y": 951.1,
+   "x": 703.2,
+   "y": 950.7,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -14274,8 +14268,8 @@
    "lage_en": "Wooden dock next to the lookout tower in the middle of Buckskin Swamp",
    "hinweis_de": "Am schnellsten mit dem Airboat. Im Sumpf lauern Alligatoren. Zählt einzeln für Lucia.",
    "hinweis_en": "Fastest by airboat. Watch out for alligators. Counts separately for Lucia.",
-   "x": 702.4,
-   "y": 948.8,
+   "x": 702.9,
+   "y": 949.2,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -17333,8 +17327,8 @@
    "lage_en": "Western Port Gellhorn, Bastion Street at Gellhorn Avenue, on a tow truck",
    "hinweis_de": "Neongelber Pick-up, der gerade abgeschleppt wird. Bist du schnell, koppelst du ihn ab; sonst den Abschleppwagen verfolgen und stoppen. Moses zahlt 1.850 $.",
    "hinweis_en": "Neon yellow pickup being towed away. If you are quick you can unhook it; otherwise chase the tow truck and stop it. Moses pays $1,850.",
-   "x": 403.5,
-   "y": 692,
+   "x": 403.7,
+   "y": 692.4,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -17349,8 +17343,8 @@
    "lage_en": "Southern Port Gellhorn, Orchard Avenue south of Moses’ shop, beside a bungalow with a dog",
    "hinweis_de": "Sobald du den Wagen nimmst, stürmt der Besitzer mit einer Schrotflinte aus dem Haus. Moses zahlt 1.400 $.",
    "hinweis_en": "As soon as you take the car, the owner storms out with a shotgun. Moses pays $1,400.",
-   "x": 438.3,
-   "y": 806.5,
+   "x": 438.4,
+   "y": 806.4,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -17792,7 +17786,7 @@
    "hinweis_de": "Alarmgesicherte Garage. Die Guides streuen: VGC nennt eine Villa im Nordwesten von Capri, Push Square und keengamer auch die Halle von Status Auto Imports.",
    "hinweis_en": "Alarmed garage. Guides vary: VGC names a mansion in northwestern Capri, Push Square and keengamer also the Status Auto Imports showroom.",
    "x": 1151,
-   "y": 954,
+   "y": 954.3,
    "county": "vicedale",
    "genau": "ungefaehr",
    "ab_kapitel": 3
@@ -17999,8 +17993,8 @@
    "lage_en": "Car park behind the Dalton Island Club, opposite Spa Spendido",
    "hinweis_de": "Letztes Auto, Randy ruft erst an, wenn alles andere und ¡Dale Mamba! erledigt sind. Fähre ab dem Terminal auf Waxman Island, Randy schickt ein Foto, mit WAiNK das richtige Auto finden (grün, ein Wachmann daneben, Südwestseite). Mit dem Auto zurück auf die Fähre, auf dem Festland wartet die Polizei (drei Sterne). Abgabe in der Bayside Drive Garage (eigener Punkt).",
    "hinweis_en": "Final car; Randy only calls once everything else and ¡Dale Mamba! are done. Ferry from the Waxman Island terminal; Randy sends a photo, use WAiNK to find the right car (green, a guard beside it, southwest side). Take it back on the ferry; police wait on the mainland (three stars). Deliver it to Bayside Drive Garage (separate marker).",
-   "x": 1300.2,
-   "y": 1217.5,
+   "x": 1299.5,
+   "y": 1217.3,
    "county": "vicedale",
    "genau": "ungefaehr",
    "ab_kapitel": 4
@@ -18096,8 +18090,8 @@
    "lage_en": "Western villa on Starfish Island",
    "hinweis_de": "In den Garagen stehen je nach Besuch Vitello, Windsor Drop und Baller ST-D. Erst die Wache ausschalten, dann das Garagenschloss.",
    "hinweis_en": "Depending on the visit the garages hold the Vitello, Windsor Drop and Baller ST-D. Deal with the guard first, then the garage lock.",
-   "x": 1162,
-   "y": 1046,
+   "x": 1162.1,
+   "y": 1045.3,
    "county": "vicedale",
    "genau": "ungefaehr",
    "ab_kapitel": 3
@@ -18339,8 +18333,8 @@
    "lage_en": "Cane toad, nutria and Nile monitor in west and east Buckskin Swamp and in Pelican Valley",
    "hinweis_de": "Ein weiteres Suchgebiet liegt im Pelican Valley (Mariana County).",
    "hinweis_en": "Another search area is in Pelican Valley (Mariana County).",
-   "x": 703.9,
-   "y": 948.1,
+   "x": 703.7,
+   "y": 947.9,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -18548,7 +18542,7 @@
    "lage_en": "Small wooded island just north of Kirk’s “Kk” marker in the middle of the search circle, Gullet Marsh in Pelican Valley",
    "hinweis_de": "Auf Rauch an den Stämmen achten, im Fokus leuchten die Puppen gelb. Ein Luftkissenboot von Thorpe Adventures hilft.",
    "hinweis_en": "Watch for smoke at the trunks; in Focus mode the effigies glow yellow. An airboat from Thorpe Adventures helps.",
-   "x": 720.3,
+   "x": 720,
    "y": 1455,
    "county": "mariana",
    "genau": "ungefaehr",
@@ -18746,8 +18740,8 @@
    "lage_en": "Garage of the southernmost villa at the end of Palladia Lane, Peacock Estates; jump the gate, open the garage door",
    "hinweis_de": "Getunter Zorrusso mit kugelsicheren Reifen, Scheiben und Karosserie gehen aber kaputt. Du brauchst den Key Cloner (Kapitel 3), wegen des Advanced Trackers registrierst du ihn erst, wenn Randy die Zusatzleistung beim Pay ’n’ Spray freigeschaltet hat. Registrierung laut zwei Guides 87.400 $.",
    "hinweis_en": "Tuned Zorrusso with bulletproof tyres, but windows and body still break. You need the Key Cloner (chapter 3), and because of its Advanced Tracker you can only register it once Randy has unlocked that service at the Pay ’n’ Spray. Two guides put registration at $87,400.",
-   "x": 977.7,
-   "y": 1373.2,
+   "x": 977,
+   "y": 1373,
    "county": "vicedale",
    "genau": "ungefaehr",
    "ab_kapitel": 3
@@ -19161,8 +19155,8 @@
    "lage_en": "Waning Sands, on the barrier island east of Coral Wharf Hotel & Marina between the coast road and the beach: large estate just south of the square building complex; the car is inside the pink garage with flamingo artwork",
    "hinweis_de": "’59 Albany Devanity mit eigener Lackierung in Zuckerwatte-Rosa. Der Wagen ist verschlossen und hat eine Alarmanlage und einen Standard-Tracker; registrieren kannst du ihn beim Pay ’n’ Spray für 21.750 $.",
    "hinweis_en": "’59 Albany Devanity with a stylish cotton candy pink finish. The car is locked, alarmed and has a standard tracker; you can register it at a Pay ’n’ Spray for $21,750.",
-   "x": 1178.5,
-   "y": 741,
+   "x": 1178.2,
+   "y": 741.2,
    "county": "leonard",
    "genau": "nah"
   },
@@ -21339,7 +21333,7 @@
    "lage_en": "East of Watson Bay at Paradise RV Park: off the road running north past the east side of the RV park and Paradise Motel, a short loop branches east; at its end two small shacks sit by the Pelican River, and the truck stands under the wooden carport",
    "hinweis_de": "’67 Declasse Yosemite mit Umbauten fürs Gelände. Zu Schloss, Tracker und Registrierung nennt keine gelesene Quelle etwas.",
    "hinweis_en": "’67 Declasse Yosemite with off-road modifications. No source read covers lock, tracker or registration.",
-   "x": 697,
+   "x": 697.3,
    "y": 1405,
    "county": "mariana",
    "genau": "genau"
@@ -21747,7 +21741,7 @@
    "hinweis_de": "’68 Classique Stallion, für die härtesten Demolition-Derby-Rennen umgebaut. Im Video ist das Garagentor zu und wird von Hand hochgeschoben; zu Schloss, Tracker und Registrierung nennt keine gelesene Quelle etwas.",
    "hinweis_en": "’68 Classique Stallion modded for the roughest demolition derby races. In the video the garage door is shut and is lifted by hand; no source read covers lock, tracker or registration.",
    "x": 826.8,
-   "y": 328.3,
+   "y": 328.2,
    "county": "lummox",
    "genau": "genau"
   },
@@ -22049,7 +22043,7 @@
    "lage_en": "Forest south of Bonanza, about 280 m southwest of the town centre: a clearing west of the dirt road that runs south to the long narrow pond, about 80 m northwest of the pond’s northern tip;the bike hangs high up on a twisted wooden figure that looks like a dead tree",
    "hinweis_de": "Einzigartiges Del Perro Erode. Es hängt außer Reichweite an der Holzfigur; im Video wird es mit einer Schusswaffe heruntergeholt und liegt dann im Gras. Laut Einblendung im Spiel offen und ohne Sicherung. The Click nennt als Gegend Adler Creek, das liegt aber deutlich weiter südlich; Video und Spieltext sprechen für den Wald bei Bonanza.",
    "hinweis_en": "One of a kind Del Perro Erode. It hangs out of reach on the wooden figure; in the video it is shot down with a gun and then lies in the grass. According to the in-game panel it is unlocked with no security. The Click names Adler Creek as the area, which lies well further south; the video and the game text point to the forest near Bonanza.",
-   "x": 676.5,
+   "x": 676.8,
    "y": 265.5,
    "county": "lummox",
    "genau": "nah"
@@ -26211,10 +26205,10 @@
    "lage_en": "East side of Lake Tallaloko, front yard of a house full of dogs and trash",
    "hinweis_de": "Vorsicht vor den Hunden.",
    "hinweis_en": "Watch out for the dogs.",
-   "x": 950,
-   "y": 382,
+   "x": 974.5,
+   "y": 370,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-004",
@@ -26222,12 +26216,12 @@
    "nr": 4,
    "name": "Rote Hütte",
    "untergruppe": "lummox",
-   "lage_de": "Nördliche Hügel vom Mount Kalaga National Park, rote Hütte an der Straße, innen an der Wand links vom Eingang",
-   "lage_en": "Northern hills of Mount Kalaga National Park, red shed by the road, inside wall left of the entrance",
-   "x": 735,
-   "y": 345,
+   "lage_de": "Mount Kalaga National Park, Hüttengruppe nordwestlich vom Woodlands Store am Pike River: rote Hütte an der Straße, innen an der Wand links vom Eingang",
+   "lage_en": "Mount Kalaga National Park, cabin group northwest of the Woodlands Store on the Pike River: red hut by the road, inside on the wall left of the entrance",
+   "x": 712,
+   "y": 375.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-005",
@@ -26252,10 +26246,10 @@
    "lage_en": "Eastern outskirts of Ambrosia, Henshaw supporter’s house on Reservoir St, in front of the garage door",
    "hinweis_de": "Rechts vom Haus am Ende der Straße.",
    "hinweis_en": "Right of the house at the end of the road.",
-   "x": 855,
-   "y": 675,
+   "x": 833.6,
+   "y": 676.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-007",
@@ -26265,10 +26259,10 @@
    "untergruppe": "kelly",
    "lage_de": "Nordöstliches Ambrosia, kleines Haus am Fluss an der Reservoir St, über dem Garagentor neben einer Flagge",
    "lage_en": "Northeastern Ambrosia, small riverside house on Reservoir St, above the garage door next to a flag",
-   "x": 845,
-   "y": 667,
+   "x": 829,
+   "y": 661.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-008",
@@ -26280,10 +26274,10 @@
    "lage_en": "Northern Ambrosia, outdoor entertainment center, northeastern pole of the court next to the tennis court",
    "hinweis_de": "Zwei Körbe auf demselben Platz.",
    "hinweis_en": "Two hoops on the same court.",
-   "x": 816.7,
-   "y": 646.3,
+   "x": 792.2,
+   "y": 653.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-009",
@@ -26295,10 +26289,10 @@
    "lage_en": "Northern Ambrosia, outdoor entertainment center, southwestern pole of the court next to the tennis court",
    "hinweis_de": "Zwei Körbe auf demselben Platz.",
    "hinweis_en": "Two hoops on the same court.",
-   "x": 815.3,
-   "y": 647.7,
+   "x": 790.8,
+   "y": 654.9,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-010",
@@ -26308,10 +26302,10 @@
    "untergruppe": "kelly",
    "lage_de": "Westliches Ambrosia, Haus an der Maple Ln, Mast am Ende der Einfahrt",
    "lage_en": "Western Ambrosia, house on Maple Ln, pole at the end of the driveway",
-   "x": 785,
-   "y": 690,
+   "x": 765.3,
+   "y": 683.2,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-011",
@@ -26334,14 +26328,14 @@
    "nr": 12,
    "name": "Gellhorn Ave, Nordplatz NW",
    "untergruppe": "kelly",
-   "lage_de": "Mitte von Port Gellhorn, Ecke Gellhorn Ave und Washburn Ave, Nordplatz, nordwestlicher Korb",
-   "lage_en": "Central Port Gellhorn, corner of Gellhorn Ave and Washburn Ave, north court, northwestern pole",
+   "lage_de": "Norden von Port Gellhorn, Ecke Gellhorn Ave und Washburn Ave östlich von Seal Solutions, Nordplatz, nordwestlicher Korb",
+   "lage_en": "North of Port Gellhorn, corner of Gellhorn Ave and Washburn Ave east of Seal Solutions, north court, northwestern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben.",
    "hinweis_en": "Two courts with two hoops each.",
-   "x": 427.3,
-   "y": 715.3,
+   "x": 439.5,
+   "y": 663.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-013",
@@ -26349,14 +26343,14 @@
    "nr": 13,
    "name": "Gellhorn Ave, Nordplatz SO",
    "untergruppe": "kelly",
-   "lage_de": "Mitte von Port Gellhorn, Ecke Gellhorn Ave und Washburn Ave, Nordplatz, südöstlicher Korb",
-   "lage_en": "Central Port Gellhorn, corner of Gellhorn Ave and Washburn Ave, north court, southeastern pole",
+   "lage_de": "Norden von Port Gellhorn, Ecke Gellhorn Ave und Washburn Ave östlich von Seal Solutions, Nordplatz, südöstlicher Korb",
+   "lage_en": "North of Port Gellhorn, corner of Gellhorn Ave and Washburn Ave east of Seal Solutions, north court, southeastern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben.",
    "hinweis_en": "Two courts with two hoops each.",
-   "x": 428.7,
-   "y": 716.7,
+   "x": 441,
+   "y": 664.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-014",
@@ -26364,14 +26358,14 @@
    "nr": 14,
    "name": "Gellhorn Ave, Südplatz NW",
    "untergruppe": "kelly",
-   "lage_de": "Mitte von Port Gellhorn, Ecke Gellhorn Ave und Washburn Ave, Südplatz, nordwestlicher Korb",
-   "lage_en": "Central Port Gellhorn, corner of Gellhorn Ave and Washburn Ave, south court, northwestern pole",
+   "lage_de": "Norden von Port Gellhorn, Ecke Gellhorn Ave und Washburn Ave östlich von Seal Solutions, Südplatz, nordwestlicher Korb",
+   "lage_en": "North of Port Gellhorn, corner of Gellhorn Ave and Washburn Ave east of Seal Solutions, south court, northwestern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben.",
    "hinweis_en": "Two courts with two hoops each.",
-   "x": 428.3,
-   "y": 718.8,
+   "x": 440,
+   "y": 666,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-015",
@@ -26379,14 +26373,14 @@
    "nr": 15,
    "name": "Gellhorn Ave, Südplatz SO",
    "untergruppe": "kelly",
-   "lage_de": "Mitte von Port Gellhorn, Ecke Gellhorn Ave und Washburn Ave, Südplatz, südöstlicher Korb",
-   "lage_en": "Central Port Gellhorn, corner of Gellhorn Ave and Washburn Ave, south court, southeastern pole",
+   "lage_de": "Norden von Port Gellhorn, Ecke Gellhorn Ave und Washburn Ave östlich von Seal Solutions, Südplatz, südöstlicher Korb",
+   "lage_en": "North of Port Gellhorn, corner of Gellhorn Ave and Washburn Ave east of Seal Solutions, south court, southeastern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben.",
    "hinweis_en": "Two courts with two hoops each.",
-   "x": 429.7,
-   "y": 720.2,
+   "x": 441.5,
+   "y": 667,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-016",
@@ -26398,10 +26392,10 @@
    "lage_en": "Middle of Port Gellhorn, mobile home off Tanglewood Ln, pole in the middle of the rocky driveway",
    "hinweis_de": "Im Wohnwagengebiet gleich nördlich von Sarena’s Bargain Store.",
    "hinweis_en": "In the trailer park just north of Sarena’s Bargain Store.",
-   "x": 416.9,
-   "y": 714.2,
+   "x": 427,
+   "y": 717,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-017",
@@ -26413,10 +26407,10 @@
    "lage_en": "South side of Port Gellhorn near the bend of Orchard Ave, blue and yellow house, pole between sidewalk and driveway",
    "hinweis_de": "Vor dem Haus mit Pool im Garten.",
    "hinweis_en": "In front of the house with a pool in the back garden.",
-   "x": 426,
-   "y": 738,
+   "x": 429.5,
+   "y": 797.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-018",
@@ -26439,14 +26433,12 @@
    "nr": 19,
    "name": "Magnolia Rd, grünes Doppelhaus",
    "untergruppe": "kelly",
-   "lage_de": "Ambrosia, zweistöckiges grünes Doppelhaus an der Magnolia Rd, Mast an der Ecke vom Parkplatz davor",
-   "lage_en": "Ambrosia, two-storey green duplex on Magnolia Rd, pole at the corner of the parking spot in front",
-   "hinweis_de": "Die Magnolia Rd ist auf der Karte nicht verzeichnet. Der Punkt markiert nur den Ort; such im Wohngebiet von Ambrosia nach dem grünen Doppelhaus.",
-   "hinweis_en": "Magnolia Rd is not on the map. The marker only shows the town; look for the green duplex in the Ambrosia neighbourhoods.",
-   "x": 835,
-   "y": 685,
+   "lage_de": "Westrand von Ambrosia, Schleife der Magnolia Rd: zweistöckiges grünes Doppelhaus, Mast an der Ecke vom Parkplatz davor",
+   "lage_en": "West edge of Ambrosia, loop of Magnolia Rd: two-story green duplex, pole at the corner of the parking area in front",
+   "x": 746,
+   "y": 669,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-020",
@@ -26458,10 +26450,10 @@
    "lage_en": "North side of Belville, park with a small lake, west court, northern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben.",
    "hinweis_en": "Two courts with two hoops each.",
-   "x": 962,
-   "y": 776,
+   "x": 962.5,
+   "y": 771.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-021",
@@ -26473,10 +26465,10 @@
    "lage_en": "North side of Belville, park with a small lake, west court, southern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben.",
    "hinweis_en": "Two courts with two hoops each.",
-   "x": 962,
-   "y": 780,
+   "x": 962.5,
+   "y": 775.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-022",
@@ -26488,10 +26480,10 @@
    "lage_en": "North side of Belville, park with a small lake, east court, northern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben.",
    "hinweis_en": "Two courts with two hoops each.",
-   "x": 967,
-   "y": 776,
+   "x": 967.5,
+   "y": 771.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-023",
@@ -26503,10 +26495,10 @@
    "lage_en": "North side of Belville, park with a small lake, east court, southern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben.",
    "hinweis_en": "Two courts with two hoops each.",
-   "x": 967,
-   "y": 780,
+   "x": 967.5,
+   "y": 775.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-024",
@@ -26516,10 +26508,10 @@
    "untergruppe": "leonard",
    "lage_de": "Nördliches Wohngebiet von Belville, hellblaues Haus an der Grace Ave, über dem Garagentor",
    "lage_en": "Northern Belville suburb, light blue house on Grace Ave, above the garage door",
-   "x": 962,
-   "y": 799,
+   "x": 961.5,
+   "y": 795.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-025",
@@ -26531,10 +26523,10 @@
    "lage_en": "South side of downtown Belville, blue and white house on Harmony Dr, pole above a Dinka Chavos XS",
    "hinweis_de": "Neben einer großen Garage.",
    "hinweis_en": "Next to a large garage.",
-   "x": 955,
-   "y": 816,
+   "x": 996,
+   "y": 812,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-026",
@@ -26542,12 +26534,12 @@
    "nr": 26,
    "name": "Villa mit Golfwagen",
    "untergruppe": "leonard",
-   "lage_de": "Villa im nördlichen Wohngebiet von Belville, Mast seitlich an der Einfahrt neben einem Golfwagen",
-   "lage_en": "Mansion in the northern suburbs of Belville, pole on the side of the driveway next to a golf cart",
-   "x": 948,
-   "y": 762,
+   "lage_de": "Chateau Cellerica nordwestlich von Belville, Villa westlich vom Nordende der Privatlandebahn, Mast seitlich an der Einfahrt neben einem Golfwagen",
+   "lage_en": "Chateau Cellerica northwest of Belville, villa west of the north end of the private airstrip, pole beside the driveway next to a golf cart",
+   "x": 928,
+   "y": 740.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-027",
@@ -26572,10 +26564,10 @@
    "untergruppe": "leonard",
    "lage_de": "Waning Sands, Wendehammer am Ende vom Fairview Dr, zwischen zwei Klinkereinfahrten an einer großen Topfpflanze",
    "lage_en": "Waning Sands, cul-de-sac at the end of Fairview Dr, between two brick driveways by a large potted plant",
-   "x": 1100,
-   "y": 654,
+   "x": 1049,
+   "y": 663.7,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-029",
@@ -26585,10 +26577,10 @@
    "untergruppe": "leonard",
    "lage_de": "Waning Sands, weißes Haus auf der Ostseite vom Fairview Dr, mitten auf der Klinkereinfahrt",
    "lage_en": "Waning Sands, white house on the east side of Fairview Dr, middle of the brick driveway",
-   "x": 1100,
-   "y": 661,
+   "x": 1055,
+   "y": 644.3,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-030",
@@ -26624,10 +26616,10 @@
    "untergruppe": "leonard",
    "lage_de": "Östliches Waning Sands, Südseite der Insel, rosa Platz vor einer rosa Villa mit Tor, Mast am Rand vom Platz",
    "lage_en": "Eastern Waning Sands, south side of the island, pink court in front of a pink gated villa, pole at the court edge",
-   "x": 1130,
-   "y": 697,
+   "x": 1174,
+   "y": 741.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-033",
@@ -26637,10 +26629,10 @@
    "untergruppe": "leonard",
    "lage_de": "Waning Sands, gelbe Villa auf der Westseite vom Leith River, Mast gegenüber der Garage",
    "lage_en": "Waning Sands, yellow villa on the west side of the Leith River, pole across from the garage",
-   "x": 1109,
-   "y": 678,
+   "x": 1122,
+   "y": 697.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-034",
@@ -26648,12 +26640,12 @@
    "nr": 34,
    "name": "Bantam Boxing Gym",
    "untergruppe": "vicedale",
-   "lage_de": "Südliches Hamlet, Freizeithof hinter dem Bantam Boxing Gym an der Pusley Ln, Mast am Rand vom Hof",
-   "lage_en": "Southern Hamlet, recreation courtyard behind the Bantam Boxing Gym on Pusley Ln, pole at the courtyard edge",
-   "x": 838,
-   "y": 1478,
+   "lage_de": "Mitte von Hamlet, Freizeithof hinter dem Bantam Boxing Gym an der Pusley Ln, Mast am Rand vom Hof",
+   "lage_en": "Central Hamlet, yard behind Bantam Boxing Gym on Pusley Ln, pole at the edge of the yard",
+   "x": 819,
+   "y": 1449,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-035",
@@ -26738,10 +26730,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Nordseite von Peacock Bay, City of Vice Fire Rescue Station No. 8, Nordwestwand am Parkplatz",
    "lage_en": "North side of Peacock Bay, City of Vice Fire Rescue Station No. 8, northwest outer wall in the parking lot",
-   "x": 978,
-   "y": 1258,
+   "x": 962.8,
+   "y": 1255.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-041",
@@ -26751,10 +26743,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Große Villa in der Nordwestecke von Peacock Estates am Tubbs Pl, ganz rechts an der Einfahrt",
    "lage_en": "Large mansion in the northwest corner of Peacock Estates on Tubbs Pl, far right end of the driveway",
-   "x": 952,
-   "y": 1340,
+   "x": 957,
+   "y": 1349.4,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-042",
@@ -26764,10 +26756,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Südlichste Villa von Peacock Estates am Ende der Palladia Ln, zwischen zwei Garagentoren",
    "lage_en": "Southernmost mansion in Peacock Estates at the end of Palladia Ln, between two garage doors",
-   "x": 976.3,
-   "y": 1372.8,
+   "x": 981.5,
+   "y": 1384.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-043",
@@ -26775,14 +26767,14 @@
    "nr": 43,
    "name": "Villa Südinsel",
    "untergruppe": "vicedale",
-   "lage_de": "Villa auf der Südinsel von Peacock Estates, Korb auf dem kleinen Platz im Garten am Wasser",
-   "lage_en": "Mansion on the southern island of Peacock Estates, pole on the small backyard court by the water",
+   "lage_de": "Peacock Estates, mittlere Insel an der Palladia Ln: Villa gleich südöstlich der Straßenkurve, Korb auf dem kleinen eingezäunten Platz im Garten am Kanal",
+   "lage_en": "Peacock Estates, middle island on Palladia Ln: villa just southeast of the bend in the road, hoop on the small fenced court in the garden by the canal",
    "hinweis_de": "Push Square beschreibt einen Korb hinter der Villa an der Palladia Ln, in der du für Randy die Piccia Furia stiehlst; vermutlich dieser.",
    "hinweis_en": "Push Square describes a hoop behind the Palladia Ln mansion where you steal the Piccia Furia for Randy; probably this one.",
-   "x": 994,
-   "y": 1374,
+   "x": 972.5,
+   "y": 1367.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-044",
@@ -26792,10 +26784,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Südwestliches Balsero, kleines blaues Haus an der Ecke NW 24th Pl, Ecke der Einfahrt an der Straße",
    "lage_en": "Southwestern Balsero, small blue house at the corner of NW 24th Pl, driveway corner by the road",
-   "x": 852,
-   "y": 1030,
+   "x": 813,
+   "y": 1048,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-045",
@@ -26807,10 +26799,10 @@
    "lage_en": "Balsero, roof of the Bare With Me Gentleman’s Club by SR-25, pole in the roof corner",
    "hinweis_de": "Über die Treppe im Parkhaus und die offene Tür bis in die hinterste Ecke.",
    "hinweis_en": "Up the car park stairs, through the open door to the far corner.",
-   "x": 867,
-   "y": 1043,
+   "x": 888.5,
+   "y": 1018,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-046",
@@ -26820,10 +26812,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Mitte von Salton nahe VCIA, gelb-steinernes Haus am Westbrook Dr, am Ende der Einfahrt",
    "lage_en": "Middle of Salton near VCIA, yellow and stone house on Westbrook Dr, end of the driveway",
-   "x": 908,
-   "y": 1085,
+   "x": 955.5,
+   "y": 1145,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-047",
@@ -26833,10 +26825,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Westliches Vice City direkt vor dem VCIA, kleines blaues Haus Ecke SW 17th St und SW 7th Ave, am Ende der Einfahrt",
    "lage_en": "Western Vice City just outside VCIA, small blue house at SW 17th St and SW 7th Ave, end of the driveway",
-   "x": 938.5,
-   "y": 1167,
+   "x": 956.5,
+   "y": 1168.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-048",
@@ -26908,10 +26900,10 @@
    "lage_en": "Southwestern Little Cuba, green house off Northbrook Dr, backyard between two windows",
    "hinweis_de": "Neben Rasenmäher und grün-weißem Pavillon.",
    "hinweis_en": "By a lawnmower and a green and white gazebo.",
-   "x": 970,
-   "y": 1102,
+   "x": 964,
+   "y": 1099.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-053",
@@ -26921,10 +26913,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Mitte von Little Cuba, Parkplatz eines Wohnhauses an der SR-25-Brücke, Grasfleck außen an der Ecke",
    "lage_en": "Middle of Little Cuba, apartment parking lot by the SR-25 bridge, outer corner grass patch",
-   "x": 978,
-   "y": 1088,
+   "x": 964.5,
+   "y": 1086.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-054",
@@ -26934,12 +26926,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Zentrales Vice City, Hof zwischen zwei Gebäuden Ecke Samba Pl und NW 8th Pl, Mast neben der Einfahrt",
    "lage_en": "Central Vice City, courtyard between two buildings at Samba Pl and NW 8th Pl, pole next to the driveway",
-   "hinweis_de": "Nur die Straßennamen sind bekannt, der Punkt sitzt grob im Nordwestraster der Stadt.",
-   "hinweis_en": "Only the street names are known; the pin sits roughly in the city’s northwest grid.",
-   "x": 960,
-   "y": 1070,
+   "x": 1008.5,
+   "y": 1056.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-055",
@@ -26949,12 +26939,12 @@
    "untergruppe": "vicedale",
    "lage_de": "Unter der I-97-Brücke im zentralen Vice City, Nordplatz, nordwestlicher Korb",
    "lage_en": "Under the I-97 bridge in central Vice City, north court, northwestern pole",
-   "hinweis_de": "Zwei Plätze mit je zwei Körben unter der Autobahn. Welche Brücke genau, ist nicht sicher.",
-   "hinweis_en": "Two courts with two hoops each under the freeway. The exact bridge is uncertain.",
-   "x": 992,
-   "y": 1138,
+   "hinweis_de": "Zwei Plätze mit je zwei Körben unter der Autobahn.",
+   "hinweis_en": "Two courts with two hoops each under the highway.",
+   "x": 978.1,
+   "y": 1175.6,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-056",
@@ -26966,10 +26956,10 @@
    "lage_en": "Under the I-97 bridge, north court, southeastern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben unter der Autobahn.",
    "hinweis_en": "Two courts with two hoops each under the freeway.",
-   "x": 993,
-   "y": 1141,
+   "x": 980.2,
+   "y": 1176.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-057",
@@ -26981,10 +26971,10 @@
    "lage_en": "Under the I-97 bridge, south court, northwestern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben unter der Autobahn.",
    "hinweis_en": "Two courts with two hoops each under the freeway.",
-   "x": 990,
-   "y": 1145,
+   "x": 977.3,
+   "y": 1177.9,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-058",
@@ -26996,10 +26986,10 @@
    "lage_en": "Under the I-97 bridge, south court, southeastern pole",
    "hinweis_de": "Zwei Plätze mit je zwei Körben unter der Autobahn.",
    "hinweis_en": "Two courts with two hoops each under the freeway.",
-   "x": 991,
-   "y": 1148,
+   "x": 979.3,
+   "y": 1178.6,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-059",
@@ -27024,10 +27014,10 @@
    "lage_en": "Middle of Port Vice City, basketball court at a road corner, northeastern pole",
    "hinweis_de": "Zwei Körbe auf demselben Platz.",
    "hinweis_en": "Two hoops on the same court.",
-   "x": 1168.7,
-   "y": 1151.3,
+   "x": 1146.3,
+   "y": 1153,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-061",
@@ -27039,10 +27029,10 @@
    "lage_en": "Middle of Port Vice City, basketball court at a road corner, southwestern pole",
    "hinweis_de": "Zwei Körbe auf demselben Platz.",
    "hinweis_en": "Two hoops on the same court.",
-   "x": 1167.3,
-   "y": 1152.7,
+   "x": 1145,
+   "y": 1154.4,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-062",
@@ -27078,12 +27068,12 @@
    "nr": 64,
    "name": "Vice Rowing Club",
    "untergruppe": "vicedale",
-   "lage_de": "Südseite von Gloriana Key vor dem Vice Rowing Club, links zwischen Treppe und Garagentoren",
-   "lage_en": "South side of Gloriana Key outside the Vice Rowing Club, left side between the staircase and the garage doors",
-   "x": 1168,
-   "y": 1300,
+   "lage_de": "Nordseite von Gloriana Key östlich vom Aqua Stadium, vor dem Vice Rowing Club, links zwischen Treppe und Garagentoren",
+   "lage_en": "North side of Gloriana Key east of the Aqua Stadium, in front of the Vice Rowing Club, left between the stairs and the garage doors",
+   "x": 1165.5,
+   "y": 1285.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-065",
@@ -27093,10 +27083,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Große Villa auf der Westseite von Catalan Island, Ecke der Einfahrt über einem Obey 8F Drafter",
    "lage_en": "Large villa on the west side of Catalan Island, driveway corner above an Obey 8F Drafter",
-   "x": 1097,
-   "y": 980,
+   "x": 1104.3,
+   "y": 974.7,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-066",
@@ -27106,10 +27096,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Große Villa im Nordosten von Vespucci Island, Nordseite an der Garage",
    "lage_en": "Large villa in northeastern Vespucci Island, north side against the garage",
-   "x": 1158,
-   "y": 955,
+   "x": 1151,
+   "y": 952.7,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-067",
@@ -27119,10 +27109,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Große Villa in der Mitte von Vespucci Island an der Neptune Cir, über der Garage am Ende der Einfahrt",
    "lage_en": "Large villa in the middle of Vespucci Island off Neptune Cir, above the garage at the end of the driveway",
-   "x": 1152,
-   "y": 972,
+   "x": 1149,
+   "y": 962,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-068",
@@ -27132,10 +27122,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Große beige Villa auf der Südseite von Starfish Island, linker Rand der Einfahrt über einem Buckingham Windsor Drop",
    "lage_en": "Large beige villa on the south side of Starfish Island, left driveway edge above a Buckingham Windsor Drop",
-   "x": 1172,
-   "y": 1060,
+   "x": 1161.2,
+   "y": 1063.2,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-069",
@@ -27145,10 +27135,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Villa auf der Nordseite von Starfish Island, Mast nahe der Garage",
    "lage_en": "Mansion on the north side of Starfish Island, pole near the garage",
-   "x": 1176,
-   "y": 1028,
+   "x": 1161.9,
+   "y": 1046.7,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-070",
@@ -27156,14 +27146,14 @@
    "nr": 70,
    "name": "Villa Nordseite, Hecke",
    "untergruppe": "vicedale",
-   "lage_de": "Villa auf der Nordseite von Starfish Island direkt am Wasser, Mast hinter Hecken versteckt",
-   "lage_en": "Waterfront mansion on the north side of Starfish Island, pole hidden by hedges",
+   "lage_de": "Villa auf der Nordseite von Starfish Island, Mast auf einem kleinen Platz hinter hohen Hecken",
+   "lage_en": "Villa on the north side of Starfish Island, pole on a small court hidden behind tall hedges",
    "hinweis_de": "Rechts an den hohen Hecken entlang, dahinter liegt ein kleiner Platz.",
    "hinweis_en": "Follow the tall hedges on the right; a small court sits behind them.",
-   "x": 1181,
-   "y": 1026,
+   "x": 1172.5,
+   "y": 1043.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-071",
@@ -27171,14 +27161,14 @@
    "nr": 71,
    "name": "Parkhausdach Mitte",
    "untergruppe": "vicedale",
-   "lage_de": "Westseite von Vice Beach, Dach vom Parkhaus der großen Wohnanlage, mittlerer Korb",
-   "lage_en": "West side of Vice Beach, roof of the large apartment complex’s parking garage, center pole",
+   "lage_de": "Ocean Beach, Dach vom Parkhaus der Beach Rose Apartments an der Harborside Ave, mittlerer Korb",
+   "lage_en": "Ocean Beach, roof of the Beach Rose Apartments parking garage on Harborside Ave, middle pole",
    "hinweis_de": "Drei Körbe auf dem Dach; hoch über das Treppenhaus an der Seite oder per Helikopter.",
    "hinweis_en": "Three hoops on the roof; up the side stairwell or by helicopter.",
-   "x": 1243.5,
-   "y": 972.2,
+   "x": 1228.5,
+   "y": 988.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-072",
@@ -27186,14 +27176,14 @@
    "nr": 72,
    "name": "Parkhausdach Ost",
    "untergruppe": "vicedale",
-   "lage_de": "Westseite von Vice Beach, Dach vom Parkhaus der großen Wohnanlage, östlicher Korb",
-   "lage_en": "West side of Vice Beach, roof of the large apartment complex’s parking garage, eastern pole",
+   "lage_de": "Ocean Beach, Dach vom Parkhaus der Beach Rose Apartments an der Harborside Ave, östlicher Korb",
+   "lage_en": "Ocean Beach, roof of the Beach Rose Apartments parking garage on Harborside Ave, eastern pole",
    "hinweis_de": "Drei Körbe auf dem Dach.",
    "hinweis_en": "Three hoops on the roof.",
-   "x": 1245,
-   "y": 972.2,
+   "x": 1230,
+   "y": 988.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-073",
@@ -27201,14 +27191,14 @@
    "nr": 73,
    "name": "Parkhausdach West",
    "untergruppe": "vicedale",
-   "lage_de": "Westseite von Vice Beach, Dach vom Parkhaus der großen Wohnanlage, westlicher Korb",
-   "lage_en": "West side of Vice Beach, roof of the large apartment complex’s parking garage, western pole",
+   "lage_de": "Ocean Beach, Dach vom Parkhaus der Beach Rose Apartments an der Harborside Ave, westlicher Korb",
+   "lage_en": "Ocean Beach, roof of the Beach Rose Apartments parking garage on Harborside Ave, western pole",
    "hinweis_de": "Drei Körbe auf dem Dach.",
    "hinweis_en": "Three hoops on the roof.",
-   "x": 1242,
-   "y": 972.2,
+   "x": 1227,
+   "y": 988.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-074",
@@ -27220,10 +27210,10 @@
    "lage_en": "Ocean Beach, Hummingbird Park just below the center on the wide concrete path, pole beside the sidewalk",
    "hinweis_de": "Unter einem großen Baum.",
    "hinweis_en": "Under a big tree.",
-   "x": 1280,
-   "y": 1012,
+   "x": 1245.5,
+   "y": 1011,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-075",
@@ -27231,14 +27221,14 @@
    "nr": 75,
    "name": "Dachplatz Ost",
    "untergruppe": "vicedale",
-   "lage_de": "Ostseite von Washington Beach, unteres Dach eines großen Gebäudes, östlicher Korb auf dem Hofplatz",
-   "lage_en": "East side of Washington Beach, lower roof of a large building, eastern pole of the courtyard court",
+   "lage_de": "Washington Beach, Dach am Y Hotel nördlich vom Hotelbau, östlicher Korb",
+   "lage_en": "Washington Beach, roof at the Y Hotel north of the hotel building, eastern pole",
    "hinweis_de": "Am besten per Helikopter.",
    "hinweis_en": "Best reached by helicopter.",
-   "x": 1296.5,
-   "y": 920,
+   "x": 1292,
+   "y": 931.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-076",
@@ -27246,14 +27236,14 @@
    "nr": 76,
    "name": "Dachplatz West",
    "untergruppe": "vicedale",
-   "lage_de": "Ostseite von Washington Beach, unteres Dach eines großen Gebäudes, westlicher Korb auf dem Hofplatz",
-   "lage_en": "East side of Washington Beach, lower roof of a large building, western pole of the courtyard court",
+   "lage_de": "Washington Beach, Dach am Y Hotel nördlich vom Hotelbau, westlicher Korb",
+   "lage_en": "Washington Beach, roof at the Y Hotel north of the hotel building, western pole",
    "hinweis_de": "Am besten per Helikopter.",
    "hinweis_en": "Best reached by helicopter.",
-   "x": 1293.5,
-   "y": 920,
+   "x": 1290.5,
+   "y": 931.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-077",
@@ -27263,10 +27253,10 @@
    "untergruppe": "vicedale",
    "lage_de": "Östliches Washington Beach, kleiner Park am Ende einer Nebenstraße der Shorebeach Rd, gegenüber den Toiletten",
    "lage_en": "Eastern Washington Beach, small park at the end of a side road off Shorebeach Rd, across from the restrooms",
-   "x": 1299,
-   "y": 898,
+   "x": 1306,
+   "y": 909,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-078",
@@ -27364,10 +27354,10 @@
    "untergruppe": "mariana",
    "lage_de": "Key Lento, Westküste, Haus am nördlichen Ende vom Sunset Dr, Korb an einem Mast zwischen Terrassendach und Treppe",
    "lage_en": "Key Lento, west coast, house at the northern end of Sunset Dr, hoop on a pole between the patio awning and the stairs",
-   "x": 846,
-   "y": 1670,
+   "x": 825,
+   "y": 1700,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-084",
@@ -27418,10 +27408,10 @@
    "untergruppe": "mariana",
    "lage_de": "Östliches Key Lento, Basketballplatz am Strand östlich von Billie’s Key Lento Gift Shop, Korb am Ende des Platzes",
    "lage_en": "Eastern Key Lento, beach basketball court east of Billie’s Key Lento Gift Shop, hoop at the end of the court",
-   "x": 872,
-   "y": 1691,
+   "x": 856,
+   "y": 1700.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-088",
@@ -27487,10 +27477,10 @@
    "untergruppe": "mariana",
    "lage_de": "Nordseite von Watson Bay, großes blaues Haus mit Boot auf dem Anhänger, über dem weißen Garagentor",
    "lage_en": "North side of Watson Bay, large blue house with a boat on a trailer, above the white garage door",
-   "x": 588,
-   "y": 1416,
+   "x": 608,
+   "y": 1417.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-093",
@@ -27498,12 +27488,12 @@
    "nr": 94,
    "name": "Seabell Ave",
    "untergruppe": "mariana",
-   "lage_de": "Mitte von Watson Bay, langes beiges Haus an der Seabell Ave gegenüber der Einfahrt von STD Contractor, über der freistehenden Garage",
-   "lage_en": "Middle of Watson Bay, long beige house on Seabell Ave across from the STD Contractor entrance, above the detached garage",
-   "x": 605,
-   "y": 1442,
+   "lage_de": "Ostrand von Watson Bay, östlich der Straße zur Brücke über den Gavin’s Creek, nördlich der Hauptstraße; Korb über der freistehenden Garage",
+   "lage_en": "East edge of Watson Bay, east of the road to the bridge over Gavin’s Creek, north of the main road; hoop above the detached garage",
+   "x": 636.5,
+   "y": 1429.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-basketball-094",
@@ -27511,12 +27501,12 @@
    "nr": 95,
    "name": "Hütte am Pelican River",
    "untergruppe": "mariana",
-   "lage_de": "Ostseite von Watson Bay, kleine Hütte am Pelican River am Ende eines Feldwegs, am Holzbalken, der das Vordach trägt",
-   "lage_en": "East side of Watson Bay, small shack on the Pelican River at the end of a dirt track, on the wooden beam holding up the porch roof",
-   "x": 660,
-   "y": 1436,
+   "lage_de": "Paradise RV Park östlich von Watson Bay, kleine Hütte am Feldweg östlich der Straße am Pelican River, am Holzbalken, der das Vordach trägt",
+   "lage_en": "Paradise RV Park east of Watson Bay, small hut on the dirt track east of the road by the Pelican River, on the wooden beam holding up the porch roof",
+   "x": 695.7,
+   "y": 1405,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-basketball-095",
@@ -29924,8 +29914,8 @@
    "lage_en": "Dalton Island, Vice City, reachable only by boat or aircraft (building on the island not documented)",
    "hinweis_de": "Tisch ohne festen Gegner, frei spielbar. Zählt nicht für die 100 % (dort nur die 7 Gegner); auf der Karte zeigt ein 8-Ball-Symbol den Tisch, wenn du mit dem Cursor über das Gebäude fährst.",
    "hinweis_en": "Table without a fixed opponent, free to play. Does not count for 100% (only the 7 opponents do); the map shows an 8-ball icon when you hover over the building.",
-   "x": 1295.8,
-   "y": 1216.5,
+   "x": 1296.5,
+   "y": 1216.7,
    "county": "vicedale",
    "genau": "ungefaehr"
   },
@@ -30234,8 +30224,8 @@
    "lage_en": "Anti Sugar Residence southwest of Ambrosia, detached white garage, tackle box on the workbench",
    "hinweis_de": "Kostenloser Köder, nur mit ihm beißt der Candy Fish im Lake Leonida. Rein über den Seiteneingang bei den Mülltonnen.",
    "hinweis_en": "Free lure, the only one the Candy Fish in Lake Leonida bites on. Get in through the side door by the bins.",
-   "x": 738.5,
-   "y": 671.4,
+   "x": 738,
+   "y": 672,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 1
@@ -30410,8 +30400,8 @@
    "lage_en": "Buckskin Swamp in southern Kelly County",
    "hinweis_de": "Mittlerer Süßwasserköder (schaltet sich mit der Story frei). Der Hotspot ist ein Suchgebiet, keine Garantie, der Fisch kommt auch anderswo vor. Zählt für die Herausforderung Pro Angler (alle 35 Arten).",
    "hinweis_en": "Medium freshwater lure (unlocks with the story). The hotspot is a search area, not a guarantee; the fish also turns up elsewhere. Counts for the Pro Angler challenge (all 35 species).",
-   "x": 703.9,
-   "y": 951.9,
+   "x": 703.7,
+   "y": 952.1,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 1
@@ -31397,8 +31387,8 @@
    "lage_en": "Tip of the Big Entrance sculpture in central Dalton Island, facing the Ivory Towers",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: weiter als 350 ft mit Dirty South Classics.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: more than 350 ft with Dirty South Classics on.",
-   "x": 1297.3,
-   "y": 1216.8,
+   "x": 1298,
+   "y": 1217,
    "county": "vicedale",
    "genau": "ungefaehr"
   },
@@ -31442,7 +31432,7 @@
    "lage_en": "Side of the snack stand at the abandoned Gellhorn Drive-In Theatre",
    "hinweis_de": "Für 100 % reicht der Sprung selbst. Challenge: mit einem Quad.",
    "hinweis_en": "The jump itself is enough for 100%. Challenge: on a quad bike.",
-   "x": 428.5,
+   "x": 428.6,
    "y": 690,
    "county": "kelly",
    "genau": "nah"
@@ -35702,8 +35692,8 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über CR 62 in Port Gellhorn: Nord- und Südseite der US-183.",
    "lage_en": "Bridge over CR 62 in Port Gellhorn: north and south sides of US-183.",
-   "x": 417.7,
-   "y": 712.9,
+   "x": 417.6,
+   "y": 713.1,
    "county": "kelly",
    "genau": "ungefaehr"
   },
@@ -36300,7 +36290,7 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Tallaloko River in Tallaloko River: Nord- und Südseite des Bear Hollow Dr.",
    "lage_en": "Bridge over Tallaloko River in Tallaloko River: north and south sides of Bear Hollow Dr.",
-   "x": 970.7,
+   "x": 970.8,
    "y": 404.6,
    "county": "lummox",
    "genau": "ungefaehr"
@@ -36392,8 +36382,8 @@
    "lage_en": "Deep inside Buckskin Swamp, west of Vice City",
    "hinweis_de": "Wechselt zwischen mehreren kleinen Inseln, mit Luftkissenboot oder Boot am leichtesten. Mit Fokus von den normalen Alligatoren unterscheiden. Etwa 7.900 bis 13.750 $.",
    "hinweis_en": "Moves between several small islands; easiest by airboat or boat. Use Focus to tell it apart from regular gators. About $7,900 to $13,750.",
-   "x": 705.1,
-   "y": 949.8,
+   "x": 704.5,
+   "y": 949.9,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
