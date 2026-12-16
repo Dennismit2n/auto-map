@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12",
+ "stand": "2026-12-16",
  "hinweise_de": "So zeigt das Spiel die Werte: Jede Fahrzeugkarte (WAiNK-Scan, Info beim Fahren, Tuning-Werkstatt) nennt Tempo, Beschleunigung, Handling auf Asphalt, Offroad und Stärke auf einer Skala von 0 bis 10, dazu eine Straßen- und eine Offroad-Wertung. Eine Höchstgeschwindigkeit in km/h zeigt GTA VI nicht, und bis zum 29.11.2026 hat niemand belastbare Messfahrten veröffentlicht. Kursierende km/h- und mph-Zahlen sind Schätzungen oder Werte aus GTA V und stehen deshalb nicht hier. Eine Höhengrenze für Flugzeuge und Hubschrauber ist für GTA VI noch nicht dokumentiert (in GTA V lag sie bei rund 2.470 m), das Spiel zeigt die Höhe beim Fliegen in Fuß. Boote und Luftfahrzeuge haben keine Werte. Die Klassen der Autos sind die des Spiels, die der übrigen Fahrzeuge sind nach Art vergeben. Boote und Luftfahrzeuge kannst du nicht kaufen oder registrieren.",
  "hinweise_en": "How the game shows stats: every vehicle card (WAiNK scan, info while driving, tuning shop) lists speed, acceleration, asphalt handling, off-road and strength on a scale from 0 to 10, plus a road and an off-road rating. GTA VI does not show a top speed in km/h or mph, and as of 29 November 2026 nobody has published reliable speed tests. Circulating km/h and mph figures are estimates or GTA V values, so they are not listed here. An altitude limit for planes and helicopters is not documented for GTA VI yet (in GTA V it was about 2,470 m); the game shows your altitude in feet while flying. Boats and aircraft have no stats. Car classes are the game’s own, the other vehicles are grouped by type. You cannot buy or register boats and aircraft.",
  "quellen": [
@@ -396,6 +396,36 @@
   {
    "id": "q67",
    "titel": "Eigener Fahrtest eines Spielers (30.11.2026): Clarion gegen Speeder 700 GT, Fundort Bootsanleger Dalton Island"
+  },
+  {
+   "id": "q68",
+   "titel": "YouTube, LunarGaming: 15 Helicopter & Plane Spawn Locations",
+   "url": "https://www.youtube.com/watch?v=A1gW7NilkHg",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q69",
+   "titel": "YouTube, ConCon: How to get Helicopters and Flying Planes",
+   "url": "https://www.youtube.com/watch?v=3gc4qmjN2RM",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q70",
+   "titel": "YouTube, HiddenMasters: All Helicopter Locations & Spawns",
+   "url": "https://www.youtube.com/watch?v=p14IVOgcgT0",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q71",
+   "titel": "GIGA: Flugzeuge, Helikopter und Jets finden (11.12.2026)",
+   "url": "https://www.giga.de/games/gta-6-alle-16-flugzeuge-helikopter-jets-finden--01M9JYNQYC5ZJQ5HG4DFDXKN8E",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q72",
+   "titel": "YouTube, HarryNinetyFour: Fighter Jet & Military Base Location",
+   "url": "https://www.youtube.com/watch?v=gDNfykkIhlk",
+   "lizenz": "alle Rechte vorbehalten"
   }
  ],
  "fahrzeuge": [
@@ -475,8 +505,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "In der Welt nehmen; Fundorte nicht belegt",
-   "erhalt_en": "Take one in the world; locations not documented",
+   "erhalt_de": "Laut Guides in der offenen Halle am Sundown Private Airfield westlich von Waning Sands; im Wechsel steht dort ein Mallard. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "According to guides in the open hangar at Sundown Private Airfield west of Waning Sands; a Mallard sometimes takes its place. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Wendiges Agrarflugzeug, gut für Kunstflug.",
    "besonderheit_en": "Agile crop duster, good for aerobatics.",
@@ -484,7 +514,9 @@
     "q35",
     "q37",
     "q38",
-    "q39"
+    "q39",
+    "q68",
+    "q71"
    ],
    "sicherheit": "hoch"
   },
@@ -2612,15 +2644,18 @@
    "wertung": null,
    "bewaffnet": true,
    "standout": false,
-   "erhalt_de": "Laut Ratgebern auf der Mile Zero Air Station, wo er die Basis bewacht und Eindringlinge als Erster verfolgt; genauer Platz nicht belegt",
-   "erhalt_en": "According to guides at Mile Zero Air Station, where it guards the base and is the first to chase intruders; exact spot not documented",
+   "erhalt_de": "Landeplatz am Wild Hog Airfield westlich von Port Gellhorn (nicht abgeschlossen, unbewacht) und achteckiger Platz auf Maroon Key; laut Guides auch auf der Mile Zero Air Station. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "Helipad at Wild Hog Airfield west of Port Gellhorn (unlocked, unguarded) and the octagonal pad on Maroon Key; according to guides also at Mile Zero Air Station. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Leichter Kampfhubschrauber, in GTA VI mit seitlich montiertem Geschütz und neuem Cockpit.",
    "besonderheit_en": "Light attack helicopter, in GTA VI with a side-mounted gun and a redesigned cockpit.",
    "quellen": [
     "q35",
     "q49",
-    "q50"
+    "q50",
+    "q68",
+    "q69",
+    "q70"
    ],
    "sicherheit": "mittel"
   },
@@ -2820,8 +2855,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Laut einem Ratgeber auf der Mile Zero Air Station; genauer Platz nicht belegt",
-   "erhalt_en": "According to one guide at Mile Zero Air Station; exact spot not documented",
+   "erhalt_de": "Mile Zero Air Station, abgelegene Betonfläche im Südwesten der Basis. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "Mile Zero Air Station, remote concrete strip in the south-west of the base. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Schwerer Transporthubschrauber; im Wiki auch unter DH-7 Iron Mule geführt.",
    "besonderheit_en": "Heavy transport helicopter; the wiki also lists it under DH-7 Iron Mule.",
@@ -2829,7 +2864,8 @@
     "q1",
     "q35",
     "q49",
-    "q50"
+    "q50",
+    "q70"
    ],
    "sicherheit": "mittel"
   },
@@ -3482,14 +3518,16 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "In der Welt nehmen; Fundorte nicht belegt",
-   "erhalt_en": "Take one in the world; locations not documented",
+   "erhalt_de": "Dach der Maven Residences in Downtown; laut Guides auch auf anderen Dächern in Vice City. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "Roof of the Maven Residences in Downtown; according to guides also on other rooftops in Vice City. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Neuer Hubschrauber mit Kamera unter der Nase und Licht an der Spitze.",
    "besonderheit_en": "New helicopter with a camera under the nose and a light at the tip.",
    "quellen": [
     "q35",
-    "q38"
+    "q38",
+    "q70",
+    "q71"
    ],
    "sicherheit": "mittel"
   },
@@ -3904,8 +3942,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Mehrere stehen in Southwind bei einem kleinen Hangar und am Steg; in der Mission „Angeltour“ (Kapitel 1) fliegst du ein Dodo.",
-   "erhalt_en": "Several are parked at a small hangar and the dock in Southwind; in the mission “Gone Fishing” (Chapter 1) you fly a Dodo",
+   "erhalt_de": "Southwind (Halle und Steg), Flying Whale Seaplane Adventures in Capri, eine Sumpfinsel südöstlich von Watson Bay, Flamingo Island und nicht immer am Lake Leonida; in der Mission „Angeltour“ (Kapitel 1) fliegst du ein Dodo. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "Southwind (hangar and dock), Flying Whale Seaplane Adventures in Capri, a swamp island south-east of Watson Bay, Flamingo Island and, not always, Lake Leonida; in the mission “Gone Fishing” (Chapter 1) you fly a Dodo. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": 1,
    "besonderheit_de": "Wasserflugzeug, startet und landet auf Wasser und Land.",
    "besonderheit_en": "Seaplane that takes off and lands on both water and land.",
@@ -3915,7 +3953,10 @@
     "q38",
     "q45",
     "q51",
-    "q59"
+    "q59",
+    "q68",
+    "q69",
+    "q71"
    ],
    "sicherheit": "hoch"
   },
@@ -4321,8 +4362,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Laut einem Ratgeber an einem kleinen Flugfeld im Mariana County, nicht weit von Jasons Haus in Key Lento; sonst in der Welt nehmen",
-   "erhalt_en": "According to one guide at a small airstrip in Mariana County, not far from Jason’s house in Key Lento; otherwise take one in the world",
+   "erhalt_de": "Nordende des Southpoint Airfield südlich von Hamlet und der kleine Flugplatz im Norden von Kelly County. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "North end of Southpoint Airfield south of Hamlet and the small airfield in the north of Kelly County. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Doppeldecker, in GTA VI von Bottcher statt Western. Die Sitzzahl 2 im Wiki ist nicht für GTA VI getrennt belegt.",
    "besonderheit_en": "Biplane, made by Bottcher instead of Western in GTA VI. The wiki’s seat count of 2 is not documented separately for GTA VI.",
@@ -4331,7 +4372,9 @@
     "q37",
     "q38",
     "q39",
-    "q58"
+    "q58",
+    "q68",
+    "q69"
    ],
    "sicherheit": "hoch"
   },
@@ -6700,8 +6743,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Spawn-Cheat nach 5 Fahrzeug-Herausforderungen (nach der Hauptstory); sonst in der Welt nehmen",
-   "erhalt_en": "Spawn cheat after 5 Vehicle challenges (after the main story); otherwise take one in the world",
+   "erhalt_de": "Henry J Edwards Airport auf Bobcat Key, Sundown Private Airfield und der kleine Flugplatz im Norden von Kelly County; dazu ein Spawn-Cheat nach 5 Fahrzeug-Herausforderungen (nach der Hauptstory). Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "Henry J Edwards Airport on Bobcat Key, Sundown Private Airfield and the small airfield in the north of Kelly County; plus a spawn cheat after 5 Vehicle challenges (after the main story). The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Kleines Kunstflugzeug mit direktem Handling.",
    "besonderheit_en": "Small stunt plane with responsive handling.",
@@ -6711,7 +6754,9 @@
     "q39",
     "q40",
     "q41",
-    "q42"
+    "q42",
+    "q68",
+    "q69"
    ],
    "sicherheit": "hoch"
   },
@@ -6773,8 +6818,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "In der Welt nehmen; Fundorte nicht belegt",
-   "erhalt_en": "Take one in the world; locations not documented",
+   "erhalt_de": "Auf fast jedem Flugfeld: Henry J Edwards Airport, Wild Hog Airfield, Norden von Kelly County, Sundown Private Airfield, dazu zwei Einfahrten in der Siedlung Chateau Cellerica bei Belville. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "At almost every airfield: Henry J Edwards Airport, Wild Hog Airfield, northern Kelly County, Sundown Private Airfield, plus two driveways in the Chateau Cellerica estate near Belville. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Verbreitetes Hochdecker-Leichtflugzeug für Fracht und Passagiere.",
    "besonderheit_en": "Common high-wing light aircraft for cargo and passengers.",
@@ -6782,7 +6827,9 @@
     "q35",
     "q37",
     "q38",
-    "q39"
+    "q39",
+    "q68",
+    "q69"
    ],
    "sicherheit": "hoch"
   },
@@ -6950,8 +6997,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Einer steht meist unbewacht an einem Privatsteg in Southwind, rund 4 km westlich von Jasons Haus in Key Lento über den Sunbelt Highway; du erkennst die Stelle am Parkplatz mit den Schildern von Sherwin Boatworks und Chicki’s Tiki Bar. Weitere stehen auf Dach-Landeplätzen, etwa am Southside Medical Center.",
-   "erhalt_en": "One usually sits unguarded at a private dock in Southwind, about 2.5 miles west of Jason’s house in Key Lento along the Sunbelt Highway; look for the parking lot with Sherwin Boatworks and Chicki’s Tiki Bar signs. Others sit on rooftop helipads, for example at Southside Medical Center.",
+   "erhalt_de": "Runder Landeplatz auf dem Wasser in Southwind (unbewacht, der einfachste frühe Hubschrauber), Moreau Pass State Park ganz im Norden, Flamingo Island und der Flughafen VCIA; oft auch auf Dächern in Vice City. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "Round helipad on the water in Southwind (unguarded, the easiest early helicopter), Moreau Pass State Park in the far north, Flamingo Island and VCIA airport; often also on rooftops in Vice City. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Guter früher Hubschrauber zum Erkunden; überarbeitete, längere Kabine.",
    "besonderheit_en": "Good early helicopter for exploring; redesigned, longer cabin.",
@@ -6963,7 +7010,10 @@
     "q45",
     "q46",
     "q48",
-    "q62"
+    "q62",
+    "q68",
+    "q69",
+    "q70"
    ],
    "sicherheit": "hoch"
   },
@@ -9316,8 +9366,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Einer steht in einem kleinen Wasserarm östlich des Southpoint Airfield in den Grassrivers; Spawn-Cheat nach 5 Erkundungs-Herausforderungen (nach der Hauptstory)",
-   "erhalt_en": "One sits in a small water inlet east of Southpoint Airfield in the Grassrivers; spawn cheat after 5 Exploration challenges (after the main story)",
+   "erhalt_de": "Flamingo Island nördlich von Vice Beach und das Südufer einer Sumpfinsel südöstlich von Watson Bay; dazu ein Spawn-Cheat nach 5 Erkundungs-Herausforderungen (nach der Hauptstory). Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "Flamingo Island north of Vice Beach and the south shore of a swamp island south-east of Watson Bay; plus a spawn cheat after 5 Exploration challenges (after the main story). The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Amphibien-Hubschrauber mit Kugelcockpit, kann auf dem Wasser landen.",
    "besonderheit_en": "Amphibious helicopter with a bubble cockpit that can land on water.",
@@ -9328,7 +9378,9 @@
     "q39",
     "q40",
     "q41",
-    "q42"
+    "q42",
+    "q68",
+    "q69"
    ],
    "sicherheit": "hoch"
   },
@@ -10441,15 +10493,17 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Steht teils auf Dach-Landeplätzen in Vice City",
-   "erhalt_en": "Sometimes parked on rooftop helipads in Vice City",
+   "erhalt_de": "Dach am Crystal Beach Club nördlich von Ocean Beach; laut Guides auch auf Dächern in Downtown und Tequesta. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "Roof at Crystal Beach Club north of Ocean Beach; according to guides also on rooftops in Downtown and Tequesta. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Mittelgroßer, schneller Passagierhubschrauber.",
    "besonderheit_en": "Mid-sized, fast passenger helicopter.",
    "quellen": [
     "q35",
     "q38",
-    "q39"
+    "q39",
+    "q70",
+    "q71"
    ],
    "sicherheit": "hoch"
   },
@@ -10509,14 +10563,17 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "In der Welt nehmen; Fundorte nicht belegt",
-   "erhalt_en": "Take one in the world; locations not documented",
+   "erhalt_de": "Landeplatz östlich von Hamlet (bewachtes Privatgelände) und Dach des High Life Hotel am Südende von Ocean Beach. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "Helipad east of Hamlet (guarded private property) and the roof of the High Life Hotel at the southern end of Ocean Beach. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Luxus-Hubschrauber, kehrt aus früheren Teilen zurück.",
    "besonderheit_en": "Luxury helicopter, returning from earlier games.",
    "quellen": [
     "q35",
-    "q38"
+    "q38",
+    "q68",
+    "q69",
+    "q70"
    ],
    "sicherheit": "mittel"
   },
@@ -11209,15 +11266,17 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Laut einem Ratgeber nahe dem Haupteingang der Mile Zero Air Station",
-   "erhalt_en": "According to one guide near the main entrance of Mile Zero Air Station",
+   "erhalt_de": "Mile Zero Air Station, gelber Kreis gleich hinter dem Haupttor bei der Feuerwache. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "Mile Zero Air Station, yellow circle just past the main gate by the fire station. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Militärischer Transporthubschrauber; Bewaffnung in GTA VI nicht belegt.",
    "besonderheit_en": "Military transport helicopter; armament in GTA VI not documented.",
    "quellen": [
     "q1",
     "q35",
-    "q49"
+    "q49",
+    "q70",
+    "q72"
    ],
    "sicherheit": "niedrig"
   },
@@ -11565,15 +11624,17 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "In der Welt nehmen; Fundorte nicht belegt",
-   "erhalt_en": "Take one in the world; locations not documented",
+   "erhalt_de": "Westseite von Dalton Island am Wasser; laut Guides auch auf Dächern in Downtown und am Flughafen VCIA. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber.",
+   "erhalt_en": "West side of Dalton Island by the water; according to guides also on rooftops in Downtown and at VCIA airport. The spots are on the map under Planes and helicopters.",
    "ab_kapitel": null,
    "besonderheit_de": "Moderner Luxus-Hubschrauber.",
    "besonderheit_en": "Modern luxury helicopter.",
    "quellen": [
     "q35",
     "q37",
-    "q38"
+    "q38",
+    "q70",
+    "q71"
    ],
    "sicherheit": "hoch"
   },

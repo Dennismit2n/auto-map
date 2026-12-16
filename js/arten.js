@@ -155,6 +155,10 @@ export const FUND_ZEICHEN = {
   // Reihen mit Belohnung: Sprühdose (Ahol Street Art), Toilette (No Flusher Tags), Armbanduhr (Luxusuhren)
   spruehdose: { f: `M8 9.2h8a1 1 0 0 1 1 1V21a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V10.2a1 1 0 0 1 1-1z M9.2 5.6h5.6l1.2 2.6H8z M10.6 2.6h2.8v2.2h-2.8z ${KREIS(6.6, 3.7, 0.95)} ${KREIS(3.7, 2.6, 0.85)} ${KREIS(3.9, 5.6, 0.85)}`, d: 'M7 12.6h10v4.8H7z' },
   spuelung: { f: 'M4.8 2.5h7v9.4h-7z M3.6 12.6h17c0 3.9-2.3 6.5-5.8 7.3V22H7.2v-3.3c-2.3-1.2-3.6-3.3-3.6-6.1z', d: 'M6.6 4.4h3.4v1.7H6.6z M7 14.4h10.4c-.6 1.6-1.9 2.7-3.8 3.2H9.4c-1.2-.7-2-1.8-2.4-3.2z' },
+  // Flugzeug von oben, Hubschrauber von der Seite, Landeplatz mit H
+  flugzeug: { f: 'M12 1.5c1.2 0 1.9 1.4 1.9 3.2v4.4l8.6 5v2.5l-8.6-2.5v4.5l2.7 2V22.5L12 21.3l-4.6 1.2v-1.9l2.7-2v-4.5l-8.6 2.5v-2.5l8.6-5V4.7c0-1.8.7-3.2 1.9-3.2z' },
+  helikopter: { f: 'M3 3.2h17v1.9h-7.6v1.7h1.2c4 0 7.1 2.9 7.1 6.4 0 1.8-1.3 3-3.2 3H10c-1.6 0-2.7-1-3.2-2.5L6 11.4l-3.6-.6L1 7.2h1.9l1.5 1.5 5.9-.4V5.1H3z M8 18.6h12.5v1.9H8z M10.4 16h1.6v3.4h-1.6z M16 16h1.6v3.4H16z', d: 'M14 8.6c2.6.1 4.5 1.7 4.8 3.8H14z' },
+  landeplatz: { f: KREIS(12, 12, 10), d: 'M7.6 6.5h2.6v4.2h3.6V6.5h2.6v11h-2.6v-4.4h-3.6v4.4H7.6z' },
   // dauerhafte Boni: Scheibe mit Pfeil nach oben
   bonus: { f: KREIS(12, 12, 10), d: 'M12 5.2l5.6 6.3h-3.5v7.3H9.9v-7.3H6.4z' },
   uhr: { f: `M8.6 1.5h6.8l.9 5.2H7.7z M7.7 17.3h8.6l-.9 5.2H8.6z ${KREIS(12, 12, 7)}`, d: 'M11.2 7.4h1.6v4.2l3.1 1.9-.8 1.4-3.9-2.4z' },
