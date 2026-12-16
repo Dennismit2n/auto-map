@@ -2679,8 +2679,8 @@
    "untergruppe": "landmarks",
    "lage_de": "Verfallendes Haus an einer Seitenstraße der Rockledge Rd, Berge von Moreau",
    "lage_en": "Collapsing house off Rockledge Rd, Moreau mountains",
-   "x": 733.7,
-   "y": 265,
+   "x": 733,
+   "y": 265.1,
    "county": "lummox",
    "genau": "genau",
    "ab_kapitel": 1
@@ -4811,8 +4811,8 @@
    "lage_en": "Buckskin Swamp, southern tip of the crescent-shaped island with a lagoon, about 230 m north of the Kowaachobee Cafe & Bar: shattered tree with floating decoy flamingos",
    "hinweis_de": "Schieß auf die treibenden Figuren, bis die Meldung kommt.",
    "hinweis_en": "Shoot the floating figures until you get the notification.",
-   "x": 697.9,
-   "y": 954.1,
+   "x": 697.4,
+   "y": 954.6,
    "county": "kelly",
    "genau": "genau"
   },
@@ -6163,8 +6163,8 @@
    "untergruppe": "vice-city-manatees",
    "lage_de": "Vice City, New Avalon Apartments an der NE 10th Street, mittlere Wohnung oben mit Wäschekörben, Kühlschrank",
    "lage_en": "Vice City, New Avalon Apartments on NE 10th Street, central upstairs flat with laundry baskets, fridge",
-   "x": 1031.9,
-   "y": 985.1,
+   "x": 1032,
+   "y": 985,
    "county": "vicedale",
    "genau": "nah"
   },
@@ -7939,7 +7939,7 @@
    "lage_de": "Salton, blauer Unterstand an der SW 4th Street, Kartenhalter am Schachbrett",
    "lage_en": "Salton, blue shelter on SW 4th Street, card holder by the chessboard",
    "x": 962,
-   "y": 1185,
+   "y": 1185.3,
    "county": "vicedale",
    "genau": "nah"
   },
@@ -9047,8 +9047,8 @@
    "lage_en": "Decor District, neon robot garage northeast of Stockyard Speedshop, table at the back",
    "hinweis_de": "gta.wiki nennt dagegen eine rote Tonne unter der Hand einer Schaufensterpuppe vor dem Club Lusting Sensations in Salton (Westbrook Drive).",
    "hinweis_en": "gta.wiki instead names a red bin under a mannequin’s hand outside the Lusting Sensations club in Salton (Westbrook Drive).",
-   "x": 1076.8,
-   "y": 891.5,
+   "x": 1076.9,
+   "y": 891.6,
    "county": "vicedale",
    "genau": "nah"
   },
@@ -9250,8 +9250,8 @@
    "untergruppe": "delights-dancers",
    "lage_de": "Watson Bay, nördliche Insel, Haus am Fluss an der Kingston Road, Toilettendeckel",
    "lage_en": "Watson Bay, northern island, riverside house off Kingston Road, toilet seat",
-   "x": 592,
-   "y": 1398.5,
+   "x": 592.2,
+   "y": 1398.4,
    "county": "mariana",
    "genau": "genau"
   },
@@ -9478,10 +9478,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Nord-Moreau, verfallene Hütte an der Rockledge Road, Zeitschrift unter einem Stuhl",
    "lage_en": "Northern Moreau, ruined cabin off Rockledge Road, magazine under a chair",
-   "x": 752,
-   "y": 289,
+   "x": 733,
+   "y": 263.6,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-302",
@@ -9504,10 +9504,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Gullet Marsh (Pelican Valley), kleine Insel mit mehreren Gebäuden, Regal im quadratischen Haus im Norden",
    "lage_en": "Gullet Marsh (Pelican Valley), small island with several buildings, shelf in the square northern building",
-   "x": 720,
-   "y": 1463.5,
+   "x": 676,
+   "y": 1483,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-304",
@@ -9517,10 +9517,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Nord-Salton, RON an der NW 15th Avenue, Toilette im Personalbad",
    "lage_en": "Northern Salton, RON station on NW 15th Avenue, staff restroom toilet",
-   "x": 934.1,
-   "y": 1117.6,
+   "x": 898.5,
+   "y": 1078.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-305",
@@ -9556,10 +9556,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "West-Port Gellhorn, braunes Haus an der Pennwort Street, Nachttisch",
    "lage_en": "Western Port Gellhorn, brown house on Pennwort Street, bedside table",
-   "x": 401.7,
-   "y": 690.4,
+   "x": 394,
+   "y": 705,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-308",
@@ -9569,10 +9569,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Ost-Gellhorn, Funkturm an der CR 62, Ecke der oberen Plattform",
    "lage_en": "Eastern Gellhorn, radio tower by CR 62, corner of the top platform",
-   "x": 558.5,
-   "y": 740.9,
+   "x": 559.7,
+   "y": 782,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-309",
@@ -9608,10 +9608,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "West-Peacock Bay, gelber L-förmiger Wohnblock an der SW 5th Avenue, Dachgeländer",
    "lage_en": "Western Peacock Bay, yellow L-shaped apartment building on SW 5th Avenue, roof railing",
-   "x": 965.8,
-   "y": 1291.2,
+   "x": 950,
+   "y": 1302,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-312",
@@ -9632,12 +9632,12 @@
    "nr": 313,
    "name": "Kadisha (Deep Red)",
    "untergruppe": "jack-of-hearts-dancers",
-   "lage_de": "Süd-Breakwater Quarry, verlassener Waggon an den Gleisen, neben dem Rucksack",
-   "lage_en": "Southern Breakwater Quarry, abandoned railway carriage by the tracks, near the backpack",
-   "x": 627,
-   "y": 1207,
+   "lage_de": "North Mariana County, alte Gleise an der Straßenbrücke nordöstlich des Sahara Network Data Center, verlassener Waggon, neben dem Rucksack",
+   "lage_en": "North Mariana County, old tracks by the road bridge northeast of the Sahara Network Data Center, abandoned boxcar, near the backpack",
+   "x": 681.5,
+   "y": 1267,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-314",
@@ -9660,10 +9660,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Nord-Gellhorn, verlassene Garage an der Butternut Road, Fenstersims",
    "lage_en": "Northern Gellhorn, abandoned garage off Butternut Road, windowsill",
-   "x": 542.5,
-   "y": 726.9,
+   "x": 520.5,
+   "y": 756,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-316",
@@ -9673,10 +9673,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Nord-Port Gellhorn, rot-weißer Wohnwagen an einer Seitenstraße der Gellhorn Avenue, unterste Schublade",
    "lage_en": "Northern Port Gellhorn, red and white trailer off Gellhorn Avenue, bottom dresser drawer",
-   "x": 425.7,
-   "y": 693,
+   "x": 442,
+   "y": 649,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-317",
@@ -9686,10 +9686,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Süd-Belville, Xero am Caledonia Boulevard, Boden im Personalklo hinten",
    "lage_en": "Southern Belville, Xero station on Caledonia Boulevard, floor of the rear staff restroom",
-   "x": 967.3,
-   "y": 821.3,
+   "x": 951,
+   "y": 843,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-318",
@@ -9712,10 +9712,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Wald an der Grenze North Leonard County und Mount Kalaga, Bunker, Matratze in der Ecke",
    "lage_en": "Woods on the North Leonard and Mount Kalaga border, bunker, mattress in the corner",
-   "x": 861,
-   "y": 465,
+   "x": 875,
+   "y": 469.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-320",
@@ -9740,10 +9740,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Buckskin Swamp, Cougar’s Cave an der Cargo Road, Schreibtischecke im Separee",
    "lage_en": "Buckskin Swamp, Cougar’s Cave on Cargo Road, desk corner in the private room",
-   "x": 702,
-   "y": 956,
+   "x": 753.5,
+   "y": 1009.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-322",
@@ -9753,10 +9753,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Nordost-Mount Kalaga National Park, Feuerwachturm, Wandsims",
    "lage_en": "Northeastern Mount Kalaga National Park, fire lookout tower, wall ledge",
-   "x": 812.1,
-   "y": 380.5,
+   "x": 783.9,
+   "y": 370.3,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-323",
@@ -9779,10 +9779,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "West-Belville, gelbes Eckhaus an Prosperity Street und Grace Avenue, Werkbank im Schlafzimmer unter einer Schaufensterpuppenhand",
    "lage_en": "Western Belville, yellow corner house at Prosperity Street and Grace Avenue, bedroom workbench under a mannequin’s hand",
-   "x": 946,
-   "y": 807,
+   "x": 936,
+   "y": 796,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-325",
@@ -9792,10 +9792,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Süd-South Kelly County, kleines Toilettenhaus am Wanderweg, Herrentoilette",
    "lage_en": "Southern South Kelly County, small trailside facility, men’s restroom",
-   "x": 561,
-   "y": 1026,
+   "x": 564.5,
+   "y": 1066,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-326",
@@ -9805,10 +9805,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Kleine Insel südöstlich von Abismo Key, am Boden neben gestreiftem Klappstuhl und Schlauchboot",
    "lage_en": "Small island southeast of Abismo Key, on the ground by the striped folding chair and dinghy",
-   "x": 649.8,
-   "y": 1850.8,
+   "x": 726.5,
+   "y": 1905,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-327",
@@ -9833,10 +9833,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Nordost-Mount Kalaga National Park, verblichenes rosa Haus an der Sassafrass Road, Verandageländer",
    "lage_en": "Northeastern Mount Kalaga National Park, faded pink house off Sassafrass Road, porch railing",
-   "x": 818.1,
-   "y": 390.5,
+   "x": 808.5,
+   "y": 337.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-329",
@@ -9859,10 +9859,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Permit Keys, Nordstrand der mittleren Insel, Kante eines kleinen Bücherkastens",
    "lage_en": "Permit Keys, north beach of the middle island, ledge of a small book box",
-   "x": 491,
-   "y": 1718,
+   "x": 494.5,
+   "y": 1725.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-331",
@@ -9872,10 +9872,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Nord-North Leonard County, Farm, kleines Nebengebäude an der Ecke, Wandregal",
    "lage_en": "Northern North Leonard County, farm, small outbuilding at the property corner, wall shelf",
-   "x": 881,
-   "y": 471,
+   "x": 861,
+   "y": 486.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-332",
@@ -9900,10 +9900,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Süd-Salton, Juliet Terrance Apartments an der SW 8th Avenue, Sims am obersten Dach",
    "lage_en": "Southern Salton, Juliet Terrance Apartments on SW 8th Avenue, ledge around the top roof",
-   "x": 957.1,
-   "y": 1183.5,
+   "x": 962,
+   "y": 1183.7,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-334",
@@ -9913,10 +9913,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Balsero, Plakatwand über dem Bare With Me Gentleman’s Club an der SR-25, Ecke des Wartungsstegs",
    "lage_en": "Balsero, billboard above Bare With Me Gentleman’s Club by SR-25, corner of the catwalk",
-   "x": 866,
-   "y": 1041.4,
+   "x": 890.5,
+   "y": 1014,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-335",
@@ -9926,10 +9926,10 @@
    "untergruppe": "jack-of-hearts-dancers",
    "lage_de": "Little Hardin Island, südliche Landzunge, im Sand neben einem einzelnen Stuhl",
    "lage_en": "Little Hardin Island, southern peninsula, in the sand by a lone chair",
-   "x": 1142.6,
-   "y": 490,
+   "x": 1142,
+   "y": 478.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-336",
@@ -9952,10 +9952,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Buckskin Swamp, kleiner überdachter Picknickplatz zwischen den Wasserläufen, auf der Bank",
    "lage_en": "Buckskin Swamp, small covered picnic area among the waterways, on the bench",
-   "x": 697,
-   "y": 972,
+   "x": 680.5,
+   "y": 969,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-338",
@@ -9978,10 +9978,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Nordwest-Capri, buntes Haus am Vela Rota Drive, Liegebett auf dem hinteren Balkon",
    "lage_en": "Northwestern Capri, colorful house on Vela Rota Drive, outdoor bed on the rear balcony",
-   "x": 390.1,
-   "y": 1071.3,
+   "x": 361.6,
+   "y": 1033.8,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-340",
@@ -10043,10 +10043,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Port Gellhorn, roter Wohnwagen an der Baywood Road, Kissen des Sessels in der Ecke",
    "lage_en": "Port Gellhorn, red mobile home on Baywood Road, cushion of the corner armchair",
-   "x": 425,
-   "y": 701,
+   "x": 432.5,
+   "y": 703,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-345",
@@ -10069,10 +10069,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Süd-Little Cuba, gelbes Wohnhaus an der NW 3rd Avenue, Dach neben zwei Stühlen",
    "lage_en": "Southern Little Cuba, yellow apartment building on NW 3rd Avenue, roof by two outdoor chairs",
-   "x": 978,
-   "y": 1098,
+   "x": 977,
+   "y": 1118,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-347",
@@ -10095,10 +10095,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Nordwestliche Halbinsel von Capri, gelbe Villa, Theke in der Garage neben der Zeitschrift",
    "lage_en": "Capri’s northwestern peninsula, yellow villa, garage counter by the magazine",
-   "x": 388.5,
-   "y": 1065.1,
+   "x": 344,
+   "y": 1024.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-349",
@@ -10108,10 +10108,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Millport, weißer Wohnwagen an der Forest Mill Road, unter dem Stuhl auf der Terrasse",
    "lage_en": "Millport, white mobile home on Forest Mill Road, under a chair on the front patio",
-   "x": 973,
-   "y": 441.8,
+   "x": 1001,
+   "y": 451.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-350",
@@ -10121,10 +10121,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Süd-La Perle, heruntergekommenes Haus an NW 11th Street und NW 11th Place, im Schlafsack auf der Matratze",
    "lage_en": "Southern La Perle, rundown house at NW 11th Street and NW 11th Place, inside a sleeping bag on a mattress",
-   "x": 975.4,
-   "y": 971.9,
+   "x": 973,
+   "y": 964,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-351",
@@ -10137,7 +10137,7 @@
    "x": 838,
    "y": 1711,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-352",
@@ -10147,10 +10147,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Nordost-Balsero, Vice-Dale County Water Analysis and Testing an der SR-120, auf Tank AC-2C unter einem Stuhl",
    "lage_en": "Northeastern Balsero, Vice-Dale County Water Analysis and Testing on SR-120, on tank AC-2C under a chair",
-   "x": 922,
-   "y": 985,
+   "x": 944,
+   "y": 944.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-353",
@@ -10160,10 +10160,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Nordwest-Vespucci Island, moderne Villa am Wasser, oben am Fernsehschrank neben dem Receiver",
    "lage_en": "Northwestern Vespucci Island, modern waterfront mansion, upstairs TV stand by the receiver",
-   "x": 1147,
-   "y": 970,
+   "x": 1139.5,
+   "y": 956,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-354",
@@ -10173,10 +10173,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Vor der Nordküste der Permit Keys, Sandbank mit Booten, runder roter Tisch unter dem Schirm",
    "lage_en": "Off the northern Permit Keys coast, sandbar with boats, round red table under the umbrella",
-   "x": 514,
-   "y": 1735,
+   "x": 531,
+   "y": 1706.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-355",
@@ -10212,10 +10212,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Nord-Peacock Bay, Dach der Bounty Plaza an der SW 5th Avenue, Geländer am Aussichtspunkt",
    "lage_en": "Northern Peacock Bay, Bounty Plaza roof on SW 5th Avenue, observation railing",
-   "x": 979.8,
-   "y": 1277.2,
+   "x": 970.5,
+   "y": 1270.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-358",
@@ -10225,10 +10225,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Nord-Draper Island, Wartungshalle der Xero Draper Refinery, Schreibtisch im Büro",
    "lage_en": "Northern Draper Island, Xero Draper Refinery maintenance warehouse, office desk",
-   "x": 329.3,
-   "y": 562.4,
+   "x": 330.5,
+   "y": 543.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-359",
@@ -10251,10 +10251,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Süd-Moreau, roter Waggon im Fluss neben den Gleisen, Regal innen",
    "lage_en": "Southern Moreau, red railway carriage in the river by the tracks, shelf inside",
-   "x": 752,
-   "y": 315,
+   "x": 706.5,
+   "y": 333.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-361",
@@ -10264,10 +10264,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Tequesta Retreat, Saint Malo I Condominiums nahe Bayside Drive, gelbes Sofa unten am Gebäude",
    "lage_en": "Tequesta Retreat, Saint Malo I Condominiums near Bayside Drive, yellow couch at the base of the building",
-   "x": 1073.5,
-   "y": 1207.9,
+   "x": 1067.5,
+   "y": 1204,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-362",
@@ -10275,12 +10275,12 @@
    "nr": 362,
    "name": "Lenora (Pink)",
    "untergruppe": "nine1nine-dancers",
-   "lage_de": "Nordost-Rockridge, bunte Wohnanlage am Rialto Causeway, Apartment 21 ganz oben, Tisch neben dem Umzugskarton",
-   "lage_en": "Northeastern Rockridge, colorful Rialto Causeway complex, apartment 21 on the top floor, table by the moving box",
-   "x": 1000.8,
-   "y": 997.4,
+   "lage_de": "Nordost-Rockridge, bunte Wohnanlage gleich nördlich des Vice City Hospital unter der Hochbahn, Apartment 21 ganz oben, Tisch neben dem Umzugskarton",
+   "lage_en": "Northeastern Rockridge, colorful complex just north of Vice City Hospital under the elevated railway, apartment 21 on the top floor, table by the moving box",
+   "x": 994.5,
+   "y": 987,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-363",
@@ -10303,10 +10303,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Ost-Salton, verlassenes Gebäude mit Innenhof am Westbrook Drive, oberste Dachkante",
    "lage_en": "Eastern Salton, abandoned building with a courtyard on Westbrook Drive, upper roof edge",
-   "x": 944.3,
-   "y": 1073.8,
+   "x": 978.5,
+   "y": 1162,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-365",
@@ -10332,7 +10332,7 @@
    "x": 935,
    "y": 656,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-367",
@@ -10368,10 +10368,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Südost-Waning Sands (Vinewood Beach), Strand südlich der Ufermauer, unter dem Gartenzwerg bei der Matratze",
    "lage_en": "Southeastern Waning Sands (Vinewood Beach), beach south of the seawall, under the gnome by the mattress",
-   "x": 1157.2,
-   "y": 694.8,
+   "x": 1197,
+   "y": 751,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-370",
@@ -10379,12 +10379,12 @@
    "nr": 370,
    "name": "Serena (Bronze)",
    "untergruppe": "nine1nine-dancers",
-   "lage_de": "Ost-Mount Kalaga National Park, verfallene Scheune an der Forest Mill Road, am Boden neben dem blauen Sofa",
-   "lage_en": "Eastern Mount Kalaga National Park, dilapidated barn off Forest Mill Road, ground by the blue couch",
-   "x": 802.8,
-   "y": 339.6,
+   "lage_de": "Land of Plenty Farms nördlich von North Leonard County, Hof am Ende der Stichstraße am Lonely Creek, verfallene Scheune, am Boden neben dem blauen Sofa",
+   "lage_en": "Land of Plenty Farms north of North Leonard County, farm at the end of the dead-end road by Lonely Creek, dilapidated barn, ground by the blue couch",
+   "x": 847.5,
+   "y": 438.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-371",
@@ -10394,10 +10394,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Süd-Peacock Estates, Villa am Palladia Lane, Theke in der Garage mit Schaufensterpuppen",
    "lage_en": "Southern Peacock Estates, Palladia Lane mansion, counter in the garage with mannequins",
-   "x": 978,
-   "y": 1370,
+   "x": 980.5,
+   "y": 1380,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-372",
@@ -10407,10 +10407,10 @@
    "untergruppe": "nine1nine-dancers",
    "lage_de": "Strand südwestlich von Grayson, auf dem braunen Ledersessel",
    "lage_en": "Beach southwest of Grayson, on the brown leather armchair",
-   "x": 502.4,
-   "y": 417.5,
+   "x": 496,
+   "y": 425,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-373",
@@ -10433,10 +10433,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Corsair Key, Damentoilette an der Küste zwischen Bootsrampe und Ocean Sound Road, Seifenspender",
    "lage_en": "Corsair Key, coastal women’s restroom between the boat launch and Ocean Sound Road, soap dispenser",
-   "x": 942,
-   "y": 1557.6,
+   "x": 993.5,
+   "y": 1508.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-375",
@@ -10446,10 +10446,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "La Perle, blau-türkises Haus am NW 11th Place, Stufe unter der Hintertür",
    "lage_en": "La Perle, blue and teal NW 11th Place house, step below the rear door",
-   "x": 973.4,
-   "y": 969.9,
+   "x": 977,
+   "y": 956,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-376",
@@ -10459,10 +10459,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Ost-Key Lento, gelbes Tatorthaus am Surfside Drive, unter dem Bücherregal an der Küche",
    "lage_en": "Eastern Key Lento, yellow crime scene house on Surfside Drive, under the untidy bookshelf by the kitchen",
-   "x": 850,
-   "y": 1729,
+   "x": 845,
+   "y": 1723,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-377",
@@ -10472,10 +10472,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Southside, abgesperrtes grünes Haus an der SW 9th Avenue, Mappe auf dem Wohnzimmerschrank",
    "lage_en": "Southside, cordoned off green SW 9th Avenue house, folder on the living room cabinet",
-   "x": 956.5,
-   "y": 1296.4,
+   "x": 903,
+   "y": 1294,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-378",
@@ -10511,10 +10511,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Bei Capri nahe Terrapin Road, Aussichtsturm am Maislabyrinth, Ecke des oberen Geländers",
    "lage_en": "Near Capri by Terrapin Road, corn maze watchtower, corner of the upper railing",
-   "x": 395,
-   "y": 1093,
+   "x": 498,
+   "y": 1098,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-381",
@@ -10524,10 +10524,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Vice City, Plakatwand an NE 2nd Avenue und NE 9th Street, Ecke des Laufstegs",
    "lage_en": "Vice City, billboard at NE 2nd Avenue and NE 9th Street, corner of the walkway",
-   "x": 1039.7,
-   "y": 1087.3,
+   "x": 1024.5,
+   "y": 1010,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-382",
@@ -10552,10 +10552,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Strand nordwestlich von Capri (South Kelly County, nahe LTD), Sand bei Sofa und Kiste",
    "lage_en": "Beach northwest of Capri (South Kelly County, near LTD), sand by the lone couch and crate",
-   "x": 398,
-   "y": 1000,
+   "x": 383,
+   "y": 998,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-384",
@@ -10565,10 +10565,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Capri, Campingplatz an der Terrain Road, Geländer der hinteren Veranda von Hütte 2",
    "lage_en": "Capri, Terrain Road campgrounds, back porch railing of cabin 2",
-   "x": 414.5,
-   "y": 1061.2,
+   "x": 523,
+   "y": 1084,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-385",
@@ -10578,10 +10578,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Shoreline, Hafen bei Tamarro Spritz und dem Dock Ring, Dachkante des Wartungshauses",
    "lage_en": "Shoreline, marina near Tamarro Spritz and the Dock Ring, roof edge of the maintenance building",
-   "x": 1114.6,
-   "y": 1076.8,
+   "x": 1095.5,
+   "y": 1087,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-386",
@@ -10591,10 +10591,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Watson Bay, weißes Haus mit Tiergehege an der Kingston Road, Fenstersims der kleinen Hasenburg",
    "lage_en": "Watson Bay, white Kingston Road house with the animal enclosure, windowsill of the little rabbit castle",
-   "x": 576.4,
-   "y": 1416.4,
+   "x": 590.8,
+   "y": 1399.1,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-387",
@@ -10604,10 +10604,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Nordwest-Vice City, roter Wohnwagen am NW 21st Place, mittleres Fach im Schlafzimmerregal",
    "lage_en": "Northwest Vice City, red NW 21st Place trailer, middle shelf of the bedroom bookcase",
-   "x": 810,
-   "y": 1016.9,
+   "x": 826,
+   "y": 1035.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-388",
@@ -10617,10 +10617,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Hamlet, westlicher roter Wohnblock an der Formosa Avenue, zweite Wohnung oben von links, Kühlschrank",
    "lage_en": "Hamlet, western red Formosa Avenue block, second upstairs apartment from the left, fridge",
-   "x": 818.5,
-   "y": 1423,
+   "x": 817.5,
+   "y": 1419.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-389",
@@ -10645,10 +10645,10 @@
    "lage_en": "Northern Belville, house row, break into the garage, by the board on the right",
    "hinweis_de": "In derselben Garage liegt ein Meteorit unter dem Bett.",
    "hinweis_en": "A meteorite lies under a bed in the same garage.",
-   "x": 950,
-   "y": 802,
+   "x": 944.5,
+   "y": 793.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-391",
@@ -10684,10 +10684,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Ost-Lummox County, blaues Haus an Tidewater Drive und Tallaloko Lake Road, Katzenplattform am Baum",
    "lage_en": "East Lummox County, blue house by Tidewater Drive and Tallaloko Lake Road, cat platform on the backyard tree",
-   "x": 932,
-   "y": 363,
+   "x": 965,
+   "y": 367,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-394",
@@ -10710,10 +10710,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Küstenparkplatz nahe Bobcat Bight, Damentoilette",
    "lage_en": "Coastal parking area near Bobcat Bight, women’s restroom",
-   "x": 479,
-   "y": 1287,
+   "x": 403.5,
+   "y": 1205.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-396",
@@ -10723,10 +10723,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Watson Bay, blaues Haus an der Buckeye Road, Gefriertruhe im Raum darunter",
    "lage_en": "Watson Bay, blue Buckeye Road house, chest freezer in the room underneath",
-   "x": 678,
-   "y": 1405.5,
+   "x": 636.5,
+   "y": 1406,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-397",
@@ -10736,10 +10736,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Salton, Juliet Terrance Apartments an der SW 6th Street, Picknicktisch auf der Südterrasse",
    "lage_en": "Salton, Juliet Terrance Apartments on SW 6th Street, picnic table on the south patio",
-   "x": 961.1,
-   "y": 1189.5,
+   "x": 955,
+   "y": 1223,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-398",
@@ -10762,10 +10762,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Port Gellhorn, roter Wohnwagen am Fluss nahe Gellhorn Avenue, Kassettenregal im Wohnzimmer",
    "lage_en": "Port Gellhorn, riverside red trailer off Gellhorn Avenue, cassette display in the living room",
-   "x": 443.7,
-   "y": 717,
+   "x": 406,
+   "y": 701,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-400",
@@ -10775,10 +10775,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Nordwest-Capri, LTD am Vela Rota Drive, Mikrowelle im Personalraum",
    "lage_en": "Northwestern Capri, Vela Rota Drive LTD station, staff room microwave",
-   "x": 393.2,
-   "y": 1062.9,
+   "x": 400,
+   "y": 1041,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-401",
@@ -10788,10 +10788,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Millport, unter dem blauen Stuhl am Wartungshaus über dem Kanalzugang",
    "lage_en": "Millport, under the blue chair by the maintenance building above the sewer access",
-   "x": 1004.1,
-   "y": 444.2,
+   "x": 959.5,
+   "y": 391,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-402",
@@ -10801,10 +10801,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Mitte des Buckskin Swamp, Aussichtsturm, Geländer oben zwischen den Ferngläsern",
    "lage_en": "Middle of Buckskin Swamp, watchtower, upstairs railing between the binoculars",
-   "x": 695.7,
-   "y": 956.3,
+   "x": 705.6,
+   "y": 950.1,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-403",
@@ -10814,10 +10814,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Tequesta, Xero am Bayside Drive, Hocker im hinteren Wartungsschrank",
    "lage_en": "Tequesta, Bayside Drive Xero station, stool in the rear maintenance cupboard",
-   "x": 1023.1,
-   "y": 1189.6,
+   "x": 990,
+   "y": 1185,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-404",
@@ -10827,10 +10827,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Waning Sands, weiße Villa am Fairview Drive, unter dem Beistelltisch auf der Poolveranda",
    "lage_en": "Waning Sands, white Fairview Drive villa, under the side table in the enclosed pool porch",
-   "x": 1097.6,
-   "y": 659,
+   "x": 1052,
+   "y": 655,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-405",
@@ -10840,10 +10840,10 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Richard Barebone State Park, südlicher Beobachtungsturm am Strand, unter der Bank oben",
    "lage_en": "Richard Barebone State Park, southern beach observation tower, under the bench at the top",
-   "x": 1064,
-   "y": 512,
+   "x": 1083,
+   "y": 561,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-406",
@@ -10907,10 +10907,10 @@
    "lage_en": "Northern Capri, abandoned office, entrance canopy by a chair and magazines",
    "hinweis_de": "Der Weg nach oben ist offen.",
    "hinweis_en": "Route up not confirmed.",
-   "x": 404.5,
-   "y": 1061.2,
+   "x": 414.5,
+   "y": 1052,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-411",
@@ -10920,10 +10920,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Süd-Waning Sands, weißes Haus, Schlüsselbrett in der Garage",
    "lage_en": "Southern Waning Sands, white house, key rack in the garage",
-   "x": 1083.6,
-   "y": 685,
+   "x": 1082,
+   "y": 729,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-412",
@@ -10933,10 +10933,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Catalan Key, Nordufer, Steg, Geländer neben Energydrink und Mülleimer",
    "lage_en": "Catalan Key, northern waterfront, dock railing by the energy drink and trash bin",
-   "x": 1088.1,
-   "y": 1269.7,
+   "x": 1093,
+   "y": 1252,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-413",
@@ -10959,10 +10959,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Ostrand von Watson Bay, Campingplatz, Brett außen am Toilettenhaus in der Mitte",
    "lage_en": "Eastern edge of Watson Bay, campground, board outside the central restroom building",
-   "x": 682,
-   "y": 1398,
+   "x": 683,
+   "y": 1409,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-415",
@@ -10974,10 +10974,10 @@
    "lage_en": "Balsero, Domestic Timbers warehouse across from Pay ’n’ Spray, under the rooftop chair",
    "hinweis_de": "Weg aufs Dach noch offen.",
    "hinweis_en": "Roof access not confirmed.",
-   "x": 881.9,
-   "y": 1048.1,
+   "x": 919,
+   "y": 1054,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-416",
@@ -11002,10 +11002,10 @@
    "lage_en": "Northern Port Gellhorn, trailer with a washing machine, by the laundry basket",
    "hinweis_de": "Welcher Wohnwagen genau, ist offen.",
    "hinweis_en": "The exact trailer is uncertain.",
-   "x": 429.7,
-   "y": 687,
+   "x": 439,
+   "y": 675,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-418",
@@ -11015,10 +11015,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Nord-Leonard County, Garage gegenüber dem Farmhaus, Holzwerkbank",
    "lage_en": "Northern Leonard County, detached garage facing the farmhouse, wooden workbench",
-   "x": 889,
-   "y": 479,
+   "x": 838,
+   "y": 493,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-419",
@@ -11028,10 +11028,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Oldby Island, RON an SW 4th Street und Oleander Boulevard, Personalklo neben der Toilette",
    "lage_en": "Oldby Island, RON station near SW 4th Street and Oleander Boulevard, staff restroom by the toilet",
-   "x": 1244.2,
-   "y": 923,
+   "x": 1257,
+   "y": 918,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-420",
@@ -11041,10 +11041,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Ambrosia, Tiki-Bar Anakala Sam’s am Wasser, Geländer links vom Eingang",
    "lage_en": "Ambrosia, Anakala Sam’s waterfront tiki bar, railing left of the entrance",
-   "x": 836,
-   "y": 677,
+   "x": 839,
+   "y": 669,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-421",
@@ -11054,10 +11054,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Nord-Ambrosia, nördlicher Wassertank mit US-Flagge, oben neben dem Klappstuhl",
    "lage_en": "Northern Ambrosia, northern water tank painted with the US flag, by the folding chair at the top",
-   "x": 818,
-   "y": 718,
+   "x": 792.5,
+   "y": 651.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-422",
@@ -11069,10 +11069,10 @@
    "lage_en": "Western Abismo Key, state park, men’s restroom, top of the toilet",
    "hinweis_de": "gta.wiki nennt die Damentoilette.",
    "hinweis_en": "gta.wiki names the women’s restroom.",
-   "x": 589.5,
-   "y": 1827.9,
+   "x": 563,
+   "y": 1837,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-423",
@@ -11082,10 +11082,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "La Perle, weißes Backsteinhaus an der NW 10th Avenue, auf dem Kühlschrank",
    "lage_en": "La Perle, white brick house on NW 10th Avenue, on the fridge",
-   "x": 992.4,
-   "y": 942.1,
+   "x": 1005,
+   "y": 946,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-424",
@@ -11095,10 +11095,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Nördlich vom Hafen Port Gellhorn, Gelände für Schlachtnachstellungen, Sofa zwischen den Requisiten",
    "lage_en": "North of Port Gellhorn’s port, battlefield reenactment site, couch among the props",
-   "x": 461,
-   "y": 626,
+   "x": 456,
+   "y": 615,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-425",
@@ -11110,10 +11110,10 @@
    "lage_en": "Southeast of Port Gellhorn, billboard over I-404, corner of the catwalk",
    "hinweis_de": "Zugang noch nicht beschrieben.",
    "hinweis_en": "Access route not documented.",
-   "x": 449.7,
-   "y": 723,
+   "x": 456,
+   "y": 710,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-426",
@@ -11123,10 +11123,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Nord-Capri, Cor Blimey!, seitlicher Fenstersims",
    "lage_en": "Northern Capri, Cor Blimey!, side window ledge",
-   "x": 408.5,
-   "y": 1059.2,
+   "x": 399,
+   "y": 1035.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-427",
@@ -11138,10 +11138,10 @@
    "lage_en": "East Lummox County, billboards over US-628 joined by a walkway, at the far end",
    "hinweis_de": "Zugang noch unbestätigt.",
    "hinweis_en": "Access not verified.",
-   "x": 894.3,
-   "y": 287.5,
+   "x": 924,
+   "y": 346,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-428",
@@ -11153,10 +11153,10 @@
    "lage_en": "Western Hamlet, abandoned Vine Street house, on the chimney",
    "hinweis_de": "Weg aufs Dach noch offen.",
    "hinweis_en": "Route onto the roof not confirmed.",
-   "x": 783,
-   "y": 1426.9,
+   "x": 794,
+   "y": 1414,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-429",
@@ -11166,10 +11166,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Südwest-Mount Kalaga National Park, Lagerhalle der Jäger, Schreibtisch am Computer",
    "lage_en": "Southwestern Mount Kalaga National Park, hunter’s warehouse, desk by the computer",
-   "x": 556,
-   "y": 448,
+   "x": 613.5,
+   "y": 456.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-430",
@@ -11179,10 +11179,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Westlich der Leonida State Prison bei Gellhorn, alter Turm, Ecke der obersten Ebene",
    "lage_en": "West of Leonida State Prison near Gellhorn, old tower, corner of the top level",
-   "x": 567.2,
-   "y": 909.9,
+   "x": 500,
+   "y": 954,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-431",
@@ -11194,10 +11194,10 @@
    "lage_en": "Southern Grassrivers, Xero Food Mart on US-82, bottom shelf of a wall rack in the stockroom",
    "hinweis_de": "gtadb nennt stattdessen die Lobby der Bayside Apartments in Bayside.",
    "hinweis_en": "gtadb names the lobby of Bayside Apartments in Bayside instead.",
-   "x": 652,
-   "y": 1378,
+   "x": 674,
+   "y": 1338,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-432",
@@ -11235,10 +11235,10 @@
    "lage_en": "Southern Port Gellhorn, abandoned Gellhorn Fun Fair by the Ferris wheel, seat of the rusted bumper car by the gnome",
    "hinweis_de": "Eingang durch das zugewachsene Tor gegenüber von Mason’s.",
    "hinweis_en": "Enter through the overgrown gate across from Mason’s.",
-   "x": 425.7,
-   "y": 729,
+   "x": 413,
+   "y": 666,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-435",
@@ -11248,10 +11248,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Nord-Millport, Baustelle, kleines Toilettenhaus, Boden neben dem Becken",
    "lage_en": "Northern Millport, construction site, small toilet building, floor by the fixture",
-   "x": 994.1,
-   "y": 420.2,
+   "x": 951.5,
+   "y": 403.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-436",
@@ -11289,10 +11289,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Nord-Bluegrass, rotes Haus am Farmers Walk, blaues Sofa an der Seitenterrasse",
    "lage_en": "Northern Bluegrass, red Farmers Walk house, blue couch by the side patio",
-   "x": 835.5,
-   "y": 1324.1,
+   "x": 815,
+   "y": 1268,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-439",
@@ -11302,10 +11302,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Süd-Crosstown, Globe-Oil-Tankstelle, Schreibtisch im Personalbüro neben dem Laptop",
    "lage_en": "Southern Crosstown, Globe Oil station, staff office desk by the laptop",
-   "x": 1033.2,
-   "y": 984.4,
+   "x": 1023,
+   "y": 1027,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-440",
@@ -11317,10 +11317,10 @@
    "lage_en": "Eastern Stockyard, rooftop corner ledge by a lawn chair",
    "hinweis_de": "Welches Gebäude, ist offen.",
    "hinweis_en": "The exact building is not confirmed.",
-   "x": 1072.4,
-   "y": 912.5,
+   "x": 1064,
+   "y": 915,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-441",
@@ -11330,10 +11330,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Nord-Key Lento, rot-weißer Wohnwagen am Scuttlebutt Drive, Stufen am Eingang",
    "lage_en": "Northern Key Lento, red and white trailer on Scuttlebutt Drive, entrance steps",
-   "x": 859.7,
-   "y": 1645.8,
+   "x": 862.5,
+   "y": 1654,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-442",
@@ -11343,10 +11343,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "Ost-Little Cuba, RON an NW 3rd Street und NW 3rd Avenue, seitlich am Kühlschrank der Personalküche",
    "lage_en": "Eastern Little Cuba, RON station at NW 3rd Street and NW 3rd Avenue, side of the staff kitchen fridge",
-   "x": 988,
-   "y": 1092,
+   "x": 985,
+   "y": 1075,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-443",
@@ -11369,10 +11369,10 @@
    "untergruppe": "right-wing-americas-hero",
    "lage_de": "West-Peacock Bay, Aralia Court, Apartment 6, seitlich am Kühlschrank",
    "lage_en": "Western Peacock Bay, Aralia Court, apartment 6, side of the kitchen fridge",
-   "x": 961.8,
-   "y": 1297.2,
+   "x": 951.5,
+   "y": 1294,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-445",
@@ -11382,10 +11382,10 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "West-Tequesta, Innenhof der Wohnanlage an der SW 4th Avenue, Kartenhalter am Schachtisch",
    "lage_en": "Western Tequesta, SW 4th Avenue apartment courtyard, card holder on the chess table",
-   "x": 985.4,
-   "y": 1206.1,
+   "x": 984,
+   "y": 1199.8,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-446",
@@ -11393,14 +11393,12 @@
    "nr": 446,
    "name": "Capsule (Orange)",
    "untergruppe": "ed-comics-universe",
-   "lage_de": "Ost-Belville, Strand, niedrige Betonsperre zwischen Sand und Parkplatz",
-   "lage_en": "Eastern Belville beachfront, low concrete barrier between sand and parking",
-   "hinweis_de": "Genauer Abschnitt offen.",
-   "hinweis_en": "Exact section not verified.",
-   "x": 987.8,
-   "y": 817.9,
+   "lage_de": "Nordrand von Vice-Dale County gleich südlich der Brücke nach Atlantic Island, kleiner Parkplatz am Westufer der Bucht gegenüber Leaf Links, niedrige Betonsperre am Rand",
+   "lage_en": "Northern edge of Vice-Dale County just south of the bridge to Atlantic Island, small parking lot on the west shore of the bay across from Leaf Links, low concrete barrier at the edge",
+   "x": 1112.5,
+   "y": 802.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-447",
@@ -11449,12 +11447,12 @@
    "nr": 450,
    "name": "Diagnosis (Pink)",
    "untergruppe": "ed-comics-universe",
-   "lage_de": "Südost-Bluegrass, Plakatwand an der I-97, Ecke des Laufstegs",
-   "lage_en": "Southeastern Bluegrass, I-97 billboard, corner of the catwalk",
-   "x": 845.5,
-   "y": 1344.1,
+   "lage_de": "Southside, Plakatwand an der Schnellstraße gleich südlich der Gator Plaza am Kanal, Ecke des Laufstegs",
+   "lage_en": "Southside, billboard by the highway just south of Gator Plaza at the canal, corner of the catwalk",
+   "x": 896.6,
+   "y": 1365.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-451",
@@ -11477,10 +11475,10 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "West-Vice-Dale County, verlassene Garage auf dem Hügel am Sallow Springs Drive, niedriges Regal hinten",
    "lage_en": "West Vice-Dale County, abandoned hilltop garage off Sallow Springs Drive, low shelf at the back",
-   "x": 653,
-   "y": 1093.4,
+   "x": 664,
+   "y": 1105.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-453",
@@ -11488,12 +11486,12 @@
    "nr": 453,
    "name": "Dr. Placebo (Pink)",
    "untergruppe": "ed-comics-universe",
-   "lage_de": "Nord-Bayside, RON mit Waschanlage, Lager hinten, unterstes Wandregal am Ausgang",
-   "lage_en": "Northern Bayside, RON station with car wash, back storeroom, bottom wall shelf by the exit",
-   "x": 1054.6,
-   "y": 980.6,
+   "lage_de": "Stockyard, RON-Tankstelle mit Waschanlage gleich südlich der Schnellstraße am Ufer, Lager hinten, unterstes Wandregal am Ausgang",
+   "lage_en": "Stockyard, RON station with car wash just south of the highway by the waterfront, back storeroom, bottom wall shelf by the exit",
+   "x": 1085.8,
+   "y": 900.8,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-454",
@@ -11503,10 +11501,10 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "Maroon Key, Straße zum Luftschiff-Platz, erste rostige Aussichtsplattform, blauer Plastikstuhl",
    "lage_en": "Maroon Key, road toward the blimp site, first rusted observation platform, blue plastic chair",
-   "x": 649,
-   "y": 1784,
+   "x": 651.3,
+   "y": 1799.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-455",
@@ -11557,10 +11555,10 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "Süd-Kelly County, Xero-Tankstelle im Norden der Gegend, Mülleimer am Seiteneingang",
    "lage_en": "Southern Kelly County, Xero station in the north of the area, trash can by the side entrance",
-   "x": 554.8,
-   "y": 983.8,
+   "x": 555.1,
+   "y": 983.7,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-459",
@@ -11568,12 +11566,12 @@
    "nr": 459,
    "name": "Fornicator (Pink)",
    "untergruppe": "ed-comics-universe",
-   "lage_de": "Westufer von Gellhorn nahe Pitchpole Road, Sand neben Sofa und Gartenzwerg",
-   "lage_en": "Western Gellhorn shoreline near Pitchpole Road, sand by the couch and garden gnome",
-   "x": 466,
-   "y": 901,
+   "lage_de": "Westküste von Gellhorn nahe Pitchpole Road, Strand gleich nördlich der Küstenwache, Sand neben Sofa und Gartenzwerg",
+   "lage_en": "Western Gellhorn coast near Pitchpole Road, beach just north of the Coast Guard station, sand by the couch and garden gnome",
+   "x": 334.5,
+   "y": 877.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-460",
@@ -11583,10 +11581,10 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "Süd-Balsero, weißer Wohnwagen am NW 24th Place, unterste Küchenschublade",
    "lage_en": "Southern Balsero, white NW 24th Place mobile home, bottom kitchen drawer",
-   "x": 820,
-   "y": 1026.9,
+   "x": 820.5,
+   "y": 1049.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-461",
@@ -11607,12 +11605,12 @@
    "nr": 462,
    "name": "Funny Bones (Pink)",
    "untergruppe": "ed-comics-universe",
-   "lage_de": "Hamlet, Globe-Oil-Tankstelle, Boden im Personalklo hinten",
-   "lage_en": "Hamlet, Globe Oil station, floor of the rear staff restroom",
-   "x": 827.9,
-   "y": 1413.3,
+   "lage_de": "Hamlet, Globe-Oil-Tankstelle an der Palmetto Avenue gleich östlich vom Boone Speedway, Boden im Personalklo hinten",
+   "lage_en": "Hamlet, Globe Oil station on Palmetto Avenue just east of Boone Speedway, floor of the rear staff restroom",
+   "x": 807.5,
+   "y": 1445,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-463",
@@ -11622,10 +11620,10 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "West-Vice-Dale County, 247-Tankstelle, Pinnwand in der Lagergarage",
    "lage_en": "West Vice-Dale County, 247 station, noticeboard in the storage garage",
-   "x": 666.2,
-   "y": 1100,
+   "x": 638.5,
+   "y": 1074.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-464",
@@ -11633,12 +11631,12 @@
    "nr": 464,
    "name": "General Surgeon (Orange)",
    "untergruppe": "ed-comics-universe",
-   "lage_de": "West-Hamlet, Leonida Truck Stop an der Palmetto Avenue, Holzregal im Büro",
-   "lage_en": "Western Hamlet, Leonida Truck Stop on Palmetto Avenue, wooden shelf in the office",
-   "x": 807.4,
-   "y": 1413.5,
+   "lage_de": "Nordwest-Hamlet, Leonida Truck Stop gleich südlich der Schnellstraße, nördlich der Feuerwache, Holzregal im Büro",
+   "lage_en": "Northwestern Hamlet, Leonida Truck Stop just south of the highway, north of the fire station, wooden shelf in the office",
+   "x": 763.6,
+   "y": 1397.2,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-465",
@@ -11648,10 +11646,10 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "Port Gellhorn, Scattered Pines, Wohnwagen an der Orchard Avenue mit Licht auf der Veranda, Kühlschrank unter dem Radio",
    "lage_en": "Port Gellhorn, Scattered Pines, trailer by Orchard Avenue with a lit porch, fridge under the radio",
-   "x": 419.7,
-   "y": 717,
+   "x": 441.2,
+   "y": 815.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-466",
@@ -11661,10 +11659,10 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "Süd-Buckskin Swamp nahe Omega Parkway, Holzsteg, Fass neben der Bank auf halber Strecke",
    "lage_en": "Southern Buckskin Swamp near Omega Parkway, boardwalk, barrel by the bench halfway to the thatched shelter",
-   "x": 703,
-   "y": 992,
+   "x": 681.6,
+   "y": 991.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-467",
@@ -11674,10 +11672,12 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "Downtown, über Snakepit an NE 1st Avenue und NE 6th Street, Dachkante hinter einem Stuhl",
    "lage_en": "Downtown, above Snakepit at NE 1st Avenue and NE 6th Street, roof edge behind a chair",
-   "x": 1037.7,
-   "y": 1091.3,
+   "hinweis_de": "Über die Treppe der Metrostation auf die Hochbahn, ein Stück auf dem Gleis entlang und von dort aufs Flachdach.",
+   "hinweis_en": "Take the metro station stairs up to the elevated track, walk along the rails for a bit and get onto the flat roof from there.",
+   "x": 1036,
+   "y": 1059.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-468",
@@ -11687,10 +11687,10 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "Decor District, NE 6th Avenue Ecke NE 17th Street, Laufsteg hinter der kaputten Dachmauer",
    "lage_en": "Decor District, NE 6th Avenue at NE 17th Street, raised catwalk behind the damaged roof wall",
-   "x": 1059.3,
-   "y": 886.4,
+   "x": 1075.9,
+   "y": 890.4,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-469",
@@ -11698,12 +11698,12 @@
    "nr": 469,
    "name": "Ratface (Bronze)",
    "untergruppe": "ed-comics-universe",
-   "lage_de": "La Perle, große Lagerhalle westlich vom Pay ’n’ Spray, Sofa an der Südwand",
-   "lage_en": "La Perle, large warehouse west of the Pay ’n’ Spray, sofa against the south wall",
-   "x": 1003.5,
-   "y": 962.8,
+   "lage_de": "La Perle, große Lagerhalle an der NW 11th Street gegenüber dem Schild Jeff’s Discount Center, Sofa an der Wand",
+   "lage_en": "La Perle, large warehouse on NW 11th Street across from the Jeff’s Discount Center sign, sofa against the wall",
+   "x": 980.5,
+   "y": 969.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-470",
@@ -11767,10 +11767,10 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "Peacock Bay, hinter Totemica an der SW 5th Avenue, Holzkiste am Ende der Gasse",
    "lage_en": "Peacock Bay, behind Totemica on SW 5th Avenue, wooden crate at the end of the alley",
-   "x": 981.8,
-   "y": 1283.2,
+   "x": 966,
+   "y": 1270.6,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-karten-475",
@@ -11821,10 +11821,10 @@
    "lage_en": "Eastern Hamlet, billboard over I-97, corner of the catwalk",
    "hinweis_de": "Über die Wartungsleiter hoch.",
    "hinweis_en": "Climb the maintenance ladder.",
-   "x": 835.4,
-   "y": 1408.7,
+   "x": 848,
+   "y": 1438,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-karten-479",
@@ -11845,12 +11845,12 @@
    "nr": 480,
    "name": "Vaccerine (Pink)",
    "untergruppe": "ed-comics-universe",
-   "lage_de": "Grassrivers, hinter Lost Mines Souvenirs an der US-82, zweites Regal im Schuppen",
-   "lage_en": "Grassrivers, behind Lost Mines Souvenirs on US-82, second shelf in the small shed",
-   "x": 656,
-   "y": 1368,
+   "lage_de": "Südostrand von Capri an der Schnellstraße, Ladengruppe mit Xero-Tankstelle am Abzweig zur Brücke Richtung Küste, Schuppen hinter Lost Mines Souvenirs, zweites Regal",
+   "lage_en": "Southeastern edge of Capri on the highway, small shop cluster with a Xero station at the turnoff to the bridge toward the coast, shed behind Lost Mines Souvenirs, second shelf",
+   "x": 461,
+   "y": 1172,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-magazine-001",
@@ -14132,7 +14132,7 @@
    "lage_en": "Wooden dock next to the lookout tower in the middle of Buckskin Swamp",
    "hinweis_de": "Am schnellsten mit dem Airboat. Im Sumpf lauern Alligatoren. Zählt einzeln für Jason.",
    "hinweis_en": "Fastest by airboat. Watch out for alligators. Counts separately for Jason.",
-   "x": 703.2,
+   "x": 702.9,
    "y": 950.7,
    "county": "kelly",
    "genau": "ungefaehr",
@@ -14196,8 +14196,8 @@
    "lage_en": "Cliff edge right beside the Kalaga Watch Tower overlooking a mine in Mount Kalaga National Park, just northeast of Rusty Willis Jr. Hunting Supplies and the Animal Crackers Redshaw’s race, north of Kalaga Reservoir",
    "hinweis_de": "Am Laden Rusty Willis Jr. Hunting Supplies parken und das kurze Stück nach Nordosten zum Turm laufen. Zählt einzeln für Jason.",
    "hinweis_en": "Park at Rusty Willis Jr. Hunting Supplies and walk the short way northeast to the tower. Counts separately for Jason.",
-   "x": 784.9,
-   "y": 372.1,
+   "x": 784.4,
+   "y": 373.3,
    "county": "lummox",
    "genau": "genau",
    "ab_kapitel": 2
@@ -14260,8 +14260,8 @@
    "lage_en": "Wooden dock next to the lookout tower in the middle of Buckskin Swamp",
    "hinweis_de": "Am schnellsten mit dem Airboat. Im Sumpf lauern Alligatoren. Zählt einzeln für Lucia.",
    "hinweis_en": "Fastest by airboat. Watch out for alligators. Counts separately for Lucia.",
-   "x": 702.9,
-   "y": 949.2,
+   "x": 702.8,
+   "y": 949.1,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -14324,8 +14324,8 @@
    "lage_en": "Cliff edge right beside the Kalaga Watch Tower overlooking a mine in Mount Kalaga National Park, just northeast of Rusty Willis Jr. Hunting Supplies and the Animal Crackers Redshaw’s race, north of Kalaga Reservoir",
    "hinweis_de": "Am Laden Rusty Willis Jr. Hunting Supplies parken und das kurze Stück nach Nordosten zum Turm laufen. Zählt einzeln für Lucia.",
    "hinweis_en": "Park at Rusty Willis Jr. Hunting Supplies and walk the short way northeast to the tower. Counts separately for Lucia.",
-   "x": 783.5,
-   "y": 372.3,
+   "x": 784.1,
+   "y": 371.8,
    "county": "lummox",
    "genau": "genau",
    "ab_kapitel": 2
@@ -17451,8 +17451,8 @@
    "lage_en": "Collapsing house off Rockledge Road in the mountains near Moreau, with a memorial plaque for two police officers out front",
    "hinweis_de": "Steig hinten am Haus in den Keller und zieh dich durch die Öffnung nach oben. Auf dem Boden liegt eine Sammelkarte. Untersuche den Kamin, dann fällt Martha’s 1922 Pistol aus dem Schornstein. Das Haus ist außerdem ein WAiNK-Ort.",
    "hinweis_en": "Go down into the cellar at the back of the house and pull yourself up through the opening. A collectible card lies on the floor. Inspect the fireplace and Martha’s 1922 Pistol drops out of the chimney. The house is also a WAiNK location.",
-   "x": 732.3,
-   "y": 265.2,
+   "x": 733,
+   "y": 266.6,
    "county": "lummox",
    "genau": "genau"
   },
@@ -18033,8 +18033,8 @@
    "lage_en": "Domestic Timbers warehouse in Balsero, opposite the Pay ’n’ Spray",
    "hinweis_de": "Nach Delivery Day meldet sich Randy. In der Garage wartet Raul’s Tempesta, ein getunter limettengrüner Pegassi Tempesta; er gehört dir ohne Gebühr und die Garage (ein Stellplatz) bleibt deine.",
    "hinweis_en": "After Delivery Day Randy gets in touch. Raul’s Tempesta, a customized lime green Pegassi Tempesta, waits in the garage; it is yours free of charge and the garage (one space) stays yours.",
-   "x": 882.1,
-   "y": 1046.7,
+   "x": 882,
+   "y": 1047.4,
    "county": "vicedale",
    "genau": "ungefaehr",
    "ab_kapitel": 4
@@ -18485,8 +18485,8 @@
    "lage_en": "Round-Tailed Muskrat, Albino American Alligator, Mosaic Mottled Duck, main search area Buckskin Swamp",
    "hinweis_de": "Bret schickt das Deck nach dem vorigen und markiert die Gebiete im Spiel. Suchgebiete Buckskin Swamp, Lake Leonida und Kelly River.",
    "hinweis_en": "Bret sends this deck after the previous one and marks the areas in game. Search areas Buckskin Swamp, Lake Leonida and Kelly River.",
-   "x": 694.6,
-   "y": 957.4,
+   "x": 695.3,
+   "y": 956.7,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -19051,7 +19051,7 @@
    "hinweis_de": "Nagasaki SFB 1000 mit Umbau und schillernder Lackierung, mit dem Dre’Quan und KD aus Cash City gerettet werden. Nach der Mission „Photo/Shoot“ früh in Kapitel 4 erscheint auf der Karte der Marker „Dre’Quan’s Gift“: Dre’Quan hat dir als Dank ein Geschenk in La Perle hinterlassen. Dort holst du das Motorrad ab.",
    "hinweis_en": "Nagasaki SFB 1000 with mods and an iridescent finish, used to rescue Dre’Quan and KD from Cash City. After the mission “Photo/Shoot” early in chapter 4 the map shows the marker “Dre’Quan’s Gift”: Dre’Quan left you a thank-you gift in La Perle. Pick up the bike there.",
    "x": 980.3,
-   "y": 970.6,
+   "y": 970.8,
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 4,
@@ -21506,7 +21506,7 @@
    "hinweis_de": "Viel benutzter ’78 Osprey Journey mit eindeutigen Spuren. Dexerto kennt zwei Stellen, an denen er stehen kann; die zweite Stelle nennt keine gelesene Quelle in Worten.",
    "hinweis_en": "Well-used ’78 Osprey Journey with telltale signs. Dexerto lists two spots where it can appear; no source read names the second spot in words.",
    "x": 678,
-   "y": 1407,
+   "y": 1406.5,
    "county": "mariana",
    "genau": "genau"
   },
@@ -21550,8 +21550,8 @@
    "lage_en": "Northwestern Capri on the spit west of the small drawbridge: the paint-splattered house on the north side of the road, the car sits in the driveway in front of the garage",
    "hinweis_de": "Pegassi Vitello mit Farbspritzer-Lackierung, passend zum Haus. Laut Scan im Video brauchst du einen Key Cloner, der Wagen hat eine Alarmanlage und einen Advanced-Tracker; Verkaufswert 8.050 $, Registrieren kostet 43.750 $.",
    "hinweis_en": "Pegassi Vitello with a paint-splatter finish matching the house. The scan in the video shows you need a Key Cloner, the car is alarmed and has an advanced tracker; sell value $8,050, registering costs $43,750.",
-   "x": 362,
-   "y": 1034.5,
+   "x": 362.4,
+   "y": 1035.2,
    "county": "mariana",
    "genau": "genau"
   },
@@ -22783,7 +22783,7 @@
    "lage_de": "Capri, Mariana County, neben dem Juwelier Victoria Lee",
    "lage_en": "Capri, Mariana County, next to the Victoria Lee jeweler",
    "x": 388.6,
-   "y": 1066.6,
+   "y": 1066.5,
    "county": "mariana",
    "genau": "genau",
    "ab_kapitel": 3
@@ -22815,7 +22815,7 @@
    "hinweis_de": "Die Filiale liegt laut Kartendaten in der Bounty Plaza Mall.",
    "hinweis_en": "According to the map data the branch is in the Bounty Plaza Mall.",
    "x": 965.6,
-   "y": 1269.2,
+   "y": 1269.1,
    "county": "vicedale",
    "genau": "genau",
    "ab_kapitel": 3
@@ -23814,7 +23814,7 @@
    "untergruppe": "247",
    "lage_de": "West-Vice-Dale County, neben der 247-Tankstelle",
    "lage_en": "West Vice-Dale County, next to the 247 gas station",
-   "x": 667.8,
+   "x": 667,
    "y": 1100,
    "county": "vicedale",
    "genau": "nah",
@@ -23965,7 +23965,7 @@
    "lage_de": "West-Hamlet, Lkw-Raststätte an der Palmetto Avenue",
    "lage_en": "West Hamlet, truck stop on Palmetto Avenue",
    "x": 807.4,
-   "y": 1411.9,
+   "y": 1412.7,
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 2
@@ -24586,8 +24586,8 @@
    "untergruppe": "ltd-food-mart",
    "lage_de": "Nordwest-Capri, LTD-Tankstelle am Vela Rota Drive",
    "lage_en": "Northwest Capri, LTD gas station on Vela Rota Drive",
-   "x": 391.8,
-   "y": 1063.5,
+   "x": 392.5,
+   "y": 1063.2,
    "county": "mariana",
    "genau": "nah",
    "ab_kapitel": 2
@@ -24614,8 +24614,8 @@
    "untergruppe": "globe-oil-food-center",
    "lage_de": "Hamlet, Globe-Oil-Tankstelle im Norden des Orts",
    "lage_en": "Hamlet, Globe Oil gas station in the north of town",
-   "x": 826.9,
-   "y": 1412.1,
+   "x": 827.4,
+   "y": 1412.7,
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 2
@@ -24628,8 +24628,8 @@
    "untergruppe": "globe-oil-food-center",
    "lage_de": "Süd-Crosstown, Globe-Oil-Tankstelle",
    "lage_en": "South Crosstown, Globe Oil gas station",
-   "x": 1034.1,
-   "y": 985.6,
+   "x": 1033.6,
+   "y": 985,
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 2
@@ -24732,8 +24732,8 @@
    "lage_en": "Buckskin Swamp",
    "hinweis_de": "Nur die Gegend ist belegt.",
    "hinweis_en": "Only the area is documented.",
-   "x": 696.8,
-   "y": 955.2,
+   "x": 696.3,
+   "y": 955.7,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -24746,8 +24746,8 @@
    "untergruppe": "xero-food-mart",
    "lage_de": "Süd-Kelly County, Tankstelle im Norden der Gegend",
    "lage_en": "South Kelly County, gas station in the north of the area",
-   "x": 553.4,
-   "y": 984.4,
+   "x": 553.8,
+   "y": 984.2,
    "county": "kelly",
    "genau": "nah",
    "ab_kapitel": 2
@@ -24760,8 +24760,8 @@
    "untergruppe": "xero-food-mart",
    "lage_de": "Süd-Belville, Xero-Tankstelle am Caledonia Boulevard",
    "lage_en": "South Belville, Xero gas station on Caledonia Boulevard",
-   "x": 968.3,
-   "y": 822.5,
+   "x": 967.8,
+   "y": 821.9,
    "county": "leonard",
    "genau": "nah",
    "ab_kapitel": 2
@@ -24816,8 +24816,8 @@
    "untergruppe": "xero-food-mart",
    "lage_de": "Tequesta, Xero-Tankstelle am Bayside Drive",
    "lage_en": "Tequesta, Xero gas station on Bayside Drive",
-   "x": 1021.7,
-   "y": 1189.8,
+   "x": 1022.4,
+   "y": 1189.7,
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 2
@@ -24974,8 +24974,8 @@
    "lage_en": "Bayside, RON gas station with car wash on Coral Avenue",
    "hinweis_de": "Laut gta.wiki in der Nordwestecke von Bayside. Punkt auf dem RON mit Waschanlage aus den Comic-Fundorten; die Coral Avenue fehlt in den Kartendaten.",
    "hinweis_en": "gta.wiki puts it in the northwest corner of Bayside. Point on the RON with car wash from the comic finds; Coral Avenue is missing from the map data.",
-   "x": 1055.2,
-   "y": 982,
+   "x": 1054.9,
+   "y": 981.3,
    "county": "vicedale",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -24988,8 +24988,8 @@
    "untergruppe": "ron-stopnsnack",
    "lage_de": "Nord-Salton, RON-Tankstelle an der NW 15th Avenue, nahe der Metro-Station am Flughafen",
    "lage_en": "North Salton, RON gas station on NW 15th Avenue, near the airport metro station",
-   "x": 933.1,
-   "y": 1116.6,
+   "x": 933.6,
+   "y": 1117.1,
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 2
@@ -30392,8 +30392,8 @@
    "lage_en": "Buckskin Swamp in southern Kelly County",
    "hinweis_de": "Mittlerer Süßwasserköder (schaltet sich mit der Story frei). Der Hotspot ist ein Suchgebiet, keine Garantie, der Fisch kommt auch anderswo vor. Zählt für die Herausforderung Pro Angler (alle 35 Arten).",
    "hinweis_en": "Medium freshwater lure (unlocks with the story). The hotspot is a search area, not a guarantee; the fish also turns up elsewhere. Counts for the Pro Angler challenge (all 35 species).",
-   "x": 703.7,
-   "y": 952.1,
+   "x": 703.8,
+   "y": 952,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 1
@@ -30504,8 +30504,8 @@
    "lage_en": "Gullet Marsh near Watson Bay",
    "hinweis_de": "Kleiner Süßwasserköder, den hast du von Anfang an. Der Hotspot ist ein Suchgebiet, keine Garantie, der Fisch kommt auch anderswo vor. Zählt für die Herausforderung Pro Angler (alle 35 Arten).",
    "hinweis_en": "Small freshwater lure, which you have from the start. The hotspot is a search area, not a guarantee; the fish also turns up elsewhere. Counts for the Pro Angler challenge (all 35 species).",
-   "x": 720.8,
-   "y": 1462.3,
+   "x": 720.4,
+   "y": 1462.9,
    "county": "mariana",
    "genau": "ungefaehr",
    "ab_kapitel": 1
@@ -34150,8 +34150,8 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Cargo Rd in West Vice-Dale County: Ost- und Westseite der I-404.",
    "lage_en": "Bridge over Cargo Rd in West Vice-Dale County: east and west sides of I-404.",
-   "x": 652.2,
-   "y": 1094.8,
+   "x": 652.6,
+   "y": 1094.1,
    "county": "vicedale",
    "genau": "ungefaehr"
   },
@@ -36374,8 +36374,8 @@
    "lage_en": "Deep inside Buckskin Swamp, west of Vice City",
    "hinweis_de": "Wechselt zwischen mehreren kleinen Inseln, mit Luftkissenboot oder Boot am leichtesten. Mit Fokus von den normalen Alligatoren unterscheiden. Etwa 7.900 bis 13.750 $.",
    "hinweis_en": "Moves between several small islands; easiest by airboat or boat. Use Focus to tell it apart from regular gators. About $7,900 to $13,750.",
-   "x": 704.5,
-   "y": 949.9,
+   "x": 704.1,
+   "y": 949.8,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
