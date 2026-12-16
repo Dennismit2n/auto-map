@@ -1927,8 +1927,8 @@
    "county": "lummox",
    "anker": "MacAlister Gold Mine",
    "fest": [
-    687,
-    340
+    678,
+    343.5
    ],
    "lage_de": "Südlich von Moreau, Ruine der Lawton Co. Paper Mill am Adler Creek, nördlich vom Mount Kalaga National Park",
    "lage_en": "South of Moreau, Lawton Co. Paper Mill ruins on Adler Creek, north of Mount Kalaga National Park",
@@ -1936,8 +1936,8 @@
    "text_en": "In the ruins of the Lawton Co. Paper Mill a bong sits on a purple tarp, with a lock box holding about $400 next to it. After a hit a cube floats above the ruins: climb up, stand under it and jump. It bursts with a jingle and drops two caps marked “J” and “L” for Jason and Lucia.",
    "ab_kapitel": null,
    "spoiler": true,
-   "x": 687,
-   "y": 340
+   "x": 678,
+   "y": 343.5
   },
   {
    "id": "geheimnis-teenage-mutant-ninja-turtles",
@@ -1946,8 +1946,8 @@
    "county": "lummox",
    "anker": "Millport",
    "fest": [
-    972,
-    405
+    960.5,
+    392.5
    ],
    "lage_de": "Nördlich von Millport, Kanalzugang am Tallaloko River unterhalb vom Lake Tallaloko",
    "lage_en": "North of Millport, sewer access on the Tallaloko River below Lake Tallaloko",
@@ -1955,8 +1955,8 @@
    "text_en": "At night four turtles and a rat sit by pizza boxes at a water treatment site while green ooze runs into the water. Use binoculars, or the rat runs off. You can scan the crack in the wall as the WAiNK curiosity Intriguing Substance, and a Ratster collectible card is nearby.",
    "ab_kapitel": null,
    "spoiler": true,
-   "x": 972,
-   "y": 405
+   "x": 960.5,
+   "y": 392.5
   },
   {
    "id": "geheimnis-mushroom-trip-backrooms",
@@ -2247,17 +2247,17 @@
    "county": "kelly",
    "anker": "Ambrosia Rodeo Association",
    "fest": [
-    752,
-    682
+    768.5,
+    680.5
    ],
-   "lage_de": "Westliches Ambrosia nahe dem Schnapsladen, Haus mit Mondlandefähre auf dem Dach",
-   "lage_en": "Western Ambrosia near the liquor store, house with a lunar lander on the roof",
+   "lage_de": "Westliches Ambrosia, rund 180 m südlich von Ambrosia Liquors: Haus mit Mondlandefähre auf dem Dach",
+   "lage_en": "Western Ambrosia, about 180 m south of Ambrosia Liquors: house with a lunar lander on the roof",
    "text_de": "Am Haus mit der Raumfähre auf dem Dach führt hinten eine Leiter aufs Dach. Setz dich nach 2 Uhr nachts auf den Stuhl mit Blick über den Ort: Die Lichter gehen aus und ein UFO rast vorbei. Auf dem Grundstück läuft eine Französische Bulldogge im Alienkostüm herum. Bisher nennt das nur eine Quelle.",
    "text_en": "At the house with the space shuttle on its roof, a ladder at the back leads up. Sit on the chair overlooking the town after 2 AM: the lights go out and a UFO speeds past. A French bulldog in an alien onesie roams the property. Only one source reports this so far.",
    "ab_kapitel": null,
    "spoiler": true,
-   "x": 752,
-   "y": 682
+   "x": 768.5,
+   "y": 680.5
   },
   {
    "id": "geheimnis-ghosts-exposed-parkland",
