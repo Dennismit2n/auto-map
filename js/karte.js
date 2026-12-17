@@ -33,18 +33,27 @@ export async function karteAnlegen(element, karte, { onKlick }) {
   // (tools/karte/kacheln-bauen.py). Eigene Kacheln für Zoom 0 bis 4, darüber und darunter skaliert Leaflet.
   // Bei hoher Pixeldichte (Tablet, Handy) eine Stufe feiner: halb so große Kacheln aus der nächsten Zoomstufe, sonst
   // verdoppelt der Schirm jeden Punkt. Nicht per detectRetina: das hebt minZoom der Ebene auf 0, die Karte zoomt aber bis -2,5.
-  // Von den kleinen Kacheln bleiben beim Schieben nur 2 Reihen Vorrat stehen (sonst 3), damit nicht viel mehr im Speicher liegen.
   const RAND = 300; const fein = window.devicePixelRatio >= 2 ? 1 : 0;
-  L.tileLayer('./assets/karte/kacheln/{z}/{x}/{y}.webp', {
+  // Vorrat: so viele Bildpunkte lädt die Ebene schon rund um den sichtbaren Ausschnitt, und sie lädt
+  // auch während des Schiebens (updateWhenIdle: false; am Tablet wartet Leaflet sonst, bis der Finger loslässt). Die Kacheln
+  // liegen auf dem Gerät (js/kartenpaket.js), der Vorrat kostet darum kein Netz, nur etwas Arbeitsspeicher.
+  const VORRAT = 384;
+  const grund = L.tileLayer('./assets/karte/kacheln/{z}/{x}/{y}.webp', {
     tileSize: fein ? 128 : 256, zoomOffset: fein, minNativeZoom: 0 - fein, maxNativeZoom: 4 - fein, minZoom: -2.5, maxZoom: 5,
-    noWrap: true, keepBuffer: fein ? 2 : 3, className: 'grundkarte',
+    noWrap: true, keepBuffer: fein ? 5 : 4, updateWhenIdle: false, className: 'grundkarte',
     bounds: [ll(-RAND, karte.hoehe + RAND), ll(karte.breite + RAND, -RAND)]
   }).on('tileerror', ({ tile, coords: c }) => {
     // Ohne Netz fehlt die feine Kachel oft (gespeichert ist nur, was schon angesehen wurde): dann das passende Viertel der gröberen zeigen
     if (!fein || tile.dataset.eltern) return; tile.dataset.eltern = '1';
     tile.style.background = `url(./assets/karte/kacheln/${c.z}/${c.x >> 1}/${c.y >> 1}.webp) ${c.x & 1 ? '100%' : '0'} ${c.y & 1 ? '100%' : '0'} / 200% 200%`;
     tile.src = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
-  }).addTo(k);
+  });
+  // Leaflet lädt von sich aus nur, was gerade zu sehen ist: den Ausschnitt um den Vorrat erweitern
+  grund._getTiledPixelBounds = function (mitte) {
+    const b = L.GridLayer.prototype._getTiledPixelBounds.call(this, mitte); const rand = L.point(VORRAT, VORRAT).divideBy(this._map.getZoomScale(this._map.getZoom(), this._tileZoom));   // gestreckte Kacheln zählen in ihrer eigenen Stufe
+    return new L.Bounds(b.min.subtract(rand), b.max.add(rand));
+  };
+  grund.addTo(k);
 
   // Planquadrate wie auf der offiziellen Karte: Spalten 1 bis 9, Zeilen A bis M
   const gt = karte.gitter; const gitter = L.layerGroup().addTo(k);

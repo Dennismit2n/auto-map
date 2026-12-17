@@ -3,6 +3,7 @@ const texte = {
   de: {
     untertitel: 'Inoffizielle Karte und Checkliste für GTA VI · nach dem ersten Besuch auch offline · ohne Konto',
     darstellung: 'Darstellung', sehNormal: 'Normal', sehKontrastDunkel: 'Hoher Kontrast dunkel', sehKontrastHell: 'Hoher Kontrast hell', sehFarbenblind: 'Farbenblind', sehUmkehr: 'Umgekehrte Farben',
+    kartePaketLaedt: 'Karte wird aufs Gerät geladen · {n} %', kartePaketFertig: 'Karte ist komplett auf dem Gerät',
     installieren: 'Installieren', aktualisieren: 'Aktualisieren', aktualisierenTitel: 'Neueste Fassung der App und der Daten laden; deine Haken bleiben',
     profil: 'Durchgang',
     spoilerfrei: 'SPOILERFREI',
@@ -146,6 +147,7 @@ const texte = {
   en: {
     untertitel: 'Unofficial map and checklist for GTA VI · works offline after your first visit · no account',
     darstellung: 'Appearance', sehNormal: 'Normal', sehKontrastDunkel: 'High contrast dark', sehKontrastHell: 'High contrast light', sehFarbenblind: 'Color-blind', sehUmkehr: 'Inverted colors',
+    kartePaketLaedt: 'Saving the map to your device · {n} %', kartePaketFertig: 'The whole map is on your device',
     installieren: 'Install', aktualisieren: 'Refresh', aktualisierenTitel: 'Load the latest version of the app and its data; your checkmarks stay',
     profil: 'Playthrough',
     spoilerfrei: 'SPOILER FREE',

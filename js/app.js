@@ -17,6 +17,7 @@ import { ARTWORTE, KATWORTE, BEREICHWORTE, VERSTECKWORTE } from './suchworte.js'
 import { ARTEN, ART_GRUPPEN, ARTEN_ZU, artenVon, artenAus, artMit, artFarbe, zeichenSvg } from './arten.js';
 import { fundZeichen, ZEILE_ZAEHLT, fundorteZurZeile, hakenZaehler, sichtbareFundorte, fundorteAufKarte, fundortStand, fundorteSortiert } from './fundorte.js';
 import * as sehhilfe from './sehhilfe.js';
+import { kartenpaketLaden } from './kartenpaket.js';
 
 const $ = (sel) => document.querySelector(sel);
 // Wer im System „Bewegung reduzieren“ gewählt hat, bekommt kein weiches Rollen (die Karte springt dann ebenfalls, js/karte.js)
@@ -175,6 +176,7 @@ async function start() {
   await zeichenLaden();
   k = await karteAnlegen($('#karte'), zustand.daten.karte, { onKlick: kartenKlick });
   strassenZeichnen(k, zustand.daten.strassen.strassen);
+  kartenpaketLaden(kartenLadung);      // im Hintergrund: die ganze Karte aufs Gerät, damit beim Schieben nichts nachlädt
   steuerungVerdrahten();
   allesZeichnen();
   speicherHinweis();
@@ -1669,6 +1671,15 @@ function steuerungVerdrahten() {
     if (!angebot) return; angebot.prompt(); await angebot.userChoice; angebot = null; $('#installieren').hidden = true;
   });
   window.addEventListener('appinstalled', () => { $('#installieren').hidden = true; speicherHinweis(); });
+}
+
+// Anzeige unten in der Karte, solange die Kartenpakete laden; null räumt sie weg, 1 meldet kurz, dass alles da ist
+function kartenLadung(anteil) {
+  const e = $('#karten-ladung');
+  if (anteil == null) { e.hidden = true; return; }
+  e.hidden = false; e.style.setProperty('--anteil', anteil);
+  e.textContent = anteil >= 1 ? t('kartePaketFertig') : t('kartePaketLaedt', { n: Math.floor(anteil * 100) });
+  if (anteil >= 1) setTimeout(() => { e.hidden = true; }, 5000);
 }
 
 // Knopf „Aktualisieren“: In der installierten App gibt es keinen Knopf zum Neuladen. Sucht eine neue Fassung; ist eine da, lädt die Seite neu,
