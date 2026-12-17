@@ -22,7 +22,8 @@ export async function karteAnlegen(element, karte, { onKlick }) {
   const grenzen = [[0, 0], [karte.hoehe, karte.breite]];
   const k = L.map(element, {
     crs: L.CRS.Simple, minZoom: -2.5, maxZoom: 5, zoomSnap: 0.25, zoomDelta: 0.5,
-    maxBounds: [[-300, -300], [karte.hoehe + 300, karte.breite + 300]], attributionControl: false, zoomControl: false
+    maxBounds: [[-300, -300], [karte.hoehe + 300, karte.breite + 300]], attributionControl: false, zoomControl: false,
+    fadeAnimation: false      // Kacheln kommen vom Gerät: sofort zeigen statt 0,2 Sekunden einblenden, das sah wie Nachladen aus
   });
   L.control.zoom({ position: 'bottomleft' }).addTo(k);
   L.control.attribution({ prefix: false, position: 'bottomleft' })
@@ -34,13 +35,14 @@ export async function karteAnlegen(element, karte, { onKlick }) {
   // Bei hoher Pixeldichte (Tablet, Handy) eine Stufe feiner: halb so große Kacheln aus der nächsten Zoomstufe, sonst
   // verdoppelt der Schirm jeden Punkt. Nicht per detectRetina: das hebt minZoom der Ebene auf 0, die Karte zoomt aber bis -2,5.
   const RAND = 300; const fein = window.devicePixelRatio >= 2 ? 1 : 0;
-  // Vorrat: so viele Bildpunkte lädt die Ebene schon rund um den sichtbaren Ausschnitt, und sie lädt
-  // auch während des Schiebens (updateWhenIdle: false; am Tablet wartet Leaflet sonst, bis der Finger loslässt). Die Kacheln
+  // Vorrat: so viele Bildpunkte lädt die Ebene schon rund um den sichtbaren Ausschnitt (die halbe längere Kartenseite, höchstens 768: am Handy weniger, damit der Arbeitsspeicher reicht), und sie lädt
+  // auch während des Schiebens (updateWhenIdle: false; am Tablet wartet Leaflet sonst, bis der Finger loslässt) und schaut dabei
+  // alle 40 statt alle 200 Millisekunden nach neuen Kacheln (updateInterval). Die Kacheln
   // liegen auf dem Gerät (js/kartenpaket.js), der Vorrat kostet darum kein Netz, nur etwas Arbeitsspeicher.
-  const VORRAT = 384;
+  const VORRAT = 768;
   const grund = L.tileLayer('./assets/karte/kacheln/{z}/{x}/{y}.webp', {
     tileSize: fein ? 128 : 256, zoomOffset: fein, minNativeZoom: 0 - fein, maxNativeZoom: 4 - fein, minZoom: -2.5, maxZoom: 5,
-    noWrap: true, keepBuffer: fein ? 5 : 4, updateWhenIdle: false, className: 'grundkarte',
+    noWrap: true, keepBuffer: fein ? 6 : 4, updateWhenIdle: false, updateInterval: 40, className: 'grundkarte',
     bounds: [ll(-RAND, karte.hoehe + RAND), ll(karte.breite + RAND, -RAND)]
   }).on('tileerror', ({ tile, coords: c }) => {
     // Ohne Netz fehlt die feine Kachel oft (gespeichert ist nur, was schon angesehen wurde): dann das passende Viertel der gröberen zeigen
@@ -50,7 +52,8 @@ export async function karteAnlegen(element, karte, { onKlick }) {
   });
   // Leaflet lädt von sich aus nur, was gerade zu sehen ist: den Ausschnitt um den Vorrat erweitern
   grund._getTiledPixelBounds = function (mitte) {
-    const b = L.GridLayer.prototype._getTiledPixelBounds.call(this, mitte); const rand = L.point(VORRAT, VORRAT).divideBy(this._map.getZoomScale(this._map.getZoom(), this._tileZoom));   // gestreckte Kacheln zählen in ihrer eigenen Stufe
+    const b = L.GridLayer.prototype._getTiledPixelBounds.call(this, mitte); const g = this._map.getSize(); const v = Math.min(VORRAT, Math.round(Math.max(g.x, g.y) / 2));
+    const rand = L.point(v, v).divideBy(this._map.getZoomScale(this._map.getZoom(), this._tileZoom));   // gestreckte Kacheln zählen in ihrer eigenen Stufe
     return new L.Bounds(b.min.subtract(rand), b.max.add(rand));
   };
   grund.addTo(k);

@@ -3,7 +3,7 @@
 // (Bis 20.11.2026 lieferte er zuerst aus dem Speicher; dadurch sah man nach Änderungen die alte Karte.)
 // STAND bei jeder Änderung an der Liste hochzählen. Kartenkacheln (assets/karte/kacheln) packt js/kartenpaket.js beim ersten Start
 // aus den Paketen (assets/karte/pakete) in den Speicher; was dort fehlt, landet beim Ansehen darin.
-const STAND = 'mappp-2026-12-18a';
+const STAND = 'mappp-2026-12-18b';
 // Kartenkacheln liegen in einem eigenen Speicher, der neue App-Fassungen überlebt. Nur hochzählen, wenn die Kacheln neu gebaut wurden.
 const KACHELN = 'kacheln-2026-11-27b';
 // Ebenso die Fotos (assets/fotos): nicht in GERUEST, sie landen beim ersten Ansehen hier. Nur hochzählen, wenn Fotos ersetzt wurden.
@@ -33,6 +33,7 @@ self.addEventListener('activate', (e) => {
 // Netz zuerst (mit kurzer Frist), Antwort im Speicher ablegen; ohne Netz der gespeicherte Stand.
 // Kacheln dagegen zuerst aus dem Speicher: sie ändern sich nur, wenn KACHELN hochzählt, und jede Nachfrage beim Server
 // ließ die Karte beim Schieben nachladen.
+let kachelSpeicher;
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
@@ -40,7 +41,8 @@ self.addEventListener('fetch', (e) => {
   const kachel = url.pathname.includes('/assets/karte/kacheln/');
   const foto = url.pathname.includes('/assets/fotos/');     // Fotos laufen wie Kacheln: eigener Speicher, kurze Frist
   e.respondWith((async () => {
-    const c = await caches.open(kachel ? KACHELN : foto ? FOTOS : STAND);
+    // Den Kachelspeicher nur einmal öffnen: beim Schieben kommen Hunderte Kacheln kurz nacheinander
+    const c = await (kachel ? (kachelSpeicher ||= caches.open(KACHELN)) : caches.open(foto ? FOTOS : STAND));
     if (kachel) { const da = await c.match(e.request); if (da) return da; }
     const netz = fetch(e.request, { cache: 'no-cache' }).then((antwort) => { if (antwort.ok) c.put(e.request, antwort.clone()).catch(() => {}); return antwort; });   // voller Speicher: Kachel fehlt dann nur offline
     netz.catch(() => {});
