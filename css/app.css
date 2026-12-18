@@ -89,6 +89,8 @@ h1, h2, .schild { font-family: var(--vc-schrift-schild); font-weight: 600; }
 @media (max-height: 820px) { .popup-offen .karte-knoepfe { visibility: hidden; } }
 /* Schmale Schirme: die drei Knöpfe bleiben in einer Reihe (sonst deckt der Setz-Hinweis die zweite Reihe ab) */
 @media (max-width: 430px) { .karte-knoepfe { gap: 5px; } .karte-knoepfe .knopf { padding: 6px 8px; font-size: .8rem; } }
+/* schmale Handys: sonst liegt „Pin setzen“ über dem Vollbild-Knopf */
+@media (max-width: 380px) { .karte-knoepfe { gap: 4px; } .karte-knoepfe .knopf { padding: 6px 5px; font-size: .75rem; } }
 .leaflet-popup-scrolled { border-top: 1px solid var(--vc-glas-rand); border-bottom: 1px solid var(--vc-glas-rand); }
 /* Setzmodus für eigene Pins: Knopf gedrückt, Fadenkreuz auf der Karte, Hinweis oben */
 #pin-modus[aria-pressed="true"] { background: var(--vc-glas-knopf); color: #fff; border-color: transparent; box-shadow: var(--vc-schatten-klein), 0 0 14px var(--vc-akzent-neon); }
@@ -321,6 +323,35 @@ textarea { width: 100%; resize: vertical; }
 #wach[hidden] { display: none; }
 #wach:not([hidden]) + #aktualisieren { margin-left: 0; }
 #wach[aria-pressed="true"] { color: var(--vc-akzent-sonne, #ffd166); border-color: currentColor; box-shadow: var(--vc-schatten-klein), 0 0 14px currentColor; }
+/* Hochformat (Handy, Tablet hochkant): Kopfzeile als knappes Raster. Zeile 1 Name und die beiden Symbol-Knöpfe, darunter die
+   Schalter, unten die Suche in voller Breite. Steht nach den Tablet-Regeln, damit es am Tablet hochkant gewinnt. */
+@media (max-width: 699px), (pointer: coarse) and (max-width: 1000px) and (orientation: portrait) {
+  .seite-kopf { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 8px; margin: 10px 10px 0; padding: 12px 14px; }
+  .seite-kopf .kopf-suche { display: contents; }
+  .marke { grid-row: 1; grid-column: 1; min-width: 0; }
+  .logo { white-space: nowrap; overflow-wrap: normal; letter-spacing: .1em; }
+  #wach, #aktualisieren { grid-row: 1; align-self: center; width: 44px; min-width: 44px; height: 44px; margin-left: 0; }
+  #wach { grid-column: 2; }
+  #aktualisieren { grid-column: 3; }
+  .kopf-steuer { grid-row: 2; grid-column: 1 / -1; flex-wrap: wrap; gap: 8px; min-width: 0; }
+  .kopf-steuer > * { flex: 1 1 auto; min-width: 0; max-width: none; min-height: 40px; }
+  .kopf-steuer select { text-overflow: ellipsis; }
+  .suche, .suche:focus-within { grid-row: 3; grid-column: 1 / -1; max-width: none; }
+  .karten-ladung { bottom: auto; top: 66px; }      /* unten stehen dort Zoom, Quellen und Legende */
+}
+/* Handy: Untertitel weg (der Hinweis „nicht verbunden“ steht im Fuß), Schalter in zwei festen Zeilen:
+   Spoilerfrei, Kapitel, Sprache und darunter Durchgang, Darstellung, Cheats. */
+@media (max-width: 699px) {
+  .marke p { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .logo { font-size: 1.15rem; }
+  .spoiler { order: 1; flex: 0 1 auto; justify-content: center; padding: 9px 8px; letter-spacing: .04em; font-size: .78rem; gap: 6px; }
+  #kapitel-wahl { order: 2; flex: 1 1 6.4rem; }      /* das Kapitel bleibt ganz lesbar */
+  #sprache { order: 3; flex: 0 0 3.9rem; }
+  #profil-wahl { order: 4; flex: 1 1 30%; }
+  #darstellung { order: 5; flex: 1 1 30%; }
+  #cheats-knopf { order: 6; flex: 0 0 auto; }
+  #installieren { order: 7; }
+}
 /* gesperrte Knöpfe (Meine Auswahl: nichts zu merken, nichts zu holen) */
 .knopf:disabled { opacity: .45; cursor: default; box-shadow: none; filter: saturate(.35); }
 #aktualisieren[aria-busy="true"] svg { animation: aktualisieren-dreh .9s linear infinite; }
