@@ -1611,6 +1611,7 @@ function steuerungVerdrahten() {
   vollbildVerdrahten();
   $('#cheats-knopf').addEventListener('click', () => cheatsZeigen());
   $('#aktualisieren').addEventListener('click', aktualisieren);
+  wachVerdrahten();
   $('#pin-modus').addEventListener('click', () => setzmodus(!zustand.setzmodus));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && zustand.setzmodus) setzmodus(false); });
   $('#pins-teilen').addEventListener('click', pinsTeilen);
@@ -1671,6 +1672,28 @@ function steuerungVerdrahten() {
     if (!angebot) return; angebot.prompt(); await angebot.userChoice; angebot = null; $('#installieren').hidden = true;
   });
   window.addEventListener('appinstalled', () => { $('#installieren').hidden = true; speicherHinweis(); });
+}
+
+// Knopf „Bildschirm an lassen“: hält den Schirm wach, solange die App zu sehen ist (Screen Wake Lock). Der Browser gibt die Sperre
+// frei, sobald die App in den Hintergrund geht; kommt sie zurück, holt die App sie wieder. Die Wahl bleibt über Neustarts gemerkt.
+let wachSperre = null;
+async function wachSetzen(an) {
+  const knopf = $('#wach');
+  if (an && !wachSperre && document.visibilityState === 'visible') {
+    try { wachSperre = await navigator.wakeLock.request('screen'); wachSperre.addEventListener('release', () => { wachSperre = null; }); }
+    catch { an = false; }                                   // Stromsparmodus oder vom System verweigert: Knopf zeigt ehrlich aus
+  }
+  if (!an && wachSperre) { await wachSperre.release().catch(() => {}); wachSperre = null; }
+  knopf.setAttribute('aria-pressed', String(an));
+  return an;
+}
+async function wachVerdrahten() {
+  const knopf = $('#wach');
+  if (!('wakeLock' in navigator)) return;                   // Knopf bleibt verborgen
+  knopf.hidden = false; knopf.closest('.seite-kopf').classList.add('mit-wach');
+  knopf.addEventListener('click', async () => { speicher.einstellungSchreiben('wach', await wachSetzen(knopf.getAttribute('aria-pressed') !== 'true')); });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && knopf.getAttribute('aria-pressed') === 'true') wachSetzen(true); });
+  if (await speicher.einstellungLesen('wach').catch(() => false)) wachSetzen(true);
 }
 
 // Anzeige unten in der Karte, solange die Kartenpakete laden; null räumt sie weg, 1 meldet kurz, dass alles da ist

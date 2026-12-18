@@ -125,7 +125,8 @@ html.karte-voll .buehne { z-index: 3000; }
    in einer Zeile, darunter die Karte bis zum unteren Rand des Schirms, darunter die Bereiche. Das Handy bleibt, wie es ist.
    --kopf-h setzt js/app.js aus der echten Höhe des Kopfes. */
 @media (pointer: coarse) and (min-width: 700px) and (min-height: 600px) {
-  .seite-kopf { display: grid; grid-template-columns: auto minmax(180px, 1fr) auto; gap: 10px 12px; margin: 10px 16px 0; padding: 12px 18px 12px; }
+  .seite-kopf .kopf-suche { display: contents; }      /* am Tablet ordnet das Raster Suche und Knöpfe selbst; mit .seite-kopf davor, weil die Grundregel weiter unten steht */
+  .seite-kopf { display: grid; grid-template-columns: auto minmax(180px, 1fr) auto auto; gap: 10px 12px; margin: 10px 16px 0; padding: 12px 18px 12px; }
   .marke { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 16px; min-width: 0; }
   .logo { flex: none; white-space: nowrap; font-size: 1.4rem; overflow-wrap: normal; }
   .marke p { margin: 0; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -133,7 +134,8 @@ html.karte-voll .buehne { z-index: 3000; }
   .kopf-steuer select { min-width: 0; max-width: 11rem; text-overflow: ellipsis; }
   .suche { max-width: none; }
   .suche input { padding-top: 9px; padding-bottom: 9px; }
-  #aktualisieren { grid-row: 2; grid-column: 3; margin-left: 0; }
+  #wach { grid-row: 2; grid-column: 3; margin-left: 0; }
+  #aktualisieren { grid-row: 2; grid-column: 4; margin-left: 0; }
   .buehne { grid-template-columns: minmax(0, 1fr); gap: 16px; margin: 12px 16px 16px; }
   .karte-rahmen { position: relative; top: 0; height: calc(100vh - var(--kopf-h, 120px) - 38px); height: calc(100dvh - var(--kopf-h, 120px) - 38px); min-height: 360px; }
   .tabfeld { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); align-items: start; }
@@ -306,9 +308,19 @@ textarea { width: 100%; resize: vertical; }
 
 /* Suche im Kopf: ein Feld für alles, in jedem Reiter erreichbar. Die Trefferliste klappt über Karte und Reiter. */
 .seite-kopf { z-index: 5; }
-.suche { position: relative; flex: 1 1 calc(100% - 84px); min-width: 0; max-width: 760px; }
+/* Mit dem Knopf „Bildschirm an lassen“ ist die Suche um dessen Platz kürzer (49 breit, 18 Abstand): so bleibt die Kopfzeile im Breitbild ab derselben Breite einzeilig wie vorher */
+.seite-kopf.mit-wach { --wach-platz: 67px; }
+/* Suche und ihre beiden Knöpfe bilden eine Gruppe, die nur als Ganzes umbricht: 827 = Suche 760, Abstand 18, Knopf 49, wie vor dem zweiten Knopf.
+   Steht die Gruppe neben der Marke, bekommt die Marke den freien Platz; steht sie allein, füllt sie die Zeile und die Knöpfe sitzen rechts. */
+.kopf-suche { display: flex; align-items: stretch; gap: 18px; flex: 1 1 827px; min-width: 0; }
+.marke { flex-grow: 999; }
+.suche { position: relative; flex: 1 1 auto; min-width: 0; max-width: calc(760px - var(--wach-platz, 0px)); }
 /* Aktualisieren: Symbol-Knopf in der Zeile der Suche ganz rechts, so hoch wie das Suchfeld. Die Kopfzeile wird dadurch nicht höher. */
-#aktualisieren { flex: none; align-self: stretch; aspect-ratio: 1; min-width: 49px; margin-left: auto; padding: 0; display: grid; place-items: center; }
+#aktualisieren, #wach { flex: none; align-self: stretch; aspect-ratio: 1; min-width: 49px; margin-left: auto; padding: 0; display: grid; place-items: center; }
+/* Bildschirm an lassen: Symbol-Knopf links neben Aktualisieren, leuchtet, solange er an ist. Fehlt dem Browser die Funktion, bleibt er weg. */
+#wach[hidden] { display: none; }
+#wach:not([hidden]) + #aktualisieren { margin-left: 0; }
+#wach[aria-pressed="true"] { color: var(--vc-akzent-sonne, #ffd166); border-color: currentColor; box-shadow: var(--vc-schatten-klein), 0 0 14px currentColor; }
 /* gesperrte Knöpfe (Meine Auswahl: nichts zu merken, nichts zu holen) */
 .knopf:disabled { opacity: .45; cursor: default; box-shadow: none; filter: saturate(.35); }
 #aktualisieren[aria-busy="true"] svg { animation: aktualisieren-dreh .9s linear infinite; }

@@ -42,14 +42,19 @@
     <button id="cheats-knopf" class="knopf leise" type="button" data-t="cheats" data-t-titel="cheatsTitel">Cheats</button>
     <button id="installieren" class="knopf" type="button" hidden data-t="installieren">Installieren</button>
   </div>
+  <div class="kopf-suche">
   <div class="suche" role="search">
     <input id="suche" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suche-liste" autocomplete="off" spellcheck="false" enterkeyhint="search" data-t-platzhalter="suchen" data-t-label="sucheLabel" placeholder="Suche: Orte, Läden, Herausforderungen, Radio" aria-label="Alles durchsuchen">
     <ul id="suche-liste" role="listbox" data-t-label="sucheLabel" aria-label="Alles durchsuchen" hidden></ul>
     <p id="suche-status" class="visually-hidden" aria-live="polite"></p>
   </div>
+  <button id="wach" class="knopf leise" type="button" aria-pressed="false" hidden data-t-label="wach" data-t-titel="wachTitel" aria-label="Bildschirm an lassen">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+  </button>
   <button id="aktualisieren" class="knopf leise" type="button" data-t-label="aktualisieren" data-t-titel="aktualisierenTitel" aria-label="Aktualisieren">
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9"/><path d="M18.9 3.2v4.3h-4.3M5.1 20.8v-4.3h4.3"/></svg>
   </button>
+  </div>
 </header>
 
 <p id="startfehler" class="platte startfehler" role="alert" hidden></p>
