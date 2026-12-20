@@ -159,6 +159,9 @@ export const FUND_ZEICHEN = {
   flugzeug: { f: 'M12 1.5c1.2 0 1.9 1.4 1.9 3.2v4.4l8.6 5v2.5l-8.6-2.5v4.5l2.7 2V22.5L12 21.3l-4.6 1.2v-1.9l2.7-2v-4.5l-8.6 2.5v-2.5l8.6-5V4.7c0-1.8.7-3.2 1.9-3.2z' },
   helikopter: { f: 'M3 3.2h17v1.9h-7.6v1.7h1.2c4 0 7.1 2.9 7.1 6.4 0 1.8-1.3 3-3.2 3H10c-1.6 0-2.7-1-3.2-2.5L6 11.4l-3.6-.6L1 7.2h1.9l1.5 1.5 5.9-.4V5.1H3z M8 18.6h12.5v1.9H8z M10.4 16h1.6v3.4h-1.6z M16 16h1.6v3.4H16z', d: 'M14 8.6c2.6.1 4.5 1.7 4.8 3.8H14z' },
   landeplatz: { f: KREIS(12, 12, 10), d: 'M7.6 6.5h2.6v4.2h3.6V6.5h2.6v11h-2.6v-4.4h-3.6v4.4H7.6z' },
+  // Verkehrsflugzeug von oben mit zwei Triebwerken, Panzer von der Seite
+  verkehrsflugzeug: { f: 'M12 1c1 0 1.6 1.3 1.6 3v5.1l8.9 6.6v2l-8.9-3v4.5l2.9 2.2V23L12 21.9 7.5 23v-1.6l2.9-2.2v-4.5l-8.9 3v-2l8.9-6.6V4c0-1.7.6-3 1.6-3z M5.6 10.4h1.9v3.4H5.6z M16.5 10.4h1.9v3.4h-1.9z' },
+  panzer: { f: 'M8 5.6h7.4l1.3 2.2h6.3v1.6h-5.8l.6 1.4H6.2z M3.2 11.6h17.6l2.2 2.6H1z M4.4 15h15.2a2.9 2.9 0 0 1 0 5.8H4.4a2.9 2.9 0 0 1 0-5.8z', d: `${KREIS(5.2, 17.9, 1.5)} ${KREIS(9.7, 17.9, 1.5)} ${KREIS(14.3, 17.9, 1.5)} ${KREIS(18.8, 17.9, 1.5)}` },
   // dauerhafte Boni: Scheibe mit Pfeil nach oben
   bonus: { f: KREIS(12, 12, 10), d: 'M12 5.2l5.6 6.3h-3.5v7.3H9.9v-7.3H6.4z' },
   uhr: { f: `M8.6 1.5h6.8l.9 5.2H7.7z M7.7 17.3h8.6l-.9 5.2H8.6z ${KREIS(12, 12, 7)}`, d: 'M11.2 7.4h1.6v4.2l3.1 1.9-.8 1.4-3.9-2.4z' },

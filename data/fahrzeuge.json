@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16",
+ "stand": "2026-12-20",
  "hinweise_de": "So zeigt das Spiel die Werte: Jede Fahrzeugkarte (WAiNK-Scan, Info beim Fahren, Tuning-Werkstatt) nennt Tempo, Beschleunigung, Handling auf Asphalt, Offroad und Stärke auf einer Skala von 0 bis 10, dazu eine Straßen- und eine Offroad-Wertung. Eine Höchstgeschwindigkeit in km/h zeigt GTA VI nicht, und bis zum 29.11.2026 hat niemand belastbare Messfahrten veröffentlicht. Kursierende km/h- und mph-Zahlen sind Schätzungen oder Werte aus GTA V und stehen deshalb nicht hier. Eine Höhengrenze für Flugzeuge und Hubschrauber ist für GTA VI noch nicht dokumentiert (in GTA V lag sie bei rund 2.470 m), das Spiel zeigt die Höhe beim Fliegen in Fuß. Boote und Luftfahrzeuge haben keine Werte. Die Klassen der Autos sind die des Spiels, die der übrigen Fahrzeuge sind nach Art vergeben. Boote und Luftfahrzeuge kannst du nicht kaufen oder registrieren.",
  "hinweise_en": "How the game shows stats: every vehicle card (WAiNK scan, info while driving, tuning shop) lists speed, acceleration, asphalt handling, off-road and strength on a scale from 0 to 10, plus a road and an off-road rating. GTA VI does not show a top speed in km/h or mph, and as of 29 November 2026 nobody has published reliable speed tests. Circulating km/h and mph figures are estimates or GTA V values, so they are not listed here. An altitude limit for planes and helicopters is not documented for GTA VI yet (in GTA V it was about 2,470 m); the game shows your altitude in feet while flying. Boats and aircraft have no stats. Car classes are the game’s own, the other vehicles are grouped by type. You cannot buy or register boats and aircraft.",
  "quellen": [
@@ -426,6 +426,48 @@
    "titel": "YouTube, HarryNinetyFour: Fighter Jet & Military Base Location",
    "url": "https://www.youtube.com/watch?v=gDNfykkIhlk",
    "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q73",
+   "titel": "PC Gamer: GTA 6 military base location (18.11.2026)",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location/",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q74",
+   "titel": "YouTube, Maka91Productions: Tank (Rhino) Location Guide",
+   "url": "https://www.youtube.com/watch?v=czS1q74rIAc",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q75",
+   "titel": "YouTube, Maka91Productions: Catch Me If You Can, Fly a Passenger Jet Plane from VCIA",
+   "url": "https://www.youtube.com/watch?v=B0hznQJF4DI",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q76",
+   "titel": "GameRant: How to Get an Airliner or Passenger Airplane (20.11.2026)",
+   "url": "https://gamerant.com/gta-6-how-get-airliner-passneger-airplane/",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q77",
+   "titel": "alcasthq: How to Get a Tank, Rhino and Ridgway Locations (11.12.2026)",
+   "url": "https://alcasthq.com/gta-6-tank/",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q78",
+   "titel": "PC Gamer: GTA 6 airport location (18.11.2026)",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-airport-location/",
+   "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q79",
+   "titel": "GameRant: All Unique Private Jets (19.12.2026)",
+   "url": "https://gamerant.com/gta-6-unique-private-jet-locations/",
+   "lizenz": "alle Rechte vorbehalten"
   }
  ],
  "fahrzeuge": [
@@ -446,8 +488,8 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Mehrere stehen geparkt am Vice City International Airport (VCIA), weitere starten und landen dort. Ob du eins fliegen kannst, ist nicht belegt.",
-   "erhalt_en": "Several are parked at Vice City International Airport (VCIA), more take off and land there. Whether you can fly one is not confirmed.",
+   "erhalt_de": "An den Flugsteigen des Vice City International Airport (VCIA), weitere starten und landen dort; fliegen kannst du sie, einsteigen nur über eine Treppe oder Fluggastbrücke. Ein 015A steht außerdem als Transportflugzeug auf der Mile Zero Air Station. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber, Art Passagierflugzeuge.",
+   "erhalt_en": "At the gates of Vice City International Airport (VCIA), with more taking off and landing there; you can fly them, but you only get in via stairs or a jet bridge. One 015A also sits at Mile Zero Air Station as a transport plane. The spots are on the map under Planes and helicopters, type Airliners.",
    "ab_kapitel": null,
    "besonderheit_de": "Neues zweistrahliges Großraum-Verkehrsflugzeug mit vielen Airline-Lackierungen.",
    "besonderheit_en": "New wide-body twinjet airliner with many airline liveries.",
@@ -455,7 +497,10 @@
     "q35",
     "q37",
     "q38",
-    "q2"
+    "q2",
+    "q73",
+    "q76",
+    "q78"
    ],
    "sicherheit": "mittel"
   },
@@ -476,15 +521,17 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Steht am Vice City International Airport; ob du es fliegen kannst, ist nicht sicher",
-   "erhalt_en": "Parked at Vice City International Airport; not certain whether you can fly it",
+   "erhalt_de": "An einer Fluggastbrücke am Vice City International Airport, zwischen dem westlichen Satelliten-Terminal und dem Hauptterminal. Du kannst es fliegen: Sobald es rollt, gibt es meist vier Sterne und Kampfjets verfolgen dich; wer damit abhebt, bekommt die Trophäe „Catch Me If You Can“. Die Plätze stehen auf der Karte unter Flugzeuge und Hubschrauber, Art Passagierflugzeuge.",
+   "erhalt_en": "At a jet bridge at Vice City International Airport, between the western satellite terminal and the main terminal. You can fly it: once it moves you usually get four stars and fighter jets come after you; taking off in it unlocks the trophy “Catch Me If You Can”. The spots are on the map under Planes and helicopters, type Airliners.",
    "ab_kapitel": null,
    "besonderheit_de": "Jumbojet, früher „Jet“ genannt, mit voll ausgestattetem Innenraum.",
    "besonderheit_en": "Jumbo jet, formerly called “Jet”, with a fully modelled interior.",
    "quellen": [
     "q1",
     "q35",
-    "q38"
+    "q38",
+    "q75",
+    "q76"
    ],
    "sicherheit": "mittel"
   },
@@ -1072,14 +1119,15 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Auf der Mile Zero Air Station, möglich ab freiem Spiel nach „Angeltour“ (Kapitel 1). Beim Stehlen gibt es sofort drei Fahndungssterne.",
-   "erhalt_en": "At Mile Zero Air Station, possible once free roam opens after “Gone Fishing” (Chapter 1). Stealing it gives you a three-star wanted level right away.",
+   "erhalt_de": "Auf der Mile Zero Air Station, laut PC Gamer bei den Panzern im Süden und am Ostrand der Basis; möglich ab freiem Spiel nach „Angeltour“ (Kapitel 1). Beim Stehlen gibt es sofort drei Fahndungssterne. Der Platz steht auf der Karte unter Besondere Fahrzeuge, Art Panzer und Militärfahrzeuge.",
+   "erhalt_en": "At Mile Zero Air Station, according to PC Gamer with the tanks in the south and on the east edge of the base; possible once free roam opens after “Gone Fishing” (Chapter 1). Stealing it gives you a three-star wanted level right away. The spot is on the map under Special vehicles, type Tanks and military vehicles.",
    "ab_kapitel": 1,
    "besonderheit_de": "Schützenpanzer; Diebstahl bringt 3 Sterne.",
    "besonderheit_en": "Armoured personnel carrier; stealing it gives 3 stars.",
    "quellen": [
     "q2",
-    "q26"
+    "q26",
+    "q73"
    ],
    "sicherheit": "mittel"
   },
@@ -7526,15 +7574,16 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Mehrere stehen am Vice City International Airport",
-   "erhalt_en": "Several are parked at Vice City International Airport",
+   "erhalt_de": "Rund um den Vice City International Airport; die Einzelstücke stehen in den Hallen von Autograph Aviation am Nordrand und auf der Karte unter Besondere Fahrzeuge.",
+   "erhalt_en": "Around Vice City International Airport; the one-offs sit in the Autograph Aviation hangars on the northern edge and are on the map under Special vehicles.",
    "ab_kapitel": null,
    "besonderheit_de": "Zweistrahliger Geschäftsreisejet für kleine Gruppen.",
    "besonderheit_en": "Twin-engine business jet for small groups.",
    "quellen": [
     "q35",
     "q38",
-    "q39"
+    "q39",
+    "q79"
    ],
    "sicherheit": "hoch"
   },
@@ -7737,15 +7786,17 @@
    "wertung": null,
    "bewaffnet": false,
    "standout": false,
-   "erhalt_de": "Auf der Militärbasis Mile Zero Air Station stehlen, möglich ab freiem Spiel nach „Angeltour“ (Kapitel 1). Bringt sofort hohe Fahndung.",
-   "erhalt_en": "Steal it at Mile Zero Air Station military base, possible once free roam opens after “Gone Fishing” (Chapter 1). Triggers a high wanted level at once.",
+   "erhalt_de": "An den Kontrollposten und Toren der Militärbasis Mile Zero Air Station, in Videos gleich an der südlichen Zufahrt; möglich ab freiem Spiel nach „Angeltour“ (Kapitel 1). Bringt sofort hohe Fahndung. Der Platz steht auf der Karte unter Besondere Fahrzeuge, Art Panzer und Militärfahrzeuge.",
+   "erhalt_en": "At the checkpoints and gates of Mile Zero Air Station military base, in videos right on the southern access road; possible once free roam opens after “Gone Fishing” (Chapter 1). Triggers a high wanted level at once. The spot is on the map under Special vehicles, type Tanks and military vehicles.",
    "ab_kapitel": 1,
    "besonderheit_de": "Steht auch mit NOOSE-Lackierung am Flughafen.",
    "besonderheit_en": "Also seen with a NOOSE livery at the airport.",
    "quellen": [
     "q1",
     "q2",
-    "q26"
+    "q26",
+    "q73",
+    "q74"
    ],
    "sicherheit": "hoch"
   },
@@ -8672,8 +8723,8 @@
    "wertung": null,
    "bewaffnet": true,
    "standout": false,
-   "erhalt_de": "Auf der Mile Zero Air Station, möglich ab freiem Spiel nach „Angeltour“ (Kapitel 1); beim Stehlen gibt es sofort drei Fahndungssterne. Bei sechs Sternen stehen Panzer an Straßensperren der NOOSE-Eingreiftruppe und schießen auf dich. Nach der Story auch als Cheat (alle Überlebens-Herausforderungen).",
-   "erhalt_en": "At Mile Zero Air Station, possible once free roam opens after “Gone Fishing” (Chapter 1); stealing one gives you three stars right away. At six stars, tanks appear at NOOSE tactical roadblocks and open fire. After the story also as a cheat (all survival challenges).",
+   "erhalt_de": "Auf der Mile Zero Air Station in einer Reihe am Zaun südlich der großen Halle, möglich ab freiem Spiel nach „Angeltour“ (Kapitel 1); beim Stehlen gibt es sofort zwei bis drei Fahndungssterne. Bei sechs Sternen stehen Panzer an Straßensperren der NOOSE-Eingreiftruppe und schießen auf dich. Nach der Story auch als Cheat (alle Überlebens-Herausforderungen). Der Platz steht auf der Karte unter Besondere Fahrzeuge, Art Panzer und Militärfahrzeuge.",
+   "erhalt_en": "At Mile Zero Air Station in a row by the fence south of the large hangar, possible once free roam opens after “Gone Fishing” (Chapter 1); stealing one gives you two or three stars right away. At six stars, tanks appear at NOOSE tactical roadblocks and open fire. After the story also as a cheat (all survival challenges). The spot is on the map under Special vehicles, type Tanks and military vehicles.",
    "ab_kapitel": 1,
    "besonderheit_de": "Kanone und Maschinengewehr; taucht bei 6 Sternen an Straßensperren auf.",
    "besonderheit_en": "Cannon and machine gun; appears at roadblocks at 6 stars.",
@@ -8683,7 +8734,10 @@
     "q17",
     "q26",
     "q27",
-    "q60"
+    "q60",
+    "q73",
+    "q74",
+    "q77"
    ],
    "sicherheit": "mittel"
   },
@@ -8842,14 +8896,15 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": null,
-   "erhalt_en": null,
-   "ab_kapitel": null,
+   "erhalt_de": "Belohnung am Ende einer geheimen Spur (ab Kapitel 3), danach immer wieder am selben Platz und ohne Fahndung. Der Platz steht auf der Karte unter Besondere Fahrzeuge, Art Panzer und Militärfahrzeuge.",
+   "erhalt_en": "Reward at the end of a secret trail (from Chapter 3), afterwards always back at the same spot and without a wanted level. The spot is on the map under Special vehicles, type Tanks and military vehicles.",
+   "ab_kapitel": 3,
    "besonderheit_de": "Gepanzertes Fahrzeug, Artikel im Wiki noch fast leer.",
    "besonderheit_en": "Armoured vehicle, the wiki article is still almost empty.",
    "quellen": [
     "q1",
-    "q2"
+    "q2",
+    "q77"
    ],
    "sicherheit": "niedrig"
   },
@@ -9601,14 +9656,15 @@
    "wertung": null,
    "bewaffnet": null,
    "standout": false,
-   "erhalt_de": "Am Vice City International Airport gesehen; sonst nicht belegt",
-   "erhalt_en": "Seen at Vice City International Airport; otherwise not documented",
+   "erhalt_de": "Rund um den Vice City International Airport; die Einzelstücke stehen in den Hallen von Autograph Aviation am Nordrand und auf der Karte unter Besondere Fahrzeuge.",
+   "erhalt_en": "Around Vice City International Airport; the one-offs sit in the Autograph Aviation hangars on the northern edge and are on the map under Special vehicles.",
    "ab_kapitel": null,
    "besonderheit_de": "Regionaljet, kehrt aus früheren Teilen zurück.",
    "besonderheit_en": "Regional jet, returning from earlier games.",
    "quellen": [
     "q35",
-    "q38"
+    "q38",
+    "q79"
    ],
    "sicherheit": "mittel"
   },

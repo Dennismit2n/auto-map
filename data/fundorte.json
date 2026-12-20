@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-16",
- "hinweis_de": "Jeder Fundort steht einzeln auf der Karte und lässt sich einzeln abhaken. Die Liste beruht auf Wikis und Guides (Stand 16. Dezember 2026), jeder Punkt ist selbst an benannten Orten der Karte verortet; wie genau, steht dabei.",
- "hinweis_en": "Every location is its own point on the map and can be checked off on its own. The list is based on wikis and guides (as of 16 December 2026); each point was placed by hand at named places on the map, and each says how exact it is.",
+ "stand": "2026-12-20",
+ "hinweis_de": "Jeder Fundort steht einzeln auf der Karte und lässt sich einzeln abhaken. Die Liste beruht auf Wikis und Guides (Stand 20. Dezember 2026), jeder Punkt ist selbst an benannten Orten der Karte verortet; wie genau, steht dabei.",
+ "hinweis_en": "Every location is its own point on the map and can be checked off on its own. The list is based on wikis and guides (as of 20 December 2026); each point was placed by hand at named places on the map, and each says how exact it is.",
  "quelle_de": "Fundorte in eigenen Worten nach gta.wiki, GTA Wiki (Fandom) und Presse-Guides, gegengeprüft; Lage selbst verortet, keine Koordinaten aus fremden Karten.",
  "quelle_en": "Locations rewritten from gta.wiki, GTA Wiki (Fandom) and press guides, cross-checked; placed by hand, no coordinates taken from other maps.",
  "gruppen": [
@@ -1572,12 +1572,12 @@
     {
      "id": "dacher-in-vice-city",
      "name_de": "Dächer in Vice City",
-     "name_en": "Dächer in Vice City"
+     "name_en": "Rooftops in Vice City"
     },
     {
      "id": "militar-und-flughafen",
      "name_de": "Militär und Flughafen",
-     "name_en": "Militär und Flughafen"
+     "name_en": "Military and airport"
     }
    ]
   },
@@ -1606,6 +1606,47 @@
      "id": "mariana",
      "name_de": "Mariana County",
      "name_en": "Mariana County"
+    }
+   ]
+  },
+  {
+   "id": "passagierflugzeuge",
+   "gruppe": "luft",
+   "name_de": "Passagierflugzeuge",
+   "name_en": "Airliners",
+   "zeichen": "verkehrsflugzeug",
+   "farbe": "--vc-art-sammeln",
+   "text_de": "Große Verkehrsflugzeuge gibt es nur am Flughafen VCIA im Südwesten von Vice City: Bottcher 015A und die doppelstöckige Bottcher 020 stehen an den Flugsteigen, weitere rollen, starten und landen. Fliegen kannst du sie, einsteigen aber nur dort, wo eine Treppe oder Fluggastbrücke an der Tür steht. Das Vorfeld ist Sperrgebiet: Flughafenarbeiter lassen dich in Ruhe, Wachleute melden dich. Sobald ein Verkehrsflugzeug rollt, gibt es meist vier Sterne, es trägt einen Tracker und Kampfjets verfolgen dich. Behalten kannst du keins. Privatjets stehen rund um den Flughafen; die Einzelstücke Booty Bang Nimbus, Love Fist Shamal und Cellerica Shamal findest du unter Besondere Fahrzeuge.",
+   "text_en": "Large airliners only exist at VCIA airport in the south-west of Vice City: Bottcher 015A and the double-deck Bottcher 020 are parked at the gates, and more taxi, take off and land. You can fly them, but you can only board where stairs or a jet bridge stand at the door. The apron is a restricted area: airport workers leave you alone, security guards report you. Once an airliner moves you usually get four stars, it carries a tracker and fighter jets come after you. You cannot keep one. Private jets are parked around the airport; the one-offs Booty Bang Nimbus, Love Fist Shamal and Cellerica Shamal are listed under Special vehicles.",
+   "stichworte": "passagierflugzeug passagierflugzeuge verkehrsflugzeug verkehrsflugzeuge linienflugzeug passagierjet jumbo jumbojet airliner airliners passenger plane passenger jet commercial jet flughafen airport vcia bottcher 015a 020 catch me if you can",
+   "untergruppen": [
+    {
+     "id": "verkehrsflugzeuge",
+     "name_de": "Verkehrsflugzeuge",
+     "name_en": "Airliners"
+    }
+   ]
+  },
+  {
+   "id": "wagen-militaer",
+   "gruppe": "fahrzeuge",
+   "name_de": "Panzer und Militärfahrzeuge",
+   "name_en": "Tanks and military vehicles",
+   "zeichen": "panzer",
+   "farbe": "--vc-art-sammeln",
+   "text_de": "Militärfahrzeuge stehen fast alle auf der Mile Zero Air Station auf Goose Key ganz im Südwesten, der einzigen Militärbasis in Leonida: Rhino-Panzer, der Truppentransporter APC, der Geländewagen Patriot Mil-Spec und das Transportflugzeug 015A. Auf der Basis wird sofort geschossen, die Fahndung steigt bis auf sechs Sterne, und die Fahrzeuge tragen einen Militär-Tracker: Registrieren oder in die Garage stellen kannst du keins. Am ruhigsten kommst du über den Stuntsprung an der südlichen Zufahrt hinein. Kampfjet, Valkyrie, Cargobob und Buzzard derselben Basis stehen unter Flugzeuge und Hubschrauber.",
+   "text_en": "Nearly all military vehicles are at Mile Zero Air Station on Goose Key in the far south-west, the only military base in Leonida: Rhino tanks, the APC troop carrier, the Patriot Mil-Spec off-roader and the 015A transport plane. They shoot on sight at the base, the wanted level climbs to six stars, and the vehicles carry a military tracker: you cannot register or garage any of them. The calmest way in is the stunt jump on the southern access road. The fighter jet, Valkyrie, Cargobob and Buzzard of the same base are listed under Planes and helicopters.",
+   "stichworte": "panzer militär militaer militärfahrzeug militärfahrzeuge armee army military tank tanks rhino apc truppentransporter patriot mil-spec humvee ridgway panzerwagen militärbasis military base mile zero air station 015a transportflugzeug",
+   "untergruppen": [
+    {
+     "id": "panzer",
+     "name_de": "Panzer",
+     "name_en": "Tanks"
+    },
+    {
+     "id": "weitere-militarfahrzeuge",
+     "name_de": "Weitere Militärfahrzeuge",
+     "name_en": "Other military vehicles"
     }
    ]
   },
@@ -23798,6 +23839,120 @@
    "y": 1621.2,
    "county": "mariana",
    "genau": "genau"
+  },
+  {
+   "id": "f-fluggeraete-073",
+   "kat": "passagierflugzeuge",
+   "nr": 1,
+   "name": "Bottcher 020 an der Fluggastbrücke am VCIA",
+   "name_en": "Bottcher 020 at the jet bridge at VCIA",
+   "untergruppe": "verkehrsflugzeuge",
+   "lage_de": "Flughafen VCIA: Vorfeld zwischen dem westlichen Satelliten-Terminal und dem Hauptterminal, gleich südlich des Verbindungsgangs; das Flugzeug hängt an einer Fluggastbrücke",
+   "lage_en": "VCIA airport: apron between the western satellite terminal and the main terminal, just south of the connecting walkway; the plane is docked at a jet bridge",
+   "hinweis_de": "Doppelstöckiges Verkehrsflugzeug. Über die Treppe neben der Fluggastbrücke kommst du in die Kabine, das Cockpit liegt eine Etage höher. Die Triebwerke brauchen einen Moment, dann rückwärts von der Brücke weg und auf die Bahn. Sobald es rollt, gibt es meist vier Sterne, das Flugzeug trägt einen Tracker und Kampfjets verfolgen dich. Wer damit abhebt und rund einen Kilometer weit fliegt, bekommt die versteckte Trophäe „Catch Me If You Can“; laut Guides zählt dafür nur ein Flugzeug an einer Fluggastbrücke. Aufs Vorfeld kommst du mit dem Wagen durch die Zufahrt mit Schranke im Süden des Flughafens, dort melden dich die Wachen.",
+   "hinweis_en": "Double-deck airliner. The stairs next to the jet bridge take you into the cabin, and the cockpit is one level up. The engines need a moment, then reverse away from the bridge and onto the runway. Once it moves you usually get four stars, the plane carries a tracker and fighter jets come after you. Taking off and flying about a kilometre unlocks the hidden trophy “Catch Me If You Can”; according to guides only a plane docked at a jet bridge counts. You reach the apron by car through the gated entrance in the south of the airport, where the guards report you.",
+   "x": 839,
+   "y": 1188,
+   "county": "vicedale",
+   "genau": "nah"
+  },
+  {
+   "id": "f-fluggeraete-074",
+   "kat": "passagierflugzeuge",
+   "nr": 2,
+   "name": "Verkehrsflugzeuge am Hauptterminal des VCIA",
+   "name_en": "Airliners at the VCIA main terminal",
+   "untergruppe": "verkehrsflugzeuge",
+   "lage_de": "Flughafen VCIA: Flugsteige rund um das Hauptterminal beim Kontrollturm; der Punkt zeigt nur die Gegend",
+   "lage_en": "VCIA airport: gates around the main terminal by the control tower; the point only marks the area",
+   "hinweis_de": "Hier stehen weitere Bottcher 015A und 020 in verschiedenen Lackierungen, andere rollen, starten und landen auf den beiden Bahnen. Einsteigen kannst du nur, wo eine Treppe oder Fluggastbrücke an der Tür steht. Flughafenarbeiter lassen dich in Ruhe, Wachleute melden dich.",
+   "hinweis_en": "More Bottcher 015A and 020 in various liveries are parked here, and others taxi, take off and land on the two runways. You can only board where stairs or a jet bridge stand at the door. Airport workers leave you alone, security guards report you.",
+   "x": 853,
+   "y": 1160,
+   "county": "vicedale",
+   "genau": "ungefaehr"
+  },
+  {
+   "id": "f-fluggeraete-075",
+   "kat": "wagen-militaer",
+   "nr": 1,
+   "name": "Rhino-Panzer auf der Mile Zero Air Station",
+   "name_en": "Rhino tanks at Mile Zero Air Station",
+   "untergruppe": "panzer",
+   "lage_de": "Mile Zero Air Station auf Goose Key: Südteil der Basis, Reihe am Zaun gleich südlich der großen Halle",
+   "lage_en": "Mile Zero Air Station on Goose Key: southern part of the base, a row by the fence just south of the large hangar",
+   "hinweis_de": "Mehrere Rhinos stehen nebeneinander und sind nicht abgeschlossen: an die vordere Luke gehen und einsteigen. Es gibt sofort zwei bis drei Sterne, die schnell auf sechs steigen; der Panzer trägt einen Militär-Tracker, registrieren oder behalten kannst du ihn nicht. Schnellster Weg hinein ist der Stuntsprung Mile Zero Air Station Southeast an der südlichen Zufahrt: nach der Landung links halten und links an der großen Halle vorbei durch den Zaun. Der Diebstahl bringt die versteckte Trophäe „Panzer-Challenge“ (Challenging Tank).",
+   "hinweis_en": "Several Rhinos stand side by side and are unlocked: walk up to the front hatch and get in. You get two or three stars at once and they quickly climb to six; the tank carries a military tracker, and you cannot register or keep it. The quickest way in is the stunt jump Mile Zero Air Station Southeast on the southern access road: after landing keep left and go past the left side of the large hangar through the fence. Stealing one unlocks the hidden trophy “Challenging Tank”.",
+   "x": 383,
+   "y": 1819,
+   "county": "mariana",
+   "genau": "nah"
+  },
+  {
+   "id": "f-fluggeraete-076",
+   "kat": "wagen-militaer",
+   "nr": 2,
+   "name": "Rhino und APC am Ostrand der Mile Zero Air Station",
+   "name_en": "Rhino and APC on the east edge of Mile Zero Air Station",
+   "untergruppe": "panzer",
+   "lage_de": "Mile Zero Air Station auf Goose Key: Ostrand der Basis, Gebäudegruppe südlich vom Radarturm und östlich der langen Bahn",
+   "lage_en": "Mile Zero Air Station on Goose Key: east edge of the base, the group of buildings south of the radar tower and east of the long runway",
+   "hinweis_de": "Zweiter Platz für Panzer und den Truppentransporter Hauners APC, näher am Haupttor als die Reihe im Süden. Der APC fährt laut einem Guide auch über Vorfeld und Wege der Basis. Beim Stehlen gibt es sofort Sterne.",
+   "hinweis_en": "Second spot for tanks and the Hauners APC troop carrier, closer to the main gate than the row in the south. According to one guide the APC also drives around the apron and the roads of the base. Stealing one gives you stars at once.",
+   "x": 424,
+   "y": 1799,
+   "county": "mariana",
+   "genau": "nah"
+  },
+  {
+   "id": "f-fluggeraete-077",
+   "kat": "wagen-militaer",
+   "nr": 3,
+   "name": "Hauners Ridgway im Bunker bei Big Pine",
+   "name_en": "Hauners Ridgway in the bunker near Big Pine",
+   "untergruppe": "panzer",
+   "lage_de": "IAA Black Site im Wald westlich von Big Pine, nordwestlich der Grassrivers: Halle unter der Luke im Waldboden",
+   "lage_en": "IAA black site in the forest west of Big Pine, north-west of the Grassrivers: hangar below the hatch in the forest floor",
+   "hinweis_de": "Alter Panzerwagen mit Kanone im Turm, den du ohne Fahndung bekommst. Er steht am Ende der Spur um Präsident Russos Bunker: Code 085355 am Baumstamm, unten den Strom einschalten und den roten Knopf drücken. Danach wartet immer wieder einer in der Halle; läufst du zu weit weg, verschwindet er. Laut einem Guide lassen dich die Soldaten der Mile Zero Air Station mit dem Ridgway durch die Tore.",
+   "hinweis_en": "An old armoured car with a turret cannon that you get without a wanted level. It sits at the end of the trail around President Russo’s bunkers: code 085355 on the tree trunk, restore the power below and press the red button. After that one always waits in the hangar; walk too far away and it disappears. According to one guide the soldiers at Mile Zero Air Station let you through the gates in the Ridgway.",
+   "x": 538,
+   "y": 1267,
+   "county": "mariana",
+   "genau": "ungefaehr",
+   "ab_kapitel": 3,
+   "spoiler": true
+  },
+  {
+   "id": "f-fluggeraete-078",
+   "kat": "wagen-militaer",
+   "nr": 4,
+   "name": "Patriot Mil-Spec an der Zufahrt zur Mile Zero Air Station",
+   "name_en": "Patriot Mil-Spec on the access road to Mile Zero Air Station",
+   "untergruppe": "weitere-militarfahrzeuge",
+   "lage_de": "Südliche Zufahrt zur Mile Zero Air Station auf Goose Key: Kontrollposten mit Betonsperren am Wachhäuschen, östlich vom Zaun der Basis",
+   "lage_en": "Southern access road to Mile Zero Air Station on Goose Key: checkpoint with concrete barriers at the guard booth, east of the base fence",
+   "hinweis_de": "Die Soldaten fahren den Geländewagen an den Kontrollposten, den Toren und auf den Wegen der Basis; in zwei Videos steht einer gleich an der Zufahrt. Bringt sofort Fahndung.",
+   "hinweis_en": "Soldiers drive this off-roader at the checkpoints, the gates and on the roads of the base; in two videos one sits right on the access road. Brings a wanted level at once.",
+   "x": 444,
+   "y": 1806,
+   "county": "mariana",
+   "genau": "nah"
+  },
+  {
+   "id": "f-fluggeraete-079",
+   "kat": "wagen-militaer",
+   "nr": 5,
+   "name": "Bottcher 015A auf der Mile Zero Air Station",
+   "name_en": "Bottcher 015A at Mile Zero Air Station",
+   "untergruppe": "weitere-militarfahrzeuge",
+   "lage_de": "Mile Zero Air Station auf Goose Key: Vorfeld südlich der Stelle, an der sich die Bahnen kreuzen, vor der Reihe aus drei Hallen",
+   "lage_en": "Mile Zero Air Station on Goose Key: apron south of where the runways cross, in front of the row of three hangars",
+   "hinweis_de": "Großes Transportflugzeug der Basis, dasselbe Modell wie die Verkehrsflugzeuge am VCIA. Militärbasis: Es wird sofort geschossen.",
+   "hinweis_en": "The base’s large transport plane, the same model as the airliners at VCIA. Military base: they shoot on sight.",
+   "x": 376,
+   "y": 1795,
+   "county": "mariana",
+   "genau": "nah"
   },
   {
    "id": "f-scoop-001",
