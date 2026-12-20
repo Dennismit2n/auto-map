@@ -1582,6 +1582,31 @@
    ]
   },
   {
+   "id": "besondere-fluggeraete",
+   "gruppe": "luft",
+   "name_de": "Besondere Flugzeuge und Hubschrauber",
+   "name_en": "Special planes and helicopters",
+   "zeichen": "flugzeug",
+   "farbe": "--vc-art-luftsonder",
+   "text_de": "Die 16 einmaligen Flugzeuge und Hubschrauber mit eigener Lackierung und festem Platz, vom Pussycat Mammatus bis zum Atlantic Volatus. Jedes steht zugleich unter Besondere Fahrzeuge in seinem Set, bei den Belohnungen oder bei den seltenen Fahrzeugen; der Haken gilt an beiden Stellen. Vor dem Mitnehmen mit WAiNK scannen, dann zählt es als entdeckt.",
+   "text_en": "The 16 one-off planes and helicopters with their own livery and a fixed spot, from the Pussycat Mammatus to the Atlantic Volatus. Each is also listed under Special vehicles in its set, with the rewards or with the rare vehicles; the check mark counts in both places. Scan it with WAiNK before you take it, then it counts as discovered.",
+   "stichworte": "besondere flugzeuge hubschrauber fluggeräte einmalig einzelstück standout special plane planes helicopter helicopters aircraft one-off livery lackierung mammatus mallard duster shamal nimbus 300-h maverick volatus supervolito sea sparrow",
+   "untergruppen": [
+    {
+     "id": "besondere-flugzeuge",
+     "name_de": "Flugzeuge",
+     "name_en": "Planes",
+     "zeichen": "flugzeug"
+    },
+    {
+     "id": "besondere-hubschrauber",
+     "name_de": "Hubschrauber",
+     "name_en": "Helicopters",
+     "zeichen": "helikopter"
+    }
+   ]
+  },
+  {
    "id": "landeplaetze",
    "gruppe": "luft",
    "name_de": "Landeplätze",
@@ -19049,7 +19074,9 @@
    "y": 647.9,
    "county": "leonard",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-hubschrauber"
   },
   {
    "id": "f-sonderfahrzeuge-009",
@@ -19065,7 +19092,9 @@
    "y": 651,
    "county": "leonard",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-flugzeuge"
   },
   {
    "id": "f-sonderfahrzeuge-081",
@@ -19497,7 +19526,9 @@
    "x": 807.5,
    "y": 1555,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-flugzeuge"
   },
   {
    "id": "f-sonderfahrzeuge-016",
@@ -20215,7 +20246,9 @@
    "x": 1015,
    "y": 1018,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-hubschrauber"
   },
   {
    "id": "f-sonderfahrzeuge-146",
@@ -20262,7 +20295,9 @@
    "x": 830.2,
    "y": 1104.4,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-flugzeuge"
   },
   {
    "id": "f-sonderfahrzeuge-148",
@@ -20338,7 +20373,9 @@
    "y": 1105.4,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-flugzeuge"
   },
   {
    "id": "f-sonderfahrzeuge-011",
@@ -20551,7 +20588,9 @@
    "x": 648.5,
    "y": 524,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-flugzeuge"
   },
   {
    "id": "f-sonderfahrzeuge-164",
@@ -21039,7 +21078,9 @@
    "county": "leonard",
    "genau": "genau",
    "ab_kapitel": 3,
-   "spoiler": true
+   "spoiler": true,
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-flugzeuge"
   },
   {
    "id": "f-sonderfahrzeuge-191",
@@ -22204,7 +22245,9 @@
    "y": 679.3,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-flugzeuge"
   },
   {
    "id": "f-sonderfahrzeuge-060",
@@ -22220,7 +22263,9 @@
    "y": 741,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-flugzeuge"
   },
   {
    "id": "f-sonderfahrzeuge-061",
@@ -22236,7 +22281,9 @@
    "y": 1002.2,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-hubschrauber"
   },
   {
    "id": "f-sonderfahrzeuge-063",
@@ -22396,7 +22443,9 @@
    "y": 1180.9,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-hubschrauber"
   },
   {
    "id": "f-sonderfahrzeuge-055",
@@ -22412,7 +22461,9 @@
    "y": 1114.2,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-hubschrauber"
   },
   {
    "id": "f-sonderfahrzeuge-056",
@@ -22428,7 +22479,9 @@
    "y": 1134.2,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-hubschrauber"
   },
   {
    "id": "f-sonderfahrzeuge-062",
@@ -22474,7 +22527,9 @@
    "x": 493.3,
    "y": 1341.4,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-flugzeuge"
   },
   {
    "id": "f-sonderfahrzeuge-059",
@@ -22489,7 +22544,9 @@
    "x": 491.5,
    "y": 1341,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "auch": "besondere-fluggeraete",
+   "auch_ug": "besondere-flugzeuge"
   },
   {
    "id": "f-sonderfahrzeuge-040",

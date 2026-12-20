@@ -85,6 +85,8 @@ function ringWahl(aktuell, wahl) {
 // Fundorte der Sammelobjekte (data/fundorte.json, js/fundorte.js)
 const fundKat = (id) => zustand.daten.fundorte.kategorien.find((x) => x.id === id);
 const fundSicht = () => sichtbareFundorte(zustand.daten.fundorte, zustand.spoilerfrei, stand());
+// jeder Fundort einmal, ohne die Zweitplätze (js/fundorte.js): für Summen und die Suche
+const fundEigene = () => zustand.daten.fundorte.fundorte.filter((x) => !x.zweit);
 const fundName = (f) => (sprache === 'en' && f.name_en ? f.name_en : f.name);
 const fundUnter = (f) => fundKat(f.kat)?.untergruppen?.find((u) => u.id === f.untergruppe);
 const slugText = (s) => String(s ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -327,10 +329,10 @@ const filterLeeren = () => { zustand.filter.countys.clear(); zustand.filter.kate
 function kartenTabZeichnen(pins, ziel, community, fs) {
   const p = aktiv(); const { karte, orte, checkliste, fundorte } = zustand.daten; const f = zustand.filter;
   const z = zaehlen(pins, p, f); const cl = checklisteStand(checkliste, p, ausHaken); const ms = missionsStand(p);
-  const fundFertig = fundorte.fundorte.filter((x) => istGefunden(p, x.id)).length;
+  const fundAlle = fundEigene(); const fundFertig = fundAlle.filter((x) => istGefunden(p, x.id)).length;
   $('#uebersicht').replaceChildren(
     gurt(`${z.gefunden} / ${z.gesamt}`, z.gesamt ? z.gefunden / z.gesamt : 0, t('orte')),
-    gurt(`${zahl(fundFertig)} / ${zahl(fundorte.fundorte.length)}`, fundorte.fundorte.length ? fundFertig / fundorte.fundorte.length : 0, t('fundorte')),
+    gurt(`${zahl(fundFertig)} / ${zahl(fundAlle.length)}`, fundAlle.length ? fundFertig / fundAlle.length : 0, t('fundorte')),
     gurt(`${cl.erfuellt} / ${cl.gesamt}`, cl.prozent / 100, t('zeilen')),
     gurt(`${ms.fertig} / ${ms.gesamt}`, ms.gesamt ? ms.fertig / ms.gesamt : 0, t('missionen')));
   // Meine Auswahl: merken, leeren, wieder holen
@@ -480,7 +482,7 @@ function nachschlagenZeichnen() {
   const zusatzZahl = { fahrzeuge: sichtbareFahrzeuge().length, radio: zustand.daten.radio.sender.length };
   const erfolge = erfolgStand(zustand.daten.erfolge.erfolge, (id) => istGefunden(p, id));
   $('#nach-bereiche').replaceChildren(...nachBereiche().map((b) => {
-    const s = b.id === 'erfolge' ? erfolge : b.id === 'fundorte' ? { gesamt: zustand.daten.fundorte.fundorte.length, fertig: zustand.daten.fundorte.fundorte.filter((x) => istGefunden(p, x.id)).length } : nachschlagenStand(n, b.id, p);
+    const s = b.id === 'erfolge' ? erfolge : b.id === 'fundorte' ? { gesamt: fundEigene().length, fertig: fundEigene().filter((x) => istGefunden(p, x.id)).length } : nachschlagenStand(n, b.id, p);
     const anzahl = s.gesamt ? `${zahl(s.fertig)}/${zahl(s.gesamt)}` : zusatzZahl[b.id] ? zahl(zusatzZahl[b.id]) : null;
     return chip({ text: feld(b, 'name'), an: b.id === bereich.id, anzahl, fokus: `nach-${b.id}`, onKlick: () => bereichZeigen(b.id) });
   }));
@@ -878,7 +880,7 @@ async function fundInListe(f) {
 // Bereich Fundorte unter Nachschlagen: jede Art mit allen Fundorten, je Untergruppe, jeder einzeln abhakbar
 function fundorteTeile() {
   const fk = zustand.daten.fundorte; const p = aktiv(); const fs = fundSicht();
-  const gesamt = fk.fundorte.length; const fertig = fk.fundorte.filter((x) => istGefunden(p, x.id)).length;
+  const gesamt = fundEigene().length; const fertig = fundEigene().filter((x) => istGefunden(p, x.id)).length;
   const teile = [gurt(`${zahl(fertig)} / ${zahl(gesamt)}`, gesamt ? fertig / gesamt : 0, null), el('p', { class: 'leise-text', text: feld(fk, 'hinweis') })];
   for (const g of fk.gruppen) {
     const kats = fk.kategorien.filter((x) => x.gruppe === g.id && fk.fundorte.some((y) => y.kat === x.id) && !namenVerborgen(x, fs));
@@ -1359,11 +1361,12 @@ function suchEintraege() {
   // Updates des Spiels: die Updates selbst und jeder Eintrag, den Spoilerfrei nicht verbirgt (js/updates.js)
   const updates = updSuche(zustand.daten.updates, sprache, zustand.spoilerfrei, st);
   // Fundorte: Name, Art, Untergruppe, Lage und Hinweis, ohne was Spoilerfrei verbirgt
-  const fund = fundSicht().map((x) => {
+  const fund = fundSicht().filter((x) => !x.zweit).map((x) => {
+    const auch = x.auch ? fundKat(x.auch) : null;
     const kat = fundKat(x.kat); const ug = fundUnter(x);
     return {
       gruppe: 'fund', art: 'fund', id: x.id, name: fundName(x), x: x.x, y: x.y, county: x.county, gewicht: 1, fund: x,
-      zusatz: `${x.name} ${x.name_en ?? ''} ${kat.name_de} ${kat.name_en} ${ug ? `${ug.name_de} ${ug.name_en}` : ''} ${feld(x, 'lage')} ${feld(x, 'hinweis') ?? ''} ${kat.stichworte ?? ''} fundort fundorte sammelobjekt collectible ${county(x.county)?.name ?? ''}`
+      zusatz: `${x.name} ${x.name_en ?? ''} ${kat.name_de} ${kat.name_en} ${ug ? `${ug.name_de} ${ug.name_en}` : ''} ${feld(x, 'lage')} ${feld(x, 'hinweis') ?? ''} ${kat.stichworte ?? ''} ${auch ? `${auch.name_de} ${auch.name_en} ${auch.stichworte ?? ''}` : ''} fundort fundorte sammelobjekt collectible ${county(x.county)?.name ?? ''}`
     };
   });
   suchIndex = [...pins, ...fund, ...namen, ...wege, ...gtadb, ...zeilen, ...funk, ...wissen, ...nach, ...fahrzeuge, ...cheats, ...erfolge, ...updates];

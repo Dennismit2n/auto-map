@@ -1,7 +1,7 @@
 // Lädt und prüft Karte, Orte, 100-%-Liste und Missionen. Prüfen ist rein (ohne fetch) und darum testbar.
 
 import { pruefeUpdates } from './updates.js';
-import { pruefeFundorte } from './fundorte.js';
+import { pruefeFundorte, mitZweitplaetzen } from './fundorte.js';
 
 const ID = /^[a-z0-9-]{2,120}$/;
 
@@ -137,5 +137,6 @@ export async function ladeDaten(basis = './data/') {
   const daten = { karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates, fundorte, community: [...ohneDoppelte(gtadb.orte, orte.orte).map((o) => ({ ...o, quelle: 'gtadb' })), ...ohneDoppelte(mapheist.orte, orte.orte)] };
   const fehler = [...pruefeDaten(daten), ...pruefeUpdates(updates), ...pruefeFundorte(fundorte, karte)];
   if (fehler.length) console.warn('Datenfehler:', fehler);
+  fundorte.fundorte = mitZweitplaetzen(fundorte.fundorte);
   return daten;
 }

@@ -8,6 +8,11 @@ export const GENAUIGKEIT = ['genau', 'nah', 'ungefaehr'];
 // Piktogramm eines Fundorts: das seiner Untergruppe, wenn sie ein eigenes hat (Revierfahne neben den Gang Operations einer Gang), sonst das der Art
 export const fundZeichen = (f, kat) => kat?.untergruppen?.find((u) => u.id === f.untergruppe)?.zeichen ?? kat?.zeichen;
 
+// Zweitplätze: Ein Fundort mit Feld auch steht zusätzlich in einer zweiten Art (auch_ug: Untergruppe dort), als derselbe Punkt mit
+// demselben Haken. Beim Laden kommt dafür ein zweiter Eintrag mit gleicher ID und zweit: true dazu; wer alle Fundorte zählt
+// oder durchsucht, lässt die Einträge mit zweit weg.
+export const mitZweitplaetzen = (liste) => [...liste, ...liste.filter((f) => f.auch).map((f) => ({ ...f, kat: f.auch, untergruppe: f.auch_ug, zweit: true }))];
+
 // Fundorte, die der Durchgang sehen darf (Spoilerfrei verbirgt spätere Kapitel und Verräterisches)
 export function sichtbareFundorte(fundorte, spoilerfrei, stand) {
   return fundorte.fundorte.filter((f) => !istVerborgen(f, null, spoilerfrei, stand));
@@ -16,9 +21,12 @@ export function sichtbareFundorte(fundorte, spoilerfrei, stand) {
 // Was gerade auf der Karte steht: nur gewählte Kategorien, im gewählten County, auf Wunsch ohne Abgehakte.
 // Was die Suche zuletzt gefunden hat (gesucht), bleibt immer stehen.
 export function fundorteAufKarte(sichtbar, { kats, countys, ohneGefundene, profil, gesucht }) {
-  return sichtbar.filter((f) => gesucht?.has(f.id) || (kats.has(f.kat)
+  const treffer = sichtbar.filter((f) => gesucht?.has(f.id) || (kats.has(f.kat)
     && (!countys?.size || countys.has(f.county))
     && !(ohneGefundene && istGefunden(profil, f.id))));
+  // steht ein Punkt in beiden Arten auf der Karte, bleibt nur der Zweitplatz (seine Farbe und sein Zeichen)
+  const zweit = new Set(treffer.filter((f) => f.zweit).map((f) => f.id));
+  return zweit.size ? treffer.filter((f) => f.zweit || !zweit.has(f.id)) : treffer;
 }
 
 // Stand je Kategorie: gesamt zählt alle Fundorte (auch verborgene, damit die Summe stimmt), sichtbar die gerade erlaubten
@@ -103,6 +111,7 @@ export function pruefeFundorte(fundorte, karte) {
     const k = kats.get(f.kat);
     if (!k) fehler.push(`Fundort ${f.id}: unbekannte Kategorie ${f.kat}`);
     else if (f.untergruppe && !(k.untergruppen ?? []).some((u) => u.id === f.untergruppe)) fehler.push(`Fundort ${f.id}: unbekannte Untergruppe ${f.untergruppe}`);
+    if (f.auch && !(kats.get(f.auch)?.untergruppen ?? []).some((u) => u.id === f.auch_ug)) fehler.push(`Fundort ${f.id}: Zweitplatz ${f.auch} oder seine Untergruppe ${f.auch_ug} fehlt`);
     if (!countys.has(f.county)) fehler.push(`Fundort ${f.id}: unbekanntes County ${f.county}`);
     if (!(f.x >= 0 && f.x <= karte.breite && f.y >= 0 && f.y <= karte.hoehe)) fehler.push(`Fundort ${f.id}: liegt außerhalb der Karte`);
     if (!f.name || !f.lage_de || !f.lage_en) fehler.push(`Fundort ${f.id}: Name oder Lage fehlt`);
