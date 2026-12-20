@@ -2423,7 +2423,8 @@
     {
      "id": "knife-flights",
      "name_de": "Messerflüge",
-     "name_en": "Knife flights"
+     "name_en": "Knife flights",
+     "zeichen": "messerflug"
     },
     {
      "id": "base-jumps",
@@ -2433,7 +2434,8 @@
     {
      "id": "under-the-bridge",
      "name_de": "Unter den Brücken",
-     "name_en": "Under the bridge"
+     "name_en": "Under the bridge",
+     "zeichen": "bruecke"
     }
    ]
   },
