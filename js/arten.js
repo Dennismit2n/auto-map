@@ -159,7 +159,8 @@ export const FUND_ZEICHEN = {
   flugzeug: { f: 'M12 1.5c1.2 0 1.9 1.4 1.9 3.2v4.4l8.6 5v2.5l-8.6-2.5v4.5l2.7 2V22.5L12 21.3l-4.6 1.2v-1.9l2.7-2v-4.5l-8.6 2.5v-2.5l8.6-5V4.7c0-1.8.7-3.2 1.9-3.2z' },
   helikopter: { f: 'M3 3.2h17v1.9h-7.6v1.7h1.2c4 0 7.1 2.9 7.1 6.4 0 1.8-1.3 3-3.2 3H10c-1.6 0-2.7-1-3.2-2.5L6 11.4l-3.6-.6L1 7.2h1.9l1.5 1.5 5.9-.4V5.1H3z M8 18.6h12.5v1.9H8z M10.4 16h1.6v3.4h-1.6z M16 16h1.6v3.4H16z', d: 'M14 8.6c2.6.1 4.5 1.7 4.8 3.8H14z' },
   landeplatz: { f: KREIS(12, 12, 10), d: 'M7.6 6.5h2.6v4.2h3.6V6.5h2.6v11h-2.6v-4.4h-3.6v4.4H7.6z' },
-  // Stunts mit eigenem Zeichen: Messerflug (Flugzeug von vorn, auf die Kante gekippt), Unter den Brücken (Bogenbrücke mit Pfeil hindurch)
+  // Stunts mit eigenem Zeichen: Messerflug (Flugzeug von vorn, auf die Kante gekippt), Unter den Brücken (Bogenbrücke mit Pfeil hindurch), Basejump (Fallschirm mit Springer)
+  fallschirm: { f: `M2 10.6a10 9 0 0 1 20 0z M2 10.6h1.7l7.2 6.6h2.2l7.2-6.6H22l-8.4 8.2h-3.2z ${KREIS(12, 20.6, 2.3)}`, d: 'M8.7 10.6c0-3.3 1.2-6.2 3.3-8.2 2.1 2 3.3 4.9 3.3 8.2h-1.3c0-2.4-.7-4.6-2-6.3-1.3 1.7-2 3.9-2 6.3z' },
   messerflug: { f: `M10.3 1h3.4l1 8.4H9.3z M9.3 14.6h5.4l-1 8.4h-3.4z ${KREIS(12, 12, 4.1)} M15.4 10.8h6.6v2.4h-6.6z M19.9 8.8H22v6.4h-2.1z`, d: KREIS(12, 12, 1.8) },
   bruecke: { f: 'M1 5.5h22v3.2H1z M2.8 8.7h3.4V21H2.8z M17.8 8.7h3.4V21h-3.4z M6.2 8.7h11.6v6.3a5.8 6.3 0 0 0-11.6 0z M7.6 16.9h4.6v-1.8l4.2 2.9-4.2 2.9v-1.8H7.6z' },
   // Verkehrsflugzeug von oben mit zwei Triebwerken, Panzer von der Seite

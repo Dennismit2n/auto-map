@@ -2429,7 +2429,8 @@
     {
      "id": "base-jumps",
      "name_de": "Basejumps",
-     "name_en": "BASE jumps"
+     "name_en": "BASE jumps",
+     "zeichen": "fallschirm"
     },
     {
      "id": "under-the-bridge",
