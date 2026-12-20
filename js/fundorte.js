@@ -13,6 +13,11 @@ export const fundZeichen = (f, kat) => kat?.untergruppen?.find((u) => u.id === f
 // oder durchsucht, lässt die Einträge mit zweit weg.
 export const mitZweitplaetzen = (liste) => [...liste, ...liste.filter((f) => f.auch).map((f) => ({ ...f, kat: f.auch, untergruppe: f.auch_ug, zweit: true }))];
 
+// Kommt ein Fahrzeug nach dem Mitnehmen wieder? Der Fundort nennt im Feld wieder einen Schlüssel des Verzeichnisses wiederkehr
+// (stufe: ja, nein oder offen, dazu ein Satz). Ohne Feld gibt es nichts zu sagen (Sammelobjekte, Aufträge).
+export const WIEDER_STUFEN = ['ja', 'nein', 'offen'];
+export const fundWieder = (fundorte, f) => (f?.wieder ? fundorte.wiederkehr?.[f.wieder] ?? null : null);
+
 // Fundorte, die der Durchgang sehen darf (Spoilerfrei verbirgt spätere Kapitel und Verräterisches)
 export function sichtbareFundorte(fundorte, spoilerfrei, stand) {
   return fundorte.fundorte.filter((f) => !istVerborgen(f, null, spoilerfrei, stand));
@@ -103,8 +108,10 @@ export function pruefeFundorte(fundorte, karte) {
     if (!/^--vc-/.test(k.farbe ?? '')) fehler.push(`Fundort-Kategorie ${k.id}: Farbe muss ein Token sein`);
     for (const u of k.untergruppen ?? []) if (u.zeichen && !FUND_ZEICHEN[u.zeichen]) fehler.push(`Fundort-Kategorie ${k.id}: Piktogramm ${u.zeichen} der Untergruppe ${u.id} fehlt`);
   }
+  for (const [k, w] of Object.entries(fundorte.wiederkehr ?? {})) if (!WIEDER_STUFEN.includes(w.stufe) || !w.text_de || !w.text_en) fehler.push(`Wiederkehr ${k}: Stufe oder Text fehlt`);
   const ids = new Set();
   for (const f of fundorte.fundorte) {
+    if (f.wieder && !fundorte.wiederkehr?.[f.wieder]) fehler.push(`Fundort ${f.id}: unbekannte Wiederkehr ${f.wieder}`);
     if (!ID.test(f.id)) fehler.push(`Fundort ${f.id}: ID ungültig`);
     if (ids.has(f.id)) fehler.push(`Fundort ${f.id}: ID doppelt`);
     ids.add(f.id);

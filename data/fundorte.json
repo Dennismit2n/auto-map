@@ -17466,7 +17466,8 @@
    "y": 637,
    "county": "kelly",
    "genau": "nah",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "wunsch"
   },
   {
    "id": "f-moses-002",
@@ -17482,7 +17483,8 @@
    "y": 692.4,
    "county": "kelly",
    "genau": "ungefaehr",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "wunsch"
   },
   {
    "id": "f-moses-003",
@@ -17498,7 +17500,8 @@
    "y": 806.4,
    "county": "kelly",
    "genau": "ungefaehr",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "wunsch"
   },
   {
    "id": "f-moses-004",
@@ -17514,7 +17517,8 @@
    "y": 618,
    "county": "kelly",
    "genau": "ungefaehr",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "wunsch"
   },
   {
    "id": "f-moses-005",
@@ -17530,7 +17534,8 @@
    "y": 931,
    "county": "kelly",
    "genau": "ungefaehr",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "wunsch"
   },
   {
    "id": "f-moses-006",
@@ -17546,7 +17551,8 @@
    "y": 694,
    "county": "kelly",
    "genau": "nah",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "wunsch"
   },
   {
    "id": "f-moses-009",
@@ -17564,7 +17570,8 @@
    "y": 375.6,
    "county": "lummox",
    "genau": "nah",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "wunsch"
   },
   {
    "id": "f-moses-007",
@@ -17613,7 +17620,8 @@
    "x": 733,
    "y": 266.6,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "wunsch"
   },
   {
    "id": "f-marthalyle-002",
@@ -17630,7 +17638,8 @@
    "x": 688.7,
    "y": 250.4,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "wunsch"
   },
   {
    "id": "f-boni-001",
@@ -17812,7 +17821,8 @@
    "y": 1085.8,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-003",
@@ -17828,7 +17838,8 @@
    "y": 1015.8,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-004",
@@ -17844,7 +17855,8 @@
    "y": 671,
    "county": "leonard",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-005",
@@ -17860,7 +17872,8 @@
    "y": 1195,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-006",
@@ -17876,7 +17889,8 @@
    "y": 352,
    "county": "lummox",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-007",
@@ -17892,7 +17906,8 @@
    "y": 756,
    "county": "leonard",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-008",
@@ -17908,7 +17923,8 @@
    "y": 792,
    "county": "leonard",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-009",
@@ -17924,7 +17940,8 @@
    "y": 791,
    "county": "leonard",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-010",
@@ -17940,7 +17957,8 @@
    "y": 954.3,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-011",
@@ -17956,7 +17974,8 @@
    "y": 1274.8,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-012",
@@ -17972,7 +17991,8 @@
    "y": 1446,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-013",
@@ -17988,7 +18008,8 @@
    "y": 1280.9,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-014",
@@ -18004,7 +18025,8 @@
    "y": 1362,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-015",
@@ -18020,7 +18042,8 @@
    "y": 1044,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-016",
@@ -18036,7 +18059,8 @@
    "y": 946.5,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-017",
@@ -18052,7 +18076,8 @@
    "y": 1333.7,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-018",
@@ -18068,7 +18093,8 @@
    "y": 1287.3,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-019",
@@ -18084,7 +18110,8 @@
    "y": 753.3,
    "county": "leonard",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-020",
@@ -18100,7 +18127,8 @@
    "y": 1182.1,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-021",
@@ -18116,7 +18144,8 @@
    "y": 1073.4,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-022",
@@ -18132,7 +18161,8 @@
    "y": 838,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 4
+   "ab_kapitel": 4,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-023",
@@ -18148,7 +18178,8 @@
    "y": 1217.2,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 4
+   "ab_kapitel": 4,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-024",
@@ -18212,7 +18243,8 @@
    "y": 1078,
    "county": "mariana",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-031",
@@ -18228,7 +18260,8 @@
    "y": 1036,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-032",
@@ -18245,7 +18278,8 @@
    "y": 1045.3,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-033",
@@ -18259,7 +18293,8 @@
    "y": 1014.9,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-034",
@@ -18276,7 +18311,8 @@
    "y": 958.4,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-035",
@@ -18293,7 +18329,8 @@
    "y": 1034,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-027",
@@ -18310,7 +18347,8 @@
    "y": 1078,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-029",
@@ -18326,7 +18364,8 @@
    "y": 1046.9,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-030",
@@ -18342,7 +18381,8 @@
    "y": 977,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-036",
@@ -18358,7 +18398,8 @@
    "y": 961,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-037",
@@ -18374,7 +18415,8 @@
    "y": 1004.5,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-038",
@@ -18391,7 +18433,8 @@
    "y": 1049.3,
    "county": "mariana",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-039",
@@ -18407,7 +18450,8 @@
    "y": 979.9,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-randy-040",
@@ -18423,7 +18467,8 @@
    "y": 859,
    "county": "kelly",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "wunsch"
   },
   {
    "id": "f-auftraege-018",
@@ -18863,7 +18908,8 @@
    "y": 682.5,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-002",
@@ -18879,7 +18925,8 @@
    "y": 902.4,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-003",
@@ -18895,7 +18942,8 @@
    "y": 1373,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-004",
@@ -18911,7 +18959,8 @@
    "y": 1027.5,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-073",
@@ -18928,7 +18977,8 @@
    "x": 635.5,
    "y": 331.5,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-074",
@@ -18943,7 +18993,8 @@
    "x": 812.5,
    "y": 346.5,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-075",
@@ -18960,7 +19011,8 @@
    "x": 904.6,
    "y": 380.6,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-007",
@@ -18978,7 +19030,8 @@
    "y": 562.6,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-076",
@@ -18994,7 +19047,8 @@
    "y": 536.5,
    "county": "kelly",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-077",
@@ -19011,7 +19065,8 @@
    "county": "kelly",
    "genau": "nah",
    "ab_kapitel": 2,
-   "spoiler": true
+   "spoiler": true,
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-078",
@@ -19026,7 +19081,8 @@
    "x": 446,
    "y": 810,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "ungefaehr",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-079",
@@ -19041,7 +19097,8 @@
    "x": 440.1,
    "y": 761.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-080",
@@ -19058,7 +19115,8 @@
    "x": 729.5,
    "y": 691,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-008",
@@ -19076,7 +19134,8 @@
    "genau": "genau",
    "ab_kapitel": 2,
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-hubschrauber"
+   "auch_ug": "besondere-hubschrauber",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-009",
@@ -19094,7 +19153,8 @@
    "genau": "genau",
    "ab_kapitel": 2,
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-flugzeuge"
+   "auch_ug": "besondere-flugzeuge",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-081",
@@ -19109,7 +19169,8 @@
    "x": 1011.1,
    "y": 647.1,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-082",
@@ -19124,7 +19185,8 @@
    "x": 1087.6,
    "y": 729.9,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-006",
@@ -19140,7 +19202,8 @@
    "y": 1207.3,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 5
+   "ab_kapitel": 5,
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-017",
@@ -19156,7 +19219,8 @@
    "y": 1055,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-083",
@@ -19171,7 +19235,8 @@
    "x": 989,
    "y": 944.5,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-084",
@@ -19186,7 +19251,8 @@
    "x": 979,
    "y": 1304.3,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-085",
@@ -19201,7 +19267,8 @@
    "x": 944,
    "y": 1100.3,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-086",
@@ -19218,7 +19285,8 @@
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 4,
-   "spoiler": true
+   "spoiler": true,
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-087",
@@ -19235,7 +19303,8 @@
    "county": "vicedale",
    "genau": "ungefaehr",
    "ab_kapitel": 3,
-   "spoiler": true
+   "spoiler": true,
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-088",
@@ -19251,7 +19320,8 @@
    "y": 949,
    "county": "vicedale",
    "genau": "ungefaehr",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-089",
@@ -19268,7 +19338,8 @@
    "x": 906.2,
    "y": 1641.6,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-090",
@@ -19283,7 +19354,8 @@
    "x": 779,
    "y": 1770,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "belohnung"
   },
   {
    "id": "f-sonderfahrzeuge-091",
@@ -19298,7 +19370,8 @@
    "x": 445.6,
    "y": 759.2,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-092",
@@ -19313,7 +19386,8 @@
    "x": 1178.2,
    "y": 741.2,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-093",
@@ -19328,7 +19402,8 @@
    "x": 1104.2,
    "y": 712,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-094",
@@ -19343,7 +19418,8 @@
    "x": 946,
    "y": 816.4,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-005",
@@ -19361,7 +19437,8 @@
    "y": 957,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-095",
@@ -19376,7 +19453,8 @@
    "x": 1144.8,
    "y": 977,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-096",
@@ -19391,7 +19469,8 @@
    "x": 1146,
    "y": 977.8,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-097",
@@ -19406,7 +19485,8 @@
    "x": 1124.8,
    "y": 968.6,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-098",
@@ -19421,7 +19501,8 @@
    "x": 1036,
    "y": 1211.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-099",
@@ -19436,7 +19517,8 @@
    "x": 1015,
    "y": 1009.2,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-100",
@@ -19451,7 +19533,8 @@
    "x": 1123.3,
    "y": 1058.2,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-101",
@@ -19466,7 +19549,8 @@
    "x": 342.5,
    "y": 1039,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-102",
@@ -19481,7 +19565,8 @@
    "x": 421.5,
    "y": 1074,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-103",
@@ -19496,7 +19581,8 @@
    "x": 651.5,
    "y": 1410.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-104",
@@ -19511,7 +19597,8 @@
    "x": 427.8,
    "y": 1219,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-105",
@@ -19528,7 +19615,8 @@
    "county": "mariana",
    "genau": "genau",
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-flugzeuge"
+   "auch_ug": "besondere-flugzeuge",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-016",
@@ -19544,7 +19632,8 @@
    "y": 1057.3,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-020",
@@ -19560,7 +19649,8 @@
    "y": 938.2,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-106",
@@ -19576,7 +19666,8 @@
    "y": 956,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-107",
@@ -19592,7 +19683,8 @@
    "y": 1057.5,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-108",
@@ -19608,7 +19700,8 @@
    "y": 807.5,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-109",
@@ -19624,7 +19717,8 @@
    "y": 1225,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-110",
@@ -19640,7 +19734,8 @@
    "y": 1007.5,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-111",
@@ -19656,7 +19751,8 @@
    "y": 927.5,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 4
+   "ab_kapitel": 4,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-112",
@@ -19671,7 +19767,8 @@
    "x": 1248.5,
    "y": 982.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-113",
@@ -19686,7 +19783,8 @@
    "x": 1260,
    "y": 1119.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-114",
@@ -19701,7 +19799,8 @@
    "x": 975.5,
    "y": 996.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-115",
@@ -19716,7 +19815,8 @@
    "x": 1159,
    "y": 983.8,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-116",
@@ -19731,7 +19831,8 @@
    "x": 1059.5,
    "y": 1220.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-117",
@@ -19746,7 +19847,8 @@
    "x": 1013,
    "y": 980.5,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-029",
@@ -19762,7 +19864,8 @@
    "y": 1022.4,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-032",
@@ -19778,7 +19881,8 @@
    "y": 903,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-118",
@@ -19793,7 +19897,8 @@
    "x": 1178.8,
    "y": 1049.6,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-119",
@@ -19808,7 +19913,8 @@
    "x": 982.5,
    "y": 971,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-120",
@@ -19823,7 +19929,8 @@
    "x": 937.5,
    "y": 970.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-121",
@@ -19838,7 +19945,8 @@
    "x": 1143,
    "y": 1080,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-122",
@@ -19853,7 +19961,8 @@
    "x": 1278,
    "y": 972,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-123",
@@ -19868,7 +19977,8 @@
    "x": 1068,
    "y": 916.5,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-124",
@@ -19883,7 +19993,8 @@
    "x": 1011.5,
    "y": 923,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-125",
@@ -19898,7 +20009,8 @@
    "x": 1183,
    "y": 851.5,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-126",
@@ -19913,7 +20025,8 @@
    "x": 1255,
    "y": 907.5,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-127",
@@ -19928,7 +20041,8 @@
    "x": 1045,
    "y": 946.5,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-019",
@@ -19944,7 +20058,8 @@
    "y": 1110.7,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-128",
@@ -19959,7 +20074,8 @@
    "x": 1159.6,
    "y": 1062,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-129",
@@ -19974,7 +20090,8 @@
    "x": 935,
    "y": 1205.5,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-130",
@@ -19989,7 +20106,8 @@
    "x": 921.5,
    "y": 1277.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-131",
@@ -20004,7 +20122,8 @@
    "x": 794,
    "y": 1451,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-132",
@@ -20019,7 +20138,8 @@
    "x": 809,
    "y": 1437,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-133",
@@ -20034,7 +20154,8 @@
    "x": 891,
    "y": 1063,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-013",
@@ -20050,7 +20171,8 @@
    "y": 839.5,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-014",
@@ -20066,7 +20188,8 @@
    "y": 966,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-134",
@@ -20081,7 +20204,8 @@
    "x": 1116.3,
    "y": 968.8,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-135",
@@ -20096,7 +20220,8 @@
    "x": 1155.8,
    "y": 1049.4,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-136",
@@ -20111,7 +20236,8 @@
    "x": 908,
    "y": 1198,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-137",
@@ -20126,7 +20252,8 @@
    "x": 1137.8,
    "y": 868.4,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-138",
@@ -20141,7 +20268,8 @@
    "x": 1265.5,
    "y": 871,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-139",
@@ -20156,7 +20284,8 @@
    "x": 1007,
    "y": 947.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-140",
@@ -20171,7 +20300,8 @@
    "x": 1186.8,
    "y": 1044,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-141",
@@ -20186,7 +20316,8 @@
    "x": 984,
    "y": 1100.5,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-142",
@@ -20201,7 +20332,8 @@
    "x": 997,
    "y": 935.8,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-143",
@@ -20216,7 +20348,8 @@
    "x": 1141,
    "y": 944,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-144",
@@ -20231,7 +20364,8 @@
    "x": 1069,
    "y": 1025.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-145",
@@ -20248,7 +20382,8 @@
    "county": "vicedale",
    "genau": "genau",
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-hubschrauber"
+   "auch_ug": "besondere-hubschrauber",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-146",
@@ -20264,7 +20399,8 @@
    "y": 948.5,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-018",
@@ -20280,7 +20416,8 @@
    "y": 918,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-147",
@@ -20297,7 +20434,8 @@
    "county": "vicedale",
    "genau": "genau",
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-flugzeuge"
+   "auch_ug": "besondere-flugzeuge",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-148",
@@ -20312,7 +20450,8 @@
    "x": 1075.6,
    "y": 1049.4,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-149",
@@ -20327,7 +20466,8 @@
    "x": 989.5,
    "y": 1368.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-150",
@@ -20342,7 +20482,8 @@
    "x": 830.8,
    "y": 1413,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-151",
@@ -20357,7 +20498,8 @@
    "x": 966,
    "y": 1050.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-010",
@@ -20375,7 +20517,8 @@
    "genau": "genau",
    "ab_kapitel": 3,
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-flugzeuge"
+   "auch_ug": "besondere-flugzeuge",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-011",
@@ -20391,7 +20534,8 @@
    "y": 1106.4,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-012",
@@ -20407,7 +20551,8 @@
    "y": 937.8,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-152",
@@ -20423,7 +20568,8 @@
    "y": 893.5,
    "county": "kelly",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-153",
@@ -20438,7 +20584,8 @@
    "x": 569,
    "y": 1045.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-154",
@@ -20453,7 +20600,8 @@
    "x": 321,
    "y": 786.4,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-155",
@@ -20468,7 +20616,8 @@
    "x": 554.3,
    "y": 985.8,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-156",
@@ -20483,7 +20632,8 @@
    "x": 520.8,
    "y": 638,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-157",
@@ -20498,7 +20648,8 @@
    "x": 821,
    "y": 655,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-158",
@@ -20513,7 +20664,8 @@
    "x": 782.2,
    "y": 685.2,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-159",
@@ -20528,7 +20680,8 @@
    "x": 451.5,
    "y": 638,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-160",
@@ -20543,7 +20696,8 @@
    "x": 442.5,
    "y": 644,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-161",
@@ -20558,7 +20712,8 @@
    "x": 711,
    "y": 661.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-162",
@@ -20573,7 +20728,8 @@
    "x": 770.4,
    "y": 716.3,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-163",
@@ -20590,7 +20746,8 @@
    "county": "kelly",
    "genau": "nah",
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-flugzeuge"
+   "auch_ug": "besondere-flugzeuge",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-164",
@@ -20606,7 +20763,8 @@
    "y": 652,
    "county": "kelly",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-165",
@@ -20621,7 +20779,8 @@
    "x": 405.4,
    "y": 1010.3,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-166",
@@ -20636,7 +20795,8 @@
    "x": 821,
    "y": 656.5,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-033",
@@ -20652,7 +20812,8 @@
    "y": 728.3,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-035",
@@ -20668,7 +20829,8 @@
    "y": 551.3,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-167",
@@ -20683,7 +20845,8 @@
    "x": 528.5,
    "y": 1003,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-015",
@@ -20699,7 +20862,8 @@
    "y": 631.5,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-168",
@@ -20714,7 +20878,8 @@
    "x": 423,
    "y": 652.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-169",
@@ -20729,7 +20894,8 @@
    "x": 818,
    "y": 677.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-170",
@@ -20744,7 +20910,8 @@
    "x": 867,
    "y": 640,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-171",
@@ -20759,7 +20926,8 @@
    "x": 861,
    "y": 707.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-172",
@@ -20774,7 +20942,8 @@
    "x": 321,
    "y": 744.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-173",
@@ -20789,7 +20958,8 @@
    "x": 847.5,
    "y": 666,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-027",
@@ -20805,7 +20975,8 @@
    "y": 954.1,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-174",
@@ -20820,7 +20991,8 @@
    "x": 731,
    "y": 946,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-175",
@@ -20835,7 +21007,8 @@
    "x": 705,
    "y": 929.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-176",
@@ -20850,7 +21023,8 @@
    "x": 710.5,
    "y": 964.5,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-177",
@@ -20865,7 +21039,8 @@
    "x": 708.5,
    "y": 897,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-178",
@@ -20880,7 +21055,8 @@
    "x": 611.6,
    "y": 539.1,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-179",
@@ -20895,7 +21071,8 @@
    "x": 453.5,
    "y": 636.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-180",
@@ -20910,7 +21087,8 @@
    "x": 387.5,
    "y": 720.2,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-181",
@@ -20925,7 +21103,8 @@
    "x": 429.3,
    "y": 730.8,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-182",
@@ -20940,7 +21119,8 @@
    "x": 445.4,
    "y": 814.7,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-183",
@@ -20955,7 +21135,8 @@
    "x": 448.3,
    "y": 650.4,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-184",
@@ -20970,7 +21151,8 @@
    "x": 406.1,
    "y": 1011.7,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-185",
@@ -20985,7 +21167,8 @@
    "x": 404.5,
    "y": 1009,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-186",
@@ -21000,7 +21183,8 @@
    "x": 570,
    "y": 679.3,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-187",
@@ -21015,7 +21199,8 @@
    "x": 832.9,
    "y": 663.9,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-034",
@@ -21031,7 +21216,8 @@
    "y": 728.5,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-188",
@@ -21046,7 +21232,8 @@
    "x": 452.5,
    "y": 780.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-189",
@@ -21061,7 +21248,8 @@
    "x": 444,
    "y": 701.5,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-190",
@@ -21080,7 +21268,8 @@
    "ab_kapitel": 3,
    "spoiler": true,
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-flugzeuge"
+   "auch_ug": "besondere-flugzeuge",
+   "wieder": "eigen"
   },
   {
    "id": "f-sonderfahrzeuge-191",
@@ -21095,7 +21284,8 @@
    "x": 953,
    "y": 786.5,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-192",
@@ -21110,7 +21300,8 @@
    "x": 1052.5,
    "y": 664.5,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-193",
@@ -21125,7 +21316,8 @@
    "x": 923.5,
    "y": 495,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-194",
@@ -21140,7 +21332,8 @@
    "x": 844.2,
    "y": 499.6,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-195",
@@ -21155,7 +21348,8 @@
    "x": 1122.3,
    "y": 777.2,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-196",
@@ -21170,7 +21364,8 @@
    "x": 1166.5,
    "y": 725,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-197",
@@ -21186,7 +21381,8 @@
    "y": 734.6,
    "county": "leonard",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-198",
@@ -21201,7 +21397,8 @@
    "x": 973.6,
    "y": 828,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-199",
@@ -21216,7 +21413,8 @@
    "x": 1037,
    "y": 595,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-200",
@@ -21231,7 +21429,8 @@
    "x": 961.5,
    "y": 814,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-201",
@@ -21246,7 +21445,8 @@
    "x": 1153,
    "y": 699.6,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-202",
@@ -21261,7 +21461,8 @@
    "x": 1151,
    "y": 695.9,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-203",
@@ -21276,7 +21477,8 @@
    "x": 1157.2,
    "y": 706.2,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-204",
@@ -21291,7 +21493,8 @@
    "x": 974.5,
    "y": 549.5,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-205",
@@ -21306,7 +21509,8 @@
    "x": 1154.3,
    "y": 706.4,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-030",
@@ -21322,7 +21526,8 @@
    "y": 710.5,
    "county": "leonard",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-206",
@@ -21337,7 +21542,8 @@
    "x": 1053.6,
    "y": 585.6,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-207",
@@ -21352,7 +21558,8 @@
    "x": 763.4,
    "y": 1765.6,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-208",
@@ -21368,7 +21575,8 @@
    "y": 1028.5,
    "county": "mariana",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-209",
@@ -21383,7 +21591,8 @@
    "x": 364.5,
    "y": 1094,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-210",
@@ -21398,7 +21607,8 @@
    "x": 869.5,
    "y": 1692.5,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-211",
@@ -21413,7 +21623,8 @@
    "x": 628.5,
    "y": 1424.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-212",
@@ -21428,7 +21639,8 @@
    "x": 516,
    "y": 1103.5,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-213",
@@ -21443,7 +21655,8 @@
    "x": 583.5,
    "y": 1408.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-214",
@@ -21458,7 +21671,8 @@
    "x": 396.7,
    "y": 1075.6,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-215",
@@ -21473,7 +21687,8 @@
    "x": 584.6,
    "y": 1394.6,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-216",
@@ -21488,7 +21703,8 @@
    "x": 460.3,
    "y": 1175.6,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-217",
@@ -21503,7 +21719,8 @@
    "x": 697.3,
    "y": 1405.2,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-218",
@@ -21518,7 +21735,8 @@
    "x": 889,
    "y": 1665,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-219",
@@ -21533,7 +21751,8 @@
    "x": 627.5,
    "y": 1416,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-025",
@@ -21548,7 +21767,8 @@
    "x": 679.7,
    "y": 1352.3,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-220",
@@ -21563,7 +21783,8 @@
    "x": 786.5,
    "y": 1765.5,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-221",
@@ -21578,7 +21799,8 @@
    "x": 807.5,
    "y": 1742,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-222",
@@ -21593,7 +21815,8 @@
    "x": 337.2,
    "y": 1058.6,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-223",
@@ -21608,7 +21831,8 @@
    "x": 805.5,
    "y": 1732.5,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-026",
@@ -21623,7 +21847,8 @@
    "x": 526,
    "y": 1241.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-224",
@@ -21638,7 +21863,8 @@
    "x": 695,
    "y": 1514.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-028",
@@ -21653,7 +21879,8 @@
    "x": 816.3,
    "y": 1722.6,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-225",
@@ -21668,7 +21895,8 @@
    "x": 419.7,
    "y": 1090.4,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-226",
@@ -21683,7 +21911,8 @@
    "x": 678,
    "y": 1406.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-227",
@@ -21698,7 +21927,8 @@
    "x": 679,
    "y": 1508,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "ungefaehr",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-228",
@@ -21713,7 +21943,8 @@
    "x": 285.8,
    "y": 1151.5,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-229",
@@ -21728,7 +21959,8 @@
    "x": 362.4,
    "y": 1035.2,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-230",
@@ -21743,7 +21975,8 @@
    "x": 802.5,
    "y": 1755.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-231",
@@ -21758,7 +21991,8 @@
    "x": 823,
    "y": 1699,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-232",
@@ -21773,7 +22007,8 @@
    "x": 883,
    "y": 1678.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-233",
@@ -21788,7 +22023,8 @@
    "x": 685.5,
    "y": 1416.2,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-021",
@@ -21804,7 +22040,8 @@
    "y": 1078.5,
    "county": "mariana",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-234",
@@ -21819,7 +22056,8 @@
    "x": 621.5,
    "y": 1493,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-023",
@@ -21835,7 +22073,8 @@
    "y": 1113.3,
    "county": "mariana",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-235",
@@ -21850,7 +22089,8 @@
    "x": 692.2,
    "y": 1651.4,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-236",
@@ -21865,7 +22105,8 @@
    "x": 426.3,
    "y": 1102.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-237",
@@ -21880,7 +22121,8 @@
    "x": 528,
    "y": 407.6,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-238",
@@ -21895,7 +22137,8 @@
    "x": 757.5,
    "y": 281.8,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-239",
@@ -21910,7 +22153,8 @@
    "x": 826.8,
    "y": 328.2,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-240",
@@ -21925,7 +22169,8 @@
    "x": 562,
    "y": 367,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-241",
@@ -21940,7 +22185,8 @@
    "x": 795.5,
    "y": 335,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-242",
@@ -21955,7 +22201,8 @@
    "x": 688,
    "y": 231.5,
    "county": "lummox",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-243",
@@ -21970,7 +22217,8 @@
    "x": 686.3,
    "y": 250.7,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-024",
@@ -21986,7 +22234,8 @@
    "y": 277.8,
    "county": "lummox",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-244",
@@ -22001,7 +22250,8 @@
    "x": 663.2,
    "y": 347.9,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-245",
@@ -22016,7 +22266,8 @@
    "x": 705.5,
    "y": 377.5,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-246",
@@ -22031,7 +22282,8 @@
    "x": 546,
    "y": 385,
    "county": "lummox",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-247",
@@ -22046,7 +22298,8 @@
    "x": 991.5,
    "y": 446.5,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-248",
@@ -22061,7 +22314,8 @@
    "x": 521,
    "y": 405,
    "county": "lummox",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-249",
@@ -22076,7 +22330,8 @@
    "x": 984,
    "y": 437,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-031",
@@ -22092,7 +22347,8 @@
    "y": 462,
    "county": "lummox",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-250",
@@ -22107,7 +22363,8 @@
    "x": 641,
    "y": 340,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-251",
@@ -22122,7 +22379,8 @@
    "x": 969.6,
    "y": 380,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-252",
@@ -22137,7 +22395,8 @@
    "x": 698.5,
    "y": 266,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-253",
@@ -22152,7 +22411,8 @@
    "x": 527.5,
    "y": 401.5,
    "county": "lummox",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-254",
@@ -22167,7 +22427,8 @@
    "x": 848,
    "y": 434.5,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-255",
@@ -22182,7 +22443,8 @@
    "x": 608,
    "y": 499,
    "county": "lummox",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-022",
@@ -22198,7 +22460,8 @@
    "y": 286.9,
    "county": "lummox",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-256",
@@ -22213,7 +22476,8 @@
    "x": 676.8,
    "y": 265.5,
    "county": "lummox",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-053",
@@ -22229,7 +22493,8 @@
    "y": 943.2,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-057",
@@ -22247,7 +22512,8 @@
    "genau": "genau",
    "ab_kapitel": 2,
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-flugzeuge"
+   "auch_ug": "besondere-flugzeuge",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-060",
@@ -22265,7 +22531,8 @@
    "genau": "genau",
    "ab_kapitel": 2,
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-flugzeuge"
+   "auch_ug": "besondere-flugzeuge",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-061",
@@ -22283,7 +22550,8 @@
    "genau": "genau",
    "ab_kapitel": 2,
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-hubschrauber"
+   "auch_ug": "besondere-hubschrauber",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-063",
@@ -22299,7 +22567,8 @@
    "y": 839.8,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-064",
@@ -22315,7 +22584,8 @@
    "y": 860,
    "county": "kelly",
    "genau": "nah",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-065",
@@ -22331,7 +22601,8 @@
    "y": 826,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-066",
@@ -22347,7 +22618,8 @@
    "y": 626,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-068",
@@ -22363,7 +22635,8 @@
    "y": 590,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-069",
@@ -22379,7 +22652,8 @@
    "y": 574,
    "county": "kelly",
    "genau": "nah",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-070",
@@ -22395,7 +22669,8 @@
    "y": 693.5,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-071",
@@ -22411,7 +22686,8 @@
    "y": 687,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-072",
@@ -22427,7 +22703,8 @@
    "y": 541,
    "county": "leonard",
    "genau": "genau",
-   "ab_kapitel": 2
+   "ab_kapitel": 2,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-054",
@@ -22445,7 +22722,8 @@
    "genau": "genau",
    "ab_kapitel": 3,
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-hubschrauber"
+   "auch_ug": "besondere-hubschrauber",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-055",
@@ -22463,7 +22741,8 @@
    "genau": "genau",
    "ab_kapitel": 3,
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-hubschrauber"
+   "auch_ug": "besondere-hubschrauber",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-056",
@@ -22481,7 +22760,8 @@
    "genau": "genau",
    "ab_kapitel": 3,
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-hubschrauber"
+   "auch_ug": "besondere-hubschrauber",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-062",
@@ -22497,7 +22777,8 @@
    "y": 1266.8,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-067",
@@ -22512,7 +22793,8 @@
    "x": 773.3,
    "y": 1454.3,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-058",
@@ -22529,7 +22811,8 @@
    "county": "mariana",
    "genau": "genau",
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-flugzeuge"
+   "auch_ug": "besondere-flugzeuge",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-059",
@@ -22546,7 +22829,8 @@
    "county": "mariana",
    "genau": "genau",
    "auch": "besondere-fluggeraete",
-   "auch_ug": "besondere-flugzeuge"
+   "auch_ug": "besondere-flugzeuge",
+   "wieder": "platz"
   },
   {
    "id": "f-sonderfahrzeuge-040",
@@ -22562,7 +22846,8 @@
    "y": 373.8,
    "county": "lummox",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-050",
@@ -22578,7 +22863,8 @@
    "y": 396,
    "county": "lummox",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-038",
@@ -22594,7 +22880,8 @@
    "y": 788.8,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-044",
@@ -22610,7 +22897,8 @@
    "y": 614.8,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-045",
@@ -22626,7 +22914,8 @@
    "y": 763.3,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-048",
@@ -22642,7 +22931,8 @@
    "y": 715.5,
    "county": "kelly",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-049",
@@ -22658,7 +22948,8 @@
    "y": 690.5,
    "county": "kelly",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-052",
@@ -22674,7 +22965,8 @@
    "y": 565.8,
    "county": "kelly",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-036",
@@ -22690,7 +22982,8 @@
    "y": 1138,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-039",
@@ -22706,7 +22999,8 @@
    "y": 988,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-043",
@@ -22722,7 +23016,8 @@
    "y": 962,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-046",
@@ -22738,7 +23033,8 @@
    "y": 1455.7,
    "county": "vicedale",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-047",
@@ -22754,7 +23050,8 @@
    "y": 1031,
    "county": "vicedale",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-037",
@@ -22770,7 +23067,8 @@
    "y": 1106,
    "county": "mariana",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-041",
@@ -22786,7 +23084,8 @@
    "y": 1303.2,
    "county": "mariana",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-042",
@@ -22802,7 +23101,8 @@
    "y": 1306,
    "county": "mariana",
    "genau": "nah",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-sonderfahrzeuge-051",
@@ -22818,7 +23118,8 @@
    "y": 1236.2,
    "county": "mariana",
    "genau": "genau",
-   "ab_kapitel": 3
+   "ab_kapitel": 3,
+   "wieder": "scoop"
   },
   {
    "id": "f-fluggeraete-001",
@@ -22834,7 +23135,8 @@
    "x": 813.8,
    "y": 1530.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-002",
@@ -22850,7 +23152,8 @@
    "x": 510.5,
    "y": 1360.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-003",
@@ -22866,7 +23169,8 @@
    "x": 497.5,
    "y": 1344.5,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-004",
@@ -22882,7 +23186,8 @@
    "x": 362.5,
    "y": 741.5,
    "county": "kelly",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-005",
@@ -22898,7 +23203,8 @@
    "x": 651,
    "y": 525.2,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-006",
@@ -22914,7 +23220,8 @@
    "x": 1016.8,
    "y": 652,
    "county": "leonard",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-007",
@@ -22930,7 +23237,8 @@
    "x": 926.3,
    "y": 780.2,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-008",
@@ -22946,7 +23254,8 @@
    "x": 931.3,
    "y": 759,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-009",
@@ -22961,7 +23270,8 @@
    "x": 448.7,
    "y": 1773.3,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-010",
@@ -22977,7 +23287,8 @@
    "x": 429.8,
    "y": 1141.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-011",
@@ -22993,7 +23304,8 @@
    "x": 650.2,
    "y": 1528.2,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-012",
@@ -23009,7 +23321,8 @@
    "x": 934,
    "y": 640,
    "county": "leonard",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-013",
@@ -23025,7 +23338,8 @@
    "x": 1211,
    "y": 770.2,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-014",
@@ -23041,7 +23355,8 @@
    "x": 403.5,
    "y": 1756,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-015",
@@ -23056,7 +23371,8 @@
    "x": 458.2,
    "y": 1767.7,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-016",
@@ -23072,7 +23388,8 @@
    "x": 894.4,
    "y": 1458.6,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-017",
@@ -23088,7 +23405,8 @@
    "x": 349.3,
    "y": 766.7,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-018",
@@ -23104,7 +23422,8 @@
    "x": 635.5,
    "y": 1788.5,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-019",
@@ -23120,7 +23439,8 @@
    "x": 807.8,
    "y": 280.2,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-020",
@@ -23136,7 +23456,8 @@
    "x": 905.4,
    "y": 356.4,
    "county": "lummox",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-021",
@@ -23152,7 +23473,8 @@
    "x": 1206.5,
    "y": 767,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-022",
@@ -23168,7 +23490,8 @@
    "x": 647,
    "y": 1532.6,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-023",
@@ -23184,7 +23507,8 @@
    "x": 1256,
    "y": 1241,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-024",
@@ -23200,7 +23524,8 @@
    "x": 1296.7,
    "y": 1130.1,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-025",
@@ -23216,7 +23541,8 @@
    "x": 1042.9,
    "y": 1039.3,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-026",
@@ -23232,7 +23558,8 @@
    "x": 1297.7,
    "y": 954.8,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-027",
@@ -23248,7 +23575,8 @@
    "x": 895,
    "y": 1133.4,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-028",
@@ -23264,7 +23592,8 @@
    "x": 408.5,
    "y": 1772.5,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-029",
@@ -23280,7 +23609,8 @@
    "x": 350.5,
    "y": 1816.5,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-030",
@@ -23296,7 +23626,8 @@
    "x": 795.1,
    "y": 642.3,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-031",
@@ -23312,7 +23643,8 @@
    "x": 586.2,
    "y": 925.4,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-032",
@@ -23328,7 +23660,8 @@
    "x": 317.7,
    "y": 899.2,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-033",
@@ -23342,7 +23675,8 @@
    "x": 228.4,
    "y": 889.1,
    "county": "kelly",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-034",
@@ -23356,7 +23690,8 @@
    "x": 1002.6,
    "y": 1090.2,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-035",
@@ -23370,7 +23705,8 @@
    "x": 1004.8,
    "y": 1110.3,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-036",
@@ -23384,7 +23720,8 @@
    "x": 1019.3,
    "y": 1112.9,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-037",
@@ -23398,7 +23735,8 @@
    "x": 1003.3,
    "y": 1066.4,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-038",
@@ -23412,7 +23750,8 @@
    "x": 1019.5,
    "y": 1067.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-039",
@@ -23426,7 +23765,8 @@
    "x": 1013.3,
    "y": 1139.9,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-040",
@@ -23440,7 +23780,8 @@
    "x": 1036.8,
    "y": 1152.8,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-041",
@@ -23454,7 +23795,8 @@
    "x": 1047.2,
    "y": 1120.4,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-042",
@@ -23468,7 +23810,8 @@
    "x": 1047.4,
    "y": 1127.4,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-043",
@@ -23482,7 +23825,8 @@
    "x": 1043.6,
    "y": 1177.6,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-044",
@@ -23496,7 +23840,8 @@
    "x": 1046.2,
    "y": 1183.6,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-045",
@@ -23510,7 +23855,8 @@
    "x": 1032.4,
    "y": 1176.6,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-046",
@@ -23524,7 +23870,8 @@
    "x": 1031.4,
    "y": 1191.2,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-047",
@@ -23538,7 +23885,8 @@
    "x": 1013.9,
    "y": 1210.3,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-048",
@@ -23552,7 +23900,8 @@
    "x": 1018.6,
    "y": 1197.4,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-049",
@@ -23566,7 +23915,8 @@
    "x": 1016.9,
    "y": 1223.2,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-050",
@@ -23580,7 +23930,8 @@
    "x": 1009.2,
    "y": 1253.1,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-051",
@@ -23594,7 +23945,8 @@
    "x": 981.7,
    "y": 1219.1,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-052",
@@ -23608,7 +23960,8 @@
    "x": 974.6,
    "y": 1240.2,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-053",
@@ -23622,7 +23975,8 @@
    "x": 982.1,
    "y": 1244.5,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-054",
@@ -23636,7 +23990,8 @@
    "x": 1094.8,
    "y": 1194.1,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-055",
@@ -23650,7 +24005,8 @@
    "x": 1100.1,
    "y": 1206,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-056",
@@ -23664,7 +24020,8 @@
    "x": 957.4,
    "y": 1302.9,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-057",
@@ -23678,7 +24035,8 @@
    "x": 957.2,
    "y": 1309.7,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-058",
@@ -23692,7 +24050,8 @@
    "x": 956.7,
    "y": 1317.7,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-059",
@@ -23706,7 +24065,8 @@
    "x": 977.3,
    "y": 1297.9,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-060",
@@ -23720,7 +24080,8 @@
    "x": 979.9,
    "y": 1305.6,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-061",
@@ -23736,7 +24097,8 @@
    "x": 920.9,
    "y": 1330.4,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-062",
@@ -23752,7 +24114,8 @@
    "x": 990.2,
    "y": 997.3,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-063",
@@ -23766,7 +24129,8 @@
    "x": 1024.5,
    "y": 1018.7,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-064",
@@ -23782,7 +24146,8 @@
    "x": 1260.7,
    "y": 841,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-065",
@@ -23796,7 +24161,8 @@
    "x": 1269.6,
    "y": 867.1,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-066",
@@ -23810,7 +24176,8 @@
    "x": 1284.8,
    "y": 898.2,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-067",
@@ -23826,7 +24193,8 @@
    "x": 1248.6,
    "y": 1058,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-068",
@@ -23840,7 +24208,8 @@
    "x": 1295,
    "y": 1222.2,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-069",
@@ -23854,7 +24223,8 @@
    "x": 869.8,
    "y": 1173.1,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-070",
@@ -23868,7 +24238,8 @@
    "x": 869.8,
    "y": 1177,
    "county": "vicedale",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-071",
@@ -23882,7 +24253,8 @@
    "x": 430.3,
    "y": 1145.3,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-072",
@@ -23898,7 +24270,8 @@
    "x": 887.7,
    "y": 1621.2,
    "county": "mariana",
-   "genau": "genau"
+   "genau": "genau",
+   "wieder": "landeplatz"
   },
   {
    "id": "f-fluggeraete-073",
@@ -23914,7 +24287,8 @@
    "x": 839,
    "y": 1188,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-074",
@@ -23930,7 +24304,8 @@
    "x": 853,
    "y": 1160,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "ungefaehr",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-075",
@@ -23946,7 +24321,8 @@
    "x": 383,
    "y": 1819,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-076",
@@ -23962,7 +24338,8 @@
    "x": 424,
    "y": 1799,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-077",
@@ -23980,7 +24357,8 @@
    "county": "mariana",
    "genau": "ungefaehr",
    "ab_kapitel": 3,
-   "spoiler": true
+   "spoiler": true,
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-078",
@@ -23996,7 +24374,8 @@
    "x": 444,
    "y": 1806,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-fluggeraete-079",
@@ -24012,7 +24391,8 @@
    "x": 376,
    "y": 1795,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "nah",
+   "wieder": "welt"
   },
   {
    "id": "f-scoop-001",
@@ -38018,5 +38398,42 @@
    "county": "mariana",
    "genau": "genau"
   }
- ]
+ ],
+ "wiederkehr": {
+  "platz": {
+   "stufe": "ja",
+   "text_de": "Einzelstücke mit festem Platz stehen laut Guides und Spielertests nach ein bis zwei Spieltagen wieder an ihrem Platz, auch wenn du sie zerstört oder verkauft hast. Ob das nach dem Registrieren noch gilt, ist strittig. Stand das Fahrzeug in einem Gang-Versteck oder an einem Überfallort, ist auch nach dem Verkauf strittig, ob es zurückkommt. Unregistriert an der Straße abgestellt verschwindet es.",
+   "text_en": "According to guides and player tests, one-offs with a fixed spot are back at their spot after one or two in-game days, even if you wrecked or sold them. Whether that still holds after registering is disputed. If the vehicle sat in a gang hideout or at a robbery location, it is also disputed whether it returns after you sell it. Left unregistered on the street, it disappears."
+  },
+  "welt": {
+   "stufe": "ja",
+   "text_de": "Was du hier nimmst, steht beim nächsten Besuch meist wieder da. Modell und Farbe können wechseln, ab und zu ist der Platz leer. Behalten oder registrieren kannst du es nicht.",
+   "text_en": "Whatever you take here is usually back on your next visit. Model and colour can change, and now and then the spot is empty. You cannot keep or register it."
+  },
+  "landeplatz": {
+   "stufe": "ja",
+   "text_de": "Auf Landeplätzen steht oft wieder ein Hubschrauber, aber nicht bei jedem Besuch, und das Modell wechselt.",
+   "text_en": "Helipads often have a helicopter again, but not on every visit, and the model changes."
+  },
+  "eigen": {
+   "stufe": "ja",
+   "text_de": "Zählt laut einem Guide als dein eigener Jet: Nach einem Absturz steht er wieder auf seiner Landebahn.",
+   "text_en": "According to one guide it counts as your own jet: after a crash it is back on its airstrip."
+  },
+  "scoop": {
+   "stufe": "nein",
+   "text_de": "Laut Guides füllt sich ein geöffneter Container nicht wieder. Geht der Wagen unregistriert verloren oder verkaufst du ihn, ist er weg: gleich registrieren.",
+   "text_en": "According to guides an opened container does not refill. If the car is lost while unregistered or you sell it, it is gone: register it right away."
+  },
+  "belohnung": {
+   "stufe": "nein",
+   "text_de": "Belohnungen haben laut Guides keinen Platz, an dem sie neu erscheinen: als einmalig behandeln. Registriert bekommst du das Fahrzeug laut Guides über Joey oder Scooter Bros auch zerstört zurück; Fluggeräte lassen sich nicht registrieren.",
+   "text_en": "According to guides, rewards have no spot where they reappear: treat them as one of a kind. Once registered, guides say you get the vehicle back through Joey or Scooter Bros even when destroyed; aircraft cannot be registered."
+  },
+  "wunsch": {
+   "stufe": "offen",
+   "text_de": "Ob hier nach dem Mitnehmen wieder eins steht, sagt keine gelesene Quelle.",
+   "text_en": "No source read says whether another one turns up here after you take it."
+  }
+ }
 }

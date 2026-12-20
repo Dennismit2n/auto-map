@@ -15,7 +15,7 @@ import { ERF_AUSWAHL, erfolgSicht, erfolgListe, erfolgStand, erfolgSuche } from 
 import { UPD_ARTEN, UPD_BEREICHE, UPD_HERKUNFT, updVerborgen, updPasst, updSicht, updZahlen, updSuche } from './updates.js';
 import { ARTWORTE, KATWORTE, BEREICHWORTE, VERSTECKWORTE } from './suchworte.js';
 import { ARTEN, ART_GRUPPEN, ARTEN_ZU, artenVon, artenAus, artMit, artFarbe, zeichenSvg } from './arten.js';
-import { fundZeichen, ZEILE_ZAEHLT, fundorteZurZeile, hakenZaehler, sichtbareFundorte, fundorteAufKarte, fundortStand, fundorteSortiert } from './fundorte.js';
+import { fundWieder, fundZeichen, ZEILE_ZAEHLT, fundorteZurZeile, hakenZaehler, sichtbareFundorte, fundorteAufKarte, fundortStand, fundorteSortiert } from './fundorte.js';
 import * as sehhilfe from './sehhilfe.js';
 import { kartenpaketLaden } from './kartenpaket.js';
 
@@ -844,6 +844,7 @@ function fundListe(liste, schluessel, titel, verborgen, name) {
       el('input', { type: 'checkbox', checked: an, 'aria-label': fundName(x), 'data-fokus': `fh-${schluessel}-${x.id}`, onchange: () => abhaken(x.id) }),
       el('button', { type: 'button', class: 'fund-name', 'aria-label': t('fundNameKarte', { name: fundName(x) }), 'data-fokus': `fk-${schluessel}-${x.id}`, onclick: () => fundZeigen([x.kat], x.id) },
         el('span', { class: 'eintrag-name', text: fundName(x) }), el('span', { class: 'leise-text', text: feld(x, 'lage') })),
+      x.wieder ? el('span', { class: 'schildchen', text: t('fundWiederKurz_' + fundWieder(zustand.daten.fundorte, x).stufe) }) : null,
       x.genau !== 'genau' ? el('span', { class: 'schildchen', text: t('fundGenauKurz_' + x.genau) }) : null));
   }
   return rahmen(el('details', { class: 'unterliste fund-liste', open: true, ontoggle: (ev) => { if (!ev.target.open) zustand.fundListeOffen.delete(schluessel); } }, kopf,
@@ -854,12 +855,14 @@ function fundListe(liste, schluessel, titel, verborgen, name) {
 // Fenster eines Fundorts: was es ist, wo genau, wie man hinkommt, wie sicher die Lage ist; Abhaken wie bei jedem Ort
 function fundortPopup(f, schliessen) {
   const { karte } = zustand.daten; const kat = fundKat(f.kat); const ug = fundUnter(f);
-  const an = istGefunden(aktiv(), f.id);
+  const an = istGefunden(aktiv(), f.id); const wieder = fundWieder(zustand.daten.fundorte, f);
   return el('div', { class: 'popup' },
     el('strong', { class: 'schild popup-titel', text: fundName(f) }),
     el('p', { class: 'leise-text', text: [feld(kat, 'name'), ug ? feld(ug, 'name') : null, county(f.county)?.name ?? t('ohneCounty'), `${t('planquadrat')} ${planquadrat(f.x, f.y, karte.gitter)}`].filter(Boolean).join(' · ') }),
     el('p', { text: feld(f, 'lage') }),
     feld(f, 'hinweis') ? el('p', {}, el('strong', { text: `${t('fundHinweis')}: ` }), feld(f, 'hinweis')) : null,
+    // Fahrzeuge: kommt es nach dem Mitnehmen wieder oder ist es einmalig
+    wieder ? el('p', { class: 'fund-wieder' }, el('strong', { text: `${t('fundWieder_' + wieder.stufe)}: ` }), feld(wieder, 'text')) : null,
     // Lösungen (Codes, Passwörter) wie bei den Geheimnissen nur, wenn Spoilerfrei aus ist; sonst ein Satz, dass es eine gibt
     feld(f, 'loesung') ? el('p', {}, el('strong', { text: `${t('fundLoesung')}: ` }), zustand.spoilerfrei ? t('fundLoesungVerborgen') : feld(f, 'loesung')) : null,
     el('p', { class: 'leise-text', text: [f.ab_kapitel ? `${t('ab')} ${f.ab_kapitel}` : null, t('fundGenau_' + f.genau)].filter(Boolean).join(' · ') }),
@@ -897,6 +900,7 @@ function fundorteTeile() {
             x.genau !== 'genau' ? el('span', { class: 'schildchen', text: t('fundGenauKurz_' + x.genau) }) : null),
           el('p', { class: 'leise-text einzug', text: feld(x, 'lage') }),
           feld(x, 'hinweis') ? el('p', { class: 'leise-text einzug', text: feld(x, 'hinweis') }) : null,
+          x.wieder ? el('p', { class: 'leise-text einzug', text: `${t('fundWieder_' + fundWieder(zustand.daten.fundorte, x).stufe)}: ${feld(fundWieder(zustand.daten.fundorte, x), 'text')}` }) : null,
           el('div', { class: 'einzug' }, knopf(t('fundKarte'), () => fundZeigen([x.kat], x.id), 'knopf leise klein', { 'data-fokus': `nk-${x.id}` })));
       };
       // Untergruppen (Sets, Wracks, Typen) als Zwischenzeilen, wenn es mehr als eine gibt
