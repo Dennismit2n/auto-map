@@ -1738,21 +1738,22 @@
    "name": "Griffin Shooting Range",
    "county": "vicedale",
    "anker": "Balsero",
-   "lage_de": "Balsero im Nordwesten von Vice City, westlich von Rockridge",
-   "lage_en": "Balsero in northwest Vice City, west of Rockridge",
-   "text_de": "Schießstand mit 6 Parcours (3-Point, Hook, Loop, Maze, Compound, Villa), dazu eine Free-Fire-Bahn zum Ausprobieren, die nicht zählt. Beim Personal kaufst du für 5 $ den Haftungsverzicht (Waiver Pass), dann öffnen die Challenges. Hier gibt es 18 der 42 Goldmedaillen (je Parcours 3). Zeitkurse lieber mit Lucia. Die Anlage liegt in Balsero, laut einem Guide nahe dem Waffenladen Black Eagle; Straße und Nachbargebäude sind nicht belegt, der Punkt steht bei den Parcours und ist nur ungefähr.",
-   "text_en": "Shooting range with 6 courses (3-Point, Hook, Loop, Maze, Compound, Villa) plus a free-fire lane for practice that does not count. Buy the liability waiver (Waiver Pass) from the staff for $5 and the challenges open up. 18 of the 42 gold medals are here (3 per course). Timed courses are easier with Lucia. The range is in Balsero, near the Black Eagle gun store according to one guide; street and neighbouring buildings are not confirmed, so the point sits with the courses and is only approximate.",
+   "lage_de": "Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge",
+   "lage_en": "North of Balsero, north of the expressway and the canal, west of Rockridge",
+   "text_de": "Schießstand mit 6 Parcours (3-Point, Hook, Loop, Maze, Compound, Villa), dazu eine Free-Fire-Bahn zum Ausprobieren, die nicht zählt. Beim Personal kaufst du für 5 $ den Haftungsverzicht (Waiver Pass), dann öffnen die Challenges. Hier gibt es 18 der 42 Goldmedaillen (je Parcours 3). Zeitkurse lieber mit Lucia. Die Anlage liegt im Norden von Balsero, nördlich von Schnellstraße und Kanal. Die Parcours reihen sich schräg von Nordwest nach Südost, der Punkt steht in der Mitte der Reihe, der Laden mit dem Kassierer am Südostende.",
+   "text_en": "Shooting range with 6 courses (3-Point, Hook, Loop, Maze, Compound, Villa) plus a free-fire lane for practice that does not count. Buy the liability waiver (Waiver Pass) from the staff for $5 and the challenges open up. 18 of the 42 gold medals are here (3 per course). Timed courses are easier with Lucia. The range is in the north of Balsero, north of the expressway and the canal. The courses run diagonally from northwest to southeast; the point sits in the middle of the row, the shop with the cashier at the southeast end.",
    "ab_kapitel": null,
    "spoiler": false,
    "arten": [
     "shootingrange"
    ],
-   "x": 868,
-   "y": 1000,
+   "x": 852,
+   "y": 958,
    "fest": [
-    868,
-    1000
-   ]
+    852,
+    958
+   ],
+   "genau": true
   },
   {
    "id": "ort-rodgers-ranch-shooting-range",
@@ -1760,21 +1761,22 @@
    "name": "Rodgers Ranch & Shooting Range",
    "county": "kelly",
    "anker": "Port Gellhorn",
-   "lage_de": "Nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße",
-   "lage_en": "Northeast of Port Gellhorn, Kelly County, on a country road",
-   "text_de": "Schießstand mit 6 Parcours (Market, Zombie, Hunting, Saloon, Cops & Robbers, Alien). Beim Personal kaufst du für 5 $ den Haftungsverzicht (Waiver Pass), dann öffnen die Challenges. Hier gibt es 24 der 42 Goldmedaillen (je Parcours 4). Die Anlage liegt nordöstlich von Port Gellhorn; Straße und Nachbargebäude sind nicht belegt, der Punkt steht bei den Parcours und ist nur ungefähr. Die Medaillen aller Schießstände schalten Cheats frei: 25 in Bronze oder besser Max Ammo, 25 in Silber oder besser Infinite Ammo, 25 in Gold No Reload.",
-   "text_en": "Shooting range with 6 courses (Market, Zombie, Hunting, Saloon, Cops & Robbers, Alien). Buy the liability waiver (Waiver Pass) from the staff for $5 and the challenges open up. 24 of the 42 gold medals are here (4 per course). The range lies northeast of Port Gellhorn; street and neighbouring buildings are not confirmed, so the point sits with the courses and is only approximate. Medals from all ranges unlock cheats: 25 at bronze or better for Max Ammo, 25 at silver or better for Infinite Ammo, 25 at gold for No Reload.",
+   "lage_de": "Nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles",
+   "lage_en": "Northeast of Port Gellhorn, Kelly County, just east of the I-404 across from Hank’s Waffles",
+   "text_de": "Schießstand mit 6 Parcours (Market, Zombie, Hunting, Saloon, Cops & Robbers, Alien). Beim Personal kaufst du für 5 $ den Haftungsverzicht (Waiver Pass), dann öffnen die Challenges. Hier gibt es 24 der 42 Goldmedaillen (je Parcours 4). Die Anlage liegt nordöstlich von Port Gellhorn gleich östlich der I-404 gegenüber von Hank’s Waffles; die Zufahrt geht von der Straße ab, die nördlich vom Easy Inn Motel nach Osten führt. Der Punkt steht an der Hütte RECEPTION. Die Medaillen aller Schießstände schalten Cheats frei: 25 in Bronze oder besser Max Ammo, 25 in Silber oder besser Infinite Ammo, 25 in Gold No Reload.",
+   "text_en": "Shooting range with 6 courses (Market, Zombie, Hunting, Saloon, Cops & Robbers, Alien). Buy the liability waiver (Waiver Pass) from the staff for $5 and the challenges open up. 24 of the 42 gold medals are here (4 per course). The range lies northeast of Port Gellhorn, just east of the I-404 across from Hank’s Waffles; the entrance branches off the road that heads east north of the Easy Inn Motel. The point sits at the RECEPTION hut. Medals from all ranges unlock cheats: 25 at bronze or better for Max Ammo, 25 at silver or better for Infinite Ammo, 25 at gold for No Reload.",
    "ab_kapitel": null,
    "spoiler": false,
    "arten": [
     "shootingrange"
    ],
-   "x": 480,
-   "y": 690,
+   "x": 487,
+   "y": 632,
    "fest": [
-    480,
-    690
-   ]
+    487,
+    632
+   ],
+   "genau": true
   },
   {
    "id": "geheimnis-platypus-iv",

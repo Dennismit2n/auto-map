@@ -10934,8 +10934,8 @@
    "untergruppe": "the-legends-of-ratface",
    "lage_de": "Nordwest-Capri, LTD am Vela Rota Drive, Mikrowelle im Personalraum",
    "lage_en": "Northwestern Capri, Vela Rota Drive LTD station, staff room microwave",
-   "x": 400,
-   "y": 1041,
+   "x": 400.2,
+   "y": 1041.1,
    "county": "mariana",
    "genau": "genau"
   },
@@ -11766,8 +11766,8 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "Hamlet, Globe-Oil-Tankstelle an der Palmetto Avenue gleich östlich vom Boone Speedway, Boden im Personalklo hinten",
    "lage_en": "Hamlet, Globe Oil station on Palmetto Avenue just east of Boone Speedway, floor of the rear staff restroom",
-   "x": 807.5,
-   "y": 1445,
+   "x": 807.3,
+   "y": 1444.9,
    "county": "vicedale",
    "genau": "genau"
   },
@@ -11779,7 +11779,7 @@
    "untergruppe": "ed-comics-universe",
    "lage_de": "West-Vice-Dale County, 247-Tankstelle, Pinnwand in der Lagergarage",
    "lage_en": "West Vice-Dale County, 247 station, noticeboard in the storage garage",
-   "x": 638.5,
+   "x": 637.7,
    "y": 1074.5,
    "county": "vicedale",
    "genau": "genau"
@@ -11793,7 +11793,7 @@
    "lage_de": "Nordwest-Hamlet, Leonida Truck Stop gleich südlich der Schnellstraße, nördlich der Feuerwache, Holzregal im Büro",
    "lage_en": "Northwestern Hamlet, Leonida Truck Stop just south of the highway, north of the fire station, wooden shelf in the office",
    "x": 763.6,
-   "y": 1397.2,
+   "y": 1398,
    "county": "vicedale",
    "genau": "genau"
   },
@@ -25561,12 +25561,12 @@
    "nr": 4,
    "name": "247 - Emerald Springs",
    "untergruppe": "247",
-   "lage_de": "Emerald Springs, neben einer 247-Tankstelle",
-   "lage_en": "Emerald Springs, next to a 247 gas station",
-   "hinweis_de": "Nur der Ort ist belegt.",
-   "hinweis_en": "Only the town is documented.",
-   "x": 676,
-   "y": 872,
+   "lage_de": "Nordöstlich von Emerald Springs, Tankstelle an der Schnellstraße Richtung Belville",
+   "lage_en": "Northeast of Emerald Springs, gas station on the expressway toward Belville",
+   "hinweis_de": "Laden an einer Tankstelle.",
+   "hinweis_en": "Store at a gas station.",
+   "x": 751.5,
+   "y": 809.5,
    "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -25577,10 +25577,10 @@
    "nr": 5,
    "name": "247 - West Vice-Dale County",
    "untergruppe": "247",
-   "lage_de": "West-Vice-Dale County, neben der 247-Tankstelle",
-   "lage_en": "West Vice-Dale County, next to the 247 gas station",
-   "x": 667,
-   "y": 1100,
+   "lage_de": "West-Vice-Dale County, 247-Tankstelle gleich südlich der Schnellstraße, östlich eines kleinen Teichs mit Nebengebäuden",
+   "lage_en": "West Vice-Dale County, 247 gas station just south of the expressway, east of a small pond with outbuildings",
+   "x": 639.3,
+   "y": 1074.5,
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 2
@@ -25591,12 +25591,12 @@
    "nr": 6,
    "name": "247 - Belville",
    "untergruppe": "247",
-   "lage_de": "Belville, neben einer 247-Tankstelle",
-   "lage_en": "Belville, next to a 247 gas station",
-   "hinweis_de": "Nur der Ort ist belegt.",
-   "hinweis_en": "Only the town is documented.",
-   "x": 974,
-   "y": 791,
+   "lage_de": "Westrand von Belville, Tankstelle an der Schnellstraße am westlichen Ortseingang",
+   "lage_en": "West edge of Belville, gas station on the expressway at the western entrance to town",
+   "hinweis_de": "Laden an einer Tankstelle, niedrige Sicherheit.",
+   "hinweis_en": "Store at a gas station, low security.",
+   "x": 920,
+   "y": 808,
    "county": "leonard",
    "genau": "ungefaehr",
    "ab_kapitel": 2
@@ -25607,12 +25607,12 @@
    "nr": 7,
    "name": "247 - Waning Sands",
    "untergruppe": "247",
-   "lage_de": "Waning Sands, Südspitze der östlichen Insel (Sharktooth Island)",
-   "lage_en": "Waning Sands, southern tip of the eastern island (Sharktooth Island)",
-   "x": 1108,
-   "y": 552,
+   "lage_de": "Waning Sands, Tankstelle mit Laden westlich der Autobahn, gleich nördlich der Evergreen Mall am Wohnwagenpark Sabal Palms",
+   "lage_en": "Waning Sands, gas station with shop west of the freeway, just north of Evergreen Mall by the Sabal Palms trailer park",
+   "x": 1064,
+   "y": 665,
    "county": "leonard",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 2
   },
   {
@@ -25621,14 +25621,14 @@
    "nr": 8,
    "name": "247 - Millport",
    "untergruppe": "247",
-   "lage_de": "Millport, neben einer 247-Tankstelle",
-   "lage_en": "Millport, next to a 247 gas station",
-   "hinweis_de": "Nur der Ort ist belegt.",
-   "hinweis_en": "Only the town is documented.",
-   "x": 970,
-   "y": 442,
+   "lage_de": "Westrand von Millport, Tankstelle mit Laden gleich westlich der Autobahn, gegenüber der Xero-Tankstelle",
+   "lage_en": "West edge of Millport, gas station with shop just west of the freeway, across from the Xero gas station",
+   "hinweis_de": "Laut Kartenfenster im Spiel ein Laden an einer Tankstelle mit niedriger Sicherheit.",
+   "hinweis_en": "According to the in-game map card, a store at a gas station with low security.",
+   "x": 949.5,
+   "y": 447.5,
    "county": "lummox",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 2
   },
   {
@@ -25711,14 +25711,14 @@
    "nr": 14,
    "name": "Leonida Key Lento Mini Mart",
    "untergruppe": "einzelladen",
-   "lage_de": "Key Lento, großer Laden an der Straße",
-   "lage_en": "Key Lento, large roadside store",
+   "lage_de": "Mitte von Key Lento, großer Laden auf der Nordwestseite des Sunbelt Highway, rund 190 m südwestlich vom Fleeca",
+   "lage_en": "Central Key Lento, large store on the northwest side of Sunbelt Highway, about 190 m southwest of the Fleeca",
    "hinweis_de": "Eckladen mit Geldautomat. Hier wohnt eine Katze, die du ab Kapitel 1 streicheln kannst.",
    "hinweis_en": "Corner store with an ATM. A cat lives here that you can pet from Chapter 1.",
    "x": 809.4,
    "y": 1738.3,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 2
   },
   {
@@ -25727,12 +25727,12 @@
    "nr": 15,
    "name": "Leonida Truck Stop",
    "untergruppe": "einzelladen",
-   "lage_de": "West-Hamlet, Lkw-Raststätte an der Palmetto Avenue",
-   "lage_en": "West Hamlet, truck stop on Palmetto Avenue",
-   "x": 807.4,
-   "y": 1412.7,
+   "lage_de": "Nordwest-Hamlet, Lkw-Raststätte gleich südlich der Schnellstraße am Sumpf, nördlich der Feuerwache",
+   "lage_en": "Northwest Hamlet, truck stop just south of the expressway by the swamp, north of the fire station",
+   "x": 763.6,
+   "y": 1396.4,
    "county": "vicedale",
-   "genau": "nah",
+   "genau": "genau",
    "ab_kapitel": 2
   },
   {
@@ -26349,12 +26349,12 @@
    "nr": 56,
    "name": "LTD Food Mart - Capri",
    "untergruppe": "ltd-food-mart",
-   "lage_de": "Nordwest-Capri, LTD-Tankstelle am Vela Rota Drive",
-   "lage_en": "Northwest Capri, LTD gas station on Vela Rota Drive",
-   "x": 392.5,
-   "y": 1063.2,
+   "lage_de": "Nord-Capri, LTD-Tankstelle an der Uferstraße, gleich nördlich der Leonida Credit Union",
+   "lage_en": "North Capri, LTD gas station on the waterfront road, just north of Leonida Credit Union",
+   "x": 398.8,
+   "y": 1040.4,
    "county": "mariana",
-   "genau": "nah",
+   "genau": "genau",
    "ab_kapitel": 2
   },
   {
@@ -26377,12 +26377,12 @@
    "nr": 58,
    "name": "Globe Oil Food Center - Hamlet",
    "untergruppe": "globe-oil-food-center",
-   "lage_de": "Hamlet, Globe-Oil-Tankstelle im Norden des Orts",
-   "lage_en": "Hamlet, Globe Oil gas station in the north of town",
-   "x": 827.4,
-   "y": 1412.7,
+   "lage_de": "Hamlet, Globe-Oil-Tankstelle an der Palmetto Avenue gleich östlich vom Boone Speedway",
+   "lage_en": "Hamlet, Globe Oil gas station on Palmetto Avenue just east of Boone Speedway",
+   "x": 808.7,
+   "y": 1445.6,
    "county": "vicedale",
-   "genau": "nah",
+   "genau": "genau",
    "ab_kapitel": 2
   },
   {
@@ -26391,12 +26391,12 @@
    "nr": 59,
    "name": "Globe Oil Food Center - Crosstown",
    "untergruppe": "globe-oil-food-center",
-   "lage_de": "Süd-Crosstown, Globe-Oil-Tankstelle",
-   "lage_en": "South Crosstown, Globe Oil gas station",
-   "x": 1033.6,
-   "y": 985,
+   "lage_de": "Süd-Crosstown, Globe-Oil-Tankstelle mit Pawn & Gun im selben Gebäude, gleich nördlich der Stadtautobahn",
+   "lage_en": "South Crosstown, Globe Oil gas station sharing a building with Pawn & Gun, just north of the city freeway",
+   "x": 1017.5,
+   "y": 1029,
    "county": "vicedale",
-   "genau": "nah",
+   "genau": "genau",
    "ab_kapitel": 2
   },
   {
@@ -26421,14 +26421,14 @@
    "nr": 61,
    "name": "Xero Food Mart - Grassrivers 2",
    "untergruppe": "xero-food-mart",
-   "lage_de": "Zweiter Xero-Markt namens Grassrivers, laut gta.wiki im Raum Capri",
-   "lage_en": "Second Xero store named Grassrivers, Capri area per gta.wiki",
-   "hinweis_de": "Lage unsicher; Punkt auf der Xero-Tankstelle mit Laden südlich von Capri.",
-   "hinweis_en": "Location uncertain; pin on the Xero gas station with shop south of Capri.",
+   "lage_de": "Südöstlich von Capri jenseits des Nehrling River, Xero-Tankstelle westlich der Schnellstraße am Abzweig zur Brücke Richtung Küste",
+   "lage_en": "Southeast of Capri across the Nehrling River, Xero gas station west of the expressway at the turnoff to the bridge toward the coast",
+   "hinweis_de": "Trotz des Namens liegt der Laden bei Capri, nicht in Grassrivers.",
+   "hinweis_en": "Despite the name, the store is near Capri, not in Grassrivers.",
    "x": 460,
    "y": 1173.1,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "nah",
    "ab_kapitel": 2
   },
   {
@@ -26551,12 +26551,12 @@
    "nr": 70,
    "name": "Xero Food Mart - Millport",
    "untergruppe": "xero-food-mart",
-   "lage_de": "Millport, Xero-Tankstelle an der US-628",
-   "lage_en": "Millport, Xero gas station on US-628",
-   "x": 994.1,
-   "y": 434.2,
+   "lage_de": "Westrand von Millport, Xero-Tankstelle gleich östlich der Autobahn",
+   "lage_en": "West edge of Millport, Xero gas station just east of the freeway",
+   "x": 966,
+   "y": 450,
    "county": "lummox",
-   "genau": "nah",
+   "genau": "genau",
    "ab_kapitel": 2
   },
   {
@@ -26579,10 +26579,10 @@
    "nr": 72,
    "name": "Xero Food Mart - Tequesta",
    "untergruppe": "xero-food-mart",
-   "lage_de": "Tequesta, Xero-Tankstelle am Bayside Drive",
-   "lage_en": "Tequesta, Xero gas station on Bayside Drive",
-   "x": 1022.4,
-   "y": 1189.7,
+   "lage_de": "Nordwest-Tequesta, Xero-Tankstelle gleich östlich der Stadtautobahnen, westlich der Temple Parks Offices",
+   "lage_en": "Northwest Tequesta, Xero gas station just east of the city freeways, west of Temple Parks Offices",
+   "x": 989,
+   "y": 1186,
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 2
@@ -30034,7 +30034,7 @@
    "hinweis_de": "Straßenrennen der Serie Hit ’N Run VC. Nach der Hauptmission „Dealerempfehlung“ (Kapitel 3) kommt eine Nachricht, danach nimmst du in einer optionalen Nebenaufgabe an einem Straßenrennen teil; erst dann sind die Rennen offen.",
    "hinweis_en": "Street race of the Hit ’N Run VC series. After the main mission “Dealer’s Choice” (chapter 3) you get a message, then take part in a street race in the optional side task “Join a Street Race”; after that the races are open.",
    "x": 911.8,
-   "y": 1104.9,
+   "y": 1105,
    "county": "vicedale",
    "genau": "ungefaehr",
    "ab_kapitel": 3
@@ -30813,14 +30813,14 @@
    "nr": 1,
    "name": "Rodgers Ranch: Market Range (Beginner)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Market wird auf Zeit gewertet.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Market is scored on time.",
-   "x": 480,
-   "y": 684.9,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Market Range westlich der Hütte RECEPTION; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Market Range marker is west of the RECEPTION hut; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Pistol; Market wird auf Zeit gewertet.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Pistol; Market is scored on time.",
+   "x": 484.3,
+   "y": 628.1,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-002",
@@ -30828,14 +30828,14 @@
    "nr": 2,
    "name": "Rodgers Ranch: Market Range (Intermediate)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Market wird auf Zeit gewertet.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Market is scored on time.",
-   "x": 481.1,
-   "y": 686,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Market Range westlich der Hütte RECEPTION; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Market Range marker is west of the RECEPTION hut; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Pistol; Market wird auf Zeit gewertet.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Pistol; Market is scored on time.",
+   "x": 484.3,
+   "y": 629.7,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-003",
@@ -30843,14 +30843,14 @@
    "nr": 3,
    "name": "Rodgers Ranch: Market Range (Advanced)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Market wird auf Zeit gewertet.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Market is scored on time.",
-   "x": 480,
-   "y": 687.1,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Market Range westlich der Hütte RECEPTION; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Market Range marker is west of the RECEPTION hut; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Pistol; Market wird auf Zeit gewertet.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Pistol; Market is scored on time.",
+   "x": 484.3,
+   "y": 631.3,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-004",
@@ -30858,14 +30858,14 @@
    "nr": 4,
    "name": "Rodgers Ranch: Market Range (Master)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Market wird auf Zeit gewertet.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Market is scored on time.",
-   "x": 478.9,
-   "y": 686,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Market Range westlich der Hütte RECEPTION; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Market Range marker is west of the RECEPTION hut; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Pistol; Market wird auf Zeit gewertet.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Pistol; Market is scored on time.",
+   "x": 484.3,
+   "y": 632.9,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-005",
@@ -30873,14 +30873,14 @@
    "nr": 5,
    "name": "Rodgers Ranch: Zombie Range (Beginner)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 483.5,
-   "y": 686.9,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Zombie Range südöstlich der Hütte RECEPTION jenseits des Feldwegs, nördlichster der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Zombie Range marker is southeast of the RECEPTION hut across the dirt track, the northernmost of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: SMG.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: SMG.",
+   "x": 486.9,
+   "y": 632.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-006",
@@ -30888,14 +30888,14 @@
    "nr": 6,
    "name": "Rodgers Ranch: Zombie Range (Intermediate)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 484.6,
-   "y": 688,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Zombie Range südöstlich der Hütte RECEPTION jenseits des Feldwegs, nördlichster der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Zombie Range marker is southeast of the RECEPTION hut across the dirt track, the northernmost of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Shotgun.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Shotgun.",
+   "x": 488.2,
+   "y": 633.7,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-007",
@@ -30903,14 +30903,14 @@
    "nr": 7,
    "name": "Rodgers Ranch: Zombie Range (Advanced)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 483.5,
-   "y": 689.1,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Zombie Range südöstlich der Hütte RECEPTION jenseits des Feldwegs, nördlichster der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Zombie Range marker is southeast of the RECEPTION hut across the dirt track, the northernmost of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Assault Rifle.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Assault Rifle.",
+   "x": 489.6,
+   "y": 634.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-008",
@@ -30918,14 +30918,14 @@
    "nr": 8,
    "name": "Rodgers Ranch: Zombie Range (Master)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 482.4,
-   "y": 688,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Zombie Range südöstlich der Hütte RECEPTION jenseits des Feldwegs, nördlichster der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Zombie Range marker is southeast of the RECEPTION hut across the dirt track, the northernmost of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Shotgun.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Shotgun.",
+   "x": 490.9,
+   "y": 635.4,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-009",
@@ -30933,14 +30933,14 @@
    "nr": 9,
    "name": "Rodgers Ranch: Hunting Range (Beginner)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 483.5,
-   "y": 690.9,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Hunting Range südlich der Hütte RECEPTION jenseits des Feldwegs, mittlerer der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Hunting Range marker is south of the RECEPTION hut across the dirt track, the middle one of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Pistol.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Pistol.",
+   "x": 485.5,
+   "y": 635,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-010",
@@ -30948,14 +30948,14 @@
    "nr": 10,
    "name": "Rodgers Ranch: Hunting Range (Intermediate)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 484.6,
-   "y": 692,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Hunting Range südlich der Hütte RECEPTION jenseits des Feldwegs, mittlerer der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Hunting Range marker is south of the RECEPTION hut across the dirt track, the middle one of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Shotgun.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Shotgun.",
+   "x": 486.8,
+   "y": 635.9,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-011",
@@ -30963,14 +30963,14 @@
    "nr": 11,
    "name": "Rodgers Ranch: Hunting Range (Advanced)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 483.5,
-   "y": 693.1,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Hunting Range südlich der Hütte RECEPTION jenseits des Feldwegs, mittlerer der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Hunting Range marker is south of the RECEPTION hut across the dirt track, the middle one of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Tactical Rifle.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Tactical Rifle.",
+   "x": 488.2,
+   "y": 636.7,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-012",
@@ -30978,14 +30978,14 @@
    "nr": 12,
    "name": "Rodgers Ranch: Hunting Range (Master)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 482.4,
-   "y": 692,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Hunting Range südlich der Hütte RECEPTION jenseits des Feldwegs, mittlerer der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Hunting Range marker is south of the RECEPTION hut across the dirt track, the middle one of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Pistol.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Pistol.",
+   "x": 489.5,
+   "y": 637.6,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-013",
@@ -30993,14 +30993,14 @@
    "nr": 13,
    "name": "Rodgers Ranch: Saloon Range (Beginner)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Saloon öffnet sich, sobald du die Hunting Range gespielt hast.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Saloon unlocks once you have played the Hunting Range.",
-   "x": 480,
-   "y": 692.9,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Saloon Range südlich der Hütte RECEPTION am Feldweg, südlichster der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Saloon Range marker is south of the RECEPTION hut by the dirt track, the southernmost of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Revolver; Saloon öffnet sich, sobald du die Hunting Range gespielt hast.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Revolver; Saloon unlocks once you have played the Hunting Range.",
+   "x": 483.5,
+   "y": 637.1,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-014",
@@ -31008,14 +31008,14 @@
    "nr": 14,
    "name": "Rodgers Ranch: Saloon Range (Intermediate)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Saloon öffnet sich, sobald du die Hunting Range gespielt hast.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Saloon unlocks once you have played the Hunting Range.",
-   "x": 481.1,
-   "y": 694,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Saloon Range südlich der Hütte RECEPTION am Feldweg, südlichster der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Saloon Range marker is south of the RECEPTION hut by the dirt track, the southernmost of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Tactical Rifle; Saloon öffnet sich, sobald du die Hunting Range gespielt hast.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Tactical Rifle; Saloon unlocks once you have played the Hunting Range.",
+   "x": 484.8,
+   "y": 638,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-015",
@@ -31023,14 +31023,14 @@
    "nr": 15,
    "name": "Rodgers Ranch: Saloon Range (Advanced)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Saloon öffnet sich, sobald du die Hunting Range gespielt hast.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Saloon unlocks once you have played the Hunting Range.",
-   "x": 480,
-   "y": 695.1,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Saloon Range südlich der Hütte RECEPTION am Feldweg, südlichster der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Saloon Range marker is south of the RECEPTION hut by the dirt track, the southernmost of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Revolver; Saloon öffnet sich, sobald du die Hunting Range gespielt hast.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Revolver; Saloon unlocks once you have played the Hunting Range.",
+   "x": 486.2,
+   "y": 638.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-016",
@@ -31038,14 +31038,14 @@
    "nr": 16,
    "name": "Rodgers Ranch: Saloon Range (Master)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Saloon öffnet sich, sobald du die Hunting Range gespielt hast.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Saloon unlocks once you have played the Hunting Range.",
-   "x": 478.9,
-   "y": 694,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Saloon Range südlich der Hütte RECEPTION am Feldweg, südlichster der drei Stände an den Schießbahnen; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Saloon Range marker is south of the RECEPTION hut by the dirt track, the southernmost of the three stands at the shooting lanes; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Tactical Rifle; Saloon öffnet sich, sobald du die Hunting Range gespielt hast.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Tactical Rifle; Saloon unlocks once you have played the Hunting Range.",
+   "x": 487.5,
+   "y": 639.7,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-017",
@@ -31053,14 +31053,14 @@
    "nr": 17,
    "name": "Rodgers Ranch: Cops & Robbers Range (Beginner)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 476.5,
-   "y": 690.9,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Cops & Robbers Range östlich der Hütte RECEPTION jenseits des Feldwegs; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Cops & Robbers Range marker is east of the RECEPTION hut across the dirt track; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Sniper Rifle.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Sniper Rifle.",
+   "x": 488.5,
+   "y": 629.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-018",
@@ -31068,14 +31068,14 @@
    "nr": 18,
    "name": "Rodgers Ranch: Cops & Robbers Range (Intermediate)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 477.6,
-   "y": 692,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Cops & Robbers Range östlich der Hütte RECEPTION jenseits des Feldwegs; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Cops & Robbers Range marker is east of the RECEPTION hut across the dirt track; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Sniper Rifle.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Sniper Rifle.",
+   "x": 489.8,
+   "y": 630.7,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-019",
@@ -31083,14 +31083,14 @@
    "nr": 19,
    "name": "Rodgers Ranch: Cops & Robbers Range (Advanced)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 476.5,
-   "y": 693.1,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Cops & Robbers Range östlich der Hütte RECEPTION jenseits des Feldwegs; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Cops & Robbers Range marker is east of the RECEPTION hut across the dirt track; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Sniper Rifle.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Sniper Rifle.",
+   "x": 491.2,
+   "y": 631.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-020",
@@ -31098,14 +31098,14 @@
    "nr": 20,
    "name": "Rodgers Ranch: Cops & Robbers Range (Master)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier.",
-   "x": 475.4,
-   "y": 692,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Cops & Robbers Range östlich der Hütte RECEPTION jenseits des Feldwegs; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Cops & Robbers Range marker is east of the RECEPTION hut across the dirt track; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffe dieser Stufe laut Kursmenü: Sniper Rifle.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapon for this tier per the course menu: Sniper Rifle.",
+   "x": 492.5,
+   "y": 632.4,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-021",
@@ -31113,14 +31113,14 @@
    "nr": 21,
    "name": "Rodgers Ranch: Alien Range (Beginner)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Alien öffnet sich, sobald du die Zombie Range gespielt hast.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Alien unlocks once you have played the Zombie Range.",
-   "x": 476.5,
-   "y": 686.9,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Alien Range nördlich der Hütte RECEPTION bei den Ranchgebäuden; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Alien Range marker is north of the RECEPTION hut by the ranch buildings; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffen dieser Stufe laut Kursmenü: Pistol oder Revolver; Alien öffnet sich, sobald du die Zombie Range gespielt hast.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapons for this tier per the course menu: Pistol or Revolver; Alien unlocks once you have played the Zombie Range.",
+   "x": 487.4,
+   "y": 624.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-022",
@@ -31128,14 +31128,14 @@
    "nr": 22,
    "name": "Rodgers Ranch: Alien Range (Intermediate)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Alien öffnet sich, sobald du die Zombie Range gespielt hast.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Alien unlocks once you have played the Zombie Range.",
-   "x": 477.6,
-   "y": 688,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Alien Range nördlich der Hütte RECEPTION bei den Ranchgebäuden; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Alien Range marker is north of the RECEPTION hut by the ranch buildings; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffen dieser Stufe laut Kursmenü: Pistol oder Revolver; Alien öffnet sich, sobald du die Zombie Range gespielt hast.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapons for this tier per the course menu: Pistol or Revolver; Alien unlocks once you have played the Zombie Range.",
+   "x": 488.7,
+   "y": 625.4,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-023",
@@ -31143,14 +31143,14 @@
    "nr": 23,
    "name": "Rodgers Ranch: Alien Range (Advanced)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Alien öffnet sich, sobald du die Zombie Range gespielt hast.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Alien unlocks once you have played the Zombie Range.",
-   "x": 476.5,
-   "y": 689.1,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Alien Range nördlich der Hütte RECEPTION bei den Ranchgebäuden; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Alien Range marker is north of the RECEPTION hut by the ranch buildings; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffen dieser Stufe laut Kursmenü: SMG oder Assault Rifle; Alien öffnet sich, sobald du die Zombie Range gespielt hast.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapons for this tier per the course menu: SMG or Assault Rifle; Alien unlocks once you have played the Zombie Range.",
+   "x": 490.1,
+   "y": 626.2,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-024",
@@ -31158,14 +31158,14 @@
    "nr": 24,
    "name": "Rodgers Ranch: Alien Range (Master)",
    "untergruppe": "kelly",
-   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, an einer Landstraße. An der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE), hinten der überdachte Schießstand. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, on a rural road. Turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front, the covered shooting shelter at the back. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen. Du schießt im Stehen; erst Körper, dann Kopf treffen baut den Multiplikator auf. Alien öffnet sich, sobald du die Zombie Range gespielt hast.",
-   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first. You shoot standing still; body hits before head shots build the multiplier. Alien unlocks once you have played the Zombie Range.",
-   "x": 475.4,
-   "y": 688,
+   "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn, Kelly County, gleich östlich der I-404 gegenüber von Hank’s Waffles; Zufahrt von der Straße, die nördlich vom Easy Inn Motel nach Osten abgeht: an der großen roten Werbetafel mit dem Ranch-Namen links auf die Schotterzufahrt. Vorn die Hütte RECEPTION (Schild BUY GUNS HERE). Marker der Alien Range nördlich der Hütte RECEPTION bei den Ranchgebäuden; alle vier Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Rodgers Ranch & Shooting Range northeast of Port Gellhorn, Kelly County, just east of the I-404 opposite Hank’s Waffles; reached from the road heading east north of the Easy Inn Motel: turn left onto the dirt entrance at the large red billboard with the ranch name. The RECEPTION hut (BUY GUNS HERE sign) is at the front. The Alien Range marker is north of the RECEPTION hut by the ranch buildings; all four tiers start there, shown side by side here.",
+   "hinweis_de": "Erst in der Hütte RECEPTION den Waiver Pass für 5 $ kaufen; Waffen kannst du gegen Gebühr leihen oder eine eigene zugelassene nehmen. Du schießt im Stehen, erst Körper, dann Kopf treffen baut den Multiplikator auf. Waffen dieser Stufe laut Kursmenü: Pistol oder Revolver; Alien öffnet sich, sobald du die Zombie Range gespielt hast.",
+   "hinweis_en": "Buy the $5 Waiver Pass in the RECEPTION hut first; you can rent guns for a fee or use your own if it’s eligible. You shoot standing still; body hits before head shots build the multiplier. Weapons for this tier per the course menu: Pistol or Revolver; Alien unlocks once you have played the Zombie Range.",
+   "x": 491.4,
+   "y": 627.1,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-025",
@@ -31173,14 +31173,14 @@
    "nr": 25,
    "name": "Griffin: 3-Point Range (Beginner)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 868,
-   "y": 995.1,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der 3-Point Range: südöstlichster Kurs, gleich nördlich vom Laden; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. 3-Point Range marker: the southeasternmost course, just north of the shop; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, drei Stationen in gerader Linie. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, three stations in a straight line. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 856.4,
+   "y": 965.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-026",
@@ -31188,14 +31188,14 @@
    "nr": 26,
    "name": "Griffin: 3-Point Range (Intermediate)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 868.8,
-   "y": 996.5,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der 3-Point Range: südöstlichster Kurs, gleich nördlich vom Laden; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. 3-Point Range marker: the southeasternmost course, just north of the shop; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, drei Stationen in gerader Linie. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, three stations in a straight line. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 857.5,
+   "y": 964.2,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-027",
@@ -31203,14 +31203,14 @@
    "nr": 27,
    "name": "Griffin: 3-Point Range (Advanced)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 867.2,
-   "y": 996.4,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der 3-Point Range: südöstlichster Kurs, gleich nördlich vom Laden; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. 3-Point Range marker: the southeasternmost course, just north of the shop; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, drei Stationen in gerader Linie. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, three stations in a straight line. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 858.6,
+   "y": 963.1,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-028",
@@ -31218,14 +31218,14 @@
    "nr": 28,
    "name": "Griffin: Hook Range (Beginner)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 871.5,
-   "y": 997.1,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Hook Range: zweiter Kurs von Südosten, nördlich von 3-Point; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Hook Range marker: second course from the southeast, north of 3-Point; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, vier Stationen im Rechtsbogen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, four stations curving to the right. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 857.7,
+   "y": 960.9,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-029",
@@ -31233,14 +31233,14 @@
    "nr": 29,
    "name": "Griffin: Hook Range (Intermediate)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 872.3,
-   "y": 998.5,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Hook Range: zweiter Kurs von Südosten, nördlich von 3-Point; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Hook Range marker: second course from the southeast, north of 3-Point; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, vier Stationen im Rechtsbogen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, four stations curving to the right. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 858.8,
+   "y": 959.8,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-030",
@@ -31248,14 +31248,14 @@
    "nr": 30,
    "name": "Griffin: Hook Range (Advanced)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 870.7,
-   "y": 998.4,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Hook Range: zweiter Kurs von Südosten, nördlich von 3-Point; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Hook Range marker: second course from the southeast, north of 3-Point; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, vier Stationen im Rechtsbogen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, four stations curving to the right. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 859.9,
+   "y": 958.7,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-031",
@@ -31263,14 +31263,14 @@
    "nr": 31,
    "name": "Griffin: Loop Range (Beginner)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 871.5,
-   "y": 1001.1,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Loop Range: dritter Kurs von Südosten, gleich nordwestlich von Hook; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Loop Range marker: third course from the southeast, just northwest of Hook; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, kurze Runde mit sieben Schießpositionen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, a short loop with seven firing stations. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 855.1,
+   "y": 959.7,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-032",
@@ -31278,14 +31278,14 @@
    "nr": 32,
    "name": "Griffin: Loop Range (Intermediate)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 872.3,
-   "y": 1002.5,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Loop Range: dritter Kurs von Südosten, gleich nordwestlich von Hook; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Loop Range marker: third course from the southeast, just northwest of Hook; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, kurze Runde mit sieben Schießpositionen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, a short loop with seven firing stations. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 856.2,
+   "y": 958.6,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-033",
@@ -31293,14 +31293,14 @@
    "nr": 33,
    "name": "Griffin: Loop Range (Advanced)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 870.7,
-   "y": 1002.4,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Loop Range: dritter Kurs von Südosten, gleich nordwestlich von Hook; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Loop Range marker: third course from the southeast, just northwest of Hook; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, kurze Runde mit sieben Schießpositionen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, a short loop with seven firing stations. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 857.3,
+   "y": 957.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-034",
@@ -31308,14 +31308,14 @@
    "nr": 34,
    "name": "Griffin: Maze Range (Beginner)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 868,
-   "y": 1003.1,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Maze Range: Mitte der Reihe, zwischen Compound und Loop; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Maze Range marker: middle of the row, between Compound and Loop; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, langer Rundkurs mit vier Schießpositionen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, a long circuit with four firing stations. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 851.8,
+   "y": 957.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-035",
@@ -31323,14 +31323,14 @@
    "nr": 35,
    "name": "Griffin: Maze Range (Intermediate)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 868.8,
-   "y": 1004.5,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Maze Range: Mitte der Reihe, zwischen Compound und Loop; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Maze Range marker: middle of the row, between Compound and Loop; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, langer Rundkurs mit vier Schießpositionen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, a long circuit with four firing stations. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 852.9,
+   "y": 956.2,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-036",
@@ -31338,14 +31338,14 @@
    "nr": 36,
    "name": "Griffin: Maze Range (Master)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 867.2,
-   "y": 1004.4,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Maze Range: Mitte der Reihe, zwischen Compound und Loop; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Maze Range marker: middle of the row, between Compound and Loop; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, langer Rundkurs mit vier Schießpositionen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, a long circuit with four firing stations. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 854,
+   "y": 955.1,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-037",
@@ -31353,14 +31353,14 @@
    "nr": 37,
    "name": "Griffin: Compound Range (Beginner)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 864.5,
-   "y": 1001.1,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Compound Range: zweiter Kurs von Nordwesten, am einzelnen Gebäudeblock nordwestlich der langen Überdachungen; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Compound Range marker: second course from the northwest, at the lone building block northwest of the long shelters; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, ein befestigtes Gelände, die Ziele stehen drinnen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, a fortified compound with the targets inside. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 846.9,
+   "y": 953.6,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-038",
@@ -31368,14 +31368,14 @@
    "nr": 38,
    "name": "Griffin: Compound Range (Intermediate)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 865.3,
-   "y": 1002.5,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Compound Range: zweiter Kurs von Nordwesten, am einzelnen Gebäudeblock nordwestlich der langen Überdachungen; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Compound Range marker: second course from the northwest, at the lone building block northwest of the long shelters; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, ein befestigtes Gelände, die Ziele stehen drinnen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, a fortified compound with the targets inside. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 848,
+   "y": 952.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-039",
@@ -31383,14 +31383,14 @@
    "nr": 39,
    "name": "Griffin: Compound Range (Master)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 863.7,
-   "y": 1002.4,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Compound Range: zweiter Kurs von Nordwesten, am einzelnen Gebäudeblock nordwestlich der langen Überdachungen; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Compound Range marker: second course from the northwest, at the lone building block northwest of the long shelters; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, ein befestigtes Gelände, die Ziele stehen drinnen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, a fortified compound with the targets inside. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 849.1,
+   "y": 951.4,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-040",
@@ -31398,14 +31398,14 @@
    "nr": 40,
    "name": "Griffin: Villa Range (Beginner)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 864.5,
-   "y": 997.1,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Villa Range: nordwestlichster Kurs, an der Nordwestspitze des Geländes bei der Gruppe kleiner Häuser; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Villa Range marker: the northwesternmost course, at the northwest tip of the grounds by the cluster of small houses; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, durch eine Reihe von Wohnvillen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, through a row of residential villas. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 839.5,
+   "y": 948.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-041",
@@ -31413,14 +31413,14 @@
    "nr": 41,
    "name": "Griffin: Villa Range (Intermediate)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 865.3,
-   "y": 998.5,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Villa Range: nordwestlichster Kurs, an der Nordwestspitze des Geländes bei der Gruppe kleiner Häuser; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Villa Range marker: the northwesternmost course, at the northwest tip of the grounds by the cluster of small houses; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, durch eine Reihe von Wohnvillen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, through a row of residential villas. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 840.6,
+   "y": 947.2,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-schiessstaende-042",
@@ -31428,14 +31428,14 @@
    "nr": 42,
    "name": "Griffin: Villa Range (Master)",
    "untergruppe": "vicedale",
-   "lage_de": "Griffin Shooting Range in Balsero, knapp nördlich vom Ortsnamen Balsero an einem Kanal, westlich von Rockridge. Vorn am Parkplatz steht der beleuchtete Laden mit dem Kassierer. Kursmarker auf dem Gelände, Anordnung hier schematisch.",
-   "lage_en": "Griffin Shooting Range in Balsero, just north of the Balsero map label next to a canal, west of Rockridge. The lit shop with the clerk is at the front of the car park. Course markers on the grounds, layout here is schematic.",
-   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal. Erst beim Kassierer den Waiver Pass für 5 $ kaufen. Laufparcours, Tempo zählt. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
-   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy. Buy the $5 Waiver Pass from the clerk first. Run-and-gun course, speed counts. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
-   "x": 863.7,
-   "y": 998.4,
+   "lage_de": "Griffin Shooting Range im Norden von Balsero, nördlich von Schnellstraße und Kanal, westlich von Rockridge. Die Kurse reihen sich schräg von Nordwest nach Südost, am Südostende steht vorn am Parkplatz der beleuchtete Laden mit dem Kassierer. Marker der Villa Range: nordwestlichster Kurs, an der Nordwestspitze des Geländes bei der Gruppe kleiner Häuser; alle drei Stufen starten dort, hier nebeneinander gezeigt.",
+   "lage_en": "Griffin Shooting Range in northern Balsero, north of the expressway and the canal, west of Rockridge. The courses line up diagonally from northwest to southeast, with the lit shop and its clerk at the front of the car park at the southeast end. Villa Range marker: the northwesternmost course, at the northwest tip of the grounds by the cluster of small houses; all three tiers start there, shown side by side here.",
+   "hinweis_de": "Komm über die Straße, nicht von der Omega Pkwy über den Kanal, und kauf zuerst beim Kassierer den Waiver Pass für 5 $. Laufparcours auf Zeit, durch eine Reihe von Wohnvillen. Anfangs sind nur die Beginner-Stufen von 3-Point, Hook und Loop offen, die übrigen Kurse und Stufen öffnen sich nacheinander.",
+   "hinweis_en": "Come in by road, not across the canal from Omega Pkwy, and buy the $5 Waiver Pass from the clerk first. Timed run-and-gun course, through a row of residential villas. At first only the Beginner tiers of 3-Point, Hook and Loop are open, the other courses and tiers unlock in sequence.",
+   "x": 841.7,
+   "y": 946.1,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-arcade-001",
@@ -35460,10 +35460,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über das Meer zwischen Mile Zero Air Station und Abismo Key.",
    "lage_en": "Bridge over the ocean between Mile Zero Air Station and Abismo Key.",
-   "x": 521.7,
-   "y": 1804,
+   "x": 506,
+   "y": 1803,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-198",
@@ -35473,10 +35473,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über das Meer zwischen Abismo Key und Key Lento.",
    "lage_en": "Bridge over the ocean between Abismo Key and Key Lento.",
-   "x": 750.5,
-   "y": 1764.5,
+   "x": 705,
+   "y": 1811,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-199",
@@ -35616,10 +35616,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Kanal zwischen Breakwater Quarry und VCIA.",
    "lage_en": "Bridge over a canal between Breakwater Quarry and VCIA.",
-   "x": 726.5,
-   "y": 1177.5,
+   "x": 757.5,
+   "y": 1215.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-210",
@@ -35653,12 +35653,12 @@
    "nr": 212,
    "name": "North Mariana County Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Seabell Ave zwischen Grassrivers und North Mariana County, an der US-82. An der US-82 nordwestlich vom Sahara Network Data Center.",
-   "lage_en": "Bridge over Seabell Ave between Grassrivers and North Mariana County, on US-82. On US-82 northwest of the Sahara Network Data Center.",
-   "x": 632,
-   "y": 1292,
+   "lage_de": "Überführung der US-82 über die Straße nach Grassrivers, gleich nordöstlich der Tankstelle und nördlich des Grassrivers-Infozentrums.",
+   "lage_en": "US-82 overpass above the road into Grassrivers, just north-east of the gas station and north of the Grassrivers information center.",
+   "x": 685.5,
+   "y": 1332.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-213",
@@ -35746,10 +35746,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Bobcat Bight zwischen Bobcat Key und Watson Bay.",
    "lage_en": "Bridge over Bobcat Bight between Bobcat Key and Watson Bay.",
-   "x": 539.5,
-   "y": 1383,
+   "x": 547.5,
+   "y": 1405.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-220",
@@ -35759,10 +35759,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Wasser in Bobcat Key: Nord- und Südseite der Loggerhead Rd.",
    "lage_en": "Bridge over water in Bobcat Key: north and south sides of Loggerhead Rd.",
-   "x": 454.6,
-   "y": 1321.1,
+   "x": 479,
+   "y": 1331,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-221",
@@ -35811,10 +35811,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Feldweg in Breakwater Quarry: Nord- und Südseite der Union Rd.",
    "lage_en": "Bridge over a dirt road in Breakwater Quarry: north and south sides of Union Rd.",
-   "x": 623.5,
-   "y": 1185,
+   "x": 638.5,
+   "y": 1198.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-225",
@@ -35822,12 +35822,12 @@
    "nr": 225,
    "name": "North Mariana County Railroad West",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Bahnstrecke in North Mariana County: Nord- und Südseite der Union Rd.",
-   "lage_en": "Bridge over a railroad in North Mariana County: north and south sides of Union Rd.",
-   "x": 613.7,
-   "y": 1239.8,
+   "lage_de": "Brücke, wo die Straße von The Salty Nut Shack nach Norden die Bahnstrecke neben der US-82 kreuzt.",
+   "lage_en": "Bridge where the road north from The Salty Nut Shack crosses the railway beside the US-82.",
+   "x": 530,
+   "y": 1229.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-226",
@@ -35887,12 +35887,12 @@
    "nr": 230,
    "name": "Capri Island",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Wasser in Capri: Ost- und Westseite des Vela Rota Dr.",
-   "lage_en": "Bridge over water in Capri: east and west sides of Vela Rota Dr.",
-   "x": 390.6,
-   "y": 1077.1,
+   "lage_de": "Kleine Straßenbrücke im Nordwesten von Capri, wo die Ringstraße den Abfluss der Lagune zur Bucht überquert.",
+   "lage_en": "Small road bridge in north-west Capri where the ring road crosses the lagoon outlet to the bay.",
+   "x": 368.5,
+   "y": 1036.8,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-231",
@@ -35952,12 +35952,12 @@
    "nr": 235,
    "name": "West Vice-Dale County North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Auffahrt der I-404 in West Vice-Dale County: Ost- und Westseite der I-404.",
-   "lage_en": "Bridge over an I-404 ramp in West Vice-Dale County: east and west sides of I-404.",
-   "x": 651.1,
-   "y": 1089,
+   "lage_de": "Brücke an der Fernstraße am Nordrand des Flughafens VCIA, westlich vom Kleeblatt-Kreuz südlich des Tisha-Wocka Flea Market.",
+   "lage_en": "Bridge on the freeway along the north edge of VCIA airport, west of the cloverleaf south of the Tisha-Wocka Flea Market.",
+   "x": 795,
+   "y": 1074.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-236",
@@ -35965,12 +35965,12 @@
    "nr": 236,
    "name": "Salton Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über US-35 in Salton: Ost- und Westseite der I-404.",
-   "lage_en": "Bridge over US-35 in Salton: east and west sides of I-404.",
-   "x": 912.6,
-   "y": 1106.2,
+   "lage_de": "Kreuz der Fernstraßen am Nordrand des Flughafens VCIA, südlich vom Tisha-Wocka Flea Market; Brücke in der Mitte des Kleeblatts.",
+   "lage_en": "Freeway interchange on the north edge of VCIA airport, south of the Tisha-Wocka Flea Market; bridge in the middle of the cloverleaf.",
+   "x": 821,
+   "y": 1072.7,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-237",
@@ -35980,10 +35980,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Fluss in Balsero: Nord- und Südseite der US-35 beim Tisha-Wocka Flea Market. Gleich südwestlich vom Tisha-Wocka Flea Market.",
    "lage_en": "Bridge over a river in Balsero: north and south sides of US-35 by the Tisha-Wocka Flea Market. Just southwest of the Tisha-Wocka Flea Market.",
-   "x": 800,
-   "y": 1036,
+   "x": 803,
+   "y": 1047,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-238",
@@ -35993,10 +35993,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Omega Pkwy zwischen Balsero und Buckskin Swamp, Rampe US-10 zur US-35.",
    "lage_en": "Bridge over Omega Pkwy between Balsero and Buckskin Swamp, US-10 to US-35 ramp.",
-   "x": 770,
-   "y": 1011,
+   "x": 771,
+   "y": 1014.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-239",
@@ -36097,10 +36097,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Kanal in Balsero: Nord- und Südseite der NW 27th St.",
    "lage_en": "Bridge over a canal in Balsero: north and south sides of NW 27th St.",
-   "x": 870.5,
-   "y": 1017.1,
+   "x": 855,
+   "y": 994,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-247",
@@ -36110,10 +36110,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Kanal in Balsero: Ost- und Westseite der US-10.",
    "lage_en": "Bridge over a canal in Balsero: east and west sides of US-10.",
-   "x": 853.7,
-   "y": 1017.4,
+   "x": 841,
+   "y": 987,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-248",
@@ -36149,10 +36149,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über SR-25 zwischen Balsero und South Leonard County, an der US-10.",
    "lage_en": "Bridge over SR-25 between Balsero and South Leonard County, on US-10.",
-   "x": 878,
-   "y": 942.5,
+   "x": 888,
+   "y": 966,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-251",
@@ -36188,10 +36188,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Kanal zwischen Balsero und Rockridge.",
    "lage_en": "Bridge over a canal between Balsero and Rockridge.",
-   "x": 914,
-   "y": 1011.5,
+   "x": 944.5,
+   "y": 1046.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-254",
@@ -36240,10 +36240,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Kanal zwischen Bluegrass und Southside.",
    "lage_en": "Bridge over a canal between Bluegrass and Southside.",
-   "x": 872,
-   "y": 1316,
+   "x": 873.5,
+   "y": 1297.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-258",
@@ -36253,10 +36253,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Farmers Walk in Bluegrass: Bahnstrecke im Norden von Bluegrass.",
    "lage_en": "Bridge over Farmers Walk in Bluegrass: railroad on the north side of Bluegrass.",
-   "x": 817.6,
-   "y": 1302.1,
+   "x": 810.5,
+   "y": 1302.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-259",
@@ -36292,10 +36292,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Palmetto Ave in Hamlet: Nord- und Südteil von Hamlet.",
    "lage_en": "Bridge over Palmetto Ave in Hamlet: north and south sides of Hamlet.",
-   "x": 817.6,
-   "y": 1415.1,
+   "x": 845,
+   "y": 1455,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-262",
@@ -36318,10 +36318,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Pelican River zwischen Hamlet und South Vice-Dale.",
    "lage_en": "Bridge over Pelican River between Hamlet and South Vice-Dale.",
-   "x": 871,
-   "y": 1405.5,
+   "x": 880.5,
+   "y": 1415,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-264",
@@ -36329,12 +36329,12 @@
    "nr": 264,
    "name": "South Vice-Dale County Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Calderone Ave in Hamlet: Ost- und Westseite der US-82.",
-   "lage_en": "Bridge over Calderone Ave in Hamlet: east and west sides of US-82.",
-   "x": 822.5,
-   "y": 1405,
+   "lage_de": "Wo die Fernstraße südlich der Gator Plaza in Southside die Calderone Ave überquert, gleich östlich vom Kanal, zwischen zwei Teichen.",
+   "lage_en": "Where the highway south of Gator Plaza in Southside crosses Calderone Ave, just east of the canal, between two ponds.",
+   "x": 897.5,
+   "y": 1369.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-265",
@@ -36396,10 +36396,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Catalan Bay zwischen Port Vice City und Downtown.",
    "lage_en": "Bridge over Catalan Bay between Port Vice City and Downtown.",
-   "x": 1124,
-   "y": 1112,
+   "x": 1090,
+   "y": 1148,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-270",
@@ -36461,10 +36461,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Wasser zwischen Waxman Island und Ocean Beach. Auf dem Admiral Causeway zwischen Waxman Island und Ocean Beach.",
    "lage_en": "Bridge over water between Waxman Island and Ocean Beach. On Admiral Causeway between Waxman Island and Ocean Beach.",
-   "x": 1212,
-   "y": 1097,
+   "x": 1218,
+   "y": 1088.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-275",
@@ -36529,7 +36529,7 @@
    "x": 1232,
    "y": 915,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-280",
@@ -36591,10 +36591,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Kanal zwischen Washington Island und Washington Beach, am Vineyard Dr. Am Vineyard Drive zwischen Washington Island und Washington Beach.",
    "lage_en": "Bridge over a canal between Washington Island and Washington Beach, on Vineyard Dr. On Vineyard Drive between Washington Island and Washington Beach.",
-   "x": 1277,
-   "y": 863,
+   "x": 1257.5,
+   "y": 878,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-285",
@@ -36604,10 +36604,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Fluss zwischen Washington Island und Washington Beach.",
    "lage_en": "Bridge over a river between Washington Island and Washington Beach.",
-   "x": 1278.5,
-   "y": 889.5,
+   "x": 1226.5,
+   "y": 848.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-286",
@@ -36617,10 +36617,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Wasser zwischen Penmarch Isle und Bayside.",
    "lage_en": "Bridge over water between Penmarch Isle and Bayside.",
-   "x": 1132,
-   "y": 923,
+   "x": 1150.5,
+   "y": 896.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-287",
@@ -36760,10 +36760,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Kanal zwischen Balsero und La Perle. Am S-17 Canal zwischen Balsero und La Perle.",
    "lage_en": "Bridge over a canal between Balsero and La Perle. On the S-17 Canal between Balsero and La Perle.",
-   "x": 962,
-   "y": 948,
+   "x": 971.5,
+   "y": 933,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-298",
@@ -36836,12 +36836,12 @@
    "nr": 303,
    "name": "Belville East Railroad",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über CR 62 in Belville: Nord- und Südseite der Gleise.",
-   "lage_en": "Bridge over CR 62 in Belville: north and south sides of the tracks.",
-   "x": 977.7,
-   "y": 795.8,
+   "lage_de": "Eisenbahnbrücke über die West-Ost-Schnellstraße östlich von Belville, kurz westlich vom Autobahnkreuz.",
+   "lage_en": "Railroad bridge over the east-west highway east of Belville, just west of the interstate interchange.",
+   "x": 1058.6,
+   "y": 804,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-304",
@@ -36992,12 +36992,12 @@
    "nr": 315,
    "name": "Waning Sands Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Flamingo Pkwy in Waning Sands: Nord- und Südseite der I-97.",
-   "lage_en": "Bridge over Flamingo Pkwy in Waning Sands: north and south sides of I-97.",
-   "x": 1084,
-   "y": 630,
+   "lage_de": "Unterführung der Autobahn am Nordrand von Waning Sands, an der Straße zwischen der Rennstrecke im Westen und der Brücke über den Leith River im Osten.",
+   "lage_en": "Underpass of the interstate at the north edge of Waning Sands, on the road between the racetrack to the west and the bridge over the Leith River to the east.",
+   "x": 1076,
+   "y": 579.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-316",
@@ -37135,12 +37135,12 @@
    "nr": 326,
    "name": "County Route 62",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen South Leonard County und Belville, an der CR 62.",
-   "lage_en": "Bridge over a canal between South Leonard County and Belville, on CR 62.",
-   "x": 942,
-   "y": 837,
+   "lage_de": "Brücke der West-Ost-Schnellstraße über den Belville Canal westlich von Belville, kurz bevor der Kanal nach Südosten abknickt.",
+   "lage_en": "Bridge of the east-west highway over the Belville Canal west of Belville, just before the canal bends to the southeast.",
+   "x": 880,
+   "y": 813.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-327",
@@ -37231,7 +37231,7 @@
    "x": 837.5,
    "y": 557.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-334",
@@ -37447,12 +37447,12 @@
    "nr": 350,
    "name": "North Gellhorn Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über CR 62 in Port Gellhorn: Nord- und Südseite der US-183.",
-   "lage_en": "Bridge over CR 62 in Port Gellhorn: north and south sides of US-183.",
-   "x": 417.6,
-   "y": 713.1,
+   "lage_de": "Überführung am Kreuz der beiden Schnellstraßen östlich von Port Gellhorn, gleich südöstlich vom Starlet Motel.",
+   "lage_en": "Overpass at the crossing of the two highways east of Port Gellhorn, just southeast of the Starlet Motel.",
+   "x": 561.8,
+   "y": 753.3,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-351",
@@ -37525,12 +37525,12 @@
    "nr": 356,
    "name": "Providence Canyon Railroad",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Bergland in Manifest Canyon: Gleise im Manifest Canyon.",
-   "lage_en": "Bridge over mountains in Manifest Canyon: train tracks in Manifest Canyon.",
-   "x": 549.6,
-   "y": 579.1,
+   "lage_de": "Eisenbahnbrücke im Manifest Canyon, wo die Gleise die Schnellstraße und gleich danach eine breite Straße überqueren, südwestlich vom Flugfeld.",
+   "lage_en": "Railroad bridge in Manifest Canyon where the tracks cross the highway and right after it a wide road, southwest of the airfield.",
+   "x": 576.5,
+   "y": 574.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-357",
@@ -37553,8 +37553,8 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Saputka River zwischen Port Gellhorn und Manifest Canyon, am Moonstone Hwy. Nordrand von Port Gellhorn, wo die Hauptstraße den Saputka River quert.",
    "lage_en": "Bridge over Saputka River between Port Gellhorn and Manifest Canyon, on Moonstone Hwy. North edge of Port Gellhorn, where the main road crosses the Saputka River.",
-   "x": 473.7,
-   "y": 598.2,
+   "x": 473.6,
+   "y": 598.5,
    "county": "kelly",
    "genau": "ungefaehr"
   },
@@ -37566,10 +37566,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Saputka River zwischen Port Gellhorn und Manifest Canyon, an der SR-45. Nordrand von Port Gellhorn nahe der Mündung des Saputka River.",
    "lage_en": "Bridge over Saputka River between Port Gellhorn and Manifest Canyon, on SR-45. North edge of Port Gellhorn near the mouth of the Saputka River.",
-   "x": 453,
-   "y": 603,
+   "x": 474.1,
+   "y": 597.2,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-360",
@@ -37590,12 +37590,12 @@
    "nr": 361,
    "name": "Saputka River Railroad North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Saputka River zwischen Manifest Canyon und Port Gellhorn, Bahnstrecke. Eisenbahnbrücke über den Saputka River am Nordrand von Port Gellhorn.",
-   "lage_en": "Bridge over Saputka River between Manifest Canyon and Port Gellhorn, railroad. Railroad bridge over the Saputka River at the north edge of Port Gellhorn.",
-   "x": 460.5,
-   "y": 600.3,
+   "lage_de": "Eisenbahnbrücke der nach Norden abzweigenden Strecke über den Seitenarm nördlich der kleinen Insel an der Saputka-Mündung, westlich der Father Scrumpy’s Red Apple Orchard.",
+   "lage_en": "Railroad bridge of the branch line heading north, over the side channel north of the small island at the Saputka mouth, west of Father Scrumpy’s Red Apple Orchard.",
+   "x": 450.5,
+   "y": 586.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-362",
@@ -37751,7 +37751,7 @@
    "x": 492.4,
    "y": 1034.7,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-374",
@@ -37852,8 +37852,8 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über US-628 in Mount Kalaga National Park: US-628 und SR-73.",
    "lage_en": "Bridge over US-628 in Mount Kalaga National Park: US-628 and SR-73.",
-   "x": 744.2,
-   "y": 338.8,
+   "x": 744.4,
+   "y": 338.6,
    "county": "lummox",
    "genau": "ungefaehr"
   },
@@ -37863,12 +37863,12 @@
    "nr": 382,
    "name": "West Kalaga Overpass South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Straße in Mount Kalaga National Park: Forest Mill Rd und Rockledge Rd.",
-   "lage_en": "Bridge over a road in Mount Kalaga National Park: Forest Mill Rd and Rockledge Rd.",
-   "x": 725.5,
-   "y": 423,
+   "lage_de": "Straßenbrücke, wo die Nord-Süd-Straße südlich vom Grayson Motel die Schnellstraße kreuzt, gleich westlich vom Rasthof.",
+   "lage_en": "Road bridge where the north-south road south of the Grayson Motel crosses the highway, just west of the rest area.",
+   "x": 649,
+   "y": 368,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-383",
@@ -37889,12 +37889,12 @@
    "nr": 384,
    "name": "West Moreau Railroad South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Straße in Moreau: Forest Mill Rd und Rockledge Rd.",
-   "lage_en": "Bridge over a road in Moreau: Forest Mill Rd and Rockledge Rd.",
-   "x": 747.6,
-   "y": 303.1,
+   "lage_de": "Eisenbahnbrücke über die Nord-Süd-Straße südlich vom Grayson Motel, kurz nördlich der Schnellstraße.",
+   "lage_en": "Railroad bridge over the north-south road south of the Grayson Motel, just north of the highway.",
+   "x": 647,
+   "y": 358,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-385",
@@ -37928,12 +37928,12 @@
    "nr": 387,
    "name": "Macalister Gold Mine",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über die MacAlister Gold Mine in MacAlister Gold Mine: Ost- und Westseite der US-628.",
-   "lage_en": "Bridge over the MacAlister Gold Mine in MacAlister Gold Mine: east and west sides of US-628.",
-   "x": 694.6,
-   "y": 332.4,
+   "lage_de": "Unterführung der aufgeständerten Schnellstraße südlich der großen Industrieanlage am Südrand von Moreau, an der Straße zu den Teichen im Südosten.",
+   "lage_en": "Underpass of the elevated highway south of the large industrial site at the southern edge of Moreau, on the road to the ponds in the southeast.",
+   "x": 743.3,
+   "y": 339.7,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-388",
@@ -37954,12 +37954,12 @@
    "nr": 389,
    "name": "South Kalaga Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Tallaloko Lake Rd in Mount Kalaga National Park: Ost- und Westseite des Forest Mill Rd.",
-   "lage_en": "Bridge over Tallaloko Lake Rd in Mount Kalaga National Park: east and west sides of Forest Mill Rd.",
-   "x": 719.1,
-   "y": 428,
+   "lage_de": "Überführung östlich vom Kalaga Reservoir, wo die schräg nach Nordosten laufende Straße die West-Ost-Straße kreuzt, nördlich der Land of Plenty Farms.",
+   "lage_en": "Overpass east of the Kalaga Reservoir where the road running northeast crosses the east-west road, north of Land of Plenty Farms.",
+   "x": 836,
+   "y": 418.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-390",
@@ -37967,12 +37967,12 @@
    "nr": 390,
    "name": "Kalaga River South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Kalaga River in East Lummox County: hügelige Straße.",
-   "lage_en": "Bridge over Kalaga River in East Lummox County: a hilly road.",
-   "x": 848,
-   "y": 331,
+   "lage_de": "Straßenbrücke über den Fluss gut 200 m nordöstlich vom Dawson Dam, an der Straße, die von der Forest Mill Road nach Nordosten abzweigt.",
+   "lage_en": "Road bridge over the river a little over 200 m northeast of Dawson Dam, on the road branching northeast off Forest Mill Road.",
+   "x": 813.5,
+   "y": 380.5,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-391",
@@ -38019,12 +38019,12 @@
    "nr": 394,
    "name": "Interstate 297 Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über US-628 in East Lummox County: Nord- und Südseite des Tidewater Dr.",
-   "lage_en": "Bridge over US-628 in East Lummox County: north and south sides of Tidewater Dr.",
-   "x": 945.7,
-   "y": 328.8,
+   "lage_de": "Überführung der Nord-Süd-Straße über die Autobahn nördlich vom Lake Tallaloko, an der Anschlussstelle.",
+   "lage_en": "Overpass of the north-south road over the interstate north of Lake Tallaloko, at the interchange.",
+   "x": 930.5,
+   "y": 332,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-395",
