@@ -22,8 +22,8 @@
       },
       {
        "ab": 5,
-       "de": "Speichere vor der letzten Mission von Kapitel 5 von Hand: Das Ende hängt von einer Entscheidung ab.",
-       "en": "Make a manual save before the final mission of Chapter 5: the ending depends on a choice."
+       "de": "Speichere vor der Mission „Schutzhaft“ von Hand in einem eigenen Platz: Danach läuft das Finale etwa eine Stunde ohne freies Speichern, und sein Ausgang hängt an Beziehungsstufe, beiden Kriminalprofilen, den Family Savings und zwei Entscheidungen. Für die 100 % zählt nur, dass du die Story abschließt, nicht welches Ende du bekommst. Nach dem Abspann stehst du wieder vor dem Finale und kannst es erneut spielen. Alle Enden mit Voraussetzungen und Tasten stehen unter Nachschlagen im Bereich „Finale und Enden“.",
+       "en": "Make a manual save in its own slot before the mission “Protective Custody”: after that the finale runs for about an hour without free saving, and its outcome depends on relationship level, both Criminal Profiles, Family Savings and two choices. For 100% it only counts that you finish the story, not which ending you get. After the credits you are back before the finale and can play it again. All endings with requirements and buttons are under Look up in the section “Finale and endings”."
       }
      ]
     },
@@ -251,8 +251,8 @@
       },
       {
        "ab": 4,
-       "de": "Ab der optionalen Mission „That’s Where The Money Is… (Wait at the Cafe)“ gegen Ende von Kapitel 4; danach wiederholbar, auch nach der Story. Der Tresor lässt sich weder knacken noch sprengen: Er geht nur auf, wenn ein Geldtransporter liefert. Folge dem Wachmann durch die offene Tür und heb das Geld von Hand auf, Drüberlaufen reicht nicht. Laut Guides bis zu 205.000 $ pro Tresor. 5 Tresore mit Flucht geben die Trophäe „Maximale Abhebung“. Stell vorher ein zweites Auto mit Ersatzkleidung in ein Parkhaus und wechsle dort nach dem Raub. Nimm eine Pistole, die du verbergen kannst; eine Langwaffe macht die Wachen sofort misstrauisch. Yasmani verkauft dir für 10.000 $ einen Tipp, wann ein Geldtransporter liefert.",
-       "en": "From the optional mission “That’s Where The Money Is… (Wait at the Cafe)” near the end of Chapter 4; repeatable afterwards, also after the story. The vault cannot be cracked or blown open: it only opens when an armored truck makes a delivery. Follow the guard through the open door and pick up the cash by hand, running over it does not work. According to guides up to $205,000 per vault. 5 vaults with an escape give the “Maximum Withdrawal” trophy. Park a second car with spare clothes in a parking garage beforehand and switch there after the robbery. Take a pistol you can conceal; a longarm makes the guards suspicious right away. Yasmani sells you a tip for $10,000 on when an armored truck makes its delivery."
+       "de": "Ab der optionalen Mission „That’s Where The Money Is… (Wait at the Cafe)“ gegen Ende von Kapitel 4; danach wiederholbar, auch nach der Story. Der Tresor lässt sich weder knacken noch sprengen: Er geht nur auf, wenn ein Geldtransporter liefert. Folge dem Wachmann durch die offene Tür und heb das Geld von Hand auf, Drüberlaufen reicht nicht. Laut Guides bis zu 205.000 $ pro Tresor. 5 Tresore mit Flucht geben die Trophäe „Maximale Abhebung“. Stell vorher ein zweites Auto mit Ersatzkleidung in ein Parkhaus und wechsle dort nach dem Raub. Nimm eine Pistole, die du verbergen kannst; eine Langwaffe macht die Wachen sofort misstrauisch. Yasmani verkauft dir für 10.000 $ einen Tipp, wann ein Geldtransporter liefert. Die Geldtransporter fahren zwei feste Schleifen mit je vier Tresorbanken: eine in Ocean Beach, eine um Downtown, Tequesta und den Flughafen. Schalte auf der Karte die Art Vaults ein, dann siehst du beide Strecken. Im Fokus zieht ein Transporter eine Spur hinter sich her. Halt beim Verfolgen ein paar Wagenlängen Abstand, sonst bricht der Fahrer die Lieferung ab, und greif den Transporter nicht an. Meist fährt nur einer, bei Tag und bei Nacht. Kommt keiner, hilft Schlafen oder ein neu geladener Spielstand. Eine Flucht nach einem Tresorraub zählt auch für die Trophäe „Eine klassische Blitzaktion“.",
+       "en": "From the optional mission “That’s Where The Money Is… (Wait at the Cafe)” near the end of Chapter 4; repeatable afterwards, also after the story. The vault cannot be cracked or blown open: it only opens when an armored truck makes a delivery. Follow the guard through the open door and pick up the cash by hand, running over it does not work. According to guides up to $205,000 per vault. 5 vaults with an escape give the “Maximum Withdrawal” trophy. Park a second car with spare clothes in a parking garage beforehand and switch there after the robbery. Take a pistol you can conceal; a longarm makes the guards suspicious right away. Yasmani sells you a tip for $10,000 on when an armored truck makes its delivery. The armored trucks drive two fixed loops with four vault banks each: one in Ocean Beach, one around Downtown, Tequesta and the airport. Switch on the Vaults type on the map to see both routes. In Focus a truck leaves a trail behind it. Keep a few car lengths back while tailing, or the driver calls off the delivery, and do not attack the truck. Usually only one is driving, by day and by night. If none shows up, sleeping or reloading a save helps. An escape after a vault robbery also counts for the “A Classic Blitz Play” trophy."
       }
      ]
     },
@@ -1178,5 +1178,5 @@
    ]
   }
  ],
- "stand": "2026-12-12"
+ "stand": "2026-12-22"
 }

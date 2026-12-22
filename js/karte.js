@@ -269,6 +269,22 @@ export function strassenZeichnen(k, strassen) {
   k.karte.on('namenverteilt', anpassen); anpassen();
 }
 
+// Strecken (Geldtransporter): je Route ein breiter Schein und darauf die Linie.
+// Ein Klick auf die Linie öffnet das Fenster der Route.
+export function routenZeichnen(k, routen, popup) {
+  if (k.routen) k.karte.removeLayer(k.routen);
+  k.routen = null;
+  if (!routen.length) return;
+  k.routen = L.layerGroup().addTo(k.karte);
+  for (const r of routen) {
+    const wege = r.linien.map((l) => l.map(([x, y]) => ll(x, y)));
+    const schein = L.polyline(wege, { className: 'route-schein', interactive: false, smoothFactor: 1.5, weight: 11 }).addTo(k.routen);
+    const linie = L.polyline(wege, { className: 'route-linie', smoothFactor: 1.5, weight: 3, bubblingMouseEvents: false }).addTo(k.routen);
+    for (const e of [schein, linie]) e.getElement()?.style.setProperty('--route', `var(${r.farbe})`);
+    linie.on('click', (e) => popupZeigen(k, e.latlng, popup(r)));
+  }
+}
+
 export function positionZeigen(k, position, titel) {
   if (k.ich) k.karte.removeLayer(k.ich);
   k.ich = null;

@@ -8,7 +8,7 @@ import { planquadrat, entfernungText, countyVon, innerhalb } from './geo.js';
 import * as speicher from './speicher.js';
 import { alleProvider } from './provider.js';
 import { t, feld, zahl, sprache, setzeSprache, uebersetzeSeite, sprachen, pinArten, FEHLER_EN } from './i18n.js';
-import { karteAnlegen, strassenZeichnen, pinsZeichnen, punkteZeichnen, punktOeffnen, positionZeigen, popupZeigen, hinfliegen, ganzeKarte, pinOeffnen, stelleMarkieren, markierungWeg, ausschnittZeigen } from './karte.js';
+import { karteAnlegen, strassenZeichnen, routenZeichnen, pinsZeichnen, punkteZeichnen, punktOeffnen, positionZeigen, popupZeigen, hinfliegen, ganzeKarte, pinOeffnen, stelleMarkieren, markierungWeg, ausschnittZeigen } from './karte.js';
 import { suchen, gruppieren } from './suche.js';
 import { FZ_BEREICHE, fahrzeugListe, fahrzeugKlassen, kapitelText } from './fahrzeuge.js';
 import { ERF_AUSWAHL, erfolgSicht, erfolgListe, erfolgStand, erfolgSuche } from './erfolge.js';
@@ -221,6 +221,8 @@ function allesZeichnen() {
     orte: community.filter(zeigen).map((o) => ({ ...o, bild: zeichenBild.get(o.artIds[0]) })),
     farbeVon: (o) => county(o.county)?.farbe ?? '--vc-akzent-lavendel', popup: punktPopup, buendelTitel: (n) => t('buendel', { n: zahl(n) })
   });
+  // Strecken der Geldtransporter gehören zur Art Vaults: an, wenn sie an ist und der Spoilerschutz sie zeigt
+  routenZeichnen(k, zustand.daten.routen.routen.filter((r) => f.sammeln.has(r.kat) && fs.some((x) => x.kat === r.kat)), routePopup);
   positionZeigen(k, zustand.position, t('meinePosition'));
   kopfZeichnen(); tabsZeichnen();
   kartenTabZeichnen(pins, ziel, community, fs); listeZeichnen(); nachschlagenZeichnen(); missionenZeichnen(); updatesZeichnen(); datenZeichnen(); legendeZeichnen();
@@ -853,6 +855,14 @@ function fundListe(liste, schluessel, titel, verborgen, name) {
 }
 
 // Fenster eines Fundorts: was es ist, wo genau, wie man hinkommt, wie sicher die Lage ist; Abhaken wie bei jedem Ort
+function routePopup(r) {
+  return el('div', { class: 'popup' },
+    el('strong', { class: 'schild popup-titel', text: feld(r, 'name') }),
+    el('p', { class: 'leise-text', text: feld(fundKat(r.kat), 'name') }),
+    el('p', { text: feld(r, 'text') }), el('p', { text: feld(r, 'tipp') }),
+    el('p', { class: 'leise-text', text: feld(zustand.daten.routen, 'hinweis') }));
+}
+
 function fundortPopup(f, schliessen) {
   const { karte } = zustand.daten; const kat = fundKat(f.kat); const ug = fundUnter(f);
   const an = istGefunden(aktiv(), f.id); const wieder = fundWieder(zustand.daten.fundorte, f);
@@ -932,6 +942,7 @@ function legendeZeichnen() {
     zeile(kat('eigen').zeichen, t('lz_eigen'), 'lz rund'),
     el('li', {}, zeichenEl('kleidung', 18), el('span', { text: t('lz_zeichen') })),
     el('li', {}, fundZeichenEl({ zeichen: 'flamingo', farbe: '--vc-art-sammeln' }, 18), el('span', { text: t('lz_fund') })),
+    zeile('', t('lz_route'), 'lz strecke'),
     zeile('', t('lz_punkt'), 'lz punkt'),
     zeile('', t('lz_ich'), 'lz ichpunkt'));
 }
