@@ -493,8 +493,8 @@
    "spoiler": false,
    "geheim_de": "Hinter dem Wild Theater führt eine Tür „Private Beach“ an einen versteckten Strand.",
    "geheim_en": "Behind the Wild Theater a door marked “Private Beach” leads to a hidden beach.",
-   "x": 1162,
-   "y": 1095
+   "x": 1125,
+   "y": 1048
   },
   {
    "id": "ort-anleger-dalton-island",
@@ -938,8 +938,8 @@
    "arten": [
     "golf"
    ],
-   "x": 631,
-   "y": 699
+   "x": 640.5,
+   "y": 700.5
   },
   {
    "id": "ort-leaf-links-golf-club",
@@ -1315,7 +1315,9 @@
    ],
    "x": 1057,
    "y": 909,
-   "genau": true
+   "genau": true,
+   "geheim_de": "Im Hinterzimmer steht der pink-gelbe Automat DELUXX; hinein kommst du durch die Seitentür unter der roten Neonschrift neben der pinken Außentreppe. Benutz ihn nachts: Der Raum wird kurz neonbunt, und das Rückentattoo Butterfly Lady (6.620 $) erscheint im Katalog. Lass es dir stechen und benutz den Automaten noch einmal: Nach der Animation mit dem Hummer liegt bei Stock 305 ein neues T-Shirt bereit. Dass es nur nachts klappt, sagen nicht alle Quellen. Ein Videospiel für die 100 % ist der Automat nicht.",
+   "geheim_en": "The back room holds the pink and yellow DELUXX cabinet; enter through the side door under the red neon sign next to the pink outdoor staircase. Use it at night: the room briefly turns neon and the Butterfly Lady back tattoo ($6,620) appears in the catalog. Get it and use the cabinet again: after the lobster animation a new T-shirt is waiting at Stock 305. Not every source says it only works at night. The cabinet is not one of the video games for 100%."
   },
   {
    "id": "ort-sara-s-unisex-salon",
