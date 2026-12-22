@@ -70,7 +70,7 @@ export const ZEILE_ZAEHLT = {
   'minigolf-kurse': { kat: 'minigolf', ugs: ['minigolf'] },
   'basketballkoerbe': { kat: 'basketball' },
   'drohnen-zeitrennen': { kat: 'drohnen' },
-  'stunts': { kat: 'stunts' },
+  'stunts': { katPraefix: 'stunt-' },   // seit 22.12.2026 vier Arten: Stuntsprünge, Unter den Brücken, Messerflüge, Basejumps
   'brets-target-decks': { kat: 'bret', ugs: ['bret-target-decks'] },
   'gang-operations': { katPraefix: 'bande-', ugs: ['gang-operations'] },
   'bank-jobs': { kat: 'banken' },

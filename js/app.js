@@ -235,6 +235,8 @@ function bereinigt(f) {
   if (f.sammeln.has('gangops') || f.sammeln.has('gangs')) for (const x of zustand.daten.fundorte.kategorien) if (x.gruppe === 'gangs') f.sammeln.add(x.id);
   // bis 12.12.2026 gab es die eine Art sonderfahrzeuge, seitdem ist jede Besonderheit eine eigene Art (Wagen in SCOOP-Containern: scoop-fahrzeuge)
   if (f.sammeln.has('sonderfahrzeuge')) for (const x of zustand.daten.fundorte.kategorien) if (x.gruppe === 'fahrzeuge' || x.id === 'scoop-fahrzeuge') f.sammeln.add(x.id);
+  // bis 22.12.2026 gab es die eine Art stunts, seitdem sind Stuntsprünge, Unter den Brücken, Messerflüge und Basejumps eigene Arten
+  if (f.sammeln.has('stunts')) for (const x of zustand.daten.fundorte.kategorien) if (x.id.startsWith('stunt-')) f.sammeln.add(x.id);
   for (const id of [...f.kategorien]) {
     const kat = kategorie(id);
     if (!kat || (zustand.spoilerfrei && kat.spoiler)) f.kategorien.delete(id);
