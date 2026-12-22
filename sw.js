@@ -3,7 +3,7 @@
 // (Bis 20.11.2026 lieferte er zuerst aus dem Speicher; dadurch sah man nach Änderungen die alte Karte.)
 // STAND bei jeder Änderung an der Liste hochzählen. Kartenkacheln (assets/karte/kacheln) packt js/kartenpaket.js beim ersten Start
 // aus den Paketen (assets/karte/pakete) in den Speicher; was dort fehlt, landet beim Ansehen darin.
-const STAND = 'mappp-2026-12-22h';
+const STAND = 'mappp-2026-12-22i';
 // Kartenkacheln liegen in einem eigenen Speicher, der neue App-Fassungen überlebt. Nur hochzählen, wenn die Kacheln neu gebaut wurden.
 const KACHELN = 'kacheln-2026-11-27b';
 // Ebenso die Fotos (assets/fotos): nicht in GERUEST, sie landen beim ersten Ansehen hier. Nur hochzählen, wenn Fotos ersetzt wurden.
