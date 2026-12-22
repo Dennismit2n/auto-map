@@ -7320,8 +7320,8 @@
    "untergruppe": "liberty-city-penetrators",
    "lage_de": "Hamlet, LTD Food Mart, Hinterzimmer",
    "lage_en": "Hamlet, LTD Food Mart, back room",
-   "x": 833.1,
-   "y": 1464.9,
+   "x": 833.5,
+   "y": 1464.2,
    "county": "vicedale",
    "genau": "genau"
   },
@@ -12914,7 +12914,7 @@
    "lage_en": "247 store in Hamlet at Emory Avenue and US-82, magazine rack",
    "hinweis_de": "Zählt nicht doppelt. Liegt neben Special Friends Force und ¡BOMBAZO!.",
    "hinweis_en": "Does not count twice. Sits next to Special Friends Force and ¡BOMBAZO!.",
-   "x": 828.1,
+   "x": 828.9,
    "y": 1420.7,
    "county": "vicedale",
    "genau": "nah"
@@ -12930,7 +12930,7 @@
    "lage_en": "247 store in Hamlet at Emory Avenue and US-82, magazine rack",
    "hinweis_de": "Zählt nicht doppelt. Ersatz für den Xero Food Mart in La Perle.",
    "hinweis_en": "Does not count twice. Backup for the Xero Food Mart in La Perle.",
-   "x": 831.1,
+   "x": 830.4,
    "y": 1420.7,
    "county": "vicedale",
    "genau": "nah"
@@ -14308,7 +14308,7 @@
    "hinweis_de": "Mit dem Boot am Nordwestufer des Buckskin Swamp anlegen und zum Camp Moonflower laufen (dort lagern nackte Hippies). Der Platz liegt am Rand des Camps unten am Flussufer. Zählt einzeln für Jason.",
    "hinweis_en": "Land your boat on the northwest shore of Buckskin Swamp and walk to Camp Moonflower (home to naked hippies). The seat is at the camp’s edge down on the riverbank. Counts separately for Jason.",
    "x": 650,
-   "y": 894.7,
+   "y": 895,
    "county": "kelly",
    "genau": "nah",
    "ab_kapitel": 2
@@ -17221,8 +17221,8 @@
    "hinweis_en": "Guarded by ex-military mercenaries; clear them first. Get in through the west garage door or via the outside ladder on the southeast side. The watch isn’t in the safe.",
    "loesung_de": "Tresor im Garagenbüro: 9256 (für die Uhr nicht nötig)",
    "loesung_en": "Safe in the garage office: 9256 (not needed for the watch)",
-   "x": 858.7,
-   "y": 1023.1,
+   "x": 859,
+   "y": 1023,
    "county": "vicedale",
    "genau": "nah"
   },
@@ -17949,14 +17949,14 @@
    "nr": 10,
    "name": "Grotti Itali RSX",
    "untergruppe": "wunschliste",
-   "lage_de": "Garage der nördlichsten Villa auf Vespucci Island (Rialto Islands)",
-   "lage_en": "Garage of the northernmost villa on Vespucci Island (Rialto Islands)",
+   "lage_de": "Garage der großen Villa an der Nordwestspitze von Vespucci Island (Rialto Islands), gleich außerhalb der nördlichen Schleife der Ringstraße",
+   "lage_en": "Garage of the large villa at the northwest tip of Vespucci Island (Rialto Islands), just outside the northern bend of the ring road",
    "hinweis_de": "Alarmgesicherte Garage. Die Guides streuen: VGC nennt eine Villa im Nordwesten von Capri, Push Square und keengamer auch die Halle von Status Auto Imports.",
    "hinweis_en": "Alarmed garage. Guides vary: VGC names a mansion in northwestern Capri, Push Square and keengamer also the Status Auto Imports showroom.",
-   "x": 1151,
-   "y": 954.3,
+   "x": 1143.5,
+   "y": 948.9,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3,
    "wieder": "wunsch"
   },
@@ -18017,14 +18017,14 @@
    "nr": 14,
    "name": "Piccia Furia",
    "untergruppe": "wunschliste",
-   "lage_de": "Villa am Wasser, Palladia Lane, Peacock Estates",
-   "lage_en": "Waterfront mansion on Palladia Lane, Peacock Estates",
+   "lage_de": "Südlichste Villa am Ende der Palladia Lane auf der mittleren Landzunge von Peacock Estates, freistehende Garage am Hof mit dem kleinen Brunnen",
+   "lage_en": "Southernmost mansion at the end of Palladia Lane on the middle peninsula of Peacock Estates, detached garage by the courtyard with the small fountain",
    "hinweis_de": "Über die Mauer und die Hecke links, dann die linke Garage. Randy markiert den Ort, wenn du ihn anrufst. Ausweichort: Villa auf Starfish Island (eigener Punkt). Laut GTA Boss die gelbe Villa, die Wachen schießen sofort. Push Square: links herum gehen und über die Hecke, das Auto steht in der Garage.",
    "hinweis_en": "Over the wall and the hedge on the left, then the left-hand garage. Randy marks the spot if you call him. Fallback: mansion on Starfish Island (separate marker). GTA Boss says it is the yellow mansion and the guards shoot on sight. Push Square: take the left path and hop the hedge; the car is in the garage.",
-   "x": 982,
-   "y": 1362,
+   "x": 983,
+   "y": 1379.3,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3,
    "wieder": "wunsch"
   },
@@ -18136,14 +18136,14 @@
    "nr": 21,
    "name": "Invetero Coquette D10",
    "untergruppe": "wunschliste",
-   "lage_de": "Westliche Docks von Waxman Island, Gelände von Chatfield Storage & Logistics",
-   "lage_en": "Western docks of Waxman Island, Chatfield Storage & Logistics compound",
+   "lage_de": "Westliche Docks von Waxman Island, Gelände von Chatfield Storage & Logistics gleich nördlich vom Pay ’n’ Spray, am Südende der Fahrschleife nahe der Kaikante",
+   "lage_en": "Western docks of Waxman Island, Chatfield Storage & Logistics compound just north of the Pay ’n’ Spray, at the south end of the loop road near the quay",
    "hinweis_de": "Randy schickt dir den Ort. Hohe Sicherheit, dort verschiebt eine Bande gestohlene Autos; der Schlüssel liegt laut einer Quelle oben im Büro. Am besten per Boot anlegen und gut bewaffnet kommen. Laut Push Square über einen Container an der Nordostecke hinein, das Auto steht hinter einem Tor bei roten Containern, viele bewaffnete Wachen.",
    "hinweis_en": "Randy sends you the spot. High security; a crew moves stolen cars there, and one source says the key is in an upstairs office. Arriving by boat and well armed is easiest. Push Square says climb a container at the northeast corner; the car sits behind a gate by red containers, with many armed guards.",
-   "x": 1111.8,
-   "y": 1073.7,
+   "x": 1107.3,
+   "y": 1064.3,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3,
    "wieder": "wunsch"
   },
@@ -18187,14 +18187,14 @@
    "nr": 24,
    "name": "Mansion Thrax: Abgabe-Garage",
    "untergruppe": "auftrag",
-   "lage_de": "Bayside Drive Garage, Tequesta Retreat",
-   "lage_en": "Bayside Drive Garage, Tequesta Retreat",
-   "hinweis_de": "Ziel des Thrax-Auftrags. Die Markierung verschwindet während der Verfolgung, setz dir selbst einen Wegpunkt. Lage nur aus einer Quelle.",
-   "hinweis_en": "Drop-off for the Thrax job. The marker disappears during the chase, so set your own waypoint. Location from a single source.",
-   "x": 1085,
-   "y": 1205,
+   "lage_de": "Bayside Drive Garage im Süden von Salton: schmale Garagenzeile in der Gasse mitten im Block zwischen den beiden Stadtautobahnen, westlich von Lucky Plucker, Zufahrt von Westen",
+   "lage_en": "Bayside Drive Garage in southern Salton: narrow row of garages in the alley inside the block between the two freeways, west of Lucky Plucker, entered from the west",
+   "hinweis_de": "Ziel des Thrax-Auftrags. Die Markierung verschwindet während der Verfolgung, setz dir selbst einen Wegpunkt. Erst die Polizei abschütteln, dann in die Garage fahren.",
+   "hinweis_en": "Drop-off for the Thrax job. The marker disappears during the chase, so set your own waypoint. Lose the police first, then drive into the garage.",
+   "x": 959,
+   "y": 1187.6,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 4
   },
   {
@@ -18219,14 +18219,14 @@
    "nr": 26,
    "name": "Collect the Tempesta",
    "untergruppe": "auftrag",
-   "lage_de": "Lagerhalle Domestic Timbers in Balsero, gegenüber dem Pay ’n’ Spray",
-   "lage_en": "Domestic Timbers warehouse in Balsero, opposite the Pay ’n’ Spray",
+   "lage_de": "Garage der Lagerhalle Domestic Timbers in Balsero, an der Querstraße gleich nördlich der NW 17th Street, schräg gegenüber dem Pay ’n’ Spray",
+   "lage_en": "Garage of the Domestic Timbers warehouse in Balsero, on the side street just north of NW 17th Street, diagonally opposite the Pay ’n’ Spray",
    "hinweis_de": "Nach Delivery Day meldet sich Randy. In der Garage wartet Raul’s Tempesta, ein getunter limettengrüner Pegassi Tempesta; er gehört dir ohne Gebühr und die Garage (ein Stellplatz) bleibt deine.",
    "hinweis_en": "After Delivery Day Randy gets in touch. Raul’s Tempesta, a customized lime green Pegassi Tempesta, waits in the garage; it is yours free of charge and the garage (one space) stays yours.",
-   "x": 882,
-   "y": 1047.4,
+   "x": 909.7,
+   "y": 1050.9,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 4
   },
   {
@@ -18242,7 +18242,7 @@
    "x": 402,
    "y": 1078,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3,
    "wieder": "wunsch"
   },
@@ -18270,14 +18270,14 @@
    "name": "Westvilla Starfish Island (Vitello, Windsor Drop, Baller ST-D)",
    "name_en": "West mansion on Starfish Island (Vitello, Windsor Drop, Baller ST-D)",
    "untergruppe": "weiterer-fundort",
-   "lage_de": "Westliche Villa auf Starfish Island",
-   "lage_en": "Western villa on Starfish Island",
+   "lage_de": "Große moderne Villa an der Westspitze von Starfish Island, gleich westlich der Wendeschleife der Ringstraße nahe der Brücke, hinter dem Holztor",
+   "lage_en": "Large modern villa at the western tip of Starfish Island, just west of the ring road’s turning loop near the bridge, behind the wooden gate",
    "hinweis_de": "In den Garagen stehen je nach Besuch Vitello, Windsor Drop und Baller ST-D. Erst die Wache ausschalten, dann das Garagenschloss.",
    "hinweis_en": "Depending on the visit the garages hold the Vitello, Windsor Drop and Baller ST-D. Deal with the guard first, then the garage lock.",
-   "x": 1162.1,
-   "y": 1045.3,
+   "x": 1156.1,
+   "y": 1056.2,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3,
    "wieder": "wunsch"
   },
@@ -18325,8 +18325,8 @@
    "lage_en": "Beach side of Shore Drive in Ocean Beach, outside the hotels, restaurants and shops",
    "hinweis_de": "Hier parken viele Autos am Straßenrand, darunter oft Growler, Jubilee und Paragon. Fahr die Straße ab und schau genau hin.",
    "hinweis_en": "Lots of cars park along the curb here, often including the Growler, Jubilee and Paragon. Drive along the street and look closely.",
-   "x": 1293,
-   "y": 1034,
+   "x": 1295.3,
+   "y": 1044,
    "county": "vicedale",
    "genau": "ungefaehr",
    "ab_kapitel": 3,
@@ -18936,14 +18936,14 @@
    "nr": 3,
    "name": "Tsunami Zorrusso",
    "untergruppe": "vicedale",
-   "lage_de": "Garage der südlichsten Villa am Ende der Palladia Lane, Peacock Estates; über das Tor springen, Garagentor öffnen",
-   "lage_en": "Garage of the southernmost villa at the end of Palladia Lane, Peacock Estates; jump the gate, open the garage door",
+   "lage_de": "Freistehende Garage bei Gil Reynold’s Residence auf der östlichen Landzunge von Peacock Estates, etwa in der Mitte; über das Tor springen, Garagentor öffnen",
+   "lage_en": "Detached garage by Gil Reynold’s Residence on the eastern peninsula of Peacock Estates, about halfway along; jump the gate, open the garage door",
    "hinweis_de": "Getunter Zorrusso mit kugelsicheren Reifen, Scheiben und Karosserie gehen aber kaputt. Du brauchst den Key Cloner (Kapitel 3), wegen des Advanced Trackers registrierst du ihn erst, wenn Randy die Zusatzleistung beim Pay ’n’ Spray freigeschaltet hat. Registrierung laut zwei Guides 87.400 $.",
    "hinweis_en": "Tuned Zorrusso with bulletproof tyres, but windows and body still break. You need the Key Cloner (chapter 3), and because of its Advanced Tracker you can only register it once Randy has unlocked that service at the Pay ’n’ Spray. Two guides put registration at $87,400.",
-   "x": 977,
-   "y": 1373,
+   "x": 987.4,
+   "y": 1369.1,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3,
    "wieder": "platz"
   },
@@ -24350,14 +24350,14 @@
    "name": "Hauners Ridgway im Bunker bei Big Pine",
    "name_en": "Hauners Ridgway in the bunker near Big Pine",
    "untergruppe": "panzer",
-   "lage_de": "IAA Black Site im Wald westlich von Big Pine, nordwestlich der Grassrivers: Halle unter der Luke im Waldboden",
-   "lage_en": "IAA black site in the forest west of Big Pine, north-west of the Grassrivers: hangar below the hatch in the forest floor",
+   "lage_de": "IAA Black Site im Wald westlich von Big Pine, nordwestlich der Grassrivers: Halle hinter dem großen Tor des kleinen Betonbaus, Zugang über die Luke im Waldboden gleich daneben",
+   "lage_en": "IAA black site in the forest west of Big Pine, north-west of the Grassrivers: hangar behind the large gate of the small concrete structure, reached through the hatch in the forest floor close by",
    "hinweis_de": "Alter Panzerwagen mit Kanone im Turm, den du ohne Fahndung bekommst. Er steht am Ende der Spur um Präsident Russos Bunker: Code 085355 am Baumstamm, unten den Strom einschalten und den roten Knopf drücken. Danach wartet immer wieder einer in der Halle; läufst du zu weit weg, verschwindet er. Laut einem Guide lassen dich die Soldaten der Mile Zero Air Station mit dem Ridgway durch die Tore.",
    "hinweis_en": "An old armoured car with a turret cannon that you get without a wanted level. It sits at the end of the trail around President Russo’s bunkers: code 085355 on the tree trunk, restore the power below and press the red button. After that one always waits in the hangar; walk too far away and it disappears. According to one guide the soldiers at Mile Zero Air Station let you through the gates in the Ridgway.",
-   "x": 538,
-   "y": 1267,
+   "x": 513.5,
+   "y": 1262.4,
    "county": "mariana",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3,
    "spoiler": true,
    "wieder": "welt"
@@ -24623,14 +24623,14 @@
    "nr": 8,
    "name": "Lombank, Bayside",
    "untergruppe": "klein",
-   "lage_de": "Bayside, nahe den Bayside Apartments an der Catalan Blvd (Wohnung von Jason und Lucia ab Kapitel 3)",
-   "lage_en": "Bayside, near the Bayside Apartments on Catalan Blvd (Jason and Lucia’s home from Chapter 3)",
-   "hinweis_de": "Kleine Bank mit der besten Beute der kleinen (15.000 bis 45.000 $). Laut Guides eine der nächsten Filialen zur Wohnung in Bayside; das genaue Haus ist nicht belegt.",
-   "hinweis_en": "Small bank with the best take among the small ones ($15,000 to $45,000). Guides say it is one of the closest branches to the Bayside apartment; the exact building is not documented.",
-   "x": 1049,
-   "y": 979,
+   "lage_de": "Nordrand von Bayside, abgerundete Ecke des Einkaufsblocks Vice City Shopping Plaza an der Kreuzung nahe dem Uferpark",
+   "lage_en": "Northern edge of Bayside, rounded corner of the Vice City Shopping Plaza block at the junction near the waterfront park",
+   "hinweis_de": "Beute 15.000 bis 45.000 $ in markierten Scheinen, Sicherheit laut Spielkarte mittel. Der Eingang liegt an der abgerundeten Gebäudeecke.",
+   "hinweis_en": "Take of $15,000 to $45,000 in marked bills; the in-game map lists medium security. The entrance is on the rounded corner of the building.",
+   "x": 1059.6,
+   "y": 932.5,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3
   },
   {
@@ -24877,14 +24877,14 @@
    "nr": 2,
    "name": "Payline Loans 247",
    "untergruppe": "vice-dale-county",
-   "lage_de": "Hamlet, Nordrand an der Hamlet Shopping Plaza beim Ortsschild „Welcome to Hamlet“, östlich der Hauptstraße und nördlich der kleinen Bucht",
-   "lage_en": "Hamlet, north edge at Hamlet Shopping Plaza by the “Welcome to Hamlet” sign, east of the main road and north of the small inlet",
-   "hinweis_de": "Beschrieben als „an der Straße zwischen Überführung und Kanal“, die Ortsinfo der App sagt „im Norden nahe dem Ortsschild“. Die Plaza mit dem Laden „Cash...“ passt zu beidem, ist aber nicht bestätigt.",
-   "hinweis_en": "Described as “on the road between the overpass and the canal”; the app’s place info says “in the north near the town sign”. The plaza with the “Cash...” shop fits both, but is not confirmed.",
+   "lage_de": "Hamlet Shopping Plaza am Nordrand von Hamlet beim Ortsschild „Welcome to Hamlet“, Ladenzeile am Parkplatz, zwischen Mio und Whiz",
+   "lage_en": "Hamlet Shopping Plaza on the north edge of Hamlet by the “Welcome to Hamlet” sign, storefront on the parking lot between Mio and Whiz",
+   "hinweis_de": "Der Eingang liegt auf der Westseite zum Parkplatz hin, drinnen steht eine Wache.",
+   "hinweis_en": "The entrance faces west onto the parking lot, and there is a guard inside.",
    "x": 867.6,
-   "y": 1433.1,
+   "y": 1428.3,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3
   },
   {
@@ -25533,12 +25533,12 @@
    "nr": 2,
    "name": "247 - Hamlet",
    "untergruppe": "247",
-   "lage_de": "Hamlet, an Emory Avenue und US-82",
-   "lage_en": "Hamlet, at Emory Avenue and US-82",
-   "x": 829.6,
-   "y": 1420.7,
+   "lage_de": "Ostrand von Hamlet jenseits der Nord-Süd-Autobahn, 247-Supermarkt gleich nördlich der Hamlet Shopping Plaza am Abzweig der Straße über den Kanal",
+   "lage_en": "Eastern edge of Hamlet across the north-south freeway, 247 supermarket just north of Hamlet Shopping Plaza at the turnoff for the road over the canal",
+   "x": 868.4,
+   "y": 1419,
    "county": "vicedale",
-   "genau": "nah",
+   "genau": "genau",
    "ab_kapitel": 2
   },
   {
@@ -25761,8 +25761,8 @@
    "untergruppe": "einzelladen",
    "lage_de": "Hamlet",
    "lage_en": "Hamlet",
-   "hinweis_de": "Nur der Ort ist belegt; Punkt auf dem Supermarkt aus den Kartendaten.",
-   "hinweis_en": "Only the town is documented; pin on the supermarket from the map data.",
+   "hinweis_de": "Vermutlich derselbe Laden wie Righto Cash & Carry: Die Überfall-Ansicht im Spiel zeigt in Hamlet sechs Läden, und dieser Name ist nicht dabei.",
+   "hinweis_en": "Probably the same store as Righto Cash & Carry: the in-game stick-up view shows six stores in Hamlet, and this name is not among them.",
    "x": 815.1,
    "y": 1438.9,
    "county": "vicedale",
@@ -26097,8 +26097,8 @@
    "untergruppe": "einzelladen",
    "lage_de": "Hamlet, großer Laden an einem Großhandel",
    "lage_en": "Hamlet, large store attached to a wholesaler",
-   "hinweis_de": "Im Wohnwagenhaus gleich westlich liegt die Frisur Ear Web Buzz Cut. Nur der Ort ist belegt; Punkt neben dem großen Supermarkt am Westrand.",
-   "hinweis_en": "The Ear Web Buzz Cut hairstyle is in the trailer house just west of it. Only the town is documented; pin next to the large supermarket on the west edge.",
+   "hinweis_de": "Im Wohnwagenhaus gleich westlich liegt die Frisur Ear Web Buzz Cut.",
+   "hinweis_en": "The Ear Web Buzz Cut hairstyle is in the trailer house just west of it.",
    "x": 814.1,
    "y": 1440.1,
    "county": "vicedale",
@@ -26337,10 +26337,10 @@
    "nr": 55,
    "name": "LTD Food Mart - Hamlet",
    "untergruppe": "ltd-food-mart",
-   "lage_de": "Süd-Hamlet, LTD-Tankstelle nahe der Polizeiwache",
-   "lage_en": "South Hamlet, LTD gas station near the police station",
-   "x": 833.9,
-   "y": 1463.5,
+   "lage_de": "Nordrand von Hamlet, LTD-Tankstelle gleich südlich der Schnellstraße an der Cicada Avenue, südöstlich vom Gefängnis",
+   "lage_en": "Northern edge of Hamlet, LTD gas station just south of the expressway on Cicada Avenue, southeast of the prison",
+   "x": 832.3,
+   "y": 1407.2,
    "county": "vicedale",
    "genau": "genau",
    "ab_kapitel": 2
@@ -26609,12 +26609,12 @@
    "nr": 74,
    "name": "Xero Food Mart - La Perle",
    "untergruppe": "xero-food-mart",
-   "lage_de": "Nord-La Perle, Xero-Tankstelle",
-   "lage_en": "North La Perle, Xero gas station",
-   "x": 1000,
-   "y": 945,
+   "lage_de": "Nordspitze von La Perle, Xero-Tankstelle mit Waschanlage gleich südwestlich vom großen Autobahnkreuz",
+   "lage_en": "Northern tip of La Perle, Xero gas station with car wash just southwest of the big freeway interchange",
+   "x": 1032,
+   "y": 899.2,
    "county": "vicedale",
-   "genau": "nah",
+   "genau": "genau",
    "ab_kapitel": 2
   },
   {
@@ -27806,8 +27806,8 @@
    "lage_en": "Container and storage yard on the western docks of Waxman Island, next to the island’s Pay ’n’ Spray",
    "hinweis_de": "Quarter Mile ES-9 (Pistole), Auto Purple Drank Emerus, Safe oben. Über den Zaun auf der Seite vom Pay ’n’ Spray, dort ohne Stacheldraht. Hier steht auch ein Auto von Randys Wunschliste.",
    "hinweis_en": "Quarter Mile ES-9 (pistol), Purple Drank Emerus car, safe upstairs. Climb the fence on the Pay ’n’ Spray side, it has no barbed wire. A car from Randy’s wish list is parked here too.",
-   "x": 1112.7,
-   "y": 1074.9,
+   "x": 1107,
+   "y": 1062,
    "county": "vicedale",
    "genau": "nah",
    "ab_kapitel": 3
@@ -28856,7 +28856,7 @@
    "lage_de": "Große Villa im Nordosten von Vespucci Island, Nordseite an der Garage",
    "lage_en": "Large villa in northeastern Vespucci Island, north side against the garage",
    "x": 1151,
-   "y": 952.7,
+   "y": 953,
    "county": "vicedale",
    "genau": "genau"
   },
@@ -28894,8 +28894,8 @@
    "untergruppe": "vicedale",
    "lage_de": "Villa auf der Nordseite von Starfish Island, Mast nahe der Garage",
    "lage_en": "Mansion on the north side of Starfish Island, pole near the garage",
-   "x": 1161.9,
-   "y": 1046.7,
+   "x": 1162,
+   "y": 1046,
    "county": "vicedale",
    "genau": "genau"
   },
@@ -29999,14 +29999,14 @@
    "nr": 1,
    "name": "Hit ’N Run VC Salton: Shoreline",
    "untergruppe": "rennen",
-   "lage_de": "Salton, Vice City (Start im Viertel, genaue Ecke nicht belegt)",
-   "lage_en": "Salton, Vice City (start inside the district, exact corner not documented)",
+   "lage_de": "Hof im Osten von Salton, gleich südlich der Brücke über den Vice City River, hinter dem Liquor Store und östlich der Hochbahn",
+   "lage_en": "Lot in eastern Salton, just south of the bridge over the Vice City River, behind the liquor store and east of the elevated rail line",
    "hinweis_de": "Straßenrennen der Serie Hit ’N Run VC. Nach der Hauptmission „Dealerempfehlung“ (Kapitel 3) kommt eine Nachricht, danach nimmst du in einer optionalen Nebenaufgabe an einem Straßenrennen teil; erst dann sind die Rennen offen.",
    "hinweis_en": "Street race of the Hit ’N Run VC series. After the main mission “Dealer’s Choice” (chapter 3) you get a message, then take part in a street race in the optional side task “Join a Street Race”; after that the races are open.",
-   "x": 917,
-   "y": 1096,
+   "x": 959.6,
+   "y": 1139,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3
   },
   {
@@ -30015,14 +30015,14 @@
    "nr": 2,
    "name": "Hit ’N Run VC Salton: Freeway Run",
    "untergruppe": "rennen",
-   "lage_de": "Salton, Vice City (Start im Viertel, genaue Ecke nicht belegt)",
-   "lage_en": "Salton, Vice City (start inside the district, exact corner not documented)",
+   "lage_de": "Hof im Osten von Salton, gleich südlich der Brücke über den Vice City River, hinter dem Liquor Store und östlich der Hochbahn",
+   "lage_en": "Lot in eastern Salton, just south of the bridge over the Vice City River, behind the liquor store and east of the elevated rail line",
    "hinweis_de": "Straßenrennen der Serie Hit ’N Run VC. Nach der Hauptmission „Dealerempfehlung“ (Kapitel 3) kommt eine Nachricht, danach nimmst du in einer optionalen Nebenaufgabe an einem Straßenrennen teil; erst dann sind die Rennen offen.",
    "hinweis_en": "Street race of the Hit ’N Run VC series. After the main mission “Dealer’s Choice” (chapter 3) you get a message, then take part in a street race in the optional side task “Join a Street Race”; after that the races are open.",
-   "x": 922.2,
-   "y": 1105,
+   "x": 961.9,
+   "y": 1138.9,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3
   },
   {
@@ -30031,14 +30031,14 @@
    "nr": 3,
    "name": "Hit ’N Run VC Salton: Airport Run",
    "untergruppe": "rennen",
-   "lage_de": "Salton, Vice City (Start im Viertel, genaue Ecke nicht belegt)",
-   "lage_en": "Salton, Vice City (start inside the district, exact corner not documented)",
+   "lage_de": "Hof im Osten von Salton, gleich südlich der Brücke über den Vice City River, hinter dem Liquor Store und östlich der Hochbahn",
+   "lage_en": "Lot in eastern Salton, just south of the bridge over the Vice City River, behind the liquor store and east of the elevated rail line",
    "hinweis_de": "Straßenrennen der Serie Hit ’N Run VC. Nach der Hauptmission „Dealerempfehlung“ (Kapitel 3) kommt eine Nachricht, danach nimmst du in einer optionalen Nebenaufgabe an einem Straßenrennen teil; erst dann sind die Rennen offen.",
    "hinweis_en": "Street race of the Hit ’N Run VC series. After the main mission “Dealer’s Choice” (chapter 3) you get a message, then take part in a street race in the optional side task “Join a Street Race”; after that the races are open.",
-   "x": 911.8,
-   "y": 1105,
+   "x": 958.8,
+   "y": 1141,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3
   },
   {
@@ -30047,14 +30047,14 @@
    "nr": 4,
    "name": "Hit ’N Run VC La Perle: Little Cuba Run",
    "untergruppe": "rennen",
-   "lage_de": "La Perle, Vice City (Zuordnung dieser zwei Rennen zu La Perle erschlossen)",
-   "lage_en": "La Perle, Vice City (assignment of these two races to La Perle is inferred)",
+   "lage_de": "Xero-Tankstelle im Norden von La Perle, auf dem runden Vorplatz gleich südwestlich vom großen Autobahnkreuz",
+   "lage_en": "Xero gas station in northern La Perle, on the round forecourt just southwest of the big freeway interchange",
    "hinweis_de": "Straßenrennen der Serie Hit ’N Run VC. Nach der Hauptmission „Dealerempfehlung“ (Kapitel 3) kommt eine Nachricht, danach nimmst du in einer optionalen Nebenaufgabe an einem Straßenrennen teil; erst dann sind die Rennen offen.",
    "hinweis_en": "Street race of the Hit ’N Run VC series. After the main mission “Dealer’s Choice” (chapter 3) you get a message, then take part in a street race in the optional side task “Join a Street Race”; after that the races are open.",
-   "x": 1009,
-   "y": 934,
+   "x": 1028.6,
+   "y": 897.3,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3
   },
   {
@@ -30063,14 +30063,14 @@
    "nr": 5,
    "name": "Hit ’N Run VC La Perle: Mural Tour",
    "untergruppe": "rennen",
-   "lage_de": "La Perle, Vice City (Zuordnung dieser zwei Rennen zu La Perle erschlossen)",
-   "lage_en": "La Perle, Vice City (assignment of these two races to La Perle is inferred)",
+   "lage_de": "Xero-Tankstelle im Norden von La Perle, auf dem runden Vorplatz gleich südwestlich vom großen Autobahnkreuz",
+   "lage_en": "Xero gas station in northern La Perle, on the round forecourt just southwest of the big freeway interchange",
    "hinweis_de": "Straßenrennen der Serie Hit ’N Run VC. Nach der Hauptmission „Dealerempfehlung“ (Kapitel 3) kommt eine Nachricht, danach nimmst du in einer optionalen Nebenaufgabe an einem Straßenrennen teil; erst dann sind die Rennen offen.",
    "hinweis_en": "Street race of the Hit ’N Run VC series. After the main mission “Dealer’s Choice” (chapter 3) you get a message, then take part in a street race in the optional side task “Join a Street Race”; after that the races are open.",
-   "x": 1009,
-   "y": 946,
+   "x": 1027.9,
+   "y": 899.4,
    "county": "vicedale",
-   "genau": "ungefaehr",
+   "genau": "genau",
    "ab_kapitel": 3
   },
   {
@@ -30283,7 +30283,7 @@
    "hinweis_de": "Zuerst die Einführung mit Beau an der Rennstrecke fahren, sie öffnet die Amateurserie „Keep It PG“ mit fünf Rennen; wer dort gewinnt, schaltet die übrigen Rennen frei.",
    "hinweis_en": "Do the introduction with Beau at the track first; it opens the five-race amateur series “Keep It PG”, and winning there unlocks the remaining races.",
    "x": 412.8,
-   "y": 864.3,
+   "y": 864.1,
    "county": "kelly",
    "genau": "nah"
   },
@@ -30727,14 +30727,14 @@
    "nr": 48,
    "name": "Gellhorn Dragway Trial",
    "untergruppe": "renn-challenges",
-   "lage_de": "Dragstrip an der Gellhorn International Raceway (Lage auf dem Gelände nicht belegt)",
-   "lage_en": "Dragstrip at Gellhorn International Raceway (position on the grounds not documented)",
+   "lage_de": "Nordende des Dragstrips an der Gellhorn International Raceway, nordwestlich des Rundkurses nahe der Bahnlinie",
+   "lage_en": "North end of the dragstrip at Gellhorn International Raceway, northwest of the circuit near the rail line",
    "hinweis_de": "Erst die Einführung mit Beau an der Rennstrecke fahren. Bronze, Silber, Gold; der Start zeigt sich ab etwa 100 m als blaues Symbol.",
    "hinweis_en": "Do the introduction with Beau at the track first. Bronze, silver, gold; the start shows as a blue icon within about 100 m.",
-   "x": 416,
-   "y": 880,
+   "x": 412.6,
+   "y": 812.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-rennen-049",
@@ -30770,14 +30770,14 @@
    "nr": 51,
    "name": "Hamlet BMX Stunt Run",
    "untergruppe": "renn-challenges",
-   "lage_de": "Norden von Hamlet, nordöstlich vom Boone Speedway",
-   "lage_en": "north Hamlet, northeast of Boone Speedway",
+   "lage_de": "Nordrand von Hamlet: Ostende des Dirtbike-Parks südlich der Autobahn, direkt an der Hauptstraße in den Ort",
+   "lage_en": "North edge of Hamlet: east end of the dirt bike park south of the freeway, right by the main road into town",
    "hinweis_de": "Stunt-Lauf mit dem BMX, Gold nur über die Punktzahl.",
    "hinweis_en": "BMX stunt run, gold depends on your score.",
-   "x": 812,
-   "y": 1416,
+   "x": 832.7,
+   "y": 1411.9,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-rennen-052",
@@ -32111,8 +32111,8 @@
    "lage_en": "Nehrling River in northern Mariana County, near Capri",
    "hinweis_de": "Kleiner Süßwasserköder, den hast du von Anfang an. Der Hotspot ist ein Suchgebiet, keine Garantie, der Fisch kommt auch anderswo vor. Zählt für die Herausforderung Pro Angler (alle 35 Arten).",
    "hinweis_en": "Small freshwater lure, which you have from the start. The hotspot is a search area, not a guarantee; the fish also turns up elsewhere. Counts for the Pro Angler challenge (all 35 species).",
-   "x": 464,
-   "y": 1140.7,
+   "x": 464.2,
+   "y": 1140.5,
    "county": "mariana",
    "genau": "ungefaehr",
    "ab_kapitel": 1
@@ -32283,13 +32283,13 @@
    "nr": 22,
    "name": "Leonida Gar",
    "untergruppe": "fisch-hotspots",
-   "lage_de": "Grassrivers westlich von Hamlet, am Pelican River",
-   "lage_en": "Grassrivers west of Hamlet, by the Pelican River",
+   "lage_de": "Emerald Springs, westlicher Flussarm an der Stelle, an der zwischen zwei Inseln ein Seitenarm nach Osten abzweigt; auch im See von Emerald Springs und am Westrand des Buckskin Swamp",
+   "lage_en": "Emerald Springs, western river arm where a side channel branches off east between two islands; also in the Emerald Springs lake and on the western edge of Buckskin Swamp",
    "hinweis_de": "Mittlerer Süßwasserköder (schaltet sich mit der Story frei). Der Hotspot ist ein Suchgebiet, keine Garantie, der Fisch kommt auch anderswo vor. Zählt für die Herausforderung Pro Angler (alle 35 Arten).",
    "hinweis_en": "Medium freshwater lure (unlocks with the story). The hotspot is a search area, not a guarantee; the fish also turns up elsewhere. Counts for the Pro Angler challenge (all 35 species).",
-   "x": 730,
-   "y": 1418,
-   "county": "mariana",
+   "x": 642,
+   "y": 858.5,
+   "county": "kelly",
    "genau": "ungefaehr",
    "ab_kapitel": 1
   },
@@ -32315,12 +32315,12 @@
    "nr": 24,
    "name": "Mahi-Mahi",
    "untergruppe": "fisch-hotspots",
-   "lage_de": "Südlich der Riquezas Keys, auch an den Riffen südwestlich von Goose Key",
-   "lage_en": "South of the Riquezas Keys, also on the reefs southwest of Goose Key",
+   "lage_de": "Offenes Wasser südlich der Riquezas Keys und westlich der Südspitze von Goose Key; auch in den Leonida Straits südlich und südöstlich von Key Lento und draußen im Gulf of Leonida südlich von Belpoint gesehen",
+   "lage_en": "Open water south of the Riquezas Keys and west of the southern tip of Goose Key; also seen in the Leonida Straits south and southeast of Key Lento and far out in the Gulf of Leonida south of Belpoint",
    "hinweis_de": "Großer Salzwasserköder (laut Guide ab Kapitel 3 im Laden). Der Hotspot ist ein Suchgebiet, keine Garantie, der Fisch kommt auch anderswo vor. Zählt für die Herausforderung Pro Angler (alle 35 Arten).",
    "hinweis_en": "Large saltwater lure (sold from chapter 3 according to a guide). The hotspot is a search area, not a guarantee; the fish also turns up elsewhere. Counts for the Pro Angler challenge (all 35 species).",
-   "x": 286,
-   "y": 1765,
+   "x": 253,
+   "y": 1816,
    "county": "mariana",
    "genau": "ungefaehr",
    "ab_kapitel": 1
@@ -34684,10 +34684,10 @@
    "untergruppe": "knife-flights",
    "lage_de": "Zwischen den zwei Türmen des Fitz-Gerald in Peacock Bay",
    "lage_en": "Between the two towers of the Fitz-Gerald in Peacock Bay",
-   "x": 971.4,
-   "y": 1309.8,
+   "x": 967.9,
+   "y": 1302.1,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-142",
@@ -34695,12 +34695,12 @@
    "nr": 142,
    "name": "Peacock Bay Luxury Condominiums East Knife Flight",
    "untergruppe": "knife-flights",
-   "lage_de": "Zwischen dem östlichen Turmpaar der Peacock Bay Luxury Condominiums",
-   "lage_en": "Between the eastern pair of Peacock Bay Luxury Condominiums towers",
-   "x": 962.4,
-   "y": 1309.8,
+   "lage_de": "Zwischen den zwei Türmen mit Landeplatz östlich der South Vice Avenue in Peacock Bay",
+   "lage_en": "Between the two towers with helipads east of South Vice Avenue in Peacock Bay",
+   "x": 978.4,
+   "y": 1301.8,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-143",
@@ -34801,10 +34801,10 @@
    "untergruppe": "knife-flights",
    "lage_de": "Zwischen den zwei Hobbs-Milford-Türmen über PJ Butlin Baron, Süden von Downtown",
    "lage_en": "Between the two Hobbs Milford towers above PJ Butlin Baron, southern Downtown",
-   "x": 992.2,
-   "y": 1186.9,
+   "x": 1029.3,
+   "y": 1142.8,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-151",
@@ -34996,10 +34996,10 @@
    "untergruppe": "knife-flights",
    "lage_de": "Zwischen dem Fitz-Gerald und dem nördlichen Turm der Peacock Bay Luxury Condominiums über der South Vice Ave",
    "lage_en": "Between the Fitz-Gerald and the northern Peacock Bay Luxury Condominiums tower above South Vice Ave",
-   "x": 965.4,
-   "y": 1303.1,
+   "x": 972.5,
+   "y": 1299.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-166",
@@ -35009,10 +35009,10 @@
    "untergruppe": "knife-flights",
    "lage_de": "Zwischen dem südlichen Fitz-Gerald-Turm und dem mittleren Gebäude der Peacock Bay Luxury Condominiums",
    "lage_en": "Between the southern Fitz-Gerald tower and the middle Peacock Bay Luxury Condominiums building",
-   "x": 964.8,
-   "y": 1317.8,
+   "x": 963.8,
+   "y": 1307.6,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-167",
@@ -35447,12 +35447,12 @@
    "nr": 196,
    "name": "Saltrock Bridge",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über das Meer zwischen Mile Zero Air Station und Abismo Key.",
-   "lage_en": "Bridge over the ocean between Mile Zero Air Station and Abismo Key.",
-   "x": 517.7,
-   "y": 1801,
+   "lage_de": "Alte, stillgelegte Brücke mit rostigen Fachwerkfeldern gleich südlich vom Permit Causeway, zwischen der Mile Zero Air Station und Abismo Key",
+   "lage_en": "Old abandoned bridge with rusty truss spans just south of the Permit Causeway, between Mile Zero Air Station and Abismo Key",
+   "x": 505,
+   "y": 1820.8,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-197",
@@ -35486,12 +35486,12 @@
    "nr": 199,
    "name": "Old Fort Road Bridge",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss zwischen Shoeless Keys und Pelican Valley, am Longneck Trl. Wahrscheinlich die Stelle, wo die Hauptstraße nach Key Lento den Wasserarm westlich der Shoeless Keys quert.",
-   "lage_en": "Bridge over a river between Shoeless Keys and Pelican Valley, on Longneck Trl. Probably where the main road to Key Lento crosses the channel west of the Shoeless Keys.",
-   "x": 851,
-   "y": 1549,
+   "lage_de": "Fachwerkbrücke der Old Fort Road zur Insel mit der Ringstraße, südwestlich vom Grassrivers Visitor Center",
+   "lage_en": "Old Fort Road truss bridge to the island with the loop road, southwest of the Grassrivers Visitor Center",
+   "x": 784,
+   "y": 1614.9,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-200",
@@ -35538,12 +35538,12 @@
    "nr": 203,
    "name": "Isla Maldia",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Peregrine Bay in Corsair Key: Nord- und Südteil von Corsair Key. Westseite von Corsair Key zur Peregrine Bay hin.",
-   "lage_en": "Bridge over Peregrine Bay in Corsair Key: north and south sides of Corsair Key. West side of Corsair Key facing Peregrine Bay.",
-   "x": 949.9,
-   "y": 1505.2,
+   "lage_de": "Brücke zwischen dem Nordende der langen Insel Corsair Key und der nächsten kleinen Sandinsel, östlich vom Tortoise Head Power Plant",
+   "lage_en": "Bridge between the northern tip of the long island of Corsair Key and the next small sandy island, east of the Tortoise Head Power Plant",
+   "x": 1005.6,
+   "y": 1486.3,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-204",
@@ -35551,12 +35551,12 @@
    "nr": 204,
    "name": "North Isla Maldia",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über das Meer in Corsair Key: Nord- und Südteil von Corsair Key. Nordende von Corsair Key, zum offenen Meer hin.",
-   "lage_en": "Bridge over the ocean in Corsair Key: north and south sides of Corsair Key. North end of Corsair Key, facing the open sea.",
-   "x": 1005.6,
-   "y": 1486.3,
+   "lage_de": "Lange Brücke zwischen der kleinen Sandinsel nördlich von Corsair Key und der nächsten Insel Richtung Catalan Key, nordöstlich vom Tortoise Head Power Plant",
+   "lage_en": "Long bridge between the small sandy island north of Corsair Key and the next island toward Catalan Key, northeast of the Tortoise Head Power Plant",
+   "x": 1030.7,
+   "y": 1424.8,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-205",
@@ -35569,7 +35569,7 @@
    "x": 745.3,
    "y": 1412.1,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-206",
@@ -35579,10 +35579,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Pelican River zwischen North Mariana County und South Vice-Dale.",
    "lage_en": "Bridge over Pelican River between North Mariana County and South Vice-Dale.",
-   "x": 772.3,
-   "y": 1339.8,
+   "x": 772.2,
+   "y": 1339.6,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-207",
@@ -35603,12 +35603,12 @@
    "nr": 208,
    "name": "Bluegrass North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Bluegrass und North Mariana County.",
-   "lage_en": "Bridge over a canal between Bluegrass and North Mariana County.",
-   "x": 720,
-   "y": 1269.5,
+   "lage_de": "Straßenbrücke über den Kanal am Westrand von Bluegrass, rund 230 m nordöstlich der Eisenbahnbrücke",
+   "lage_en": "Road bridge over the canal on the western edge of Bluegrass, about 230 m northeast of the railroad bridge",
+   "x": 776.3,
+   "y": 1292.1,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-209",
@@ -35629,12 +35629,12 @@
    "nr": 210,
    "name": "North Mariana County Railroad Southeast",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Bahnstrecke in North Mariana County: Ost- und Westseite der SW 3rd Ave.",
-   "lage_en": "Bridge over a railroad in North Mariana County: east and west sides of SW 3rd Ave.",
-   "x": 605.6,
-   "y": 1239.1,
+   "lage_de": "Straßenbrücke über die Bahnlinie südöstlich der großen Kreuzung nördlich der US-82, die östliche von zwei Brücken; südwestlich von Bluegrass",
+   "lage_en": "Road bridge over the railroad southeast of the big junction north of the US-82, the eastern one of two bridges; southwest of Bluegrass",
+   "x": 711.3,
+   "y": 1323.7,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-211",
@@ -35642,12 +35642,12 @@
    "nr": 211,
    "name": "North Mariana County Railroad Southwest",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Bahnstrecke in North Mariana County: Nord- und Südseite der Seabell Ave.",
-   "lage_en": "Bridge over a railroad in North Mariana County: north and south sides of Seabell Ave.",
-   "x": 610.5,
-   "y": 1229,
+   "lage_de": "Brücke der Seabell Ave über die Bahnlinie, gleich nördlich der US-82 und der Tankstelle beim Grassrivers-Infozentrum, die westliche von zwei Brücken",
+   "lage_en": "Seabell Ave bridge over the railroad, just north of the US-82 and the gas station by the Grassrivers information center, the western one of two bridges",
+   "x": 692.3,
+   "y": 1324.4,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-212",
@@ -35668,12 +35668,12 @@
    "nr": 213,
    "name": "East Big Pine",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Pelican River zwischen Watson Bay und Grassrivers.",
-   "lage_en": "Bridge over Pelican River between Watson Bay and Grassrivers.",
-   "x": 632.7,
-   "y": 1420.5,
+   "lage_de": "Straßenbrücke nördlich vom Paradise RV Park, an der Straße zur US-82, westlich vom Marshland Animal Park",
+   "lage_en": "Road bridge north of Paradise RV Park, on the road to the US-82, west of Marshland Animal Park",
+   "x": 693.4,
+   "y": 1381.8,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-214",
@@ -35681,12 +35681,12 @@
    "nr": 214,
    "name": "East Watson Bay",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Pelican River zwischen Watson Bay und Gullet Marsh.",
-   "lage_en": "Bridge over Pelican River between Watson Bay and Gullet Marsh.",
-   "x": 668.9,
-   "y": 1430.6,
+   "lage_de": "Straßenbrücke direkt am Südrand vom Paradise RV Park, gleich östlich der Einmündung der Straße von Norden",
+   "lage_en": "Road bridge right at the southern edge of Paradise RV Park, just east of where the road from the north joins",
+   "x": 692.4,
+   "y": 1419.6,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-215",
@@ -35694,12 +35694,12 @@
    "nr": 215,
    "name": "Watson Bay",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Pelican River zwischen Watson Bay und Paradise RV Park. Straßenbrücke südlich vom Paradise RV Park.",
-   "lage_en": "Bridge over Pelican River between Watson Bay and Paradise RV Park. Road bridge south of the Paradise RV Park.",
-   "x": 692.2,
-   "y": 1420.7,
+   "lage_de": "Straßenbrücke der Hauptstraße über den breiten Flussarm zwischen Watson Bay und dem Paradise RV Park, die westliche von zwei Brücken",
+   "lage_en": "Main road bridge over the wide river arm between Watson Bay and Paradise RV Park, the western one of two bridges",
+   "x": 668.9,
+   "y": 1429.4,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-216",
@@ -35707,12 +35707,12 @@
    "nr": 216,
    "name": "Gavin’s Creek East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Gavin’s Creek in Watson Bay: Nord- und Südseite der Buckeye Rd.",
-   "lage_en": "Bridge over Gavin’s Creek in Watson Bay: north and south sides of Buckeye Rd.",
-   "x": 612,
-   "y": 1440,
+   "lage_de": "Brücke der Buckeye Rd über den Gavin’s Creek am Ostrand von Watson Bay, gleich nördlich der Seabell Avenue bei der Royal Bay Marina",
+   "lage_en": "Buckeye Rd bridge over Gavin’s Creek on the eastern edge of Watson Bay, just north of Seabell Avenue by the Royal Bay Marina",
+   "x": 632.7,
+   "y": 1420.5,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-217",
@@ -35733,12 +35733,12 @@
    "nr": 218,
    "name": "Gavin’s Creek West",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Gavin’s Creek in Watson Bay: Nord- und Südteil von Watson Bay.",
-   "lage_en": "Bridge over Gavin’s Creek in Watson Bay: north and south sides of Watson Bay.",
-   "x": 607,
-   "y": 1426,
+   "lage_de": "Kleine Brücke über den Gavin’s Creek mitten in Watson Bay, zwischen dem Ortskern und der nördlichen Insel mit der Kingston Road",
+   "lage_en": "Small bridge over Gavin’s Creek in the middle of Watson Bay, between the town center and the northern island with Kingston Road",
+   "x": 581,
+   "y": 1395,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-219",
@@ -35772,12 +35772,12 @@
    "nr": 221,
    "name": "SND Station Footbridge",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über US-82 zwischen Grassrivers und North Mariana County, Fußgängerbrücke. Fußgängerbrücke über die US-82 beim Sahara Network Data Center (SND).",
-   "lage_en": "Bridge over US-82 between Grassrivers and North Mariana County, footbridge. Footbridge over US-82 near the Sahara Network Data Center (SND).",
-   "x": 641,
-   "y": 1300,
+   "lage_de": "Fußgängerbrücke über die US-82 am Bahnhof beim Sahara Network Data Center (SND)",
+   "lage_en": "Footbridge over the US-82 at the train station by the Sahara Network Data Center (SND)",
+   "x": 648,
+   "y": 1293.9,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-222",
@@ -35785,12 +35785,12 @@
    "nr": 222,
    "name": "Goliath Global Quarry",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über den Steinbruch in Breakwater Quarry: Gleise im Breakwater Quarry. Am Gelände von Goliath im Osten des Breakwater-Steinbruchs.",
-   "lage_en": "Bridge over the quarry in Breakwater Quarry: train tracks in Breakwater Quarry. At the Goliath site in the east of Breakwater Quarry.",
-   "x": 714,
-   "y": 1193,
+   "lage_de": "Eisenbahnbrücke über die Schotterpiste im Süden des Breakwater Quarry, südwestlich der großen Werksgebäude und rund 300 m nordöstlich vom SND Data Center",
+   "lage_en": "Railroad bridge over the dirt road in the south of Breakwater Quarry, southwest of the large plant buildings and about 300 m northeast of the SND Data Center",
+   "x": 683.7,
+   "y": 1262.9,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-223",
@@ -35798,12 +35798,12 @@
    "nr": 223,
    "name": "Caprice City Canal",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Breakwater Quarry und West Vice-Dale County.",
-   "lage_en": "Bridge over a canal between Breakwater Quarry and West Vice-Dale County.",
-   "x": 654,
-   "y": 1145,
+   "lage_de": "Straßenbrücke über den Caprice City Canal am Nordostrand des Breakwater Quarry, südwestlich vom Three Toe Lake, neben der langen Halle",
+   "lage_en": "Road bridge over the Caprice City Canal on the northeastern edge of Breakwater Quarry, southwest of Three Toe Lake, beside the long hall",
+   "x": 667.7,
+   "y": 1151.9,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-224",
@@ -35837,12 +35837,12 @@
    "nr": 226,
    "name": "Bobcat Key North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Bobcat Bight zwischen Bobcat Key und North Mariana County.",
-   "lage_en": "Bridge over Bobcat Bight between Bobcat Key and North Mariana County.",
-   "x": 534.5,
-   "y": 1276,
+   "lage_de": "Lange Straßenbrücke von der US-82 südlich von Capri hinüber zum Nordende von Bobcat Key, gleich südwestlich der Xero-Tankstelle",
+   "lage_en": "Long road bridge from the US-82 south of Capri across to the northern end of Bobcat Key, just southwest of the Xero gas station",
+   "x": 439.7,
+   "y": 1181.1,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-227",
@@ -35852,10 +35852,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Nehrling River zwischen Capri und North Mariana County, an der US-82. Dort, wo der Nehrling River südöstlich von Capri unter der US-82 durchläuft.",
    "lage_en": "Bridge over Nehrling River between Capri and North Mariana County, on US-82. Where the Nehrling River passes under US-82 southeast of Capri.",
-   "x": 450,
-   "y": 1141,
+   "x": 444,
+   "y": 1140.1,
    "county": "mariana",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-228",
@@ -35863,12 +35863,12 @@
    "nr": 228,
    "name": "Nehrling River Railroad",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Nehrling River zwischen Capri und North Mariana County, Bahnstrecke. Eisenbahnbrücke über den Nehrling River südöstlich von Capri.",
-   "lage_en": "Bridge over Nehrling River between Capri and North Mariana County, railroad. Railroad bridge over the Nehrling River southeast of Capri.",
-   "x": 457,
-   "y": 1141,
+   "lage_de": "Eisenbahnbrücke über den Nehrling River südöstlich von Capri, zwischen der Straßenbrücke im Osten und der US-82 im Westen, gleich südöstlich vom Capri City Jackals Stadium",
+   "lage_en": "Railroad bridge over the Nehrling River southeast of Capri, between the road bridge to the east and the US-82 to the west, just southeast of the Capri City Jackals Stadium",
+   "x": 454.6,
+   "y": 1136.8,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-229",
@@ -35876,12 +35876,12 @@
    "nr": 229,
    "name": "Nehrling River East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Nehrling River zwischen Capri und North Mariana County, an der Pigeon Plum Rd. Pigeon Plum Rd über den Nehrling River südöstlich von Capri.",
-   "lage_en": "Bridge over Nehrling River between Capri and North Mariana County, on Pigeon Plum Rd. Pigeon Plum Rd over the Nehrling River southeast of Capri.",
-   "x": 465.2,
-   "y": 1139.8,
+   "lage_de": "Brücke der Pigeon Plum Rd über den Nehrling River südöstlich von Capri, kurz vor dem See und südwestlich von Wyman’s World Auto Salvage Co.",
+   "lage_en": "Pigeon Plum Rd bridge over the Nehrling River southeast of Capri, just before the lake and southwest of Wyman’s World Auto Salvage Co.",
+   "x": 477.4,
+   "y": 1146,
    "county": "mariana",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-230",
@@ -35902,12 +35902,12 @@
    "nr": 231,
    "name": "Muspachee River East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Muspachee River zwischen Buckskin Swamp und West Vice-Dale County.",
-   "lage_en": "Bridge over Muspachee River between Buckskin Swamp and West Vice-Dale County.",
-   "x": 674.2,
-   "y": 1001,
+   "lage_de": "Brücke der Cargo Rd über den Muspachee River, gleich nördlich der Anschlussstelle an der I-404 und südöstlich vom Kowaachobee Hotel & Casino",
+   "lage_en": "Cargo Rd bridge over the Muspachee River, just north of the I-404 interchange and southeast of the Kowaachobee Hotel & Casino",
+   "x": 718.4,
+   "y": 1048,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-232",
@@ -35915,12 +35915,12 @@
    "nr": 232,
    "name": "Cargo Road",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Cargo Rd in West Vice-Dale County: Ost- und Westseite der I-404.",
-   "lage_en": "Bridge over Cargo Rd in West Vice-Dale County: east and west sides of I-404.",
-   "x": 652.6,
-   "y": 1094.1,
+   "lage_de": "Cargo Rd an der Anschlussstelle der I-404: Du fliegst auf der Straße unter der Autobahn durch, gleich südlich vom Muspachee River",
+   "lage_en": "Cargo Rd at the I-404 interchange: fly along the road under the freeway, just south of the Muspachee River",
+   "x": 717,
+   "y": 1063.2,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-233",
@@ -35928,12 +35928,12 @@
    "nr": 233,
    "name": "West Vice-Dale County Northeast",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Auffahrt der I-404 in West Vice-Dale County: Ost- und Westseite der I-404.",
-   "lage_en": "Bridge over an I-404 ramp in West Vice-Dale County: east and west sides of I-404.",
-   "x": 657.5,
-   "y": 1084,
+   "lage_de": "Schmale Rampe, die am Nordrand des Flughafens VCIA aus der Auffahrtsschleife unter der I-404 durchführt, rund 130 m westlich der breiteren Unterführung",
+   "lage_en": "Narrow ramp on the northern edge of VCIA airport that runs from the loop under the I-404, about 130 m west of the wider underpass",
+   "x": 782.2,
+   "y": 1075.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-234",
@@ -35941,12 +35941,12 @@
    "nr": 234,
    "name": "West Vice-Dale County South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Auffahrt der I-404 in West Vice-Dale County: Ost- und Westseite der I-404.",
-   "lage_en": "Bridge over an I-404 ramp in West Vice-Dale County: east and west sides of I-404.",
-   "x": 660.7,
-   "y": 1094.8,
+   "lage_de": "Unterführung am Nordrand des Flughafens VCIA: die schmale Rampenbrücke gleich südlich der Hauptfahrbahnen der I-404",
+   "lage_en": "Underpass on the northern edge of VCIA airport: the narrow ramp bridge just south of the main I-404 lanes",
+   "x": 794.8,
+   "y": 1080.9,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-235",
@@ -35993,12 +35993,12 @@
    "nr": 238,
    "name": "Balsero Overpass West",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Omega Pkwy zwischen Balsero und Buckskin Swamp, Rampe US-10 zur US-35.",
-   "lage_en": "Bridge over Omega Pkwy between Balsero and Buckskin Swamp, US-10 to US-35 ramp.",
-   "x": 771,
-   "y": 1014.3,
+   "lage_de": "Westliche der beiden Rampenbrücken über den Omega Pkwy am Westrand von Balsero, die erste, wenn du von Buckskin Swamp kommst",
+   "lage_en": "Western of the two ramp bridges over the Omega Pkwy on the western edge of Balsero, the first one coming from Buckskin Swamp",
+   "x": 779.5,
+   "y": 1012.7,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-239",
@@ -36006,12 +36006,12 @@
    "nr": 239,
    "name": "Balsero Overpass Central",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Omega Pkwy zwischen Balsero und Buckskin Swamp, Rampe US-10 zur US-35.",
-   "lage_en": "Bridge over Omega Pkwy between Balsero and Buckskin Swamp, US-10 to US-35 ramp.",
-   "x": 782,
-   "y": 1005,
+   "lage_de": "Östliche der beiden Rampenbrücken über den Omega Pkwy am Westrand von Balsero, zwischen der ebenen Einmündung und den Fahrbahnen der US-35",
+   "lage_en": "Eastern of the two ramp bridges over the Omega Pkwy on the western edge of Balsero, between the ground level junction and the lanes of US-35",
+   "x": 783.4,
+   "y": 1011.6,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-240",
@@ -36019,12 +36019,12 @@
    "nr": 240,
    "name": "Tisha-Wocka Flea Market West",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Omega Pkwy in Balsero: Nord- und Südseite der US-35 beim Flohmarkt. Westlich vom Tisha-Wocka Flea Market, wo der Omega Parkway unter der Fernstraße durchführt.",
-   "lage_en": "Bridge over Omega Pkwy in Balsero: north and south sides of US-35 by the flea market. West of the Tisha-Wocka Flea Market, where Omega Pkwy passes under the highway.",
-   "x": 797,
-   "y": 1021,
+   "lage_de": "Westliche der beiden Fahrbahnen der US-35 über dem Omega Pkwy, nordwestlich vom Tisha-Wocka Flea Market",
+   "lage_en": "Western of the two US-35 roadways over the Omega Pkwy, northwest of the Tisha-Wocka Flea Market",
+   "x": 791.6,
+   "y": 1010.9,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-241",
@@ -36032,12 +36032,12 @@
    "nr": 241,
    "name": "Tisha-Wocka Flea Market Central",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Omega Pkwy in Balsero: Nord- und Südseite der US-35 beim Flohmarkt. Westlich vom Tisha-Wocka Flea Market, wo der Omega Parkway unter der Fernstraße durchführt.",
-   "lage_en": "Bridge over Omega Pkwy in Balsero: north and south sides of US-35 by the flea market. West of the Tisha-Wocka Flea Market, where Omega Pkwy passes under the highway.",
-   "x": 801,
-   "y": 1024,
+   "lage_de": "Östliche der beiden Fahrbahnen der US-35 über dem Omega Pkwy, an der Nordwestecke vom Tisha-Wocka Flea Market",
+   "lage_en": "Eastern of the two US-35 roadways over the Omega Pkwy, at the northwest corner of the Tisha-Wocka Flea Market",
+   "x": 794.9,
+   "y": 1010.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-242",
@@ -36045,12 +36045,12 @@
    "nr": 242,
    "name": "Tisha-Wocka Flea Market East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Omega Pkwy in Balsero: Nord- und Südseite der US-35 beim Flohmarkt. Westlich vom Tisha-Wocka Flea Market, wo der Omega Parkway unter der Fernstraße durchführt.",
-   "lage_en": "Bridge over Omega Pkwy in Balsero: north and south sides of US-35 by the flea market. West of the Tisha-Wocka Flea Market, where Omega Pkwy passes under the highway.",
-   "x": 805,
-   "y": 1027,
+   "lage_de": "Rampenbrücke über den Omega Pkwy direkt an der Nordwestecke vom Tisha-Wocka Flea Market, gleich östlich der US-35",
+   "lage_en": "Ramp bridge over the Omega Pkwy right at the northwest corner of the Tisha-Wocka Flea Market, just east of US-35",
+   "x": 798.7,
+   "y": 1009.8,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-243",
@@ -36058,12 +36058,12 @@
    "nr": 243,
    "name": "Balsero Overpass North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über US-35 in Balsero: Rampe US-10 zur US-35.",
-   "lage_en": "Bridge over US-35 in Balsero: US-10 to US-35 ramp.",
-   "x": 801,
-   "y": 993,
+   "lage_de": "Breite Brücke der US-10 über die US-35 im Autobahnkreuz nordwestlich vom Tisha-Wocka Flea Market",
+   "lage_en": "Wide US-10 bridge over US-35 in the interchange northwest of the Tisha-Wocka Flea Market",
+   "x": 793.3,
+   "y": 993.9,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-244",
@@ -36071,12 +36071,12 @@
    "nr": 244,
    "name": "Leonida Auto World",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss in Balsero: Nord- und Südseite der SR-25.",
-   "lage_en": "Bridge over a river in Balsero: north and south sides of SR-25.",
-   "x": 860,
-   "y": 1022.6,
+   "lage_de": "Straßenbrücke der SR-25 über den schmalen Kanal zwischen dem Tisha-Wocka Flea Market und Balsero, gleich südlich von Randys Leonida Auto World",
+   "lage_en": "SR-25 road bridge over the narrow canal between the Tisha-Wocka Flea Market and Balsero, just south of Randy’s Leonida Auto World",
+   "x": 829.4,
+   "y": 1020.2,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-245",
@@ -36084,12 +36084,12 @@
    "nr": 245,
    "name": "Omega Parkway",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss in Balsero: Ost- und Westseite des Omega Pkwy.",
-   "lage_en": "Bridge over a river in Balsero: east and west sides of Omega Pkwy.",
-   "x": 857.9,
-   "y": 1006,
+   "lage_de": "Brücke des Omega Pkwy über den schmalen Kanal in Balsero, kurz bevor er in den S-17 Canal mündet",
+   "lage_en": "Omega Pkwy bridge over the narrow canal in Balsero, just before it meets the S-17 Canal",
+   "x": 843,
+   "y": 1004.4,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-246",
@@ -36123,12 +36123,12 @@
    "nr": 248,
    "name": "Leonida Canal Southeast",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal in Balsero: Nord- und Südseite der SR-25.",
-   "lage_en": "Bridge over a canal in Balsero: north and south sides of SR-25.",
-   "x": 865.8,
-   "y": 1005.8,
+   "lage_de": "Brücke der geraden Nord-Süd-Straße (SR-25) über den Leonida Canal, dort wo er nach Südosten abknickt, südwestlich vom Waffenladen Black Eagle",
+   "lage_en": "Bridge of the straight north to south road (SR-25) over the Leonida Canal where it bends southeast, southwest of the Black Eagle gun store",
+   "x": 817,
+   "y": 964.8,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-249",
@@ -36136,12 +36136,12 @@
    "nr": 249,
    "name": "Leonida Canal Southwest",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Balsero und Emerald Springs, an der Cargo Rd. Am Leonida-Kanal, der nördlich von Balsero von Nord nach Süd läuft.",
-   "lage_en": "Bridge over a canal between Balsero and Emerald Springs, on Cargo Rd. On the Leonida canal that runs north to south above Balsero.",
-   "x": 806,
-   "y": 945,
+   "lage_de": "Straßenbrücke der Cargo Rd über den Leonida Canal, gleich östlich der US-35 und südlich der großen Eisenbahnbrücke",
+   "lage_en": "Cargo Rd bridge over the Leonida Canal, just east of US-35 and south of the big railroad bridge",
+   "x": 812.9,
+   "y": 944.6,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-250",
@@ -36162,12 +36162,12 @@
    "nr": 251,
    "name": "RON Gas - Balsero",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal in Balsero: Nord- und Südseite der SR-25 bei der RON-Tankstelle.",
-   "lage_en": "Bridge over a canal in Balsero: north and south sides of SR-25 by the RON gas station.",
-   "x": 864.7,
-   "y": 1022.6,
+   "lage_de": "Straßenbrücke der SR-25 über den S-17 Canal am Nordrand von Balsero, südlich der RON-Waschanlage und gleich westlich der Eisenbahnbrücke",
+   "lage_en": "SR-25 road bridge over the S-17 Canal on the northern edge of Balsero, south of the RON car wash and just west of the railroad bridge",
+   "x": 892.7,
+   "y": 987.2,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-252",
@@ -36175,12 +36175,12 @@
    "nr": 252,
    "name": "Fleeca Field Stadium",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Fleeca Field und Balsero.",
-   "lage_en": "Bridge over a canal between Fleeca Field and Balsero.",
-   "x": 901,
-   "y": 1000.5,
+   "lage_de": "Zweibahnige Fernstraßenbrücke gleich westlich vom Fleeca Field, wo der Vice City River nach Süden vom S-17 Canal abzweigt",
+   "lage_en": "Dual carriageway bridge just west of Fleeca Field, where the Vice City River branches south from the S-17 Canal",
+   "x": 901.8,
+   "y": 993.6,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-253",
@@ -36203,10 +36203,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Kanal zwischen Salton und Little Cuba.",
    "lage_en": "Bridge over a canal between Salton and Little Cuba.",
-   "x": 951.6,
+   "x": 951.8,
    "y": 1090.4,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-255",
@@ -36216,10 +36216,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über einen Kanal zwischen Salton und Little Cuba, an der West Royale St.",
    "lage_en": "Bridge over a canal between Salton and Little Cuba, on West Royale St.",
-   "x": 969.2,
-   "y": 1125.7,
+   "x": 969.4,
+   "y": 1124.8,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-256",
@@ -36266,12 +36266,12 @@
    "nr": 259,
    "name": "Fuzzard Drain Canal",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal in Bluegrass: Nord- und Südteil von Bluegrass.",
-   "lage_en": "Bridge over a canal in Bluegrass: north and south sides of Bluegrass.",
-   "x": 822.5,
-   "y": 1292,
+   "lage_de": "Straßenbrücke über den Fuzzard Drain Canal in Bluegrass, direkt südlich der Eisenbahnbrücke über dieselbe Straße",
+   "lage_en": "Road bridge over the Fuzzard Drain Canal in Bluegrass, directly south of the railroad bridge over the same road",
+   "x": 811.4,
+   "y": 1307.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-260",
@@ -36279,12 +36279,12 @@
    "nr": 260,
    "name": "Pelican River",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Pelican River zwischen Hamlet und Grassrivers.",
-   "lage_en": "Bridge over Pelican River between Hamlet and Grassrivers.",
-   "x": 736,
-   "y": 1386.5,
+   "lage_de": "Zweibahnige Fernstraßenbrücke über den Pelican River, gleich westlich vom Klärwerk nordwestlich von Hamlet",
+   "lage_en": "Dual carriageway bridge over the Pelican River, just west of the sewage treatment plant northwest of Hamlet",
+   "x": 760.6,
+   "y": 1384.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-261",
@@ -36383,12 +36383,12 @@
    "nr": 268,
    "name": "Downtown Southwest",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Tequesta und Downtown.",
-   "lage_en": "Bridge over a canal between Tequesta and Downtown.",
-   "x": 1021,
-   "y": 1153,
+   "lage_de": "Straßenbrücke über den Vice City River zwischen Downtown und Tequesta, die erste östlich der Hochbahn",
+   "lage_en": "Road bridge over the Vice City River between Downtown and Tequesta, the first one east of the elevated rail line",
+   "x": 1018.6,
+   "y": 1166.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-269",
@@ -36422,12 +36422,12 @@
    "nr": 271,
    "name": "Catalan Key East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Catalan Bay zwischen Catalan Key und Gloriana Key.",
-   "lage_en": "Bridge over Catalan Bay between Catalan Key and Gloriana Key.",
-   "x": 1113.5,
-   "y": 1305.3,
+   "lage_de": "Klappbrücke zwischen Catalan Key und dem Nordteil von Gloriana Key, gleich nordöstlich vom Vice City Oceanarium",
+   "lage_en": "Drawbridge between Catalan Key and the northern part of Gloriana Key, just northeast of the Vice City Oceanarium",
+   "x": 1119,
+   "y": 1251.5,
    "county": "vicedale",
-   "genau": "nah"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-272",
@@ -36435,12 +36435,12 @@
    "nr": 272,
    "name": "Gloriana Key West",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über das Meer zwischen Gloriana Key und Catalan Key.",
-   "lage_en": "Bridge over the ocean between Gloriana Key and Catalan Key.",
-   "x": 1138.5,
-   "y": 1300,
+   "lage_de": "Autobahnbrücke zwischen Catalan Key und dem Südwestzipfel von Gloriana Key, südöstlich vom Vice City Oceanarium",
+   "lage_en": "Highway bridge between Catalan Key and the southwestern tip of Gloriana Key, southeast of the Vice City Oceanarium",
+   "x": 1111.6,
+   "y": 1303.7,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-273",
@@ -36448,12 +36448,12 @@
    "nr": 273,
    "name": "Catalan Key South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über das Meer zwischen Corsair Key und Catalan Key.",
-   "lage_en": "Bridge over the ocean between Corsair Key and Catalan Key.",
-   "x": 1029.6,
-   "y": 1427.8,
+   "lage_de": "Kurze Klappbrücke an der Südspitze von Catalan Key, hinüber zur schmalen Sandinsel Richtung Corsair Key",
+   "lage_en": "Short drawbridge at the southern tip of Catalan Key, across to the narrow sandy island toward Corsair Key",
+   "x": 1052.9,
+   "y": 1390.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-274",
@@ -36487,12 +36487,12 @@
    "nr": 276,
    "name": "Macalister Causeway",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Wasser zwischen Waxman Island und Downtown.",
-   "lage_en": "Bridge over water between Waxman Island and Downtown.",
-   "x": 1097,
-   "y": 1086.5,
+   "lage_de": "Breite Autobahnbrücke von Downtown hinüber nach Waxman Island, gleich östlich der Sahara Arena",
+   "lage_en": "Wide highway bridge from Downtown across to Waxman Island, just east of the Sahara Arena",
+   "x": 1092,
+   "y": 1042.2,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-277",
@@ -36552,12 +36552,12 @@
    "nr": 281,
    "name": "Oleander Boulevard",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss zwischen Washington Island und Oldby Island.",
-   "lage_en": "Bridge over a river between Washington Island and Oldby Island.",
-   "x": 1248,
-   "y": 897,
+   "lage_de": "Straßenbrücke des Oleander Blvd zwischen Washington Island und Oldby Island",
+   "lage_en": "Oleander Blvd road bridge between Washington Island and Oldby Island",
+   "x": 1256.4,
+   "y": 900,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-282",
@@ -36565,12 +36565,12 @@
    "nr": 282,
    "name": "Washington Beach Footbridge",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Washington Beach und Oldby Island, Fußgängerbrücke.",
-   "lage_en": "Bridge over a canal between Washington Beach and Oldby Island, footbridge.",
-   "x": 1275.5,
-   "y": 909.5,
+   "lage_de": "Geschwungener Fußgängersteg über den schmalen Kanal zwischen Washington Beach und Oldby Island, eine Brücke südlich der großen Querstraße, nahe Hotel Valetta",
+   "lage_en": "Curved footbridge over the narrow canal between Washington Beach and Oldby Island, one bridge south of the main cross street, near Hotel Valetta",
+   "x": 1275.6,
+   "y": 926.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-283",
@@ -36578,12 +36578,12 @@
    "nr": 283,
    "name": "Bonita Court Footbridge",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss zwischen Washington Island und Washington Beach, Fußgängerbrücke.",
-   "lage_en": "Bridge over a river between Washington Island and Washington Beach, footbridge.",
-   "x": 1270.5,
-   "y": 883.5,
+   "lage_de": "Fußgängersteg über den Kanal zwischen Washington Island und Washington Beach, am Wendekreis am Ostende der Insel",
+   "lage_en": "Footbridge over the canal between Washington Island and Washington Beach, at the turning circle on the island’s eastern end",
+   "x": 1270.2,
+   "y": 890.6,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-284",
@@ -36643,12 +36643,12 @@
    "nr": 288,
    "name": "Atlantic Avenue",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss zwischen Atlantic Island und Washington Beach.",
-   "lage_en": "Bridge over a river between Atlantic Island and Washington Beach.",
-   "x": 1256.5,
-   "y": 845.5,
+   "lage_de": "Lange zweibahnige Fernstraßenbrücke von Atlantic Island nach Washington Beach, nordöstlich der Golfinsel Leaf Links",
+   "lage_en": "Long dual carriageway bridge from Atlantic Island to Washington Beach, northeast of the golf island Leaf Links",
+   "x": 1206.5,
+   "y": 819.5,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "nah"
   },
   {
    "id": "f-stunts-289",
@@ -36656,12 +36656,12 @@
    "nr": 289,
    "name": "Flamingo Parkway South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über das Meer zwischen Flamingo Island und Washington Beach.",
-   "lage_en": "Bridge over the ocean between Flamingo Island and Washington Beach.",
-   "x": 1274,
-   "y": 828,
+   "lage_de": "Straßenbrücke von der Südspitze von Flamingo Island hinüber nach Washington Beach, die letzte vor dem offenen Meer",
+   "lage_en": "Road bridge from the southern tip of Flamingo Island across to Washington Beach, the last one before the open sea",
+   "x": 1217.8,
+   "y": 807.3,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-290",
@@ -36671,10 +36671,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über das Meer zwischen Flamingo Island und Vinewood Beach. Nördlichste Brücke der Inselkette Richtung Vinewood Beach.",
    "lage_en": "Bridge over the ocean between Flamingo Island and Vinewood Beach. Northernmost bridge of the island chain towards Vinewood Beach.",
-   "x": 1187.8,
-   "y": 767.1,
+   "x": 1187.2,
+   "y": 766,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-291",
@@ -36682,12 +36682,12 @@
    "nr": 291,
    "name": "Tidal Avenue",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Wasser zwischen Atlantic Island und Flamingo Island.",
-   "lage_en": "Bridge over water between Atlantic Island and Flamingo Island.",
-   "x": 1219.1,
-   "y": 809.1,
+   "lage_de": "Kurze Straßenbrücke zwischen Atlantic Island und Flamingo Island, westlich der langen Brücke nach Washington Beach",
+   "lage_en": "Short road bridge between Atlantic Island and Flamingo Island, west of the long bridge to Washington Beach",
+   "x": 1203.6,
+   "y": 804.8,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-292",
@@ -36721,12 +36721,12 @@
    "nr": 294,
    "name": "Catalan Boulevard",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Decor District und Belville.",
-   "lage_en": "Bridge over a canal between Decor District and Belville.",
-   "x": 1028,
-   "y": 831,
+   "lage_de": "Östlichste Brücke über den S-17 Canal, eine breite Klappbrücke zwischen Decor District und Belville kurz vor der offenen Bucht",
+   "lage_en": "Easternmost bridge over the S-17 Canal, a wide drawbridge between Decor District and Belville just before the open bay",
+   "x": 1087.6,
+   "y": 849,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-295",
@@ -36734,12 +36734,12 @@
    "nr": 295,
    "name": "Del Rio Boulevard",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen La Perle und Belville.",
-   "lage_en": "Bridge over a canal between La Perle and Belville.",
-   "x": 991.5,
-   "y": 864.5,
+   "lage_de": "Breite Straßenbrücke über den S-17 Canal zwischen Belville und La Perle, direkt nordwestlich neben der Autobahnbrücke",
+   "lage_en": "Wide road bridge over the S-17 Canal between Belville and La Perle, right next to the highway bridge on its northwest side",
+   "x": 1050.4,
+   "y": 857,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-296",
@@ -36747,12 +36747,12 @@
    "nr": 296,
    "name": "S-17 Canal Drawbridge Central",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen South Leonard County und La Perle. Am S-17 Canal zwischen La Perle und South Leonard County.",
-   "lage_en": "Bridge over a canal between South Leonard County and La Perle. On the S-17 Canal between La Perle and South Leonard County.",
-   "x": 979.5,
-   "y": 928.2,
+   "lage_de": "Klappbrücke über den S-17 Canal zwischen La Perle und South Leonard County, gleich südöstlich der Autobahn und die nächste südlich der großen Autobahnbrücke",
+   "lage_en": "Drawbridge over the S-17 Canal between La Perle and South Leonard County, just southeast of the highway and the next one south of the big highway bridge",
+   "x": 1000.5,
+   "y": 913.8,
    "county": "vicedale",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-297",
@@ -36773,12 +36773,12 @@
    "nr": 298,
    "name": "S-17 Canal Drawbridge North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Belville und La Perle. Am S-17 Canal zwischen La Perle und Belville.",
-   "lage_en": "Bridge over a canal between Belville and La Perle. On the S-17 Canal between La Perle and Belville.",
-   "x": 999,
-   "y": 895,
+   "lage_de": "Blaue Klappbrücke über den S-17 Canal zwischen Belville und La Perle, die nächste Brücke nördlich der großen Autobahnbrücke",
+   "lage_en": "Blue drawbridge over the S-17 Canal between Belville and La Perle, the next bridge north of the big freeway bridge",
+   "x": 1026.2,
+   "y": 871.7,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-299",
@@ -36786,12 +36786,12 @@
    "nr": 299,
    "name": "Belville Canal East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Belville und South Leonard County.",
-   "lage_en": "Bridge over a canal between Belville and South Leonard County.",
-   "x": 934,
-   "y": 831,
+   "lage_de": "Straßenbrücke an der östlichen Mündung des Belville Canal, gleich östlich der Eisenbahnbrücke und kurz vor dem S-17 Canal",
+   "lage_en": "Road bridge at the eastern mouth of the Belville Canal, just east of the railroad bridge and right before the S-17 Canal",
+   "x": 1012.4,
+   "y": 879.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-300",
@@ -36799,12 +36799,12 @@
    "nr": 300,
    "name": "Caledonia Boulevard",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen South Leonard County und Belville, am Caledonia Blvd.",
-   "lage_en": "Bridge over a canal between South Leonard County and Belville, on Caledonia Blvd.",
-   "x": 938,
-   "y": 834,
+   "lage_de": "Breite schräge Brücke des Caledonia Blvd über den Belville Canal am Südrand von Belville, gleich östlich des Betonbauwerks im Kanal",
+   "lage_en": "Wide diagonal bridge carrying Caledonia Blvd over the Belville Canal at the southern edge of Belville, just east of the concrete structure in the canal",
+   "x": 968.8,
+   "y": 862.3,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-301",
@@ -36812,12 +36812,12 @@
    "nr": 301,
    "name": "Belville Town Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Gleise in Belville: Nord- und Südseite der SR-120.",
-   "lage_en": "Bridge over train tracks in Belville: north and south sides of SR-120.",
-   "x": 969.6,
-   "y": 795.1,
+   "lage_de": "Überführung der Nord-Süd-Straße am Südostrand von Belville über die Bahnlinie, südöstlich des ovalen Rundwegs",
+   "lage_en": "Overpass carrying the north-south road over the railroad at the southeastern edge of Belville, southeast of the oval loop track",
+   "x": 1018.4,
+   "y": 851.6,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-302",
@@ -36825,12 +36825,12 @@
    "nr": 302,
    "name": "Belville East Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über CR 62 in Belville: Nord- und Südseite der I-97.",
-   "lage_en": "Bridge over CR 62 in Belville: north and south sides of I-97.",
-   "x": 974.5,
-   "y": 785,
+   "lage_de": "Autobahnkreuz östlich von Belville, wo die CR 62 unter den beiden Fahrbahnen der I-97 zum Wasser führt",
+   "lage_en": "Freeway interchange east of Belville, where CR 62 runs under both carriageways of I-97 toward the water",
+   "x": 1093.3,
+   "y": 813.2,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-303",
@@ -36851,12 +36851,12 @@
    "nr": 304,
    "name": "Belville North Railroad",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über US-70 in Belville: Nord- und Südseite der Gleise.",
-   "lage_en": "Bridge over US-70 in Belville: north and south sides of the tracks.",
-   "x": 968.1,
-   "y": 790,
+   "lage_de": "Eisenbahnbrücke über die US-70 nordöstlich von Belville, kurz westlich vom Parkplatz des Vice City Casino",
+   "lage_en": "Railroad bridge over US-70 northeast of Belville, just west of the Vice City Casino parking lot",
+   "x": 1058.6,
+   "y": 773.4,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-305",
@@ -36864,12 +36864,12 @@
    "nr": 305,
    "name": "Tybee Channel Mouth East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Belville und Waning Sands.",
-   "lage_en": "Bridge over a canal between Belville and Waning Sands.",
-   "x": 1038,
-   "y": 713.5,
+   "lage_de": "Straßenbrücke an der Mündung des Tybee Channel, gleich östlich neben der I-97, letzte Brücke vor der offenen Bucht",
+   "lage_en": "Road bridge at the mouth of the Tybee Channel, right next to I-97 on its east side, the last bridge before the open bay",
+   "x": 1114.7,
+   "y": 783,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-306",
@@ -36877,12 +36877,12 @@
    "nr": 306,
    "name": "Tybee Channel South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Belville und Waning Sands.",
-   "lage_en": "Bridge over a canal between Belville and Waning Sands.",
-   "x": 1042,
-   "y": 716.5,
+   "lage_de": "Autobahnbrücke der I-97 über den Tybee Channel, vorletzte Brücke vor der Bucht, hinter der Wohnsiedlung am Wasser",
+   "lage_en": "I-97 freeway bridge over the Tybee Channel, second to last bridge before the bay, past the waterfront houses",
+   "x": 1109.8,
+   "y": 777.3,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-307",
@@ -36890,12 +36890,12 @@
    "nr": 307,
    "name": "Evergreen Mall Bridge",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Evergreen Mall und Belville. Am Tybee Canal westlich der Evergreen Mall.",
-   "lage_en": "Bridge over a canal between Evergreen Mall and Belville. On the Tybee Canal west of Evergreen Mall.",
-   "x": 1039,
-   "y": 703,
+   "lage_de": "Straßenbrücke über den Tybee Channel südlich der Evergreen Mall, die nächste gleich südöstlich der Eisenbahnbrücke",
+   "lage_en": "Road bridge over the Tybee Channel south of the Evergreen Mall, the next one just southeast of the railroad bridge",
+   "x": 1075.9,
+   "y": 746.6,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-308",
@@ -36903,12 +36903,12 @@
    "nr": 308,
    "name": "Tybee Channel Railroad South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Belville und Waning Sands, Bahnstrecke.",
-   "lage_en": "Bridge over a canal between Belville and Waning Sands, railroad.",
-   "x": 1046,
-   "y": 719.5,
+   "lage_de": "Flache Eisenbahnbrücke über den Tybee Channel südlich der Evergreen Mall, gleich nordwestlich der nächsten Straßenbrücke",
+   "lage_en": "Low railroad bridge over the Tybee Channel south of the Evergreen Mall, just northwest of the next road bridge",
+   "x": 1069.6,
+   "y": 739.7,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-309",
@@ -36916,12 +36916,12 @@
    "nr": 309,
    "name": "West Mall Drive",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Evergreen Mall und Belville, beim Einkaufszentrum. Am Tybee Canal westlich der Evergreen Mall.",
-   "lage_en": "Bridge over a canal between Evergreen Mall and Belville, near the mall. On the Tybee Canal west of Evergreen Mall.",
-   "x": 1032,
-   "y": 694,
+   "lage_de": "Straßenbrücke des West Mall Drive über den Tybee Channel an der Südwestecke der Evergreen Mall",
+   "lage_en": "Bridge carrying West Mall Drive over the Tybee Channel at the southwest corner of the Evergreen Mall",
+   "x": 1047.2,
+   "y": 708.2,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-310",
@@ -36929,12 +36929,12 @@
    "nr": 310,
    "name": "Tybee Channel Central",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Belville und Waning Sands.",
-   "lage_en": "Bridge over a canal between Belville and Waning Sands.",
-   "x": 1050,
-   "y": 722.5,
+   "lage_de": "Straßenbrücke über den Tybee Channel nordwestlich der Evergreen Mall, gleich südöstlich der Schleuse und der kleinen Landebahn",
+   "lage_en": "Road bridge over the Tybee Channel northwest of the Evergreen Mall, just southeast of the lock and the small airstrip",
+   "x": 1026.6,
+   "y": 683.6,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-311",
@@ -36942,12 +36942,12 @@
    "nr": 311,
    "name": "Waning Sands Central",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über US-70 in Waning Sands: Nord- und Südseite der I-97.",
-   "lage_en": "Bridge over US-70 in Waning Sands: north and south sides of I-97.",
-   "x": 1087,
-   "y": 642,
+   "lage_de": "Unterführung der I-97 an der Südostecke der Evergreen Mall, auf Höhe der südlichen Brücke über den Leith River und der Xero-Tankstelle",
+   "lage_en": "I-97 underpass at the southeast corner of the Evergreen Mall, level with the southern bridge over the Leith River and the Xero gas station",
+   "x": 1109.4,
+   "y": 692.7,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-312",
@@ -36981,12 +36981,12 @@
    "nr": 314,
    "name": "Leith River North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Leith River zwischen Vinewood Beach und Waning Sands. Am Nordende des Leith River.",
-   "lage_en": "Bridge over Leith River between Vinewood Beach and Waning Sands. At the north end of the Leith River.",
+   "lage_de": "Nördlichste Brücke über den Leith River am Nordrand von Waning Sands, zwischen dem Strand im Westen und Vinewood Beach",
+   "lage_en": "Northernmost bridge over the Leith River at the northern edge of Waning Sands, between the beach to the west and Vinewood Beach",
    "x": 1097,
-   "y": 579.3,
+   "y": 578.4,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-315",
@@ -37007,12 +37007,12 @@
    "nr": 316,
    "name": "Waning Sands Railroad",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Flamingo Pkwy in Waning Sands: Nord- und Südseite der Bahnstrecke.",
-   "lage_en": "Bridge over Flamingo Pkwy in Waning Sands: north and south sides of the railroad.",
-   "x": 1105.7,
-   "y": 640.8,
+   "lage_de": "Bahnbrücke auf Stahlstützen über den Flamingo Pkwy am Nordrand von Waning Sands, gleich westlich der Unterführung der I-97 an der Rennstrecke",
+   "lage_en": "Railroad bridge on steel supports over Flamingo Pkwy at the northern edge of Waning Sands, just west of the I-97 underpass by the racetrack",
+   "x": 1070.5,
+   "y": 577.3,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-317",
@@ -37020,12 +37020,12 @@
    "nr": 317,
    "name": "Richard Barebone Overpass West",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Pitcher Rd in Richard Barebone State Park: Nord- und Südseite der I-97.",
-   "lage_en": "Bridge over Pitcher Rd in Richard Barebone State Park: north and south sides of I-97.",
-   "x": 1075.6,
-   "y": 542.1,
+   "lage_de": "Anschlussstelle Pitcher Rd südwestlich vom Richard Barebone State Park, Brücke der südwestlichen Fahrbahn der Autobahn",
+   "lage_en": "Pitcher Rd interchange southwest of Richard Barebone State Park, bridge of the freeway’s southwestern carriageway",
+   "x": 1044.1,
+   "y": 514.8,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-318",
@@ -37033,12 +37033,12 @@
    "nr": 318,
    "name": "Richard Barebone Overpass East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Pitcher Rd in Richard Barebone State Park: Nord- und Südseite der I-97.",
-   "lage_en": "Bridge over Pitcher Rd in Richard Barebone State Park: north and south sides of I-97.",
-   "x": 1080.5,
-   "y": 532,
+   "lage_de": "Anschlussstelle Pitcher Rd südwestlich vom Richard Barebone State Park, Brücke der nordöstlichen Fahrbahn der Autobahn neben der Auffahrtsschleife",
+   "lage_en": "Pitcher Rd interchange southwest of Richard Barebone State Park, bridge of the freeway’s northeastern carriageway next to the ramp loop",
+   "x": 1046.6,
+   "y": 512.2,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-319",
@@ -37046,12 +37046,12 @@
    "nr": 319,
    "name": "North Leonard County Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über US-628 zwischen North Leonard County und Waning Sands, an der I-297.",
-   "lage_en": "Bridge over US-628 between North Leonard County and Waning Sands, on I-297.",
-   "x": 991.5,
-   "y": 560.5,
+   "lage_de": "Überführung der I-297 über die US-628 am Südrand von Millport, gleich nördlich vom Golfplatz und südlich der Tankstellen",
+   "lage_en": "I-297 overpass over US-628 at the southern edge of Millport, just north of the golf course and south of the gas stations",
+   "x": 953.7,
+   "y": 465.7,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-320",
@@ -37059,12 +37059,12 @@
    "nr": 320,
    "name": "North Leonard County Railway",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Gleise in North Leonard County: Ost- und Westseite der I-297.",
-   "lage_en": "Bridge over train tracks in North Leonard County: east and west sides of I-297.",
-   "x": 876.6,
-   "y": 489.1,
+   "lage_de": "Autobahnbogen der I-297 westlich von Millport, wo die Bahnlinie unter beiden Fahrbahnen hindurchführt, gleich nördlich der Felder",
+   "lage_en": "Curve of I-297 west of Millport where the railroad passes under both carriageways, just north of the fields",
+   "x": 917.7,
+   "y": 470.1,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-321",
@@ -37072,12 +37072,12 @@
    "nr": 321,
    "name": "Tybee Channel North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Belville und Waning Sands.",
-   "lage_en": "Bridge over a canal between Belville and Waning Sands.",
-   "x": 1054,
-   "y": 725.5,
+   "lage_de": "Straßenbrücke am Beginn des Tybee Channel am Ostufer des Lake Leonida, gleich hinter der Schleuse",
+   "lage_en": "Road bridge at the start of the Tybee Channel on the eastern shore of Lake Leonida, right behind the lock",
+   "x": 966,
+   "y": 625.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-322",
@@ -37085,12 +37085,12 @@
    "nr": 322,
    "name": "Tybee Channel Railroad North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Belville und Waning Sands, Bahnstrecke.",
-   "lage_en": "Bridge over a canal between Belville and Waning Sands, railroad.",
-   "x": 1058,
-   "y": 728.5,
+   "lage_de": "Eisenbahnbrücke am Beginn des Tybee Channel am Ostufer des Lake Leonida, gleich östlich neben der Straßenbrücke",
+   "lage_en": "Railroad bridge at the start of the Tybee Channel on the eastern shore of Lake Leonida, right next to the road bridge on its east side",
+   "x": 969.7,
+   "y": 625.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-323",
@@ -37098,12 +37098,12 @@
    "nr": 323,
    "name": "Belville Canal North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Belville und Ambrosia, an der SR-27. Am Belville Canal östlich von Ambrosia.",
-   "lage_en": "Bridge over a canal between Belville and Ambrosia, on SR-27. On the Belville Canal east of Ambrosia.",
-   "x": 874,
-   "y": 752,
+   "lage_de": "Straßenbrücke der SR-27 über den Belville Canal östlich von Ambrosia, knapp 100 m nördlich der Fachwerkbrücke der Bahn beim Midway Motel",
+   "lage_en": "SR-27 road bridge over the Belville Canal east of Ambrosia, just under 100 m north of the railroad truss bridge by the Midway Motel",
+   "x": 873.8,
+   "y": 706.3,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-324",
@@ -37124,12 +37124,12 @@
    "nr": 325,
    "name": "Belville Canal South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen Belville und Ambrosia, an der US-70. Am Belville Canal, wo die US-70 ihn quert.",
-   "lage_en": "Bridge over a canal between Belville and Ambrosia, on US-70. On the Belville Canal where US-70 crosses it.",
-   "x": 875,
-   "y": 810,
+   "lage_de": "Straßenbrücke der US-70 über den Belville Canal am Westrand von Belville, rund 150 m nördlich der Schnellstraßenbrücke",
+   "lage_en": "US-70 road bridge over the Belville Canal at the western edge of Belville, about 150 m north of the highway bridge",
+   "x": 876,
+   "y": 798.8,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-326",
@@ -37150,12 +37150,12 @@
    "nr": 327,
    "name": "Ambrosia East Railroad South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über CR 62 in South Leonard County: Nord- und Südseite der Gleise.",
-   "lage_en": "Bridge over CR 62 in South Leonard County: north and south sides of the tracks.",
-   "x": 889.6,
-   "y": 875.1,
+   "lage_de": "Rostige Eisenbahnbrücke über die CR 62 südöstlich von Ambrosia, gleich östlich vom Leonida Canal",
+   "lage_en": "Rusty railroad bridge over CR 62 southeast of Ambrosia, just east of the Leonida Canal",
+   "x": 826.2,
+   "y": 813.5,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-328",
@@ -37163,12 +37163,12 @@
    "nr": 328,
    "name": "South Leonard County Railroad North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Straße in South Leonard County: Nord- und Südseite der Gleise.",
-   "lage_en": "Bridge over a road in South Leonard County: north and south sides of the tracks.",
-   "x": 894.5,
-   "y": 865,
+   "lage_de": "Bahnbrücke über die Ost-West-Straße gleich östlich des Leonida Canal, südwestlich vom Werk der Waste Transfer Services",
+   "lage_en": "Railroad bridge over the east-west road just east of the Leonida Canal, southwest of the Waste Transfer Services plant",
+   "x": 826.2,
+   "y": 867.3,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-329",
@@ -37176,12 +37176,12 @@
    "nr": 329,
    "name": "South Leonard County Railroad South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über SR-25 in South Leonard County: Nord- und Südseite der Gleise.",
-   "lage_en": "Bridge over SR-25 in South Leonard County: north and south sides of the tracks.",
-   "x": 897.7,
-   "y": 875.8,
+   "lage_de": "Bahnbrücke über die SR-25 östlich des Leonida Canal, gleich nordöstlich der Straßengabel, an der die Gleise nach Südosten abbiegen",
+   "lage_en": "Railroad bridge over SR-25 east of the Leonida Canal, just northeast of the road fork where the tracks curve off to the southeast",
+   "x": 826.6,
+   "y": 895.8,
    "county": "leonard",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-330",
@@ -37189,12 +37189,12 @@
    "nr": 330,
    "name": "North Leonard County Overpass North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Straße zwischen North Kelly County und North Leonard County, an der I-297.",
-   "lage_en": "Bridge over a road between North Kelly County and North Leonard County, on I-297.",
-   "x": 805.8,
-   "y": 516.4,
+   "lage_de": "Hohe Brücke der I-297 über den Feldweg am Westufer des Kalaga River, gleich östlich der Tunneleinfahrten am Autobahnkreuz nördlich vom Lake Leonida",
+   "lage_en": "Tall I-297 bridge over the dirt track on the west bank of the Kalaga River, just east of the tunnel entrances at the interchange north of Lake Leonida",
+   "x": 812.6,
+   "y": 516.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-331",
@@ -37204,10 +37204,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Kalaga River zwischen North Kelly County und North Leonard County, am Tallaloko Lake Rd.",
    "lage_en": "Bridge over Kalaga River between North Kelly County and North Leonard County, on Tallaloko Lake Rd.",
-   "x": 817.2,
+   "x": 817.3,
    "y": 522.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-332",
@@ -37241,12 +37241,12 @@
    "nr": 334,
    "name": "North Kelly County Overpass East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über SR-27 in North Kelly County: Nord- und Südseite der US-35.",
-   "lage_en": "Bridge over SR-27 in North Kelly County: north and south sides of US-35.",
-   "x": 711.6,
-   "y": 547.1,
+   "lage_de": "US-35 an der Anschlussstelle mit der SR-27 am Nordwestufer des Lake Leonida: Du fliegst auf der SR-27 unter der Schnellstraße durch, direkt neben der Auffahrtsschleife",
+   "lage_en": "US-35 at the SR-27 interchange on the northwestern shore of Lake Leonida: fly along the SR-27 under the highway, right beside the loop ramp",
+   "x": 817,
+   "y": 568.4,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-335",
@@ -37267,12 +37267,12 @@
    "nr": 336,
    "name": "North Frogswater Railroad",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Bergland in Frogswater: Bahnstrecke im Norden von Frogswater.",
-   "lage_en": "Bridge over mountains in Frogswater: railroad in northern Frogswater.",
-   "x": 633.6,
-   "y": 683.1,
+   "lage_de": "Lange Eisenbahnbrücke auf Stelzen über die Wiese östlich vom Thrillbilly Mud Club, gleich südlich der Stelle, an der sich der Saputka River zu einem See weitet",
+   "lage_en": "Long railroad trestle over the meadow east of the Thrillbilly Mud Club, just south of where the Saputka River widens into a lake",
+   "x": 743,
+   "y": 596,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-337",
@@ -37293,12 +37293,12 @@
    "nr": 338,
    "name": "North Kelly County Overpass West",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über I-297 in North Kelly County: Moonstone Hwy zur I-297.",
-   "lage_en": "Bridge over I-297 in North Kelly County: Moonstone Hwy to I-297.",
-   "x": 716.5,
-   "y": 537,
+   "lage_de": "Brücke der Auffahrt über beide Fahrbahnen der I-297 an der Anschlussstelle Moonstone Hwy, nordöstlich vom Flugplatz von Avery Allen & Co.",
+   "lage_en": "Ramp bridge over both carriageways of the I-297 at the Moonstone Hwy interchange, northeast of the Avery Allen & Co. airfield",
+   "x": 687.5,
+   "y": 497,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-339",
@@ -37306,12 +37306,12 @@
    "nr": 339,
    "name": "Allied Crystal Pipeline",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal in Ambrosia: Ost- und Westseite der SR-27.",
-   "lage_en": "Bridge over a canal in Ambrosia: east and west sides of SR-27.",
-   "x": 809.6,
-   "y": 712.1,
+   "lage_de": "Straßenbrücke der SR-27 über den Kanal am Ostrand von Ambrosia, zwischen der US-35 und dem Captain o’Malley Marina, kurz vor der Mündung in den Lake Leonida",
+   "lage_en": "SR-27 road bridge over the canal on the eastern edge of Ambrosia, between the US-35 and the Captain o’Malley Marina, just before it meets Lake Leonida",
+   "x": 844.5,
+   "y": 702.3,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-340",
@@ -37358,12 +37358,12 @@
    "nr": 343,
    "name": "Leonida Canal North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal in Ambrosia: an der US-70.",
-   "lage_en": "Bridge over a canal in Ambrosia: on US-70.",
-   "x": 817.7,
-   "y": 712.8,
+   "lage_de": "Straßenbrücke der US-70 über den Kanal am Südrand von Ambrosia, direkt nördlich vom Zusammenfluss mit dem Kelly River und südlich der Schleuse",
+   "lage_en": "US-70 road bridge over the canal on the southern edge of Ambrosia, right north of where it meets the Kelly River and south of the lock",
+   "x": 812.8,
+   "y": 794.4,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-344",
@@ -37371,12 +37371,12 @@
    "nr": 344,
    "name": "Leonida Canal",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen South Leonard County und Emerald Springs, an der CR 62. Am Leonida-Kanal westlich von South Leonard County.",
-   "lage_en": "Bridge over a canal between South Leonard County and Emerald Springs, on CR 62. On the Leonida canal west of South Leonard County.",
-   "x": 812,
-   "y": 850,
+   "lage_de": "Brücke der CR 62 über den Leonida Canal gleich östlich der großen Kreuzung mit der US-35, südlich von Ambrosia und westlich von Waste Transfer Services",
+   "lage_en": "CR 62 bridge over the Leonida Canal just east of the big junction with the US-35, south of Ambrosia and west of Waste Transfer Services",
+   "x": 812.5,
+   "y": 814,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-345",
@@ -37384,12 +37384,12 @@
    "nr": 345,
    "name": "Leonida Canal South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Kanal zwischen South Leonard County und Emerald Springs. Am Leonida-Kanal westlich von South Leonard County.",
-   "lage_en": "Bridge over a canal between South Leonard County and Emerald Springs. On the Leonida canal west of South Leonard County.",
-   "x": 810,
-   "y": 866,
+   "lage_de": "Kleine Straßenbrücke über den Leonida Canal gleich östlich der US-35, gut 500 m südlich der CR 62 und südwestlich von Waste Transfer Services",
+   "lage_en": "Small road bridge over the Leonida Canal just east of the US-35, a good 500 m south of the CR 62 and southwest of Waste Transfer Services",
+   "x": 812.5,
+   "y": 867.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-346",
@@ -37410,12 +37410,12 @@
    "nr": 347,
    "name": "Buckskin Swamp Southeast",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss in Buckskin Swamp: Nord- und Südseite der Cargo Rd.",
-   "lage_en": "Bridge over a river in Buckskin Swamp: north and south sides of Cargo Rd.",
-   "x": 691.6,
-   "y": 960.1,
+   "lage_de": "Brücke der Cargo Rd über den Abfluss am Südostrand des Buckskin Swamp, gleich nördlich der Schnellstraße und nordöstlich vom Crossroads Inn",
+   "lage_en": "Cargo Rd bridge over the outflow on the southeastern edge of Buckskin Swamp, just north of the highway and northeast of the Crossroads Inn",
+   "x": 757,
+   "y": 1001.6,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-348",
@@ -37423,12 +37423,12 @@
    "nr": 348,
    "name": "Buckskin Swamp Southwest",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss zwischen South Kelly County und Buckskin Swamp, am Omega Pkwy.",
-   "lage_en": "Bridge over a river between South Kelly County and Buckskin Swamp, on Omega Pkwy.",
-   "x": 628.5,
-   "y": 991,
+   "lage_de": "Brücke des Omega Pkwy über den Abfluss am Südwestrand des Buckskin Swamp, südöstlich der Kreuzung am Hog House",
+   "lage_en": "Omega Pkwy bridge over the outflow on the southwestern edge of Buckskin Swamp, southeast of the junction by the Hog House",
+   "x": 601.3,
+   "y": 1002.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-349",
@@ -37436,12 +37436,12 @@
    "nr": 349,
    "name": "Buckskin Swamp Channels",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Emerald River zwischen Emerald Springs und Buckskin Swamp, am Emerald Springs Dr.",
-   "lage_en": "Bridge over Emerald River between Emerald Springs and Buckskin Swamp, on Emerald Springs Dr.",
-   "x": 650,
-   "y": 896.3,
+   "lage_de": "Brücke des Emerald Springs Dr über den Emerald River, dort wo der Fluss in den Buckskin Swamp übergeht, rund 600 m östlich vom Leonida State Prison",
+   "lage_en": "Emerald Springs Dr bridge over the Emerald River where the river runs into Buckskin Swamp, about 600 m east of Leonida State Prison",
+   "x": 641.3,
+   "y": 922.3,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-350",
@@ -37464,10 +37464,10 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Kelly River zwischen Frogswater und Emerald Springs, an der SR-32.",
    "lage_en": "Bridge over Kelly River between Frogswater and Emerald Springs, on SR-32.",
-   "x": 635,
-   "y": 721.3,
+   "x": 634.5,
+   "y": 721,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-352",
@@ -37475,12 +37475,12 @@
    "nr": 352,
    "name": "Graffiti Bridge",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Kelly River zwischen Gellhorn und Frogswater.",
-   "lage_en": "Bridge over Kelly River between Gellhorn and Frogswater.",
-   "x": 567,
-   "y": 790,
+   "lage_de": "Dunkle Fachwerkbrücke über den Kelly River südwestlich von Frogswater, an der schrägen Straße, die vom Starlet Motel nach Nordosten führt",
+   "lage_en": "Dark truss bridge over the Kelly River southwest of Frogswater, on the diagonal road heading northeast from the Starlet Motel",
+   "x": 579.5,
+   "y": 695.6,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-353",
@@ -37488,12 +37488,12 @@
    "nr": 353,
    "name": "Kelly River North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Kelly River zwischen Gellhorn und Frogswater, an der SR-32.",
-   "lage_en": "Bridge over Kelly River between Gellhorn and Frogswater, on SR-32.",
-   "x": 571,
-   "y": 793,
+   "lage_de": "Straßenbrücke der SR-32 über den Kelly River westlich von Frogswater, rund 270 m südlich der Eisenbahnbrücke an der Flussgabelung",
+   "lage_en": "SR-32 road bridge over the Kelly River west of Frogswater, about 270 m south of the railroad bridge at the river fork",
+   "x": 561.2,
+   "y": 657.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-354",
@@ -37504,9 +37504,9 @@
    "lage_de": "Brücke über Saputka River zwischen Frogswater und Gellhorn, Bahnstrecke. Eisenbahnbrücke über den Saputka River.",
    "lage_en": "Bridge over Saputka River between Frogswater and Gellhorn, railroad. Railroad bridge over the Saputka River.",
    "x": 551.5,
-   "y": 632,
+   "y": 632.4,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-355",
@@ -37514,12 +37514,12 @@
    "nr": 355,
    "name": "Saputka River East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Saputka River zwischen Port Gellhorn und Manifest Canyon, an der US-70.",
-   "lage_en": "Bridge over Saputka River between Port Gellhorn and Manifest Canyon, on US-70.",
-   "x": 495.4,
-   "y": 598.5,
+   "lage_de": "Straßenbrücke über den Saputka River zwischen Frogswater und Manifest Canyon, gleich nördlich von Bahnlinie und Straßengabel, rund 300 m östlich der Eisenbahnbrücke über den Seitenarm",
+   "lage_en": "Road bridge over the Saputka River between Frogswater and Manifest Canyon, just north of the railroad and the road fork, about 300 m east of the railroad bridge over the side arm",
+   "x": 581.8,
+   "y": 631.6,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-356",
@@ -37553,12 +37553,12 @@
    "nr": 358,
    "name": "Saputka River",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Saputka River zwischen Port Gellhorn und Manifest Canyon, am Moonstone Hwy. Nordrand von Port Gellhorn, wo die Hauptstraße den Saputka River quert.",
-   "lage_en": "Bridge over Saputka River between Port Gellhorn and Manifest Canyon, on Moonstone Hwy. North edge of Port Gellhorn, where the main road crosses the Saputka River.",
-   "x": 473.6,
+   "lage_de": "Betonbrücke der schrägen Schnellstraße über den Saputka River am Nordostrand von Port Gellhorn, gut 200 m östlich der Fachwerkbrücke",
+   "lage_en": "Concrete bridge carrying the diagonal highway over the Saputka River on the northeastern edge of Port Gellhorn, a good 200 m east of the truss bridge",
+   "x": 495.4,
    "y": 598.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-359",
@@ -37568,8 +37568,8 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Saputka River zwischen Port Gellhorn und Manifest Canyon, an der SR-45. Nordrand von Port Gellhorn nahe der Mündung des Saputka River.",
    "lage_en": "Bridge over Saputka River between Port Gellhorn and Manifest Canyon, on SR-45. North edge of Port Gellhorn near the mouth of the Saputka River.",
-   "x": 474.1,
-   "y": 597.2,
+   "x": 474,
+   "y": 597.5,
    "county": "kelly",
    "genau": "genau"
   },
@@ -37579,12 +37579,12 @@
    "nr": 360,
    "name": "Saputka River Railroad West",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Saputka River zwischen Port Gellhorn und Draper Island, Bahnstrecke.",
-   "lage_en": "Bridge over Saputka River between Port Gellhorn and Draper Island, railroad.",
-   "x": 369.2,
-   "y": 650.4,
+   "lage_de": "Eisenbahnbrücke über den Saputka River an seiner Mündung, zwischen der kleinen Insel mit dem Gleisdreieck und dem Nordufer von Port Gellhorn",
+   "lage_en": "Railroad bridge over the Saputka River at its mouth, between the small island with the track junction and the northern shore of Port Gellhorn",
+   "x": 459.9,
+   "y": 600.1,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-361",
@@ -37605,12 +37605,12 @@
    "nr": 362,
    "name": "Draper Island Bridge",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Draper Bay zwischen Draper Island und Port Gellhorn, Bahnstrecke. Eisenbahnbrücke über die Draper Bay östlich von Draper Island.",
-   "lage_en": "Bridge over Draper Bay between Draper Island and Port Gellhorn, railroad. Railroad bridge over Draper Bay east of Draper Island.",
-   "x": 405.6,
-   "y": 581.4,
+   "lage_de": "Klappteil der Eisenbahnbrücke über die Draper Bay, zwischen der unbewohnten Insel östlich von Draper Island und dem Gleisdreieck am Ufer von Port Gellhorn",
+   "lage_en": "Drawbridge section of the railroad bridge across Draper Bay, between the uninhabited island east of Draper Island and the track junction on the Port Gellhorn side",
+   "x": 430,
+   "y": 589.4,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-363",
@@ -37633,8 +37633,8 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Brücke über Draper Bay zwischen Draper Island und Port Gellhorn, Bahnstrecke. Eisenbahnbrücke über die Draper Bay.",
    "lage_en": "Bridge over Draper Bay between Draper Island and Port Gellhorn, railroad. Railroad bridge over Draper Bay.",
-   "x": 369,
-   "y": 652,
+   "x": 369.1,
+   "y": 651.2,
    "county": "kelly",
    "genau": "genau"
   },
@@ -37644,12 +37644,12 @@
    "nr": 365,
    "name": "Raceway Overpass East",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über die Rennstrecke in Gellhorn International Raceway: Nord- und Südseite der CR 62.",
-   "lage_en": "Bridge over the racetrack in Gellhorn International Raceway: north and south sides of CR 62.",
-   "x": 404.8,
-   "y": 862.3,
+   "lage_de": "Rennstrecke östlich der Boxenanlage, dort wo die CR 62 auf Pfeilern schräg über die Strecke führt, kurz hinter Kurve 7",
+   "lage_en": "Racetrack east of the pits, where the CR 62 crosses diagonally over the track on pillars, just past turn 7",
+   "x": 502,
+   "y": 816.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-366",
@@ -37657,12 +37657,12 @@
    "nr": 366,
    "name": "Gellhorn International Raceway",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über die Einfahrt der Rennstrecke in Gellhorn International Raceway: zwei Abschnitte der Rennstrecke.",
-   "lage_en": "Bridge over the raceway entrance in Gellhorn International Raceway: two sections of the track.",
-   "x": 409.7,
-   "y": 852.2,
+   "lage_de": "Brücke der Rennstrecke über die I-404 an der Haupteinfahrt des Raceway, mit großem Schild „Gellhorn“, südlich vom Eager Beaver Express",
+   "lage_en": "Racetrack bridge over the I-404 at the main raceway entrance, with the big “Gellhorn” sign, south of the Eager Beaver Express",
+   "x": 454.3,
+   "y": 836.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-367",
@@ -37670,12 +37670,12 @@
    "nr": 367,
    "name": "Raceway Paddock Bridge",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über die Rennstrecke in Gellhorn International Raceway: Einfahrt und Gebäude in der Streckenmitte.",
-   "lage_en": "Bridge over the racetrack in Gellhorn International Raceway: entrance and the buildings inside the track.",
-   "x": 412.9,
-   "y": 862.8,
+   "lage_de": "Zufahrtsbrücke ins Fahrerlager über die Kehre am Nordende der Rennstrecke, gleich südlich vom Parkplatz und westlich von Whisler Motorsport",
+   "lage_en": "Access bridge to the paddock over the bend at the northern end of the racetrack, just south of the parking lot and west of Whisler Motorsport",
+   "x": 424.6,
+   "y": 840.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-368",
@@ -37683,12 +37683,12 @@
    "nr": 368,
    "name": "Raceway Parking",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über die Rennstrecke in Gellhorn International Raceway: Gellhorn und der Parkplatz der Rennstrecke.",
-   "lage_en": "Bridge over the racetrack in Gellhorn International Raceway: Gellhorn and the raceway car park.",
-   "x": 403.3,
-   "y": 857.2,
+   "lage_de": "Brücke mit Lombank-Werbung über die Rennstrecke südöstlich der überdachten Tribünen, am Weg vom Parkplatz zur I-404",
+   "lage_en": "Bridge with Lombank advertising over the racetrack southeast of the covered grandstands, on the road from the parking lot to the I-404",
+   "x": 427.5,
+   "y": 882.4,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-369",
@@ -37696,12 +37696,12 @@
    "nr": 369,
    "name": "Gellhorn Rally X",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über die Rallye-Strecke in Gellhorn International Raceway: die zwei Hälften der Rallye-Strecke.",
-   "lage_en": "Bridge over the dirt race track in Gellhorn International Raceway: the two halves of the rally track.",
-   "x": 414.3,
-   "y": 855,
+   "lage_de": "Kleine Brücke mit Atomic-Werbung über die sandige Rallye-Strecke im Südwesten des Raceway, südwestlich der Tribünen",
+   "lage_en": "Small bridge with Atomic advertising over the dirt rally track in the southwest of the raceway, southwest of the grandstands",
+   "x": 371,
+   "y": 903.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-370",
@@ -37709,12 +37709,12 @@
    "nr": 370,
    "name": "Raceway Stands",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über die Rennstrecke in Gellhorn International Raceway: zwei Abschnitte der Tribünen.",
-   "lage_en": "Bridge over the racetrack in Gellhorn International Raceway: two sections of the stands.",
-   "x": 406.9,
-   "y": 866.9,
+   "lage_de": "Brücke der Servicestraße über die Rennstrecke im Südwesten des Raceway, gleich neben den zwei freistehenden Tribünen, südlich der Rallye-Strecke",
+   "lage_en": "Service road bridge over the racetrack in the southwest of the raceway, right by the two freestanding grandstands, south of the rally track",
+   "x": 381.5,
+   "y": 929.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-371",
@@ -37722,12 +37722,12 @@
    "nr": 371,
    "name": "Xero Billboard",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über die Rennstrecke in Gellhorn International Raceway: zwei Servicestraßen.",
-   "lage_en": "Bridge over the racetrack in Gellhorn International Raceway: two service roads.",
-   "x": 405.1,
-   "y": 850.2,
+   "lage_de": "Brücke mit großem Xero-Plakat über die Rennstrecke im Süden des Raceway, am Westende der geraden Servicestraße, westlich der I-404",
+   "lage_en": "Bridge with the big Xero billboard over the racetrack in the south of the raceway, at the western end of the straight service road, west of the I-404",
+   "x": 415.7,
+   "y": 935.3,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-372",
@@ -37735,12 +37735,12 @@
    "nr": 372,
    "name": "Chepalle Billboard",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über die Rennstrecke in Gellhorn International Raceway: Gellhorn und die Rennstrecke.",
-   "lage_en": "Bridge over the racetrack in Gellhorn International Raceway: Gellhorn and the raceway.",
-   "x": 417.7,
-   "y": 861.3,
+   "lage_de": "Brücke in Form eines Chepalle-Reifens über die Rennstrecke östlich der I-404, im Süden des Raceway an der geraden Servicestraße",
+   "lage_en": "Bridge shaped like a Chepalle tire over the racetrack east of the I-404, in the south of the raceway on the straight service road",
+   "x": 459.8,
+   "y": 936,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-373",
@@ -37761,12 +37761,12 @@
    "nr": 374,
    "name": "Raceway Overpass South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über die Rennstrecke in Gellhorn International Raceway: Nord- und Südseite der I-404.",
-   "lage_en": "Bridge over the racetrack in Gellhorn International Raceway: north and south sides of I-404.",
-   "x": 400.9,
-   "y": 861.6,
+   "lage_de": "Brücke der I-404 über die Rennstrecke ganz im Süden des Raceway, an Kurve 26",
+   "lage_en": "I-404 bridge over the racetrack at the far southern end of the raceway, at turn 26",
+   "x": 447.8,
+   "y": 969,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-375",
@@ -37774,12 +37774,12 @@
    "nr": 375,
    "name": "Raceway Overpass Central",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über I-404 in Gellhorn International Raceway: Gellhorn und die Rennstrecke.",
-   "lage_en": "Bridge over I-404 in Gellhorn International Raceway: Gellhorn and the raceway.",
-   "x": 413,
-   "y": 850,
+   "lage_de": "Brücke der geraden Servicestraße über die I-404 und die Rennstrecke daneben, im Süden des Raceway, zwischen Xero-Plakat und Chepalle-Reifen",
+   "lage_en": "Bridge carrying the straight service road over the I-404 and the racetrack beside it, in the south of the raceway, between the Xero billboard and the Chepalle tire",
+   "x": 446.5,
+   "y": 935.6,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-376",
@@ -37787,12 +37787,12 @@
    "nr": 376,
    "name": "Raceway Overpass North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über I-404 in Gellhorn International Raceway: Servicestraße in Gellhorn.",
-   "lage_en": "Bridge over I-404 in Gellhorn International Raceway: service road in Gellhorn.",
-   "x": 411.9,
-   "y": 866.8,
+   "lage_de": "Brücke der Servicestraße über die I-404 und die Rennstrecke daneben, rund 450 m südlich der Haupteinfahrt des Raceway",
+   "lage_en": "Service road bridge over the I-404 and the racetrack beside it, about 450 m south of the main raceway entrance",
+   "x": 450,
+   "y": 881.5,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-377",
@@ -37800,12 +37800,12 @@
    "nr": 377,
    "name": "Muspachee River West",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Muspachee River zwischen West Vice-Dale County und South Kelly County.",
-   "lage_en": "Bridge over Muspachee River between West Vice-Dale County and South Kelly County.",
-   "x": 609,
-   "y": 1058,
+   "lage_de": "Doppelte Schnellstraßenbrücke über den Muspachee River zwischen South Kelly County und West Vice-Dale County, gleich nördlich der Bootshäuser am Ostufer",
+   "lage_en": "Twin highway bridge over the Muspachee River between South Kelly County and West Vice-Dale County, just north of the boathouses on the east bank",
+   "x": 605,
+   "y": 1063,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-378",
@@ -37813,12 +37813,12 @@
    "nr": 378,
    "name": "Terrapin Road",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss zwischen North Mariana County und West Vice-Dale County.",
-   "lage_en": "Bridge over a river between North Mariana County and West Vice-Dale County.",
-   "x": 633.5,
-   "y": 1162.5,
+   "lage_de": "Straßenbrücke am Westende des Kanals östlich von Capri, wo er in den Muspachee River mündet; gleich nordöstlich gabelt sich die Straße",
+   "lage_en": "Road bridge at the western end of the canal east of Capri, where it meets the Muspachee River; the road forks just to the northeast",
+   "x": 583.3,
+   "y": 1093,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-379",
@@ -37839,12 +37839,12 @@
    "nr": 380,
    "name": "Capri Bay Railroad",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss zwischen Capri und South Kelly County, Bahnstrecke. Eisenbahnbrücke am Nordrand von Capri.",
-   "lage_en": "Bridge over a river between Capri and South Kelly County, railroad. Railroad bridge at the north edge of Capri.",
+   "lage_de": "Lange Eisenbahnbrücke über die Bucht am Nordrand von Capri, zwischen dem Hafen und dem Strand am Nordufer",
+   "lage_en": "Long railroad bridge across the bay at the northern edge of Capri, between the harbor and the beach on the north shore",
    "x": 398.5,
    "y": 1016.8,
    "county": "kelly",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-381",
@@ -37852,12 +37852,12 @@
    "nr": 381,
    "name": "West Kalaga Overpass West",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über US-628 in Mount Kalaga National Park: US-628 und SR-73.",
-   "lage_en": "Bridge over US-628 in Mount Kalaga National Park: US-628 and SR-73.",
-   "x": 744.4,
-   "y": 338.6,
+   "lage_de": "Überführung der Anschlussstelle über die Nord-Süd-Schnellstraße in South West Lummox County, südlich von Grayson, gleich westlich der Auffahrtsschleife; an der Brücke hängt ein Schild nach Moreau",
+   "lage_en": "Interchange overpass above the north-south highway in South West Lummox County, south of Grayson, just west of the loop ramp; a sign for Moreau hangs on the bridge",
+   "x": 572.6,
+   "y": 479.4,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-382",
@@ -37865,10 +37865,10 @@
    "nr": 382,
    "name": "West Kalaga Overpass South",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Straßenbrücke, wo die Nord-Süd-Straße südlich vom Grayson Motel die Schnellstraße kreuzt, gleich westlich vom Rasthof.",
-   "lage_en": "Road bridge where the north-south road south of the Grayson Motel crosses the highway, just west of the rest area.",
-   "x": 649,
-   "y": 368,
+   "lage_de": "Brücke über eine Straße in Mount Kalaga National Park: Forest Mill Rd und Rockledge Rd.",
+   "lage_en": "Bridge over a road in Mount Kalaga National Park: Forest Mill Rd and Rockledge Rd.",
+   "x": 650,
+   "y": 369.2,
    "county": "lummox",
    "genau": "genau"
   },
@@ -37878,12 +37878,12 @@
    "nr": 383,
    "name": "West Kalaga Overpass North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Straße in Mount Kalaga National Park: Forest Mill Rd und Rockledge Rd.",
-   "lage_en": "Bridge over a road in Mount Kalaga National Park: Forest Mill Rd and Rockledge Rd.",
-   "x": 728.7,
-   "y": 433.8,
+   "lage_de": "Brücke der nördlichen Fahrbahn der Schnellstraße über die Nord-Süd-Straße südlich vom Grayson Motel, gleich westlich vom Rasthof und südlich der Eisenbahnbrücke",
+   "lage_en": "Bridge carrying the northern carriageway of the highway over the north-south road south of the Grayson Motel, just west of the rest area and south of the railroad bridge",
+   "x": 648.3,
+   "y": 363.2,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-384",
@@ -37904,12 +37904,12 @@
    "nr": 385,
    "name": "West Moreau Railroad North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über einen Fluss in Moreau: Nord- und Südseite der Bahnstrecke.",
-   "lage_en": "Bridge over a river in Moreau: north and south sides of the railroad.",
-   "x": 752.5,
-   "y": 293,
+   "lage_de": "Stählerne Eisenbahnbrücke über den Adler Creek kurz vor der Küste, nordöstlich von Grayson und westlich vom Grayson Motel",
+   "lage_en": "Steel railroad bridge over Adler Creek just before the coast, northeast of Grayson and west of the Grayson Motel",
+   "x": 643.9,
+   "y": 338.7,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-386",
@@ -37917,12 +37917,12 @@
    "nr": 386,
    "name": "West Moreau Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Bahnstrecke in Moreau: Nord- und Südseite der Rockledge Rd.",
-   "lage_en": "Bridge over a railroad in Moreau: north and south sides of Rockledge Rd.",
-   "x": 755.7,
-   "y": 303.8,
+   "lage_de": "Straßenbrücke über die Bahnlinie südöstlich der MacAlister Gold Mine, knapp nördlich vom Adler Creek",
+   "lage_en": "Road bridge over the railroad southeast of the MacAlister Gold Mine, just north of Adler Creek",
+   "x": 694.7,
+   "y": 332.4,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-387",
@@ -37932,8 +37932,8 @@
    "untergruppe": "under-the-bridge",
    "lage_de": "Unterführung der aufgeständerten Schnellstraße südlich der großen Industrieanlage am Südrand von Moreau, an der Straße zu den Teichen im Südosten.",
    "lage_en": "Underpass of the elevated highway south of the large industrial site at the southern edge of Moreau, on the road to the ponds in the southeast.",
-   "x": 743.3,
-   "y": 339.7,
+   "x": 743.5,
+   "y": 339.5,
    "county": "lummox",
    "genau": "genau"
   },
@@ -37982,12 +37982,12 @@
    "nr": 391,
    "name": "North Kalaga Bridge",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über eine Nebenstraße in Mount Kalaga National Park: Gleise in Nord-Süd-Richtung.",
-   "lage_en": "Bridge over a side road in Mount Kalaga National Park: north-south train tracks.",
-   "x": 730.1,
-   "y": 425.8,
+   "lage_de": "Lange Eisenbahnbrücke gleich östlich von Killtelligence Provisions im Norden des Mount Kalaga National Park, sie überquert die Bergstraße, eine Nebenstraße und den Fluss",
+   "lage_en": "Long railroad bridge just east of Killtelligence Provisions in the north of Mount Kalaga National Park, crossing the mountain road, a side road and the river",
+   "x": 825.6,
+   "y": 340.9,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-392",
@@ -37995,12 +37995,12 @@
    "nr": 392,
    "name": "Macalister River Central",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Macalister River zwischen Mount Kalaga National Park und East Lummox County, an der Sassafrass Rd.",
-   "lage_en": "Bridge over Macalister River between Mount Kalaga National Park and East Lummox County, on Sassafrass Rd.",
-   "x": 833.5,
-   "y": 376.5,
+   "lage_de": "Straßenbrücke der Sassafrass Rd über den Fluss, zwischen dem Wasserfall und der hohen Eisenbahnbrücke, westlich vom Tallaloko Lakeside Resort",
+   "lage_en": "Sassafrass Rd bridge over the river, between the waterfall and the tall railroad bridge, west of the Tallaloko Lakeside Resort",
+   "x": 844,
+   "y": 333,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-393",
@@ -38008,12 +38008,12 @@
    "nr": 393,
    "name": "Macalister River North",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Macalister River in East Lummox County: Ost- und Westseite der US-628.",
-   "lage_en": "Bridge over Macalister River in East Lummox County: east and west sides of US-628.",
-   "x": 942.5,
-   "y": 318,
+   "lage_de": "Doppelte Schnellstraßenbrücke der US-628 über den Fluss, nördlich vom Tallaloko Lakeside Resort und südwestlich vom The Steel Drop",
+   "lage_en": "Twin US-628 highway bridge over the river, north of the Tallaloko Lakeside Resort and southwest of The Steel Drop",
+   "x": 888.5,
+   "y": 311,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-394",
@@ -38034,12 +38034,12 @@
    "nr": 395,
    "name": "East Lummox County Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Tidewater Dr in East Lummox County: Ost- und Westseite der US-628.",
-   "lage_en": "Bridge over Tidewater Dr in East Lummox County: east and west sides of US-628.",
-   "x": 936.1,
-   "y": 323,
+   "lage_de": "Tidewater Dr, dort wo die US-628 auf einer Überführung darüber führt, südlich vom Overkeel Boatyard & Marina und nördlich von Finns Diner",
+   "lage_en": "Tidewater Dr where the US-628 passes over it, south of Overkeel Boatyard & Marina and north of Finns Diner",
+   "x": 969.7,
+   "y": 346.7,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-396",
@@ -38047,12 +38047,12 @@
    "nr": 396,
    "name": "Tallaloko River",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Tallaloko River in Tallaloko River: Nord- und Südseite des Bear Hollow Dr.",
-   "lage_en": "Bridge over Tallaloko River in Tallaloko River: north and south sides of Bear Hollow Dr.",
-   "x": 970.8,
-   "y": 404.6,
+   "lage_de": "Fachwerkbrücke des Bear Hollow Dr über den schmalen Tallaloko River, südlich von Finns Diner und östlich vom Lake Tallaloko",
+   "lage_en": "Bear Hollow Dr truss bridge over the narrow Tallaloko River, south of Finns Diner and east of Lake Tallaloko",
+   "x": 968.3,
+   "y": 392.3,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-stunts-397",
@@ -38060,12 +38060,12 @@
    "nr": 397,
    "name": "Millport Overpass",
    "untergruppe": "under-the-bridge",
-   "lage_de": "Brücke über Tallaloko River in Millport: Nord- und Südteil von Millport.",
-   "lage_en": "Bridge over Tallaloko River in Millport: north and south sides of Millport.",
-   "x": 971.6,
-   "y": 441.1,
+   "lage_de": "Doppelte Schnellstraßenbrücke der US-628 über den betonierten Tallaloko River nördlich von Millport, von der Küste aus nach der Bahnbrücke und der flachen Straßenbrücke",
+   "lage_en": "Twin US-628 highway bridge over the concrete-lined Tallaloko River north of Millport, coming from the coast just past the railroad bridge and the low road bridge",
+   "x": 988,
+   "y": 404.6,
    "county": "lummox",
-   "genau": "ungefaehr"
+   "genau": "genau"
   },
   {
    "id": "f-tiere-001",
