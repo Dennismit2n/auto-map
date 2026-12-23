@@ -17,6 +17,7 @@ import { UPD_ARTEN, UPD_BEREICHE, UPD_HERKUNFT, updVerborgen, updPasst, updSicht
 import { ARTWORTE, KATWORTE, BEREICHWORTE, VERSTECKWORTE } from './suchworte.js';
 import { ARTEN, ART_GRUPPEN, ARTEN_ZU, artenVon, artenAus, artMit, artFarbe, zeichenSvg } from './arten.js';
 import { fundWieder, fundZeichen, ZEILE_ZAEHLT, fundorteZurZeile, hakenZaehler, sichtbareFundorte, fundorteAufKarte, fundortStand, fundorteSortiert, fundorteJeCounty } from './fundorte.js';
+import { bezuegeBauen } from './bezuege.js';
 import * as sehhilfe from './sehhilfe.js';
 import { kartenpaketLaden } from './kartenpaket.js';
 
@@ -222,7 +223,7 @@ function allesZeichnen() {
   const fokus = document.activeElement?.dataset?.fokus;
   // Unter „Offen“ verschwindet ein abgehakter Erfolg: der Fokus geht dann zum nächsten Kästchen statt verloren
   let ersatz; for (let li = document.activeElement?.closest?.('.erfolg')?.nextElementSibling; li && !ersatz; li = li.nextElementSibling) ersatz = li.querySelector('input[data-fokus]')?.dataset.fokus;
-  suchIndex = null;
+  suchIndex = null; bezugTafel = null;
   filterBereinigen();
   const p = aktiv(); const pins = sichtbarePins(); const community = sichtbareCommunity();
   const fs = fundSicht(); const f = zustand.filter;
@@ -726,6 +727,83 @@ function fundorteZuEintrag(e, quelle = fundSicht()) {
     return nach.includes(e.gruppe) && (f.untergruppe === name || kernName(f.name) === name);
   }));
 }
+// ---------- Bezüge ----------
+// Was zusammengehört (js/bezuege.js): Fahrzeug, Waffe oder Tier in der Liste und ihre Fundorte auf der Karte. Die Tafel
+// entsteht aus dem, was gerade sichtbar ist (Spoilerfrei), und verfällt wie der Suchindex mit jedem Neuzeichnen.
+let bezugTafel = null;
+function bezuege() {
+  if (bezugTafel) return bezugTafel;
+  const ns = zustand.daten.nachschlagen; const st = stand(); const fs = fundSicht();
+  const eintraege = ['waffen', 'tierjournal'].flatMap((b) => nachschlagenSicht(ns, b, zustand.spoilerfrei, st).sichtbar);
+  bezugTafel = { ...bezuegeBauen({ fahrzeuge: sichtbareFahrzeuge(), fundorte: fs, kategorien: zustand.daten.fundorte.kategorien, eintraege }), orte: new Map(fs.map((x) => [x.id, x])) };
+  return bezugTafel;
+}
+const bezugOrte = (ids) => (ids ?? []).map((id) => bezuege().orte.get(id)).filter(Boolean);
+const zeileName = (zid) => { const z = zustand.daten.checkliste.gruppen.flatMap((g) => g.zeilen).find((x) => x.id === zid); return z ? feld(z, 'name') : null; };
+// Mehrere Fundorte auf der Karte zeigen, auch aus verschiedenen Arten; ein einzelner geht gleich auf
+// (mehrere tragen danach einen Ring wie Suchtreffer, damit sie zwischen den übrigen Punkten auffallen)
+const fundeZeigen = async (funde) => {
+  await fundZeigen([...new Set(funde.map((x) => x.kat))], funde.length === 1 ? funde[0].id : null, funde.map((x) => x.id));
+  if (funde.length > 1) stelleMarkieren(k, funde);
+};
+// Knöpfe an einem Fundort: zum Datenblatt des Fahrzeugs, zum Eintrag der Waffe oder des Tiers
+function fundBezuege(f, machKnopf = knopf, klasse = 'knopf leise klein', vorher) {
+  const b = bezuege().fund.get(f.id);
+  if (!b) return [];
+  const wagen = b.fahrzeuge.slice(0, 3).map((w) => {
+    const v = zustand.daten.fahrzeuge.fahrzeuge.find((x) => x.id === w.id);
+    return machKnopf(t(w.sicher ? 'bezugDatenblatt' : 'bezugReihe', { name: fzNameKurz(v) }), () => { vorher?.(); fahrzeugZeigen(v); }, klasse);
+  });
+  const eintraege = b.eintraege.slice(0, 2).map((id) => {
+    const e = zustand.daten.nachschlagen.eintraege.find((x) => x.id === id);
+    return machKnopf(t('bezugEintrag', { name: unterName(e) }), () => { vorher?.(); eintragZeigen(id); }, klasse);
+  });
+  return [...wagen, ...eintraege];
+}
+// Im Fenster eines Fahrzeugs: seine Plätze auf der Karte, die Zeile in der Fahrzeugliste, die Zeile der 100-%-Liste, Varianten
+function fahrzeugBezuege(f) {
+  const b = bezuege().fahrzeug.get(f.id); const p = aktiv(); const zu = () => $('#fenster').close();
+  const funde = bezugOrte(b?.funde); const reihe = bezugOrte(b?.reihe);
+  const varianten = (b?.varianten ?? []).map((id) => sichtbareFahrzeuge().find((x) => x.id === id)).filter(Boolean);
+  const liste = (orte) => el('ul', { class: 'missionen eintraege fund-reihen' }, orte.map((x) => el('li', { class: `fund-reihe${istGefunden(p, x.id) ? ' fertig' : ''}` },
+    el('button', { type: 'button', class: 'fund-name', 'aria-label': t('fundNameKarte', { name: fundName(x) }), onclick: () => { zu(); fundZeigen([x.kat], x.id); } },
+      el('span', { class: 'eintrag-name', text: fundName(x) }), el('span', { class: 'leise-text', text: `${feld(fundKat(x.kat), 'name')} · ${feld(x, 'lage')}` })))));
+  return el('div', { class: 'bezuege' },
+    el('h3', { class: 'unterkopf', text: t('bezugKopf') }),
+    el('p', { class: 'leise-text', text: funde.length ? t('bezugFunde', { n: zahl(funde.length) }) : t('bezugKeinFund') }),
+    funde.length ? liste(funde) : null,
+    reihe.length ? el('p', { class: 'leise-text', text: t('bezugReiheKopf') }) : null,
+    reihe.length ? liste(reihe) : null,
+    el('div', { class: 'reihe' },
+      funde.length > 1 ? knopf(t('bezugAlleKarte', { n: zahl(funde.length) }), () => { zu(); fundeZeigen(funde); }, 'knopf leise klein') : null,
+      knopf(t('bezugFzListe'), () => { zu(); fahrzeugInListe(f); }, 'knopf leise klein'),
+      fzZaehlt(f) ? knopf(t('nachZeile', { name: zeileName('fahrzeuge-gescannt') }), () => { zu(); zeileZeigen('fahrzeuge-gescannt'); }, 'knopf leise klein') : null,
+      varianten.map((v) => knopf(t(v.standout ? 'bezugVariante' : 'bezugBasis', { name: fzNameKurz(v) }), () => fahrzeugZeigen(v), 'knopf leise klein'))));
+}
+// Ein Fahrzeug in der Liste unter Nachschlagen aufschlagen: Auswahl der Liste zurück auf alle, damit die Zeile sicher da ist
+async function fahrzeugInListe(f) {
+  zustand.tab = 'nachschlagen'; zustand.nachBereich = 'fahrzeuge'; zustand.nachMarkiert = f.id;
+  Object.assign(zustand.fz, { bereich: 'alle', klasse: '', fehlt: false });
+  await speicher.einstellungSchreiben('tab', 'nachschlagen'); await speicher.einstellungSchreiben('nachBereich', 'fahrzeuge'); await speicher.einstellungSchreiben('fz', { ...zustand.fz });
+  k.karte.closePopup(); allesZeichnen();
+  rollHin(document.querySelector(`[data-eintrag="${CSS.escape(f.id)}"]`));
+}
+// Verknüpfungen an einem Suchtreffer: [Text, Handlung]. Der Tipp auf den Treffer selbst bleibt, was er war.
+function trefferLinks(e) {
+  const karte = (funde) => (funde.length ? [[t('bezugKarte', { n: zahl(funde.length) }), () => fundeZeigen(funde)]] : []);
+  if (e.art === 'fahrzeug') return [...karte(bezugOrte(bezuege().fahrzeug.get(e.id)?.funde)), [t('fundInListe'), () => fahrzeugInListe(e.fahrzeug)]];
+  if (e.art === 'fund') {
+    const b = bezuege().fund.get(e.id); const w = b?.fahrzeuge.find((x) => x.sicher); const v = w && zustand.daten.fahrzeuge.fahrzeuge.find((x) => x.id === w.id);
+    const ein = b?.eintraege[0] && zustand.daten.nachschlagen.eintraege.find((x) => x.id === b.eintraege[0]);
+    return [v ? [t('bezugDatenblatt', { name: fzNameKurz(v) }), () => fahrzeugZeigen(v)] : null, ein ? [t('bezugEintrag', { name: unterName(ein) }), () => eintragZeigen(ein.id)] : null,
+      [t('fundInListe'), () => fundInListe(e.fund)]].filter(Boolean);
+  }
+  if (e.art === 'nach') { const eigene = fundorteZuEintrag(e.eintrag); return karte(eigene.length ? eigene : bezugOrte(bezuege().eintrag.get(e.id))); }
+  if (e.art === 'zeile' && !e.in) { const kats = fundZu(null, e.id); return kats ? karte(fundSicht().filter((x) => kats.includes(x.kat))).map(([text]) => [text, () => fundZeigen(kats)]) : []; }
+  if (e.art === 'erfolg' && e.erfolg.zeile && zeileName(e.erfolg.zeile)) return [[t('nachZeile', { name: zeileName(e.erfolg.zeile) }), () => zeileZeigen(e.erfolg.zeile)]];
+  return [];
+}
+
 function nachschlagenZeichnen() {
   const n = zustand.daten.nachschlagen; const p = aktiv(); const st = stand();
   const bereich = nachBereiche().find((b) => b.id === zustand.nachBereich) ?? n.bereiche[0];
@@ -764,7 +842,9 @@ function nachschlagenZeichnen() {
       e.quellen?.length ? el('p', { class: 'leise-text einzug quelle' }, `${t('eintragQuellen')}: `, e.quellen.flatMap((u, i) => [i ? ', ' : null, quellenLink(seitenName(u), u)])) : null,
       e.zeile && !n.gruppen.find((g) => g.id === e.gruppe)?.zeile ? el('div', { class: 'einzug' }, zeilenKnopf(e.zeile)) : null,
       ARTEN_ZU[e.id] ? el('div', { class: 'einzug' }, aufKarteKnopf(ARTEN_ZU[e.id])) : null,
-      fundListe(liste, `e-${e.id}`, null, verborgen, name) ?? (fundZu(e.id) ? el('div', { class: 'einzug' }, fundKnopf(fundZu(e.id))) : null));
+      fundListe(liste, `e-${e.id}`, null, verborgen, name) ?? (fundZu(e.id) ? el('div', { class: 'einzug' }, fundKnopf(fundZu(e.id))) : null),
+      // Waffen und Tiere: die besonderen Stücke und Fangstellen, die nach diesem Eintrag heißen (js/bezuege.js)
+      liste.length ? null : fundListe(nachArtSortiert(bezugOrte(bezuege().eintrag.get(e.id))), `b-${e.id}`, t('bezugFundListe', { n: zahl(bezugOrte(bezuege().eintrag.get(e.id)).length) })));
   };
   const teile = [];
   if (s.gesamt) teile.push(gurt(`${s.fertig} / ${s.gesamt}`, s.fertig / s.gesamt, bereich.noetig ? t('nachNoetig', { n: zahl(bereich.noetig) }) : null));
@@ -835,7 +915,8 @@ function fahrzeugeTeile() {
   const sortierungen = ['name', 'hersteller', ...(mitWerten ? ['tempo', 'beschleunigung', 'handling', 'offroad'] : []), ...(mitVmax ? ['vmax'] : []), ...(mitHoehe ? ['hoehe'] : [])];
   if (!sortierungen.includes(fz.sortierung)) fz.sortierung = 'name';
   const p = aktiv(); const hat = (f) => istGefunden(p, f.id);
-  const gescannt = zustand.daten.fahrzeuge.fahrzeuge.filter((f) => fzZaehlt(f) && hat(f)).length;
+  const plaetze = (f) => bezuege().fahrzeug.get(f.id)?.funde.length ?? 0;
+  const gescannt =zustand.daten.fahrzeuge.fahrzeuge.filter((f) => fzZaehlt(f) && hat(f)).length;
   const zeile = zustand.daten.checkliste.gruppen.flatMap((g) => g.zeilen).find((z) => z.id === 'fahrzeuge-gescannt');
   const liste = fahrzeugListe(d.fahrzeuge, fz).filter((f) => !fz.fehlt || (fzZaehlt(f) && !hat(f)));
   const wertZelle = (v) => el('td', { class: 'zahlspalte' }, v == null ? '?' : el('span', { class: 'fz-wert', style: `--anteil:${v * 10}%`, text: wert1(v) }));
@@ -855,10 +936,10 @@ function fahrzeugeTeile() {
     el('thead', {}, el('tr', {}, el('th', { scope: 'col', class: 'fz-hakenspalte' }, el('span', { class: 'visually-hidden', text: t('fzGescannt') })), kopfZelle(t('fzName')), kopfZelle(t('fzKlasse'), 'fz-klasse'),
       mitWerten ? kopfZelle(t('fzWert_tempo'), 'zahlspalte') : null, mitWerten ? kopfZelle(t('fzWertKurz_beschleunigung'), 'zahlspalte fz-neben') : null,
       mitVmax ? kopfZelle(t('fzTempo'), 'zahlspalte') : null, mitHoehe ? kopfZelle(t('fzHoehe'), 'zahlspalte') : null, kopfZelle(t('fzSitze'), 'zahlspalte fz-sitze'))),
-    el('tbody', {}, liste.map((f) => el('tr', { class: hat(f) ? 'fertig' : null },
+    el('tbody', {}, liste.map((f) => el('tr', { class: [hat(f) ? 'fertig' : null, zustand.nachMarkiert === f.id ? 'gefunden' : null].filter(Boolean).join(' ') || null, 'data-eintrag': f.id },
       el('td', { class: 'fz-hakenspalte' }, fzZaehlt(f) ? el('label', { class: 'fz-haken' }, el('input', { type: 'checkbox', checked: hat(f), 'aria-label': t('fzGescanntName', { name: fzNameKurz(f) }), 'data-fokus': `fzh-${f.id}`, onchange: () => abhaken(f.id) })) : null),
       el('td', {}, el('button', { type: 'button', class: 'fz-name', 'data-fokus': `fz-${f.id}`, onclick: () => fahrzeugZeigen(f) },
-        el('span', { class: 'treffer-name', text: fzNameKurz(f) }), el('span', { class: 'treffer-zusatz', text: [f.hersteller, f.standout ? t('fzStandout') : null].filter(Boolean).join(' · ') || ' ' }))),
+        el('span', { class: 'treffer-name', text: fzNameKurz(f) }), el('span', { class: 'treffer-zusatz', text: [f.hersteller, f.standout ? t('fzStandout') : null, plaetze(f) ? t('bezugOrte', { n: zahl(plaetze(f)) }) : null].filter(Boolean).join(' · ') || ' ' }))),
       el('td', { class: 'fz-klasse', text: klasseName(f.klasse) }),
       mitWerten ? wertZelle(f.werte?.tempo) : null,
       mitWerten ? el('td', { class: 'zahlspalte fz-neben', text: f.werte?.beschleunigung != null ? wert1(f.werte.beschleunigung) : '?' }) : null,
@@ -906,6 +987,7 @@ function fahrzeugZeigen(f) {
     werte.length ? el('div', { class: 'fz-werte' }, el('h3', { class: 'unterkopf', text: t('fzWerte') }), ...werte.map(([k, v]) => gurt(`${t('fzWert_' + k)} ${wert1(v)}`, v / 10)),
       f.wertung ? el('p', { class: 'leise-text', text: t('fzWertung', { s: f.wertung.strasse ?? '?', o: f.wertung.offroad ?? '?' }) }) : null) : null,
     besonderheit ? el('p', { text: besonderheit }) : null,
+    fahrzeugBezuege(f),
     quellen.length ? el('p', { class: 'leise-text quelle' }, t('quellenKurz') + ': ', ...quellen.flatMap((q, i) => [i ? ', ' : '', quellenLink(q.titel, q.url)])) : null);
 }
 
@@ -1153,7 +1235,10 @@ function fundortPopup(f, schliessen) {
     el('div', { class: 'reihe' },
       popupKnopf(an ? t('zuruecknehmen') : t('abhaken'), () => { schliessen(); abhaken(f.id); }),
       standortKnopf(f, 'knopf leise'),
-      popupKnopf(t('fundInListe'), () => { schliessen(); fundInListe(f); }, 'knopf leise')));
+      popupKnopf(t('fundInListe'), () => { schliessen(); fundInListe(f); }, 'knopf leise'),
+      // Verknüpfungen: Datenblatt des Fahrzeugs, Eintrag der Waffe oder des Tiers, Zeile der 100-%-Liste
+      fundBezuege(f, popupKnopf, 'knopf leise'),
+      kat.zeile && zeileName(kat.zeile) ? popupKnopf(t('nachZeile', { name: zeileName(kat.zeile) }), () => { schliessen(); zeileZeigen(kat.zeile); }, 'knopf leise') : null));
 }
 
 // Fundort in der Liste unter Nachschlagen aufschlagen
@@ -1185,7 +1270,7 @@ function fundorteTeile() {
           el('p', { class: 'leise-text einzug', text: feld(x, 'lage') }),
           feld(x, 'hinweis') ? el('p', { class: 'leise-text einzug', text: feld(x, 'hinweis') }) : null,
           x.wieder ? el('p', { class: 'leise-text einzug', text: `${t('fundWieder_' + fundWieder(zustand.daten.fundorte, x).stufe)}: ${feld(fundWieder(zustand.daten.fundorte, x), 'text')}` }) : null,
-          el('div', { class: 'einzug' }, knopf(t('fundKarte'), () => fundZeigen([x.kat], x.id), 'knopf leise klein', { 'data-fokus': `nk-${x.id}` })));
+          el('div', { class: 'einzug bezug-reihe' }, knopf(t('fundKarte'), () => fundZeigen([x.kat], x.id), 'knopf leise klein', { 'data-fokus': `nk-${x.id}` }), fundBezuege(x)));
       };
       // Untergruppen (Sets, Wracks, Typen) als Zwischenzeilen, wenn es mehr als eine gibt
       const reihen = []; let vorige;
@@ -1893,6 +1978,11 @@ function sucheVerdrahten() {
     if (!e) return;
     schliessen(); eingabe.value = trefferText(e)[0]; eingabe.blur(); trefferAnfliegen(e);
   };
+  const links = (e) => {
+    const l = trefferLinks(e);
+    return l.length ? el('span', { class: 'treffer-links' }, l.map(([text, handlung]) => el('button', { type: 'button', class: 'knopf leise klein', tabindex: '-1', text,
+      onmousedown: (ev) => { ev.preventDefault(); ev.stopPropagation(); schliessen(); eingabe.blur(); sucheLoesen(); handlung(); } }))) : null;
+  };
   const zeigen = () => {
     const anfrage = eingabe.value.trim();
     const alle = anfrage ? suchen(anfrage, suchEintraege(), 2000) : [];
@@ -1905,7 +1995,9 @@ function sucheVerdrahten() {
       ...g.treffer.map((e) => {
         const nr = i++; const [name, zusatz] = trefferText(e);
         return el('li', { id: `treffer-${nr}`, role: 'option', 'aria-selected': 'false', onmousedown: (ev) => { ev.preventDefault(); waehlen(nr); } },
-          el('span', { class: 'treffer-name', text: name }), el('span', { class: 'treffer-zusatz', text: zusatz }));
+          el('span', { class: 'treffer-name', text: name }), el('span', { class: 'treffer-zusatz', text: zusatz }),
+          // Verknüpfungen des Treffers: eigene Knöpfe, der Tipp daneben wählt weiter den Treffer
+          links(e));
       }),
       g.weitere ? el('li', { class: 'leer', role: 'presentation', text: t('weitere', { n: zahl(g.weitere) }) }) : null
     ]).filter(Boolean));

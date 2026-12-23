@@ -383,6 +383,12 @@ textarea { width: 100%; resize: vertical; }
 .treffer-name { font-weight: 600; }
 .treffer-zusatz { font-size: .78rem; color: var(--vc-text-leise); }
 .suche li[aria-selected="true"] .treffer-zusatz, .suche li[role="option"]:hover .treffer-zusatz { color: #fff; }
+/* Verknüpfungen: Knöpfe unter einem Suchtreffer, neben „Auf der Karte“ in der Fundort-Liste, Block im Fenster eines Fahrzeugs */
+.treffer-links, .bezug-reihe { display: flex; flex-wrap: wrap; gap: 6px; }
+.treffer-links { margin-top: 4px; }
+.bezuege { margin-top: 12px; padding-top: 4px; border-top: 1px dashed var(--vc-glas-rand); }
+.fz-tabelle tr.gefunden td { background: var(--vc-glas-gurt); }
+.fz-tabelle tr.gefunden td:first-child { box-shadow: inset 3px 0 0 var(--vc-akzent-neon); }
 @media (max-width: 860px) { .suche { max-width: none; } }
 
 /* Fundstelle eines Suchtreffers in der 100-%-Liste und im Radio-Fenster */

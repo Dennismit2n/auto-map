@@ -17,6 +17,12 @@
     "strangers",
     "safes"
    ]
+  },
+  {
+   "nr": 3,
+   "datum": "2026-12-23",
+   "text_de": "Alles ist jetzt miteinander verknüpft: Das Fenster eines Fahrzeugs zeigt seine Plätze auf der Karte, seine Zeile in der Fahrzeugliste und seine Varianten. Fundorte führen zum Datenblatt des Fahrzeugs, zur Waffe oder zum Tier im Journal und zurück. Suchtreffer tragen dieselben Knöpfe, etwa „Auf der Karte“ und „In der Liste“.",
+   "text_en": "Everything is linked now: a vehicle’s window shows its spots on the map, its row in the vehicle list and its variants. Locations lead to the vehicle’s data sheet, to the weapon or to the animal in the journal, and back. Search results carry the same buttons, such as “On the map” and “In the list”."
   }
  ]
 }
