@@ -449,8 +449,8 @@
      "name": "Credit Check",
      "name_de": "Kreditwürdigkeit",
      "optional": false,
-     "frei_de": "Bank Jobs, Payday-Loan-Jobs und der Dye Pack Jammer (nötig für markierte Scheine)",
-     "frei_en": "Bank Jobs, Payday Loan Jobs and the Dye Pack Jammer (needed for marked bills)"
+     "frei_de": "Bank Jobs, Payday-Loan-Jobs und der Dye Pack Jammer (schützt die Beute vor der Farbpatrone)",
+     "frei_en": "Bank Jobs, Payday Loan Jobs and the Dye Pack Jammer (keeps the dye pack from ruining the loot)"
     },
     {
      "id": "k3-18",

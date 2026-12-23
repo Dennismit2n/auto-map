@@ -2,6 +2,10 @@
 
 export const FZ_BEREICHE = ['land', 'wasser', 'luft'];
 
+// Zählt für die Zeile „Basismodell-Fahrzeuge gescannt“: jedes Fahrzeug außer den Standout-Varianten und denen, die das Spiel
+// nicht als Basismodell führt (basis: false)
+export const fzZaehlt = (f) => !f.standout && f.basis !== false;
+
 // Sichtbare Liste: nach Bereich und Klasse gefiltert, sortiert nach Name, Hersteller, den Spielwerten (0 bis 10)
 // oder, sobald es Messungen gibt, nach km/h und Flughöhe. Fahrzeuge ohne Wert stehen beim Sortieren nach Zahlen am Ende.
 export function fahrzeugListe(fahrzeuge, { bereich = 'alle', klasse = '', sortierung = 'name' } = {}) {

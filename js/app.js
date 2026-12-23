@@ -10,7 +10,7 @@ import { alleProvider } from './provider.js';
 import { t, feld, zahl, sprache, setzeSprache, uebersetzeSeite, sprachen, pinArten, FEHLER_EN } from './i18n.js';
 import { karteAnlegen, strassenZeichnen, routenZeichnen, pinsZeichnen, punkteZeichnen, punktOeffnen, positionZeigen, popupZeigen, hinfliegen, ganzeKarte, pinOeffnen, stelleMarkieren, markierungWeg, ausschnittZeigen } from './karte.js';
 import { suchen, gruppieren } from './suche.js';
-import { FZ_BEREICHE, fahrzeugListe, fahrzeugKlassen, kapitelText } from './fahrzeuge.js';
+import { FZ_BEREICHE, fahrzeugListe, fahrzeugKlassen, kapitelText, fzZaehlt } from './fahrzeuge.js';
 import { ERF_AUSWAHL, erfolgSicht, erfolgListe, erfolgStand, erfolgSuche } from './erfolge.js';
 import { UPD_ARTEN, UPD_BEREICHE, UPD_HERKUNFT, updVerborgen, updPasst, updSicht, updZahlen, updSuche } from './updates.js';
 import { ARTWORTE, KATWORTE, BEREICHWORTE, VERSTECKWORTE } from './suchworte.js';
@@ -52,7 +52,7 @@ const zustand = {
     // aufgeklappte Gruppen der Sammelobjekte (Karte) und Kategorien der Fundort-Liste (Nachschlagen)
   setzmodus: false, nachBereich: 'herausforderungen', nachOffen: new Set(), nachMarkiert: null,
   artOffen: null,      // aufgeklappte Gruppen der Arten im Filter
-  fz: { bereich: 'alle', klasse: '', sortierung: 'name' },   // Bereich Fahrzeuge in Nachschlagen
+  fz: { bereich: 'alle', klasse: '', sortierung: 'name', fehlt: false },   // Bereich Fahrzeuge in Nachschlagen
   erf: { auswahl: 'alle', sortierung: 'stufe' }, erfOffen: new Set(),   // Bereich Erfolge: Auswahl und was aufgeklappt ist
   radioOffen: new Set(),
   upd: { arten: new Set(), herkunft: 'alle', bereich: '', plattform: '' }, updOffen: null, updMarkiert: null,   // Reiter Updates: Auswahl, aufgeklappte Updates, Treffer der Suche
@@ -101,7 +101,16 @@ const nachArtSortiert = (liste) => {
   return [...je.keys()].sort((a, b) => (rang.get(a) ?? 999) - (rang.get(b) ?? 999)).flatMap((id) => fundorteSortiert(je.get(id), fundKat(id)));
 };
 // Zähler der 100-%-Liste aus den Haken an Fundorten (Regeln in js/fundorte.js)
-const ausHaken = (zid) => hakenZaehler(zustand.daten.fundorte, zid, aktiv());
+// Haken aus Listen ohne Kartenpunkt zählen ebenfalls in ihre Zeile: Fahrzeuge (gescannt) und Nachschlage-Gruppen mit zaehlt (Waffen, Tier-Journal)
+const listenHaken = (zid) => {
+  const p = aktiv(); const n = zustand.daten.nachschlagen; const gr = new Set(n.gruppen.filter((g) => g.zaehlt && g.zeile === zid).map((g) => g.id));
+  return (gr.size ? n.eintraege.filter((e) => gr.has(e.gruppe) && e.abhaken !== false && istGefunden(p, e.id)).length : 0)
+    + (zid === 'fahrzeuge-gescannt' ? zustand.daten.fahrzeuge.fahrzeuge.filter((f) => fzZaehlt(f) && istGefunden(p, f.id)).length : 0);
+};
+const ausHaken = (zid) => hakenZaehler(zustand.daten.fundorte, zid, aktiv()) + listenHaken(zid);
+// Bereich unter Nachschlagen, dessen Liste in die Zeile zählt
+const LISTE_ZU = { standardwaffen: 'waffen', 'tiere-studiert': 'tierjournal', 'fahrzeuge-gescannt': 'fahrzeuge' };
+async function listeZeigen(bereich) { zustand.tab = 'nachschlagen'; await speicher.einstellungSchreiben('tab', 'nachschlagen'); await bereichZeigen(bereich); }
 // Was Spoilerfrei von einer Liste verbirgt: Zahl und frühestes Kapitel
 // Arten, deren Name selbst etwas verrät (jede Gang ist eine Art): unter Spoilerfrei erst zeigen, wenn einer ihrer Fundorte zu sehen ist
 const namenVerborgen = (kat, sicht) => Boolean(kat.name_spoiler) && zustand.spoilerfrei && !sicht.some((y) => y.kat === kat.id);
@@ -443,6 +452,7 @@ function hakenVerzeichnis() {
   for (const e of d.erfolge.erfolge) { const sicht = erfolgSicht(e, sprache, zustand.spoilerfrei, st); if (!sicht.zu) v.set(e.id, { name: sicht.name, art: ZUSATZ_BEREICHE.find((b) => b.id === 'erfolge')[`name_${sprache}`] }); }
   for (const g of d.checkliste.gruppen) for (const z of g.zeilen) if (z.art === 'haken') v.set(z.id, { name: feld(z, 'name'), art: t('tabListe') });
   for (const c of d.cheats.cheats) v.set(c.id, { name: c.name, art: 'Cheat' });
+  for (const f of sichtbareFahrzeuge()) if (fzZaehlt(f)) v.set(f.id, { name: fzNameKurz(f), art: feld(ZUSATZ_BEREICHE.find((b) => b.id === 'fahrzeuge'), 'name') });
   return v;
 }
 const zeitText = (ms) => new Date(ms).toLocaleString(sprache === 'de' ? 'de-DE' : 'en-GB', new Date(ms).toDateString() === new Date().toDateString() ? { hour: '2-digit', minute: '2-digit' } : { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
@@ -541,7 +551,9 @@ function zeileZeichnen(z, p) {
   const zusatz = z.vorhanden != null && z.vorhanden !== z.noetig ? ` (${zahl(z.vorhanden)} ${t('imSpiel')})` : '';
   return el('div', { class: `zeile${s.erfuellt ? ' erfuellt' : ''}`, 'data-zeile': z.id },
     el('div', { class: 'zeile-kopf' }, el('span', { class: 'zeile-name', text: `${s.erfuellt ? '✓ ' : ''}${feld(z, 'name')}` }), el('span', { class: 'zeile-zahl', text: ziel + zusatz })),
-    hinweis ? el('p', { class: 'leise-text', text: hinweis }) : null, unter, aufKarteKnopf(ARTEN_ZU[z.id]), fundAlle.length ? null : fundKnopf(fundZu(null, z.id)), bedienung);
+    hinweis ? el('p', { class: 'leise-text', text: hinweis }) : null, unter, aufKarteKnopf(ARTEN_ZU[z.id]), fundAlle.length ? null : fundKnopf(fundZu(null, z.id)),
+    LISTE_ZU[z.id] ? el('div', { class: 'reihe' }, el('p', { class: 'leise-text', text: t('zaehltHaken', { n: zahl(listenHaken(z.id)) }) }), knopf(t('zurListe'), () => listeZeigen(LISTE_ZU[z.id]), 'knopf leise klein', { 'data-fokus': `z-${z.id}-liste` })) : null,
+    bedienung);
 }
 
 // ---------- Druckansicht ----------
@@ -709,7 +721,10 @@ function fahrzeugeTeile() {
   const mitHoehe = imBereich.some((f) => f.hoehe_max_m != null);
   const sortierungen = ['name', 'hersteller', ...(mitWerten ? ['tempo', 'beschleunigung', 'handling', 'offroad'] : []), ...(mitVmax ? ['vmax'] : []), ...(mitHoehe ? ['hoehe'] : [])];
   if (!sortierungen.includes(fz.sortierung)) fz.sortierung = 'name';
-  const liste = fahrzeugListe(d.fahrzeuge, fz);
+  const p = aktiv(); const hat = (f) => istGefunden(p, f.id);
+  const gescannt = zustand.daten.fahrzeuge.fahrzeuge.filter((f) => fzZaehlt(f) && hat(f)).length;
+  const zeile = zustand.daten.checkliste.gruppen.flatMap((g) => g.zeilen).find((z) => z.id === 'fahrzeuge-gescannt');
+  const liste = fahrzeugListe(d.fahrzeuge, fz).filter((f) => !fz.fehlt || (fzZaehlt(f) && !hat(f)));
   const wertZelle = (v) => el('td', { class: 'zahlspalte' }, v == null ? '?' : el('span', { class: 'fz-wert', style: `--anteil:${v * 10}%`, text: wert1(v) }));
   const option = (text, wert, an) => { const o = new Option(text, wert); o.selected = an; return o; };
   const bereiche = el('div', { class: 'chips', role: 'group', 'aria-label': t('fzBereich') },
@@ -720,13 +735,15 @@ function fahrzeugeTeile() {
       el('select', { 'data-fokus': 'fz-klasse', onchange: (e) => setze({ klasse: e.target.value }) },
         option(t('fzAlleKlassen'), '', !fz.klasse), ...klassen.map((x) => option(`${klasseName(x.klasse)} (${zahl(x.anzahl)})`, x.klasse, x.klasse === fz.klasse)))),
     el('label', {}, el('span', { class: 'unterkopf', text: t('fzSortierung') }),
-      el('select', { 'data-fokus': 'fz-sort', onchange: (e) => setze({ sortierung: e.target.value }) }, ...sortierungen.map((s) => option(t('fzSort_' + s), s, s === fz.sortierung)))));
+      el('select', { 'data-fokus': 'fz-sort', onchange: (e) => setze({ sortierung: e.target.value }) }, ...sortierungen.map((s) => option(t('fzSort_' + s), s, s === fz.sortierung)))),
+    chip({ text: t('fzFehlt'), an: fz.fehlt, fokus: 'fz-fehlt', onKlick: () => setze({ fehlt: !fz.fehlt }) }));
   const kopfZelle = (text, klasse) => el('th', { scope: 'col', class: klasse, text });
   const tabelle = el('div', { class: 'fz-rahmen' }, el('table', { class: 'fz-tabelle' },
-    el('thead', {}, el('tr', {}, kopfZelle(t('fzName')), kopfZelle(t('fzKlasse'), 'fz-klasse'),
+    el('thead', {}, el('tr', {}, el('th', { scope: 'col', class: 'fz-hakenspalte' }, el('span', { class: 'visually-hidden', text: t('fzGescannt') })), kopfZelle(t('fzName')), kopfZelle(t('fzKlasse'), 'fz-klasse'),
       mitWerten ? kopfZelle(t('fzWert_tempo'), 'zahlspalte') : null, mitWerten ? kopfZelle(t('fzWertKurz_beschleunigung'), 'zahlspalte fz-neben') : null,
       mitVmax ? kopfZelle(t('fzTempo'), 'zahlspalte') : null, mitHoehe ? kopfZelle(t('fzHoehe'), 'zahlspalte') : null, kopfZelle(t('fzSitze'), 'zahlspalte fz-sitze'))),
-    el('tbody', {}, liste.map((f) => el('tr', {},
+    el('tbody', {}, liste.map((f) => el('tr', { class: hat(f) ? 'fertig' : null },
+      el('td', { class: 'fz-hakenspalte' }, fzZaehlt(f) ? el('label', { class: 'fz-haken' }, el('input', { type: 'checkbox', checked: hat(f), 'aria-label': t('fzGescanntName', { name: fzNameKurz(f) }), 'data-fokus': `fzh-${f.id}`, onchange: () => abhaken(f.id) })) : null),
       el('td', {}, el('button', { type: 'button', class: 'fz-name', 'data-fokus': `fz-${f.id}`, onclick: () => fahrzeugZeigen(f) },
         el('span', { class: 'treffer-name', text: fzNameKurz(f) }), el('span', { class: 'treffer-zusatz', text: [f.hersteller, f.standout ? t('fzStandout') : null].filter(Boolean).join(' · ') || ' ' }))),
       el('td', { class: 'fz-klasse', text: klasseName(f.klasse) }),
@@ -738,6 +755,7 @@ function fahrzeugeTeile() {
   return [
     el('p', { class: 'leise-text', text: t('fzEinleitung', { n: zahl(d.fahrzeuge.length) }) }),
     el('p', { class: 'leise-text', text: t('fzOhneKmh') }),
+    el('div', { class: 'reihe' }, el('p', { class: 'leise-text', text: t('fzStand', { a: zahl(gescannt), n: zahl(zeile.vorhanden), k: zahl(zeile.noetig) }) }), zeilenKnopf('fahrzeuge-gescannt')),
     bereiche, wahl,
     el('p', { class: 'leise-text', text: t('fzZahl', { n: zahl(liste.length) }) }),
     tabelle,
@@ -1355,6 +1373,7 @@ function punktPopup(o, schliessen) {
     o.art?.length ? el('p', { class: 'leise-text', text: artText(o.art) + (o.sicherheit ? ` · ${t('sicher_' + o.sicherheit)}` : '') }) : null,
     o.unsicher ? el('p', { class: 'leise-text', text: t('unsicher') }) : null,
     o.kat === 'g-parkhaus' ? el('p', { class: 'leise-text', text: t('parkhausText') }) : null,
+    zustand.daten.nachschlagen.ladenstufen?.[o.id] ? el('p', { class: 'leise-text', text: t('ladenStufe', { s: zustand.daten.nachschlagen.ladenstufen[o.id] }) + ' ' + t('ladenStufe_' + zustand.daten.nachschlagen.ladenstufen[o.id]) }) : null,
     versteckZeile(o, schliessen),
     quelle,
     el('div', { class: 'reihe' }, standortKnopf(o)));

@@ -564,6 +564,9 @@ textarea { width: 100%; resize: vertical; }
 .fz-name { display: grid; gap: 0; width: 100%; padding: 2px 0; text-align: left; font: inherit; color: var(--vc-text-haupt); background: none; border: 0; cursor: pointer; }
 .fz-name:hover .treffer-name { color: var(--vc-akzent-sonne); }
 .fz-tabelle .fz-klasse { color: var(--vc-text-leise); }
+.fz-tabelle .fz-hakenspalte { width: 40px; padding: 0; }
+.fz-haken { display: grid; place-items: center; min-width: 40px; min-height: 40px; cursor: pointer; }
+.fz-tabelle tr.fertig .treffer-name { color: var(--vc-text-leise); text-decoration: line-through; }
 @media (max-width: 520px) { .fz-tabelle .fz-sitze, .fz-tabelle .fz-klasse, .fz-tabelle .fz-neben { display: none; } }
 /* Spielwert 0 bis 10 mit kleinem Balken darunter */
 .fz-wert { display: inline-block; min-width: 2.6em; padding-bottom: 3px; background: linear-gradient(90deg, var(--vc-verlauf-koralle), var(--vc-akzent-sonne)) left bottom / var(--anteil) 2px no-repeat, linear-gradient(var(--vc-glas-rand), var(--vc-glas-rand)) left bottom / 100% 2px no-repeat; }

@@ -468,6 +468,18 @@
    "titel": "GameRant: All Unique Private Jets (19.12.2026)",
    "url": "https://gamerant.com/gta-6-unique-private-jet-locations/",
    "lizenz": "alle Rechte vorbehalten"
+  },
+  {
+   "id": "q80",
+   "titel": "gta.wiki: Garda",
+   "url": "https://gta.wiki/w/Garda",
+   "lizenz": "CC BY-NC-SA 3.0"
+  },
+  {
+   "id": "q81",
+   "titel": "gta.wiki: Taxi",
+   "url": "https://gta.wiki/w/Stanier_G2",
+   "lizenz": "CC BY-NC-SA 3.0"
   }
  ],
  "fahrzeuge": [
@@ -758,7 +770,8 @@
     "q1",
     "q35"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-whiffler-airport-bus",
@@ -1790,7 +1803,8 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "hoch",
+   "basis": false
   },
   {
    "id": "fz-bravado-bison-3800",
@@ -1902,7 +1916,8 @@
     "q2",
     "q24"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "hoch",
+   "basis": false
   },
   {
    "id": "fz-bravado-bison-900-polizei",
@@ -1932,7 +1947,8 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "hoch",
+   "basis": false
   },
   {
    "id": "fz-mer-can-blast",
@@ -1999,7 +2015,8 @@
     "q1",
     "q2"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-dinka-85-blista",
@@ -2673,7 +2690,8 @@
     "q1",
     "q35"
    ],
-   "sicherheit": "niedrig"
+   "sicherheit": "niedrig",
+   "basis": false
   },
   {
    "id": "fz-bottcher-buzzard-attack-chopper",
@@ -3605,7 +3623,8 @@
     "q1",
     "q35"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-canis-82-crawler",
@@ -4641,7 +4660,7 @@
    "werte": null,
    "wertung": null,
    "bewaffnet": false,
-   "standout": false,
+   "standout": true,
    "erhalt_de": null,
    "erhalt_en": null,
    "ab_kapitel": null,
@@ -5231,7 +5250,8 @@
     "q25",
     "q28"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-brimstone-golfer",
@@ -5329,7 +5349,8 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "hoch",
+   "basis": false
   },
   {
    "id": "fz-declasse-granger-3600lx",
@@ -6209,7 +6230,8 @@
    "quellen": [
     "q2"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-buckingham-jubilee",
@@ -6565,7 +6587,8 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "hoch",
+   "basis": false
   },
   {
    "id": "fz-willard-90-lasso",
@@ -6772,7 +6795,8 @@
     "q1",
     "q35"
    ],
-   "sicherheit": "niedrig"
+   "sicherheit": "niedrig",
+   "basis": false
   },
   {
    "id": "fz-lapwing-mallard",
@@ -7092,7 +7116,8 @@
     "q35",
     "q2"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-jobuilt-mb2-10",
@@ -7297,7 +7322,8 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "hoch",
+   "basis": false
   },
   {
    "id": "fz-vapid-montagne-xl",
@@ -8130,7 +8156,8 @@
     "q25",
     "q28"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "hoch",
+   "basis": false
   },
   {
    "id": "fz-vapid-police-lowline",
@@ -8164,7 +8191,8 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "hoch",
+   "basis": false
   },
   {
    "id": "fz-police-maverick",
@@ -8192,7 +8220,8 @@
     "q1",
     "q35"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-vapid-police-montagne",
@@ -8221,7 +8250,8 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "hoch",
+   "basis": false
   },
   {
    "id": "fz-brute-police-riot",
@@ -8292,7 +8322,8 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-hulls-pontoon",
@@ -8795,7 +8826,8 @@
     "q1",
     "q35"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-vapid-70-riata",
@@ -9222,7 +9254,8 @@
     "q2",
     "q34"
    ],
-   "sicherheit": "niedrig"
+   "sicherheit": "niedrig",
+   "basis": false
   },
   {
    "id": "fz-benefactor-schafter-s",
@@ -9917,7 +9950,8 @@
     "q1",
     "q2"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-western-motorcycle-company-sovereign-107",
@@ -9976,7 +10010,8 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "niedrig"
+   "sicherheit": "niedrig",
+   "basis": false
   },
   {
    "id": "fz-vapid-speedo",
@@ -10312,7 +10347,8 @@
    "quellen": [
     "q25"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-lapwing-streamer-216-c",
@@ -10787,7 +10823,7 @@
    "werte": null,
    "wertung": null,
    "bewaffnet": false,
-   "standout": false,
+   "standout": true,
    "erhalt_de": null,
    "erhalt_en": null,
    "ab_kapitel": null,
@@ -10951,7 +10987,7 @@
    "werte": null,
    "wertung": null,
    "bewaffnet": false,
-   "standout": false,
+   "standout": true,
    "erhalt_de": "Belohnung für das Vice-City-Easter-Egg mit dem Portal im T. H. Power Station (nur nachts zwischen 19 und 6 Uhr).",
    "erhalt_en": "Reward for the Vice City Easter egg with the portal in the T. H. Power Station (only at night between 7 PM and 6 AM).",
    "ab_kapitel": null,
@@ -11510,7 +11546,8 @@
     "q2",
     "q25"
    ],
-   "sicherheit": "hoch"
+   "sicherheit": "hoch",
+   "basis": false
   },
   {
    "id": "fz-declasse-vigero-zx-convertible",
@@ -11661,7 +11698,8 @@
     "q1",
     "q2"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-buckingham-volatus",
@@ -11758,7 +11796,8 @@
     "q1",
     "q2"
    ],
-   "sicherheit": "mittel"
+   "sicherheit": "mittel",
+   "basis": false
   },
   {
    "id": "fz-hvy-wastelander",
@@ -12215,6 +12254,60 @@
     "q9"
    ],
    "sicherheit": "hoch"
+  },
+  {
+   "id": "fz-dingus-garda",
+   "name": "Garda",
+   "hersteller": "Dingus",
+   "bereich": "wasser",
+   "klasse": "Emergency",
+   "vorbild": null,
+   "vmax_kmh": null,
+   "vmax_mph": null,
+   "vmax_art": null,
+   "hoehe_max_m": null,
+   "sitze": null,
+   "antrieb": null,
+   "werte": null,
+   "wertung": null,
+   "bewaffnet": false,
+   "standout": false,
+   "erhalt_de": null,
+   "erhalt_en": null,
+   "ab_kapitel": null,
+   "besonderheit_de": "Einsatzboot von Küstenwache und Sheriffs. Im Spiel zählt es bei den Einsatzfahrzeugen, nicht bei den Booten.",
+   "besonderheit_en": "Patrol boat of the coast guard and sheriffs. The game lists it with the emergency vehicles, not with the boats.",
+   "quellen": [
+    "q80"
+   ],
+   "sicherheit": "mittel"
+  },
+  {
+   "id": "fz-taxi",
+   "name": "Taxi",
+   "hersteller": null,
+   "bereich": "land",
+   "klasse": "Sedans",
+   "vorbild": null,
+   "vmax_kmh": null,
+   "vmax_mph": null,
+   "vmax_art": null,
+   "hoehe_max_m": null,
+   "sitze": null,
+   "antrieb": null,
+   "werte": null,
+   "wertung": null,
+   "bewaffnet": false,
+   "standout": false,
+   "erhalt_de": null,
+   "erhalt_en": null,
+   "ab_kapitel": null,
+   "besonderheit_de": "Taxi auf Basis des Stanier G2. Im Spiel zählt es als eigenes Basismodell bei den Transportfahrzeugen.",
+   "besonderheit_en": "Taxi based on the Stanier G2. The game counts it as a base model of its own among the transport vehicles.",
+   "quellen": [
+    "q81"
+   ],
+   "sicherheit": "mittel"
   }
  ]
 }

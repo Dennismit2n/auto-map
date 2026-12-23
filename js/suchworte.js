@@ -65,6 +65,9 @@ export const KATWORTE = {
 // Suchwörter für die Bereiche des Reiters Nachschlagen und für Orte mit Versteck-Wert
 export const BEREICHWORTE = {
   ausruestung: 'ausrüstung ausruestung equipment gadget gadgets werkzeug werkzeuge gerät tool gear',
+  waffen: 'waffe waffen standardwaffe standardwaffen weapon weapons gun guns pistole gewehr schrotflinte nahkampf sprengstoff waffenladen ammu-nation aufsatz aufsätze attachment attachments schalldämpfer visier',
+  geld: 'geld geldführer verdienen reich bargeld konto money cash earn hehler fence geldwäsche preise prices tuning werkstatt mod shop motor getriebe lachgas nitro handy app apps phone',
+  tierjournal: 'tierjournal tier-journal journal tier tiere animal animals studieren untersuchen study studied wildlife tierbuch',
   sammlung: 'sammlung sammlungen sammeln sammelobjekt sammelobjekte collection collections collectible collectibles',
   aktivitaeten: 'aktivität aktivitäten activity activities freizeit minispiel minispiele hobby pastime',
   herausforderungen: 'herausforderung herausforderungen challenge challenges aufgabe',
