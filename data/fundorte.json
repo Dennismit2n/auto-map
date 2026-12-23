@@ -18007,8 +18007,8 @@
    "untergruppe": "frei-zu-finden",
    "lage_de": "Key Lento, Südostküste: Strandhaus eines Waffennarren schräg gegenüber vom Pool des Crastenburg Hotel, das östliche von zwei Häusern nebeneinander, Waffenkoffer auf der Küchentheke",
    "lage_en": "Key Lento, southeast coast: a gun nut’s beach house diagonally across from the Crastenburg Hotel pool, the eastern one of two neighboring houses, weapon case on the kitchen counter",
-   "hinweis_de": "Scharfschützengewehr. Es liegt nur in einem von drei Häusern: hier, im Nordwesten von Key Lento bei den Bootsanlegern oder im Nordosten von Watson Bay. Ist der Koffer leer, sieh in den anderen beiden nach. Meist klappt es nachts. Laut mehreren Guides muss der bewaffnete Besitzer zu Hause sein.",
-   "hinweis_en": "Sniper rifle. It sits in only one of three houses: here, in northwest Key Lento by the boat docks or in northeast Watson Bay. If the case is empty, check the other two. It usually works at night. According to several guides the armed owner has to be home.",
+   "hinweis_de": "Scharfschützengewehr. Es liegt nur in einem von vier Häusern: hier, im Nordwesten von Key Lento bei den Bootsanlegern, im Nordosten von Watson Bay oder im Westen von Ambrosia. Ist der Koffer leer, sieh in den anderen drei nach. Meist klappt es nachts. Laut mehreren Guides muss der bewaffnete Besitzer zu Hause sein.",
+   "hinweis_en": "Sniper rifle. It sits in only one of four houses: here, in northwest Key Lento by the boat docks, in northeast Watson Bay or in west Ambrosia. If the case is empty, check the other three. It usually works at night. According to several guides the armed owner has to be home.",
    "x": 813,
    "y": 1758.2,
    "county": "mariana",
@@ -18628,8 +18628,8 @@
    "untergruppe": "frei-zu-finden",
    "lage_de": "Key Lento, Nordwesten: Pfahlhaus bei den Bootsanlegern gleich südlich von The Rusty Anchor, an der Ostseite der kurzen Stichstraße, hinter weißer Mauer und Hecke; Waffenkoffer auf der Küchentheke",
    "lage_en": "Key Lento, northwest: stilt house by the boat docks just south of The Rusty Anchor, on the east side of the short dead-end road, behind a white wall and hedge; weapon case on the kitchen counter",
-   "hinweis_de": "Scharfschützengewehr. Es liegt nur in einem von drei Häusern: hier, an der Südostküste von Key Lento oder im Nordosten von Watson Bay. Ist der Koffer leer, sieh in den anderen beiden nach. Meist klappt es nachts, ein Video zeigt den Fund hier aber morgens um neun. Laut mehreren Guides muss der bewaffnete Besitzer zu Hause sein.",
-   "hinweis_en": "Sniper rifle. It sits in only one of three houses: here, on the southeast coast of Key Lento or in northeast Watson Bay. If the case is empty, check the other two. It usually works at night, but one video shows the pickup here at nine in the morning. According to several guides the armed owner has to be home.",
+   "hinweis_de": "Scharfschützengewehr. Es liegt nur in einem von vier Häusern: hier, an der Südostküste von Key Lento, im Nordosten von Watson Bay oder im Westen von Ambrosia. Ist der Koffer leer, sieh in den anderen drei nach. Meist klappt es nachts, ein Video zeigt den Fund hier aber morgens um neun. Laut mehreren Guides muss der bewaffnete Besitzer zu Hause sein.",
+   "hinweis_en": "Sniper rifle. It sits in only one of four houses: here, on the southeast coast of Key Lento, in northeast Watson Bay or in west Ambrosia. If the case is empty, check the other three. It usually works at night, but one video shows the pickup here at nine in the morning. According to several guides the armed owner has to be home.",
    "x": 867.4,
    "y": 1645.4,
    "county": "mariana",
@@ -18644,17 +18644,33 @@
    "untergruppe": "frei-zu-finden",
    "lage_de": "Watson Bay, Nordosten jenseits von Gavin’s Creek: rosa Pfahlhaus mitten in der kleinen Straßenschleife südlich der Kingston Road, Seitentreppe hoch zur Veranda; Waffenkoffer auf der Küchentheke",
    "lage_en": "Watson Bay, northeast across Gavin’s Creek: pink stilt house inside the small road loop south of Kingston Road, side stairs up to the porch; weapon case on the kitchen counter",
-   "hinweis_de": "Scharfschützengewehr. Es liegt nur in einem von drei Häusern: hier, an der Südostküste von Key Lento oder im Nordwesten von Key Lento bei den Bootsanlegern. Ist der Koffer leer, sieh in den anderen beiden nach. Dieses Haus zeigt nur ein Kanal, dort lag das Gewehr abends hier. Der Besitzer ist bewaffnet.",
-   "hinweis_en": "Sniper rifle. It sits in only one of three houses: here, on the southeast coast of Key Lento or in northwest Key Lento by the boat docks. If the case is empty, check the other two. Only one channel shows this house; the rifle was here in the evening. The owner is armed.",
+   "hinweis_de": "Scharfschützengewehr. Es liegt nur in einem von vier Häusern: hier, an der Südostküste von Key Lento, im Nordwesten von Key Lento bei den Bootsanlegern oder im Westen von Ambrosia. Ist der Koffer leer, sieh in den anderen drei nach. Dieses Haus zeigt nur ein Kanal, dort lag das Gewehr abends hier. Der Besitzer ist bewaffnet.",
+   "hinweis_en": "Sniper rifle. It sits in only one of four houses: here, on the southeast coast of Key Lento, in northwest Key Lento by the boat docks or in west Ambrosia. If the case is empty, check the other three. Only one channel shows this house; the rifle was here in the evening. The owner is armed.",
    "x": 610.2,
    "y": 1415.3,
    "county": "mariana",
    "genau": "genau"
   },
   {
-   "id": "f-waffen-044",
+   "id": "f-waffen-126",
    "kat": "waffen",
    "nr": 46,
+   "name": "Gun Nut SMS-01 (viertes Haus)",
+   "name_en": "Gun Nut SMS-01 (fourth house)",
+   "untergruppe": "frei-zu-finden",
+   "lage_de": "Ambrosia, Westen: helles Haus mit USA-Flagge im Giebel an der Westseite der Maple Lane, das nördlichste von vier gleichen Häusern nebeneinander, Seitentür an der Südseite; Waffenkoffer auf der Küchentheke",
+   "lage_en": "Ambrosia, west side: pale house with a US flag on the gable on the west side of Maple Lane, the northernmost of four matching houses in a row, side door on the south side; weapon case on the kitchen counter",
+   "hinweis_de": "Scharfschützengewehr. Es liegt nur in einem von vier Häusern: hier, an der Südostküste von Key Lento, im Nordwesten von Key Lento bei den Bootsanlegern oder im Nordosten von Watson Bay. Ist der Koffer leer, sieh in den anderen drei nach. Drei Videos zeigen den Fund hier bei Tageslicht. Laut mehreren Guides muss der bewaffnete Besitzer zu Hause sein.",
+   "hinweis_en": "Sniper rifle. It sits in only one of four houses: here, on the southeast coast of Key Lento, in northwest Key Lento by the boat docks or in northeast Watson Bay. If the case is empty, check the other three. Three videos show the pickup here in daylight. According to several guides the armed owner has to be home.",
+   "x": 763.8,
+   "y": 679.7,
+   "county": "kelly",
+   "genau": "genau"
+  },
+  {
+   "id": "f-waffen-044",
+   "kat": "waffen",
+   "nr": 47,
    "name": "Russo’s 1922",
    "untergruppe": "belohnungen",
    "lage_de": "Sharktooth Island, Nordufer: Bunker 1 von Präsident Russo, Tresor im Büro",
@@ -18673,7 +18689,7 @@
   {
    "id": "f-waffen-045",
    "kat": "waffen",
-   "nr": 47,
+   "nr": 48,
    "name": "Cold War 556",
    "untergruppe": "belohnungen",
    "lage_de": "Wald westlich von Big Pine, IAA Black Site (Bunker 2 von Präsident Russo): Fahrzeughalle, angelehnt an eine Holzkiste",
@@ -18692,7 +18708,7 @@
   {
    "id": "f-waffen-046",
    "kat": "waffen",
-   "nr": 48,
+   "nr": 49,
    "name": "Brainwasher 1922",
    "untergruppe": "belohnungen",
    "lage_de": "Wald westlich von Big Pine, IAA Black Site: Fernsehraum, nach dem Ende des Programms",
@@ -18709,7 +18725,7 @@
   {
    "id": "f-waffen-047",
    "kat": "waffen",
-   "nr": 49,
+   "nr": 50,
    "name": "Hellspawn Comshot 12",
    "untergruppe": "belohnungen",
    "lage_de": "Start in Port Gellhorn: rot leuchtende Garage am Eckhaus im Norden der Gellhorn Avenue; die Waffe lehnt danach am Holzthron des Lagers in den Bergen",
@@ -18726,7 +18742,7 @@
   {
    "id": "f-waffen-048",
    "kat": "waffen",
-   "nr": 50,
+   "nr": 51,
    "name": "Furry DW-9",
    "untergruppe": "belohnungen",
    "lage_de": "Starfish Island, Nordseite: Villa der Furverts, Waffenkoffer auf der Werkbank in der Garage",
@@ -18741,7 +18757,7 @@
   {
    "id": "f-waffen-049",
    "kat": "waffen",
-   "nr": 51,
+   "nr": 52,
    "name": "CPD Moreland 850",
    "untergruppe": "belohnungen",
    "lage_de": "Nördlich von Capri, Südrand von South Kelly County: Haus auf dem Sandstreifen am anderen Ufer, offener Kofferraum des weißen Polizeiwagens in der Einfahrt",
@@ -18756,7 +18772,7 @@
   {
    "id": "f-waffen-050",
    "kat": "waffen",
-   "nr": 52,
+   "nr": 53,
    "name": "Tallaloko Knife",
    "untergruppe": "belohnungen",
    "lage_de": "Lake Tallaloko, Westufer: Hütte Evergreen am Ende der geschwungenen Zufahrt, verschlossenes Zimmer im Obergeschoss",
@@ -18773,7 +18789,7 @@
   {
    "id": "f-waffen-051",
    "kat": "waffen",
-   "nr": 53,
+   "nr": 54,
    "name": "Cursed Knife",
    "untergruppe": "belohnungen",
    "lage_de": "Meer östlich vom St. Lucia Lighthouse, Little Hardin Island: kleines Wrack am Grund, rund 230 m vor der Küste",
@@ -18788,7 +18804,7 @@
   {
    "id": "f-waffen-052",
    "kat": "waffen",
-   "nr": 54,
+   "nr": 55,
    "name": "IAA SMS-01",
    "untergruppe": "belohnungen",
    "lage_de": "Washington Beach, Aichi Condominiums an der Northside Avenue: ganz oben auf dem Dach",
@@ -18803,7 +18819,7 @@
   {
    "id": "f-waffen-053",
    "kat": "waffen",
-   "nr": 55,
+   "nr": 56,
    "name": "Internal Affairs FF-SR",
    "untergruppe": "belohnungen",
    "lage_de": "Washington Beach, Crimson Palms Condominiums: Dach mit Hubschrauberlandeplatz, Metalltreppe hoch, an der Nordwestkante",
@@ -18818,7 +18834,7 @@
   {
    "id": "f-waffen-054",
    "kat": "waffen",
-   "nr": 56,
+   "nr": 57,
    "name": "FIB SM-69",
    "untergruppe": "belohnungen",
    "lage_de": "Washington Beach, Hochhaus The Wash Haus mit Hubschrauberlandeplatz: auf dem Dach",
@@ -18833,7 +18849,7 @@
   {
    "id": "f-waffen-055",
    "kat": "waffen",
-   "nr": 57,
+   "nr": 58,
    "name": "Island Poacher FF-50",
    "untergruppe": "belohnungen",
    "lage_de": "Hyde Island im Norden von Lummox County: beim Wilderer, der dich nachts durch den Wald jagt",
@@ -18848,7 +18864,7 @@
   {
    "id": "f-waffen-056",
    "kat": "waffen",
-   "nr": 58,
+   "nr": 59,
    "name": "EJ’s K17",
    "untergruppe": "belohnungen",
    "lage_de": "Manifest Canyon, Kelly County: an den Bahngleisen kurz östlich vom Tunnelausgang, neben EJs Leiche",
@@ -18865,7 +18881,7 @@
   {
    "id": "f-waffen-057",
    "kat": "waffen",
-   "nr": 59,
+   "nr": 60,
    "name": "Midlife Crisis VF5",
    "untergruppe": "belohnungen",
    "lage_de": "North Kelly County, kleiner Flugplatz südlich der Schnellstraße: im Laderaum eines Lieferwagens nahe der Landebahn",
@@ -18880,7 +18896,7 @@
   {
    "id": "f-waffen-058",
    "kat": "waffen",
-   "nr": 60,
+   "nr": 61,
    "name": "Tyrone’s W-10",
    "untergruppe": "belohnungen",
    "lage_de": "La Perle, Tyrones Wohnung in der Imperial Plaza an der NW 9th Avenue",
@@ -18896,7 +18912,7 @@
   {
    "id": "f-waffen-059",
    "kat": "waffen",
-   "nr": 61,
+   "nr": 62,
    "name": "Nightmare KZ-59",
    "untergruppe": "belohnungen",
    "lage_de": "Rodgers Ranch & Shooting Range nordöstlich von Port Gellhorn: Hütte RECEPTION",
@@ -18911,7 +18927,7 @@
   {
    "id": "f-waffen-060",
    "kat": "waffen",
-   "nr": 62,
+   "nr": 63,
    "name": "Killtelligence SM-69",
    "untergruppe": "belohnungen",
    "lage_de": "Mount Kalaga National Park, Killtelligence Provisions: Bret Vogels Hütte",
@@ -18927,7 +18943,7 @@
   {
    "id": "f-waffen-061",
    "kat": "waffen",
-   "nr": 63,
+   "nr": 64,
    "name": "Donnie’s H&L .38",
    "untergruppe": "belohnungen",
    "lage_de": "Key Lento, Donnies Wohnwagen am Sunset Drive: Kofferraum seines roten Blista",
@@ -18943,7 +18959,7 @@
   {
    "id": "f-waffen-062",
    "kat": "waffen",
-   "nr": 64,
+   "nr": 65,
    "name": "Monty’s 1922",
    "untergruppe": "belohnungen",
    "lage_de": "Watson Bay, Sloppy Molly’s am Breakwater Boatyard: Boden im Fotozimmer neben Monty",
@@ -18960,7 +18976,7 @@
   {
    "id": "f-waffen-063",
    "kat": "waffen",
-   "nr": 65,
+   "nr": 66,
    "name": "DWNPLY’s K17",
    "untergruppe": "belohnungen",
    "lage_de": "Ocean Beach, Nachtclub VYB an der Atlantic Avenue: Hinterzimmer, in dem du DWNPLY niedergeschlagen hast",
@@ -18977,7 +18993,7 @@
   {
    "id": "f-waffen-064",
    "kat": "waffen",
-   "nr": 66,
+   "nr": 67,
    "name": "Pete’s KZ-59",
    "untergruppe": "belohnungen",
    "lage_de": "Sundown Private Airfield, Waning Sands: Pilot Petes Halle, Tisch im Hinterzimmer hinter der roten Tür",
@@ -18993,7 +19009,7 @@
   {
    "id": "f-waffen-125",
    "kat": "waffen",
-   "nr": 67,
+   "nr": 68,
    "name": "Monty’s 1922 (nach der Mission)",
    "name_en": "Monty’s 1922 (after the mission)",
    "untergruppe": "belohnungen",
@@ -19011,7 +19027,7 @@
   {
    "id": "f-waffen-065",
    "kat": "waffen",
-   "nr": 68,
+   "nr": 69,
    "name": "Kingfishers W-22",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Wetman Bay, Fishing Shacks: große Hütte am Steg, Waffenkoffer auf der Küchentheke",
@@ -19027,7 +19043,7 @@
   {
    "id": "f-waffen-066",
    "kat": "waffen",
-   "nr": 69,
+   "nr": 70,
    "name": "Kingfishers Akulus",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Pelican Valley, Sunrise RV Park: in einem Wohnwagen, Koffer auf dem Bett",
@@ -19043,7 +19059,7 @@
   {
    "id": "f-waffen-067",
    "kat": "waffen",
-   "nr": 70,
+   "nr": 71,
    "name": "Kingfishers Laird 350",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Südlich von Hamlet, Manatee Motel: Waffenkoffer im Zimmer neben dem mit dem Tiger",
@@ -19059,7 +19075,7 @@
   {
    "id": "f-waffen-068",
    "kat": "waffen",
-   "nr": 71,
+   "nr": 72,
    "name": "Gutterball Moreland 850",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Port Gellhorn, Kingpin Bowling: Waffenkoffer auf dem grünen Billardtisch",
@@ -19075,7 +19091,7 @@
   {
    "id": "f-waffen-069",
    "kat": "waffen",
-   "nr": 72,
+   "nr": 73,
    "name": "Kolt & Associates Vatra",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Port Gellhorn, June Warehouse: Waffenkoffer auf der Werkbank",
@@ -19091,7 +19107,7 @@
   {
    "id": "f-waffen-070",
    "kat": "waffen",
-   "nr": 73,
+   "nr": 74,
    "name": "Scrapper VF5C",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Port Gellhorn, La Cascara Motel: bewachtes Zimmer im obersten Stock, Waffenkoffer auf dem Tisch",
@@ -19107,7 +19123,7 @@
   {
    "id": "f-waffen-071",
    "kat": "waffen",
-   "nr": 74,
+   "nr": 75,
    "name": "Clunker 556",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Port Gellhorn, Brooks Boatworks: kleines Bürogebäude östlich der großen Halle, oben auf dem Tisch vor der Tafel",
@@ -19123,7 +19139,7 @@
   {
    "id": "f-waffen-072",
    "kat": "waffen",
-   "nr": 75,
+   "nr": 76,
    "name": "Kolt & Associates 556",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Norden von Port Gellhorn, Stash House: im Haus, auf der Ablage unter dem Fenster",
@@ -19139,7 +19155,7 @@
   {
    "id": "f-waffen-073",
    "kat": "waffen",
-   "nr": 76,
+   "nr": 77,
    "name": "Marabunta Grande KZ-59",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Hamlet, Nova Auto Junkyard (M7 Compound): Werkbank beim blauen Container in der Mitte des Hofs",
@@ -19155,7 +19171,7 @@
   {
    "id": "f-waffen-074",
    "kat": "waffen",
-   "nr": 77,
+   "nr": 78,
    "name": "Marabunta Grande Type 9",
    "untergruppe": "bei-den-gangs",
    "lage_de": "East Lummox County, Weed Grow am Ostufer vom Lake Tallaloko: Schuppen bei den Gewächshäusern, drinnen an der Lochwand neben der roten Werkbank",
@@ -19171,7 +19187,7 @@
   {
    "id": "f-waffen-075",
    "kat": "waffen",
-   "nr": 78,
+   "nr": 79,
    "name": "La Polilla Negra KZ-59",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Westlich von Watson Bay, Palmer Fishing Warehouse: oben im Hauptgebäude, Waffenkoffer nahe dem Tresor",
@@ -19187,7 +19203,7 @@
   {
    "id": "f-waffen-076",
    "kat": "waffen",
-   "nr": 79,
+   "nr": 80,
    "name": "La Polilla Negra VF-G1",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Nordufer von Watson Bay, Watson Bay Safehouse: Villa, über die Außentreppe hinauf, Zimmer mit Schreibtisch am Fenster",
@@ -19203,7 +19219,7 @@
   {
    "id": "f-waffen-077",
    "kat": "waffen",
-   "nr": 80,
+   "nr": 81,
    "name": "Throttler Verro",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Nördlich von Belville, Farm Fix Meth Lab: Waffenkoffer auf der Theke im Aufenthaltsraum",
@@ -19219,7 +19235,7 @@
   {
    "id": "f-waffen-078",
    "kat": "waffen",
-   "nr": 81,
+   "nr": 82,
    "name": "Ride Free H&L .38",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Ostrand von Ambrosia, Biker Hideout (The Thirsty Wolf): Hinterzimmer der Bar, Waffenkoffer unter der schwarzen Flagge",
@@ -19235,7 +19251,7 @@
   {
    "id": "f-waffen-079",
    "kat": "waffen",
-   "nr": 82,
+   "nr": 83,
    "name": "Final Chapter Shortstraw",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Ambrosia, Hog Stars Garage an der Acacia Street: Hinterzimmer am Auto vorbei, unter der gerahmten Bikerweste",
@@ -19251,7 +19267,7 @@
   {
    "id": "f-waffen-080",
    "kat": "waffen",
-   "nr": 83,
+   "nr": 84,
    "name": "Final Chapter KVGA-12",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Ambrosia, Irons Building Supply: Wand eines kleinen Raums im Erdgeschoss der Halle",
@@ -19267,7 +19283,7 @@
   {
    "id": "f-waffen-081",
    "kat": "waffen",
-   "nr": 84,
+   "nr": 85,
    "name": "San4San K17",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Stockyard, Sound4Sound Studio: Lagerraum hinter dem Aufnahmeraum, Waffenkoffer",
@@ -19283,7 +19299,7 @@
   {
    "id": "f-waffen-082",
    "kat": "waffen",
-   "nr": 85,
+   "nr": 86,
    "name": "Chromium W-10",
    "untergruppe": "bei-den-gangs",
    "lage_de": "La Perle, La Perle Trap House an der NW 10th Avenue: Waffenkoffer im Schlafzimmer mit den Spielkonsolen",
@@ -19299,7 +19315,7 @@
   {
    "id": "f-waffen-083",
    "kat": "waffen",
-   "nr": 86,
+   "nr": 87,
    "name": "San4San KZ-59",
    "untergruppe": "bei-den-gangs",
    "lage_de": "La Perle, Janjak’s Garage: in der Werkstatt",
@@ -19315,7 +19331,7 @@
   {
    "id": "f-waffen-084",
    "kat": "waffen",
-   "nr": 87,
+   "nr": 88,
    "name": "San4San Gorse 425",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Rockridge, Parlor Apartments: rosa Wohnblock, eine der Wohnungen",
@@ -19331,7 +19347,7 @@
   {
    "id": "f-waffen-085",
    "kat": "waffen",
-   "nr": 88,
+   "nr": 89,
    "name": "PTT Youngin$ K17",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Southside, Kamar Devon Community Center: Waffenkoffer auf der Küchentheke",
@@ -19347,7 +19363,7 @@
   {
    "id": "f-waffen-086",
    "kat": "waffen",
-   "nr": 89,
+   "nr": 90,
    "name": "The Guardian ES18",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Little Cuba, Saber Shipping Yard: Hinterzimmer des Gebäudes, Waffenkoffer auf der Werkbank",
@@ -19363,7 +19379,7 @@
   {
    "id": "f-waffen-087",
    "kat": "waffen",
-   "nr": 90,
+   "nr": 91,
    "name": "Guardia Brothers FRA",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Little Cuba, Casa Guardia: kleiner Raum gegenüber der Treppe",
@@ -19379,7 +19395,7 @@
   {
    "id": "f-waffen-088",
    "kat": "waffen",
-   "nr": 91,
+   "nr": 92,
    "name": "Guardia Brothers VF5",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Balsero, Saber Shipping Facility: im Lagerhaus, erster Stock",
@@ -19395,7 +19411,7 @@
   {
    "id": "f-waffen-089",
    "kat": "waffen",
-   "nr": 92,
+   "nr": 93,
    "name": "Hostile Super400",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Grassrivers nördlich von Watson Bay, Mill Station Radar Base: Lagerraum, offener Waffenkoffer unten im Metallregal neben der Tür",
@@ -19411,7 +19427,7 @@
   {
    "id": "f-waffen-090",
    "kat": "waffen",
-   "nr": 93,
+   "nr": 94,
    "name": "Chronic Vatra",
    "untergruppe": "bei-den-gangs",
    "lage_de": "North Mariana County, Industrial Weed Grow nördlich der US-82: in der Halle, Waffenkoffer auf einem Holztisch zwischen Frachtcontainern",
@@ -19427,7 +19443,7 @@
   {
    "id": "f-waffen-091",
    "kat": "waffen",
-   "nr": 94,
+   "nr": 95,
    "name": "GRX 556",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Balsero, Leonida Carrier Warehouse: Lagerraum, offener Waffenkoffer auf dem roten Metalltisch zwischen den Kisten",
@@ -19443,7 +19459,7 @@
   {
    "id": "f-waffen-092",
    "kat": "waffen",
-   "nr": 95,
+   "nr": 96,
    "name": "Quarter Mile ES9",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Waxman Island, Chatfield Storage & Logistics: im Lagergebäude am Dock",
@@ -19459,7 +19475,7 @@
   {
    "id": "f-waffen-093",
    "kat": "waffen",
-   "nr": 96,
+   "nr": 97,
    "name": "Zodiac Nipper .38",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Ocean Beach, Ocean Beach Lab in der Gasse beim Salon Gabriel Wexler: Werkbank in der Garage",
@@ -19475,7 +19491,7 @@
   {
    "id": "f-waffen-094",
    "kat": "waffen",
-   "nr": 97,
+   "nr": 98,
    "name": "Kingpin Heathen",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Vespucci Island, Vespucci Mansion: Waffenkammer oben, im Raum mit den zwei Tresoren an der Wand",
@@ -19491,7 +19507,7 @@
   {
    "id": "f-waffen-095",
    "kat": "waffen",
-   "nr": 98,
+   "nr": 99,
    "name": "Eris Fresh DSG",
    "untergruppe": "bei-den-gangs",
    "lage_de": "Norden von Southside, PTT Youngin$ Illegal Goods Store neben dem Kamar Devon Community Center",
@@ -19507,7 +19523,7 @@
   {
    "id": "f-waffen-096",
    "kat": "waffen",
-   "nr": 99,
+   "nr": 100,
    "name": "Mahi Nipper .38",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Key Lento, Chuck’s Tackle & Shot: langes Ladengebäude westlich der Schnellstraße, östlich von Jasons Haus",
@@ -19522,7 +19538,7 @@
   {
    "id": "f-waffen-097",
    "kat": "waffen",
-   "nr": 100,
+   "nr": 101,
    "name": "Sand Storm ES9",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Hamlet, Big Shots an der Palmetto Avenue im Osten des Orts",
@@ -19537,7 +19553,7 @@
   {
    "id": "f-waffen-098",
    "kat": "waffen",
-   "nr": 101,
+   "nr": 102,
    "name": "The Silver 1922",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Hamlet, Big Shots an der Palmetto Avenue im Osten des Orts",
@@ -19552,7 +19568,7 @@
   {
    "id": "f-waffen-099",
    "kat": "waffen",
-   "nr": 102,
+   "nr": 103,
    "name": "Nite Raptor K17",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Balsero, Waffenladen Black Eagle neben der Griffin Shooting Range",
@@ -19567,7 +19583,7 @@
   {
    "id": "f-waffen-100",
    "kat": "waffen",
-   "nr": 103,
+   "nr": 104,
    "name": "Nitepower AZ1200",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Balsero, Waffenladen Black Eagle neben der Griffin Shooting Range",
@@ -19582,7 +19598,7 @@
   {
    "id": "f-waffen-101",
    "kat": "waffen",
-   "nr": 104,
+   "nr": 105,
    "name": "Pocketblast DSG",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Balsero, Griffin Shooting Range: Laden am Parkplatz",
@@ -19597,7 +19613,7 @@
   {
    "id": "f-waffen-102",
    "kat": "waffen",
-   "nr": 105,
+   "nr": 106,
    "name": "Rogue Alpha DRX",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Downtown Vice City, Quickscope: gegenüber vom Kensinger Tower auf der Ostseite der Straße",
@@ -19612,7 +19628,7 @@
   {
    "id": "f-waffen-103",
    "kat": "waffen",
-   "nr": 106,
+   "nr": 107,
    "name": "Iron & Oak WCR1",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Stockyard, Iron & Oak",
@@ -19627,7 +19643,7 @@
   {
    "id": "f-waffen-104",
    "kat": "waffen",
-   "nr": 107,
+   "nr": 108,
    "name": "Dazzler DW-9",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Stockyard, Iron & Oak",
@@ -19642,7 +19658,7 @@
   {
    "id": "f-waffen-105",
    "kat": "waffen",
-   "nr": 108,
+   "nr": 109,
    "name": "Jack Sheepe H&L .38",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Nordwesten von Ambrosia, Biff’s Gun Supply",
@@ -19657,7 +19673,7 @@
   {
    "id": "f-waffen-106",
    "kat": "waffen",
-   "nr": 109,
+   "nr": 110,
    "name": "Honky Tonk Mustang .357",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Southside, Phil’s Ammu-Nation in der Gator Plaza",
@@ -19672,7 +19688,7 @@
   {
    "id": "f-waffen-107",
    "kat": "waffen",
-   "nr": 110,
+   "nr": 111,
    "name": "Star Spangled 556",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Southside, Phil’s Ammu-Nation in der Gator Plaza",
@@ -19687,7 +19703,7 @@
   {
    "id": "f-waffen-108",
    "kat": "waffen",
-   "nr": 111,
+   "nr": 112,
    "name": "Moneymaker W-10",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Südwesten von Tequesta, Tequesta Guns & Ammo",
@@ -19702,7 +19718,7 @@
   {
    "id": "f-waffen-109",
    "kat": "waffen",
-   "nr": 112,
+   "nr": 113,
    "name": "Neon Sunset Type 9",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Salton, Vice City Firearms",
@@ -19717,7 +19733,7 @@
   {
    "id": "f-waffen-110",
    "kat": "waffen",
-   "nr": 113,
+   "nr": 114,
    "name": "Spangled Vatra",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Südosten von Balsero, Jackson Firearms",
@@ -19732,7 +19748,7 @@
   {
    "id": "f-waffen-111",
    "kat": "waffen",
-   "nr": 114,
+   "nr": 115,
    "name": "Watcher Pro Moreland 850",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Westrand von Belville, Tactical Outlet Guns",
@@ -19747,7 +19763,7 @@
   {
    "id": "f-waffen-112",
    "kat": "waffen",
-   "nr": 115,
+   "nr": 116,
    "name": "Basher Gorse 425",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Süden von Port Gellhorn, Pawn & Gun an der I-404",
@@ -19762,7 +19778,7 @@
   {
    "id": "f-waffen-113",
    "kat": "waffen",
-   "nr": 116,
+   "nr": 117,
    "name": "Darknite Drifter",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Westen von Port Gellhorn, Gellhorn Outfitters an der Gellhorn Avenue nahe der Draper Bay",
@@ -19777,7 +19793,7 @@
   {
    "id": "f-waffen-114",
    "kat": "waffen",
-   "nr": 117,
+   "nr": 118,
    "name": "Backdoor Hobo",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "La Perle, Zenon’s Pawn Shop",
@@ -19792,7 +19808,7 @@
   {
    "id": "f-waffen-115",
    "kat": "waffen",
-   "nr": 118,
+   "nr": 119,
    "name": "Woodhatch Longshot",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Capri, Woodhatch am South Cunningham Drive",
@@ -19807,7 +19823,7 @@
   {
    "id": "f-waffen-116",
    "kat": "waffen",
-   "nr": 119,
+   "nr": 120,
    "name": "Bruiser Super400",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Süden von Rockridge, Vice City Gun & Pawn",
@@ -19822,7 +19838,7 @@
   {
    "id": "f-waffen-117",
    "kat": "waffen",
-   "nr": 120,
+   "nr": 121,
    "name": "Little Cuba Hind",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Little Cuba, Martez Empeños",
@@ -19837,7 +19853,7 @@
   {
    "id": "f-waffen-118",
    "kat": "waffen",
-   "nr": 121,
+   "nr": 122,
    "name": "Vice City Heathen",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Norden von Ocean Beach, Prestige Firearms",
@@ -19852,7 +19868,7 @@
   {
    "id": "f-waffen-119",
    "kat": "waffen",
-   "nr": 122,
+   "nr": 123,
    "name": "Mossy Mediator",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Southwind, Barrage Gun Supply neben der Mile Zero Air Station",
@@ -19867,7 +19883,7 @@
   {
    "id": "f-waffen-120",
    "kat": "waffen",
-   "nr": 123,
+   "nr": 124,
    "name": "Shack Attack W-14",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Nahe Big Pine, Richardson Hunting Supplies an der US-82",
@@ -19882,7 +19898,7 @@
   {
    "id": "f-waffen-121",
    "kat": "waffen",
-   "nr": 124,
+   "nr": 125,
    "name": "Fincredible Laird 350",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Watson Bay, Guns Aplenty! an der Tankstelle im Südosten des Orts",
@@ -19897,7 +19913,7 @@
   {
    "id": "f-waffen-122",
    "kat": "waffen",
-   "nr": 125,
+   "nr": 126,
    "name": "Firebreak SM-69",
    "untergruppe": "nur-in-einem-laden",
    "lage_de": "Lummox County, Rusty Willis Jr. Hunting Supplies an der Forest Mill Road nordwestlich vom Kalaga Reservoir",
