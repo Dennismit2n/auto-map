@@ -67,6 +67,7 @@ export const BEREICHWORTE = {
   ausruestung: 'ausrüstung ausruestung equipment gadget gadgets werkzeug werkzeuge gerät tool gear',
   waffen: 'waffe waffen standardwaffe standardwaffen weapon weapons gun guns pistole gewehr schrotflinte nahkampf sprengstoff waffenladen ammu-nation aufsatz aufsätze attachment attachments schalldämpfer visier',
   geld: 'geld geldführer verdienen reich bargeld konto money cash earn hehler fence geldwäsche preise prices tuning werkstatt mod shop motor getriebe lachgas nitro handy app apps phone',
+  strangers: 'strangers freaks fremde und freaks nebenmission nebenmissionen nebenfigur nebenfiguren side mission side missions optionale aufgaben optional tasks lila marker',
   tierjournal: 'tierjournal tier-journal journal tier tiere animal animals studieren untersuchen study studied wildlife tierbuch',
   sammlung: 'sammlung sammlungen sammeln sammelobjekt sammelobjekte collection collections collectible collectibles',
   aktivitaeten: 'aktivität aktivitäten activity activities freizeit minispiel minispiele hobby pastime',

@@ -1320,6 +1320,231 @@
    "geheim_en": "The back room holds the pink and yellow DELUXX cabinet; enter through the side door under the red neon sign next to the pink outdoor staircase. Use it at night: the room briefly turns neon and the Butterfly Lady back tattoo ($6,620) appears in the catalog. Get it and use the cabinet again: after the lobster animation a new T-shirt is waiting at Stock 305. Not every source says it only works at night. The cabinet is not one of the video games for 100%."
   },
   {
+   "id": "ort-the-inked-mermaid",
+   "kat": "ort",
+   "name": "The Inked Mermaid",
+   "county": "mariana",
+   "anker": "Key Lento",
+   "gtadb": "g-l3290",
+   "gtadb_selbst": true,
+   "lage_de": "Key Lento, am Nordende der langen grünen Ladenzeile mit rotem Dach westlich des Sunbelt Highway, rund 250 m östlich von Jasons Haus",
+   "lage_en": "Key Lento, at the north end of the long green strip mall with the red roof west of Sunbelt Highway, about 250 m east of Jason’s house",
+   "text_de": "Tattoostudio. Stil: American Traditional. Nur hier gibt es zum Beispiel Battle Royale, Winged Tiger, Bat Woman und Flaming Panther für Jason. Das Schild an der Tür sagt: rund um die Uhr offen. Im Karten-Index unter Style, Tattoos.",
+   "text_en": "Tattoo parlor. Style: American traditional. Only here: Battle Royale, Winged Tiger, Bat Woman and Flaming Panther for Jason, among others. The sign on the door says it is open around the clock. In the map index under Style, Tattoos.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "tattoos"
+   ],
+   "x": 881.3,
+   "y": 1653.5,
+   "genau": true
+  },
+  {
+   "id": "ort-layin-ink",
+   "kat": "ort",
+   "name": "Layin’ Ink",
+   "county": "vicedale",
+   "anker": "Hamlet",
+   "gtadb": "g-l6105",
+   "gtadb_selbst": true,
+   "lage_de": "Hamlet, Ladenzeile an der Cicada Avenue direkt neben dem Hamlet Market, unter dem großen Schild „Tattoo“; über der Tür steht Hamlet Ink",
+   "lage_en": "Hamlet, strip of shops on Cicada Avenue right next to Hamlet Market, under the big “Tattoo” sign; the board above the door says Hamlet Ink",
+   "text_de": "Tattoostudio. Stil: Black & Gray. Nur hier gibt es zum Beispiel Female Reaper, Deathly Duo und Life Sentence für Jason sowie Queen of Thorns und Soy Como Soy für Lucia. Im Karten-Index unter Style, Tattoos.",
+   "text_en": "Tattoo parlor. Style: black & gray. Only here: Female Reaper, Deathly Duo and Life Sentence for Jason plus Queen of Thorns and Soy Como Soy for Lucia, among others. In the map index under Style, Tattoos.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "tattoos"
+   ],
+   "x": 835,
+   "y": 1447.5,
+   "genau": true
+  },
+  {
+   "id": "ort-dominion-ink",
+   "kat": "ort",
+   "name": "Dominion Ink",
+   "county": "vicedale",
+   "anker": "Südliches Downtown",
+   "lage_de": "Südliches Downtown, Eckhaus nördlich der Stadtautobahn, einen Block östlich der Hochbahn und südlich der Bank ShoreFront; das Schild hängt an der Ecke, die Glastür liegt in der Seitenstraße",
+   "lage_en": "Southern Downtown, corner building north of the expressway, one block east of the elevated rail line and south of the ShoreFront bank; the sign hangs on the corner, the glass door is on the side street",
+   "text_de": "Tattoostudio. Stil: Anime. Nur hier gibt es zum Beispiel Bubblegum Power, Princess Robot Bubblegum und Flaming Tiger für Jason sowie Cosmic Floral, Samurai Sword und Goldfish and Koi für Lucia. Im Karten-Index unter Style, Tattoos.",
+   "text_en": "Tattoo parlor. Style: anime. Only here: Bubblegum Power, Princess Robot Bubblegum and Flaming Tiger for Jason plus Cosmic Floral, Samurai Sword and Goldfish and Koi for Lucia, among others. In the map index under Style, Tattoos.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "tattoos"
+   ],
+   "x": 1014.5,
+   "y": 1125.6,
+   "genau": true
+  },
+  {
+   "id": "ort-hyper-ink",
+   "kat": "ort",
+   "name": "Hyper Ink",
+   "county": "vicedale",
+   "anker": "Nordwesten von Little Cuba",
+   "lage_de": "Nordwesten von Little Cuba, kleines Haus an der Ostseite der Uferstraße kurz südlich der Stadtautobahn, westlich von Rosita’s Cuban Cafe; lila Markise, die Glastür ist am rechten Ende der Schaufenster",
+   "lage_en": "Northwest Little Cuba, small building on the east side of the riverside street just south of the expressway, west of Rosita’s Cuban Cafe; purple awning, the glass door is at the right end of the windows",
+   "text_de": "Tattoostudio. Stil: Illustrative. Nur hier gibt es zum Beispiel Candled Skull, Cloudy Eye und Grim Monkey für Jason sowie Three-Eyed Dog Witch und Skeletal Cowboy für Lucia. Im Karten-Index unter Style, Tattoos.",
+   "text_en": "Tattoo parlor. Style: illustrative. Only here: Candled Skull, Cloudy Eye and Grim Monkey for Jason plus Three-Eyed Dog Witch and Skeletal Cowboy for Lucia, among others. In the map index under Style, Tattoos.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "tattoos"
+   ],
+   "x": 956.6,
+   "y": 1055.2,
+   "genau": true
+  },
+  {
+   "id": "ort-cross-my-heart-tattoos",
+   "kat": "ort",
+   "name": "Cross My Heart Tattoos",
+   "county": "vicedale",
+   "anker": "Crosstown",
+   "lage_de": "Crosstown, einzelnes Haus an der Ostseite der North Vice Avenue, gleich südlich der Hochbahn und südwestlich der Metro Station; roter Neonschriftzug, Tür zur Straße",
+   "lage_en": "Crosstown, stand-alone building on the east side of North Vice Avenue, just south of the elevated rail line and southwest of the Metro Station; red neon lettering, door facing the street",
+   "text_de": "Tattoostudio. Stil: New School. Nur hier gibt es zum Beispiel Winged Heart, Global Reaper und Liberty or Death für Jason sowie Female Assassin und Chrome Devil Heart für Lucia. Im Karten-Index unter Style, Tattoos.",
+   "text_en": "Tattoo parlor. Style: new school. Only here: Winged Heart, Global Reaper and Liberty or Death for Jason plus Female Assassin and Chrome Devil Heart for Lucia, among others. In the map index under Style, Tattoos.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "tattoos"
+   ],
+   "x": 1019.2,
+   "y": 1000.6,
+   "genau": true
+  },
+  {
+   "id": "ort-inkomplete-tattoo-co",
+   "kat": "ort",
+   "name": "Inkomplete Tattoo Co.",
+   "county": "vicedale",
+   "anker": "Norden von Rockridge",
+   "gtadb": "g-l2832",
+   "gtadb_selbst": true,
+   "lage_de": "Norden von Rockridge, Ladenzeile an der Südseite der Straße unter der Hochbahn, ein paar Türen östlich von Fabiola’s Unisex Salon; rote Markise und doppelte Glastür",
+   "lage_en": "Northern Rockridge, row of shops on the south side of the street below the elevated rail line, a few doors east of Fabiola’s Unisex Salon; red awning and glass double doors",
+   "text_de": "Tattoostudio. Stil: Old School. Nur hier gibt es zum Beispiel Fatalitas, Life & Death Patchwork und Voyager Patchwork für Jason sowie Seafarer Patchwork und Family Web für Lucia. Im Karten-Index unter Style, Tattoos.",
+   "text_en": "Tattoo parlor. Style: old school. Only here: Fatalitas, Life & Death Patchwork and Voyager Patchwork for Jason plus Seafarer Patchwork and Family Web for Lucia, among others. In the map index under Style, Tattoos.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "tattoos"
+   ],
+   "x": 974.9,
+   "y": 982.1,
+   "genau": true
+  },
+  {
+   "id": "ort-twa-ponya-tattoo",
+   "kat": "ort",
+   "name": "Twa Ponya Tattoo",
+   "county": "vicedale",
+   "anker": "La Perle",
+   "gtadb": "g-l2398",
+   "gtadb_selbst": true,
+   "lage_de": "La Perle, Ladenzeile an der Westseite des Del Rio Boulevard zwischen Lokal Market und Keekah’s Furniture Store; die Tür links neben Matheo’s Jewelry",
+   "lage_en": "La Perle, row of shops on the west side of Del Rio Boulevard between Lokal Market and Keekah’s Furniture Store; the door to the left of Matheo’s Jewelry",
+   "text_de": "Tattoostudio. Stil: Neo-Traditional. Nur hier gibt es zum Beispiel Medusa, Feline Warriors und Ship’s Warning für Jason sowie Metamorphosis und Pirate’s Voyage für Lucia. Die Tür mit dem Schild „Closed“ gehört zum Juwelier nebenan. Im Karten-Index unter Style, Tattoos.",
+   "text_en": "Tattoo parlor. Style: neo-traditional. Only here: Medusa, Feline Warriors and Ship’s Warning for Jason plus Metamorphosis and Pirate’s Voyage for Lucia, among others. The door with the “Closed” sign belongs to the jeweller next door. In the map index under Style, Tattoos.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "tattoos"
+   ],
+   "x": 987.5,
+   "y": 953.6,
+   "genau": true
+  },
+  {
+   "id": "ort-black-spot-tattoo",
+   "kat": "ort",
+   "name": "Black Spot Tattoo",
+   "county": "vicedale",
+   "anker": "Ocean Beach",
+   "gtadb": "g-l2871",
+   "gtadb_selbst": true,
+   "lage_de": "Ocean Beach, Escalera Street nahe der Ecke Thompson Avenue, direkt neben dem Verleih Blazing Rims; pink leuchtendes Schaufenster, die Tür ist links davon",
+   "lage_en": "Ocean Beach, Escalera Street near the corner of Thompson Avenue, right next to the Blazing Rims rental; pink neon window, the door is to its left",
+   "text_de": "Tattoostudio. Stil: Geometric & Blackwork. Nur hier gibt es zum Beispiel Skull Mandala, Ceremonial Mandala und Combat Knife für Jason sowie Night Mandala und Winter Butterfly für Lucia. Im Karten-Index unter Style, Tattoos.",
+   "text_en": "Tattoo parlor. Style: geometric & blackwork. Only here: Skull Mandala, Ceremonial Mandala and Combat Knife for Jason plus Night Mandala and Winter Butterfly for Lucia, among others. In the map index under Style, Tattoos.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "tattoos"
+   ],
+   "x": 1278.2,
+   "y": 998,
+   "genau": true
+  },
+  {
+   "id": "ort-blood-sugar-tattoo",
+   "kat": "ort",
+   "name": "Blood Sugar Tattoo",
+   "county": "kelly",
+   "anker": "Ambrosia",
+   "gtadb": "g-l3194",
+   "gtadb_selbst": true,
+   "lage_de": "Ambrosia, Eckhaus eine Straße östlich der US-35, schräg gegenüber der Bank ShoreFront; die Glastür liegt genau an der Ecke, darüber rot-weiß-blaue Girlanden",
+   "lage_en": "Ambrosia, corner building one street east of US-35, diagonally across from the ShoreFront bank; the glass door sits right on the corner below red, white and blue bunting",
+   "text_de": "Tattoostudio. Stil: Lettering, also Schriftzüge. Nur hier gibt es zum Beispiel Love Will Be There und No Risk, No Reward für Jason sowie Por Mi Familia Me Sacrificaré und Born to This für Lucia. Im Karten-Index unter Style, Tattoos.",
+   "text_en": "Tattoo parlor. Style: lettering. Only here: Love Will Be There and No Risk, No Reward for Jason plus Por Mi Familia Me Sacrificaré and Born to This for Lucia, among others. In the map index under Style, Tattoos.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "tattoos"
+   ],
+   "x": 816.4,
+   "y": 651.9,
+   "genau": true
+  },
+  {
+   "id": "ort-freedom-tattoo",
+   "kat": "ort",
+   "name": "Freedom Tattoo",
+   "county": "kelly",
+   "anker": "Port Gellhorn",
+   "gtadb": "g-l964",
+   "gtadb_selbst": true,
+   "lage_de": "Port Gellhorn, braunes Häuschen an der Nordseite der Glenwood Avenue, schräg gegenüber vom Delights Cabaret; Tür unter dem Verandadach",
+   "lage_en": "Port Gellhorn, small brown house on the north side of Glenwood Avenue, diagonally across from Delights Cabaret; door under the porch roof",
+   "text_de": "Tattoostudio. Stil: Stick & Poke. Nur hier gibt es zum Beispiel Twin Scorpions, Switchblade und Skull Spider für Jason sowie Budding Rose, Trailing Reaper und Lovely Butterfly für Lucia. Im Karten-Index unter Style, Tattoos.",
+   "text_en": "Tattoo parlor. Style: stick & poke. Only here: Twin Scorpions, Switchblade and Skull Spider for Jason plus Budding Rose, Trailing Reaper and Lovely Butterfly for Lucia, among others. In the map index under Style, Tattoos.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "tattoos"
+   ],
+   "x": 444.2,
+   "y": 725,
+   "genau": true
+  },
+  {
+   "id": "ort-hair-by-clair",
+   "kat": "ort",
+   "name": "Hair By Clair",
+   "county": "mariana",
+   "anker": "Capri",
+   "gtadb": "g-l4801",
+   "gtadb_selbst": true,
+   "lage_de": "Capri, Beacon Circle, im Gebäude an der Südwestseite des Kreisverkehrs, Eingang zum runden Park hin",
+   "lage_en": "Capri, Beacon Circle, in the building on the southwest side of the roundabout, entrance facing the round park",
+   "text_de": "Schönheitssalon: Haare, Make-up und Nägel für Lucia, Haare und Bart für Jason. Im Karten-Index unter Style, Hair & Beauty.",
+   "text_en": "Beauty salon: hair, make-up and nails for Lucia, hair and facial hair for Jason. In the map index under Style, Hair & Beauty.",
+   "ab_kapitel": null,
+   "spoiler": false,
+   "arten": [
+    "hair"
+   ],
+   "x": 388.7,
+   "y": 1077.6,
+   "genau": true
+  },
+  {
    "id": "ort-sara-s-unisex-salon",
    "kat": "ort",
    "name": "Sara’s Unisex Salon",
@@ -1436,8 +1661,8 @@
    "gtadb": "g-l3748",
    "lage_de": "Gullet Marsh, Cottonmouth Lake (Grassrivers)",
    "lage_en": "Gullet Marsh, Cottonmouth Lake (Grassrivers)",
-   "text_de": "Flyer ab Kapitel 1, etwa bei Skeeter’s in Hamlet, führen zu Kirk. Seine Reihe beginnt mit „Search for the Skunk Ape“ und endet in Kapitel 2 mit „Mr. Mangrove“ (nur Lucia), nur nachts. Belohnung: das Betäubungsgewehr Mister Mangrove Laird 350, dazu 10.000 $, wenn du am Ende auf den Skunk Ape schießt.",
-   "text_en": "Flyers from chapter 1, for example at Skeeter’s in Hamlet, lead to Kirk. His chain starts with “Search for the Skunk Ape” and ends in chapter 2 with “Mr. Mangrove” (Lucia only), night only. Reward: the Mister Mangrove Laird 350 tranquilizer rifle, plus $10,000 if you shoot the Skunk Ape at the end.",
+   "text_de": "Flyer ab Kapitel 1, etwa bei Skeeter’s in Hamlet, führen zu Kirk. Seine drei Aufträge gehen alle schon in Kapitel 1, mit Jason oder mit Lucia: der erste und der letzte nur nachts, der letzte nur allein. Belohnung: das Betäubungsgewehr Mister Mangrove Laird 350, dazu 10.000 $, wenn du am Ende auf den Skunk Ape schießt.",
+   "text_en": "Flyers from chapter 1, for example at Skeeter’s in Hamlet, lead to Kirk. All three of his jobs can be done in chapter 1, as Jason or as Lucia: the first and the last one only at night, the last one only alone. Reward: the Mister Mangrove Laird 350 tranquilizer rifle, plus $10,000 if you shoot the Skunk Ape at the end.",
    "ab_kapitel": 1,
    "spoiler": true,
    "x": 741,
@@ -2450,17 +2675,17 @@
    "county": "lummox",
    "anker": "Grayson",
    "fest": [
-    540,
-    411
+    517.5,
+    402.5
    ],
-   "lage_de": "Grayson, Stand mit Regenbogenschirm auf einem Parkplatz (zwei mögliche Stellen)",
-   "lage_en": "Grayson, stall with a rainbow umbrella in a car park (two possible spots)",
-   "text_de": "Eine Wahrsagerin liest unter einem Regenbogenschirm auf einem Parkplatz gegen Spende Auren. Danach schreibt sie dir; kommst du allein zu einer zweiten, kostenlosen Lesung, blickt sie am Ende direkt in die Kamera, schreit und rast davon. In ihrer Spendendose liegen rund 30 $. Die Lage auf der Karte ist nur ungefähr.",
-   "text_en": "A psychic reads auras for a donation under a rainbow umbrella in a car park. She keeps texting you; come back alone for a second, free reading and at the end she looks straight into the camera, screams and speeds off. Her tip jar holds about $30. The position on the map is only approximate.",
+   "lage_de": "Grayson, Schotterplatz auf der Wasserseite der Hauptstraße zwischen Stone Hill Cafe Shop und Stick’s Bar; zweiter Standplatz an der alten Tankstelle bei Finns Diner östlich vom Lake Tallaloko",
+   "lage_en": "Grayson, gravel lot on the water side of the main road between Stone Hill Cafe Shop and Stick’s Bar; second spot at the old gas station by Finns Diner east of Lake Tallaloko",
+   "text_de": "Eine Wahrsagerin liest unter einem Regenbogenschirm auf einem Parkplatz gegen Spende Auren. Danach schreibt sie dir; kommst du allein zu einer zweiten, kostenlosen Lesung, blickt sie am Ende direkt in die Kamera, schreit und rast davon. In ihrer Spendendose liegen rund 30 $. Sie steht nicht immer da und wechselt den Platz, laut gta.wiki ist sie manchmal auch in Millport.",
+   "text_en": "A psychic reads auras for a donation under a rainbow umbrella in a car park. She keeps texting you; come back alone for a second, free reading and at the end she looks straight into the camera, screams and speeds off. Her tip jar holds about $30. She is not always there and changes spots; according to gta.wiki she is sometimes in Millport too.",
    "ab_kapitel": null,
    "spoiler": true,
-   "x": 540,
-   "y": 411
+   "x": 517.5,
+   "y": 402.5
   },
   {
    "id": "geheimnis-the-man-in-the-sewer",
@@ -2622,8 +2847,8 @@
    "arten": [
     "tattoos"
    ],
-   "text_de": "11 Tattoostudios: 8 im Vice-Dale County (mehrere an der Thompson Avenue in Ocean Beach, laut gtadb Ink Again Tattoo Studio, Saint Ink Tattoo Studio und Skin Sin Tattoo), 2 im Kelly County (Port Gellhorn, darunter Freedom Tattoo), einer in Key Lento. Electric Fang Tattoo in Stockyard gibt es nur mit der Ultimate Edition.",
-   "text_en": "11 tattoo studios: 8 in Vice-Dale County (several on Thompson Avenue in Ocean Beach, according to gtadb Ink Again Tattoo Studio, Saint Ink Tattoo Studio and Skin Sin Tattoo), 2 in Kelly County (Port Gellhorn, including Freedom Tattoo), one in Key Lento. Electric Fang Tattoo in Stockyard needs the Ultimate Edition.",
+   "text_de": "Der Karten-Index listet unter Style, Tattoos elf Studios. Acht liegen im Vice-Dale County: Layin’ Ink (Hamlet), Dominion Ink (Downtown), Hyper Ink (Little Cuba), Cross My Heart Tattoos (Crosstown), Inkomplete Tattoo Co. (Rockridge), Twa Ponya Tattoo (La Perle), Black Spot Tattoo (Ocean Beach) und Electric Fang Tattoo (Stockyard, nur mit der Ultimate Edition). Im Kelly County findest du Blood Sugar Tattoo (Ambrosia) und Freedom Tattoo (Port Gellhorn), auf Key Lento The Inked Mermaid. Jedes Studio hat einen eigenen Stil und Motive, die es nur dort gibt.",
+   "text_en": "The map index lists eleven studios under Style, Tattoos. Eight are in Vice-Dale County: Layin’ Ink (Hamlet), Dominion Ink (Downtown), Hyper Ink (Little Cuba), Cross My Heart Tattoos (Crosstown), Inkomplete Tattoo Co. (Rockridge), Twa Ponya Tattoo (La Perle), Black Spot Tattoo (Ocean Beach) and Electric Fang Tattoo (Stockyard, Ultimate Edition only). In Kelly County you will find Blood Sugar Tattoo (Ambrosia) and Freedom Tattoo (Port Gellhorn), and on Key Lento The Inked Mermaid. Each studio has its own style and designs that are only available there.",
    "ab_kapitel": null
   },
   {

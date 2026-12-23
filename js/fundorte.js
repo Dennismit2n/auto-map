@@ -75,6 +75,7 @@ export const ZEILE_ZAEHLT = {
   'kenton-sets': { kat: 'kenton', ohne: ['abgabe'], sets: true },
   'unterwasser-entdeckungen': { kat: 'unterwasser' },
   'magazine-buecher-comics': { kat: 'magazine', ohne: ['weitere-kopie', 'book-swap'] },
+  'styles': { kat: 'styles', auch: [{ kat: 'uhren' }] },   // Magazin-Styles und Luxusuhren (die 34. Uhr liegt im SCOOP-Container und zählt hier nicht mit)
   'meditationsplaetze': { kat: 'meditation' },
   'rennen-gewonnen': { kat: 'rennen', ugs: ['rennen'] },
   'renn-challenges-gold': { kat: 'rennen', ugs: ['renn-challenges'] },

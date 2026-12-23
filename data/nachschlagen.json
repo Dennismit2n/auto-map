@@ -79,6 +79,14 @@
    "text_en": "Animals of Leonida with habitat, danger and quirks, plus Bret’s legendary Snapmatic animals and documented open world random encounters. Anything backed by a single source or disputed is flagged as uncertain. Random encounters are not marked on the map, you find them by sound and with Focus. All 255 entries of the animal journal are listed one by one to check off in the “Animal journal” section."
   },
   {
+   "id": "strangers",
+   "name_de": "Strangers & Freaks",
+   "name_en": "Strangers & Freaks",
+   "abhaken": true,
+   "text_de": "Die Nebenfiguren mit eigenen Aufträgen, im Spiel lila markiert: wer sie sind, wie ihre Reihe beginnt und was sie bringt. Jede Mission lässt sich abhaken, und die Haken zählen in die Zeile „Optionale Aufgaben“ der 100-%-Liste (100 nötig). Das Spiel zählt dort mehr als diese Liste, etwa jede einzelne Lieferung an Moses oder Randy und die Meditationen: Zeigt dein Spiel eine höhere Zahl, stell den Zähler in der 100-%-Liste von Hand hoch. Welche Reihen für die Trophäe „Fremde & Freaks“ zählen, steht jeweils an ihrer ersten Mission. Wo sich Guides bei Kapitel oder Figur widersprechen, steht hier das spätere Kapitel. Startpunkte mit Bildbeleg stehen als eigene Art auf der Karte.",
+   "text_en": "The side characters with their own jobs, marked purple in the game: who they are, how their chain starts and what it pays. Every mission can be checked off, and the checks count towards the “Optional tasks” line of the 100% list (100 needed). The game counts more there than this list does, for example every single delivery to Moses or Randy and the meditations: if your game shows a higher number, raise the counter in the 100% list by hand. Which chains count for the “Strangers & Freaks” trophy is noted on their first mission. Where guides disagree about chapter or character, the later chapter is used here. Starting points with image proof are on the map as a type of their own."
+  },
+  {
    "id": "finale",
    "name_de": "Finale und Enden",
    "name_en": "Finale and endings",
@@ -567,6 +575,46 @@
    "name_en": "Tuning at the mod shops",
    "text_de": "Alle Zahlen sind Listenpreise ohne Rabatt. Mit GTA+ zahlst du in Waffenläden und Werkstätten 10 % weniger. Jede Werkstatt macht Grundarbeiten an jedem Fahrzeug ihrer Art. Besondere Teile und Pakete gibt es nur beim Spezialisten; sitzt du im passenden Wagen, ist er auf der Karte markiert. Ein beschädigtes Fahrzeug musst du zuerst reparieren lassen. Der Preis hängt vom Schaden ab, gezeigt wurden 60 bis 680 $. Baust du auf ein Serienteil zurück, ist das alte Teil weg und kostet beim nächsten Mal wieder den vollen Preis.",
    "text_en": "All figures are list prices without a discount. With GTA+ you pay 10% less at gun stores and mod shops. Every mod shop does basic work on any vehicle of its kind. Special parts and kits are only sold by the specialist, which is marked on the map while you sit in a matching vehicle. A damaged vehicle has to be repaired first. The price depends on the damage; $60 to $680 have been shown. If you go back to a stock part, the old part is gone and costs full price again next time."
+  },
+  {
+   "id": "sf-k1",
+   "bereich": "strangers",
+   "name_de": "Ab Kapitel 1",
+   "name_en": "From chapter 1",
+   "zaehlt": true,
+   "zeile": "optionale-aufgaben"
+  },
+  {
+   "id": "sf-k2",
+   "bereich": "strangers",
+   "name_de": "Ab Kapitel 2",
+   "name_en": "From chapter 2",
+   "zaehlt": true,
+   "zeile": "optionale-aufgaben"
+  },
+  {
+   "id": "sf-k3",
+   "bereich": "strangers",
+   "name_de": "Ab Kapitel 3",
+   "name_en": "From chapter 3",
+   "zaehlt": true,
+   "zeile": "optionale-aufgaben"
+  },
+  {
+   "id": "sf-k4",
+   "bereich": "strangers",
+   "name_de": "Ab Kapitel 4",
+   "name_en": "From chapter 4",
+   "zaehlt": true,
+   "zeile": "optionale-aufgaben"
+  },
+  {
+   "id": "sf-k5",
+   "bereich": "strangers",
+   "name_de": "Ab Kapitel 5",
+   "name_en": "From chapter 5",
+   "zaehlt": true,
+   "zeile": "optionale-aufgaben"
   }
  ],
  "eintraege": [
@@ -7674,10 +7722,10 @@
    "bereich": "verpassbar",
    "gruppe": "v-k3",
    "name": "Yasmani’s ATM Jobs",
-   "text_de": "Yasmani nennt drei Geldautomaten (Megamart, Xero Gas, Casino), die nur kurz gefüllt sind. GIGA führt die Überfälle als zeitkritisch und verpassbar. Raub sie gleich, wenn der Tipp kommt.",
-   "text_en": "Yasmani names three ATMs (Megamart, Xero Gas, casino) that are only full for a short time. GIGA lists the robberies as time-sensitive and missable. Rob them as soon as the tip arrives.",
-   "zusatz_de": "Geht verloren: Zeitfenster nach „Kreditwürdigkeit“; ein Ende nennt die Quelle nicht. Das nennt bisher nur eine Quelle.",
-   "zusatz_en": "Lost: Time window after “Credit Check”; the source gives no end. Only one source reports this so far.",
+   "text_de": "Yasmani nennt drei Geldautomaten (Megamart, Xero Gas, Casino), die nur einen Spieltag lang gefüllt sind. GIGA führt die Überfälle als zeitkritisch und verpassbar; laut The Click und Timesaver kannst du danach einen neuen Tipp kaufen, dauerhaft verpasst du also nichts. Am einfachsten raubst du sie gleich, wenn der Tipp kommt.",
+   "text_en": "Yasmani names three ATMs (Megamart, Xero Gas, casino) that stay full for one in-game day only. GIGA lists the robberies as time-sensitive and missable; according to The Click and Timesaver you can buy a new tip afterwards, so nothing is lost for good. The easiest way is to rob them as soon as the tip arrives.",
+   "zusatz_de": "Geht verloren: der kostenlose erste Tipp, einen Spieltag nachdem er kommt (nach „Kreditwürdigkeit“). Ob mehr verloren geht, darüber sind sich die Quellen nicht einig.",
+   "zusatz_en": "Lost: the free first tip, one in-game day after it arrives (after “Credit Check”). Sources disagree on whether anything else is lost.",
    "ab_kapitel": 3,
    "stichworte": "verpassbar verpassen missable point of no return punkt ohne rückkehr kapitelende"
   },
@@ -9412,10 +9460,10 @@
    "id": "gd-atms-and-armored-trucks",
    "bereich": "geld",
    "gruppe": "gd-fuehrer",
-   "name": "Geldautomaten und Geldtransporter",
-   "name_en": "ATMs and armored trucks",
-   "text_de": "Mit einer Seilwinde am Pick-up (rund 1.800 $) reißt du ab Kapitel 3 Geldautomaten aus der Wand, laut einem Guide für etwa 6.000 bis 10.000 $ pro Stück. Ein Geldtransporter auf der Straße bringt laut einem anderen rund 9.700 bis 21.600 $ und braucht Haftbomben für die Hecktüren. Beides ist laut und zieht sofort Polizei an, die Beute sind markierte Scheine.",
-   "text_en": "With a winch on a pickup (about $1,800) you can rip ATMs out of the wall from Chapter 3, for about $6,000 to $10,000 each according to one guide. An armored truck on the street brings roughly $9,700 to $21,600 according to another and needs Sticky Bombs for the rear doors. Both are loud and draw police at once, and the loot is marked bills.",
+   "name": "Geldtransporter",
+   "name_en": "Armored trucks",
+   "text_de": "Geldtransporter auf der Straße kannst du ab Kapitel 3 überfallen, sobald Vice City offen ist. Halt den Wagen an, kleb eine Haftbombe an die Hecktüren und zünde sie aus sicherer Entfernung. Laut einem Guide bringt das rund 9.700 bis 21.600 $ in markierten Scheinen und bis zu 4 Sterne. Wie du Geldautomaten aus der Wand reißt, steht unter „Abschleppbare Geldautomaten“.",
+   "text_en": "You can rob armored trucks on the street from Chapter 3, once Vice City is open. Stop the truck, stick a Sticky Bomb on the rear doors and set it off from a safe distance. According to one guide that brings roughly $9,700 to $21,600 in marked bills and up to 4 stars. How to rip ATMs out of the wall is covered under “Towable ATMs”.",
    "ab_kapitel": 3,
    "stichworte": "geld money cash verdienen earn"
   },
@@ -9429,6 +9477,55 @@
    "text_en": "Kenton’s dives are open from Chapter 1 and usually bring $200 per find and up to $2,600 per haul. From Chapter 2 Bret buys animals, from Jason only, and pays more for a clean shot; the one-off special animals bring up to $28,250. Fish cannot be sold. Winning the demolition derby in Ambrosia pays $3,800 or $6,300 and is repeatable, and pawn shops buy trading cards without costing you progress.",
    "ab_kapitel": 2,
    "stichworte": "geld money cash verdienen earn"
+  },
+  {
+   "id": "gd-geldautomaten",
+   "bereich": "geld",
+   "gruppe": "gd-fuehrer",
+   "name": "Abschleppbare Geldautomaten",
+   "name_en": "Towable ATMs",
+   "text_de": "Automaten an Außenwänden reißt du mit einem Abschleppwagen heraus (etwa vom Abschlepphof der Polizei in Key Lento) oder mit einer Seilwinde am eigenen Pick-up. Setz rückwärts heran, häng den Haken ein und schleif den Automaten mit Vollgas mit, bis er aufspringt. Drin sind meist 6.000 bis 10.000 $ in markierten Scheinen für den Hehler; dafür gibt es 2 Sterne, und Farbpatronen können einen Teil verderben. Die Pausenkarte zeigt die rund 165 Ziele unter Robberies > Towable ATMs, laut einem Guide kommen sie nach ein paar echten Stunden wieder. Für 100 % zählen nicht die Automaten, sondern verkaufte markierte Scheine (250.000 $).",
+   "text_en": "You can rip ATMs out of outside walls with a tow truck (for example from the police impound in Key Lento) or with a winch on your own pickup. Reverse up to it, attach the hook, floor it and drag the ATM along until it pops open. Inside are usually $6,000 to $10,000 in marked bills for the fence; it earns you 2 stars, and dye packs can ruin part of the money. The pause map shows the roughly 165 targets under Robberies > Towable ATMs, and according to one guide they return after a few real-time hours. What counts towards 100% is not the ATMs but the marked bills you sell ($250,000).",
+   "stichworte": "geldautomat geldautomaten atm atms towable abschleppen abschleppwagen seilwinde winde winch tow truck markierte scheine marked bills geld money cash verdienen earn",
+   "quellen": [
+    "https://allthings.how/gta-6-how-to-steal-atm/",
+    "https://allthings.how/gta-6-robbery-locations",
+    "https://www.dexerto.com/wikis/gta-6/how-to-steal-atms/",
+    "https://gamerant.com/gta-6-atm-find-use-rob"
+   ]
+  },
+  {
+   "id": "gd-yasmani-geldautomaten",
+   "bereich": "geld",
+   "gruppe": "gd-fuehrer",
+   "name": "Yasmanis Geldautomaten",
+   "name_en": "Yasmani’s ATMs",
+   "text_de": "Nach Yasmanis Schmuckaufträgen und „Kreditwürdigkeit“ (Kapitel 3) bekommst du von ihm einen kostenlosen Tipp zu drei besonders vollen Automaten: Megamart, Merlin’s Palace Casino und Xero Gas. Sie bleiben nur einen Spieltag lang gefüllt und bringen je rund 10.000 bis 13.000 $ in markierten Scheinen. Ein Pick-up mit Seilwinde steht hinter seinem Laden in Little Cuba. Danach markiert er laut KeenGamer jeden Spieltag drei neue Ziele, laut Timesaver kosten weitere Tipps Geld. GIGA nennt die ersten drei verpassbar, laut The Click und Timesaver kannst du aber einfach einen neuen Tipp kaufen.",
+   "text_en": "After Yasmani’s jewelry jobs and “Credit Check” (Chapter 3) he gives you a free tip on three extra-full ATMs: Megamart, Merlin’s Palace Casino and Xero Gas. They stay full for one in-game day only and bring about $10,000 to $13,000 each in marked bills. A pickup with a winch is parked behind his shop in Little Cuba. After that he marks three new targets every in-game day according to KeenGamer, while Timesaver says further tips cost money. GIGA calls the first three missable, but according to The Click and Timesaver you can simply buy a new tip.",
+   "ab_kapitel": 3,
+   "stichworte": "yasmani geldautomat geldautomaten atm jobs xero gas megamart casino merlin’s palace täglich daily tipp tip seilwinde winch rancher geld money cash verdienen earn",
+   "quellen": [
+    "https://www.theclick.gg/?p=121541",
+    "https://timesaver.gg/blog/gta-6-atm-robbery",
+    "https://www.keengamer.com/articles/guides/gta-6-atm-robbery-guide-how-to-make-100k-fast/",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ"
+   ]
+  },
+  {
+   "id": "gd-meteoriten",
+   "bereich": "geld",
+   "gruppe": "gd-fuehrer",
+   "name": "Meteoriten",
+   "name_en": "Meteorites",
+   "text_de": "Kleine lila Brocken mit rosa Adern, die nachts leuchten; der Fokus hilft beim Suchen. Fünf liegen in der gefluteten Höhle Selkie Hole bei Emerald Springs (Tauchausrüstung nötig), je einer unter dem nördlichen Steg von Belpoint, am Kadaver im Süden von Abismo Key, im Krater am Zeltplatz südwestlich vom Dawson Dam und laut einem Guide unter einem Baum auf der Insel gegenüber von Kentons Laden. Kenton kauft sie nach „Island Dreams“ (Kapitel 1) für rund 50 $ das Stück; ist er gerade nicht da, nehmen sie auch Pfandhäuser, die Sammelstücke ankaufen. Eine gesicherte Gesamtzahl gibt es nicht, und für 100 % brauchst du keinen.",
+   "text_en": "Small purple rocks with pink veins that glow at night; Focus helps you spot them. Five are in the flooded cave Selkie Hole near Emerald Springs (scuba gear needed), one each under the northern pier of Belpoint, by the carcass in the south of Abismo Key, in the crater at the campsite southwest of Dawson Dam and, according to one guide, under a tree on the island opposite Kenton’s shop. Kenton buys them after “Island Dreams” (Chapter 1) for about $50 each; when he is away, pawn shops that buy collectibles take them too. There is no confirmed total, and you don’t need any for 100%.",
+   "stichworte": "meteorit meteoriten meteoritenstück meteorite meteorites meteor chunk fragment leuchten glow kenton pfandhaus pawn shop geld money cash verdienen earn",
+   "quellen": [
+    "https://theclick.gg/gta-6-meteorite-locations",
+    "https://theclick.gg/how-to-sell-meteorites-in-gta-6",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-meteorites-where-to-find-and-sell/",
+    "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+   ]
   },
   {
    "id": "gd-app-waink",
@@ -9722,10 +9819,10 @@
    "bereich": "geld",
    "gruppe": "gd-tuning",
    "name": "Winch",
-   "text_de": "Seilwinde für Pickups und Geländewagen, nötig zum Herausreißen von Geldautomaten.",
-   "text_en": "Winch for pickups and off-roaders, needed to rip out ATMs.",
-   "zusatz_de": "Preis: 1.595 bis 1.795 $.",
-   "zusatz_en": "Price: $1,595 to $1,795.",
+   "text_de": "Seilwinde für Pickups und Geländewagen. Damit reißt du Geldautomaten auch ohne Abschleppwagen heraus.",
+   "text_en": "Winch for pickups and off-roaders. It lets you rip out ATMs without a tow truck.",
+   "zusatz_de": "Preis: 1.595 bis 2.045 $, je nach Fahrzeug und Werkstatt.",
+   "zusatz_en": "Price: $1,595 to $2,045, depending on vehicle and shop.",
    "stichworte": "tuning werkstatt mod shop preis price"
   },
   {
@@ -9738,6 +9835,1092 @@
    "zusatz_de": "Preis: 840 bis 28.665 $.",
    "zusatz_en": "Price: $840 to $28,665.",
    "stichworte": "tuning werkstatt mod shop preis price"
+  },
+  {
+   "id": "sf-kirk-skunk-apeology-101",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Kirk: Skunk Apeology 101",
+   "name_en": "Kirk: Skunk Apeology 101",
+   "text_de": "Mission 1 von 3 der Reihe. Mit Jason oder Lucia. Flyer über den Skunk Ape lesen (Skeeter’s in Hamlet, laut GamePro und KeenGamer auch im Rusty Anchor in Key Lento) und die Nummer anrufen. Die erste und die dritte Mission gehen nur nachts, die dritte nur allein. Die Reihe zählt für die Trophäe „Fremde & Freaks“. Im Aufgabenmenü: „Hilf bei der Suche nach dem Skunk Ape“.",
+   "text_en": "Mission 1 of 3 in the chain. As Jason or Lucia. Read the skunk ape flyer (Skeeter’s in Hamlet, per GamePro and KeenGamer also at the Rusty Anchor in Key Lento) and call the number. The first and third missions are night only, the third one solo. The chain counts for the “Strangers & Freaks” trophy. In the task menu: “Search for the Skunk Ape”.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Kirk Skunk Apeology 101 Search for the Skunk Ape",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Kirk",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite2.html"
+   ]
+  },
+  {
+   "id": "sf-kirk-search-for-tree-effigies",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Kirk: Suche nach Baumpuppen",
+   "name_en": "Kirk: Search for Tree Effigies",
+   "text_de": "Mission 2 von 3 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 2 of 3 in the chain. As Jason or Lucia.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Kirk Search for Tree Effigies"
+  },
+  {
+   "id": "sf-kirk-advanced-skunk-apeonomics",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Kirk: Advanced Skunk Apeonomics",
+   "name_en": "Kirk: Advanced Skunk Apeonomics",
+   "text_de": "Mission 3 von 3 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Hilf Kirk, Mr. Mangrove zu finden“.",
+   "text_en": "Mission 3 of 3 in the chain. As Jason or Lucia. In the task menu: “Help Kirk Find Mr. Mangrove”.",
+   "zusatz_de": "Belohnung der Reihe: Bis zu 11.000 $ (je nach Entscheidung) und das Betäubungsgewehr Mister Mangrove Laird 350.",
+   "zusatz_en": "Reward of the chain: Up to $11,000 (depends on your choice) and the Mister Mangrove Laird 350 tranquilizer rifle.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Kirk Advanced Skunk Apeonomics Help Kirk Find Mr. Mangrove"
+  },
+  {
+   "id": "sf-dr-merle-the-final-flush",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Dr. Merle O’Shaughnessy: Die letzte Spülung",
+   "name_en": "Dr. Merle O’Shaughnessy: The Final Flush",
+   "text_de": "Einzelne Mission. Mit Jason oder Lucia. Ein Plakat der No Flushers auf einer Toilette mit WAiNK scannen und auf die Nachricht antworten, dann nachts zu Frank’s Waffles in Tequesta. Kein Marker vorher. Die Reihe zählt für die Trophäe „Fremde & Freaks“.",
+   "text_en": "Single mission. As Jason or Lucia. Scan a No Flushers poster in a restroom with WAiNK and answer the message, then go to Frank’s Waffles in Tequesta at night. No marker before that. The chain counts for the “Strangers & Freaks” trophy.",
+   "zusatz_de": "Belohnung der Reihe: Dauerhaft mehr maximale Ausdauer.",
+   "zusatz_en": "Reward of the chain: Permanently higher maximum stamina.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Dr. Merle O’Shaughnessy The Final Flush",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/The_Final_Flush",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite2.html"
+   ]
+  },
+  {
+   "id": "sf-freddie-retest-freddies-defenses",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Freddie: Prüfe Freddies Sicherheitsvorkehrungen",
+   "name_en": "Freddie: Retest Freddie’s Defenses",
+   "text_de": "Einzelne Mission. Mit Jason oder Lucia. Versteckt: Freddies umzäuntes Gelände nördlich vom Lake Leonida betreten und bis zum Bunker kommen. Danach meldet er sich per SMS und lädt zum zweiten Versuch ein. Die Reihe zählt für die Trophäe „Fremde & Freaks“.",
+   "text_en": "Single mission. As Jason or Lucia. Hidden: enter Freddie’s fenced compound north of Lake Leonida and make it to the bunker. Later he texts you and invites you to a second try. The chain counts for the “Strangers & Freaks” trophy.",
+   "zusatz_de": "Belohnung der Reihe: Schaltet Hurrikane als Wetter frei, dazu Geld (6.000 oder 10.000 $, je nach Quelle) und Freddies Dubsta.",
+   "zusatz_en": "Reward of the chain: Unlocks hurricanes as weather, plus cash ($6,000 or $10,000 depending on the source) and Freddie’s Dubsta.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Freddie Retest Freddie’s Defenses",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Retest_Freddie%E2%80%99s_Defenses",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite2.html"
+   ]
+  },
+  {
+   "id": "sf-dodos-rising-sisters-of-the-sea",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Dodos Rising!: Meeresschwestern",
+   "name_en": "Dodos Rising!: Sisters of the Sea",
+   "text_de": "Mission 1 von 4 der Reihe. Mit Jason oder Lucia. Eine der zwei Protestgruppen ansprechen: am Vice City Oceanarium auf Catalan Key (Rosebud) oder an der Cargo Road südlich vom Flughafen (Noah). Die ersten zwei Missionen gehen in beliebiger Reihenfolge, die dritte erst nach beiden. Nur allein. Die Reihe zählt für die Trophäe „Fremde & Freaks“. Im Aufgabenmenü: „Hilf, den Orca zu befreien“.",
+   "text_en": "Mission 1 of 4 in the chain. As Jason or Lucia. Talk to one of the two protest groups: at the Vice City Oceanarium on Catalan Key (Rosebud) or on Cargo Road south of the airport (Noah). The first two missions can be done in either order, the third needs both. Solo only. The chain counts for the “Strangers & Freaks” trophy. In the task menu: “Help Free the Orca”.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Dodos Rising! Sisters of the Sea Help Free the Orca",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Sisters_of_the_Sea",
+    "https://gta.wiki/w/Bring_Out_the_Chimp",
+    "https://gta.wiki/w/Twin_Flames"
+   ]
+  },
+  {
+   "id": "sf-dodos-rising-bring-out-the-chimp",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Dodos Rising!: Schimpansenrettung",
+   "name_en": "Dodos Rising!: Bring Out the Chimp",
+   "text_de": "Mission 2 von 4 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Hilf, die Schimpansen zu retten“.",
+   "text_en": "Mission 2 of 4 in the chain. As Jason or Lucia. In the task menu: “Help Save the Chimps”.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Dodos Rising! Bring Out the Chimp Help Save the Chimps"
+  },
+  {
+   "id": "sf-dodos-rising-twin-flames",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Dodos Rising!: Zwillingsflammen",
+   "name_en": "Dodos Rising!: Twin Flames",
+   "text_de": "Mission 3 von 4 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Lege die Frackinganlage still“.",
+   "text_en": "Mission 3 of 4 in the chain. As Jason or Lucia. In the task menu: “Shut Down the Fracking Site”.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Dodos Rising! Twin Flames Shut Down the Fracking Site"
+  },
+  {
+   "id": "sf-dodos-rising-dodo-rise",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Dodos Rising!: Dodo, erhebe dich!",
+   "name_en": "Dodos Rising!: Dodo, Rise!",
+   "text_de": "Mission 4 von 4 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Triff den Kontakt der Dodos“.",
+   "text_en": "Mission 4 of 4 in the chain. As Jason or Lucia. In the task menu: “Meet with the Dodos Contact”.",
+   "zusatz_de": "Belohnung der Reihe: 5.000 $ nach der letzten Mission.",
+   "zusatz_en": "Reward of the chain: $5,000 after the last mission.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Dodos Rising! Dodo, Rise! Meet with the Dodos Contact"
+  },
+  {
+   "id": "sf-scarlet-sun-scarlet-sun",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Scarlet Sun: Scarlet Sun",
+   "name_en": "Scarlet Sun: Scarlet Sun",
+   "text_de": "Einzelne Mission. Mit Jason oder Lucia. Die Wahrsagerin am Straßenrand ansprechen. Nach ein paar Tagen schreibt sie, dann kommst du ein zweites Mal wieder. Im Aufgabenmenü: „Kehre zu Scarlet zurück“.",
+   "text_en": "Single mission. As Jason or Lucia. Talk to the psychic at the roadside. After a few days she texts you, then you come back a second time. In the task menu: “Return to Scarlet”.",
+   "zusatz_de": "Belohnung der Reihe: Keine besondere Belohnung.",
+   "zusatz_en": "Reward of the chain: No special reward.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Scarlet Sun Scarlet Sun Return to Scarlet",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Scarlet_Sun",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite2.html"
+   ]
+  },
+  {
+   "id": "sf-capri-police-by-invitation-only",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Capri Police Department: By Invitation Only",
+   "name_en": "Capri Police Department: By Invitation Only",
+   "text_de": "Einzelne Mission. Mit Jason oder Lucia. Versteckt, kein Marker: in Capri rund um den Beacon Circle auffallen und dich von der örtlichen Polizei festnehmen lassen. Die Schrotflinte gilt in mehreren Videos als verpassbar, wenn du sie in der Mission liegen lässt. Ob das Spiel sie unter „Optionale Aufgaben“ zählt, ist nicht belegt; der Haken zählt hier darum nicht mit.",
+   "text_en": "Single mission. As Jason or Lucia. Hidden, no marker: draw attention around Beacon Circle in Capri and let the local police arrest you. Several videos call the shotgun missable if you leave it behind during the mission. Whether the game counts it under “Optional tasks” is not documented, so this check does not count here.",
+   "zusatz_de": "Belohnung der Reihe: Goldene Schrotflinte CPD Moreland 850 (musst du selbst mitnehmen).",
+   "zusatz_en": "Reward of the chain: Golden CPD Moreland 850 shotgun (you have to pick it up yourself).",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Capri Police Department By Invitation Only",
+   "zaehlt": false,
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
+   ]
+  },
+  {
+   "id": "sf-shirley-get-shirleys-rum",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Shirley Baker: Hole Shirleys Rum",
+   "name_en": "Shirley Baker: Get Shirley’s Rum",
+   "text_de": "Mission 1 von 2 der Reihe. Nur mit Jason. An Shirleys Haus neben Jasons Haus vorbeigehen, sie ruft dich. Für den zweiten Auftrag sprichst du sie später noch einmal an. Beide Aufträge sind mit dem Start von „Touristenfalle“ in Kapitel 1 endgültig weg.",
+   "text_en": "Mission 1 of 2 in the chain. Jason only. Walk past Shirley’s house next to Jason’s and she calls you over. For the second errand talk to her again later. Both errands are gone for good once “Tourist Trap” starts in Chapter 1.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Shirley Baker Get Shirley’s Rum",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Shirley_Baker",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite2.html"
+   ]
+  },
+  {
+   "id": "sf-shirley-steal-the-scooter",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Shirley Baker: Stiehl das Elektromobil",
+   "name_en": "Shirley Baker: Steal the Scooter",
+   "text_de": "Mission 2 von 2 der Reihe. Nur mit Jason.",
+   "text_en": "Mission 2 of 2 in the chain. Jason only.",
+   "zusatz_de": "Belohnung der Reihe: Dauerhaft mehr maximaler Focus, danach darfst du ihr Auto benutzen.",
+   "zusatz_en": "Reward of the chain: Permanently higher maximum Focus, and afterwards you may use her car.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Shirley Baker Steal the Scooter"
+  },
+  {
+   "id": "sf-kenton-search-the-dive-sites",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Kenton Rees: Durchsuche die Tauchspots",
+   "name_en": "Kenton Rees: Search the Dive Sites",
+   "text_de": "Mission 1 von 3 der Reihe. Nur mit Jason. Kommt automatisch nach „Island Dreams“ auf die Karte. Nach Kapitel 1 pausiert die Reihe laut GamePro und geht später weiter.",
+   "text_en": "Mission 1 of 3 in the chain. Jason only. Appears on the map automatically after “Island Dreams”. According to GamePro the chain pauses after Chapter 1 and continues later.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Kenton Rees Search the Dive Sites",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Kenton_Rees",
+    "https://gta.wiki/w/Maritime_Disputes",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ"
+   ]
+  },
+  {
+   "id": "sf-kenton-check-in-with-kenton",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Kenton Rees: Schaue bei Kenton vorbei",
+   "name_en": "Kenton Rees: Check in with Kenton",
+   "text_de": "Mission 2 von 3 der Reihe. Nur mit Jason.",
+   "text_en": "Mission 2 of 3 in the chain. Jason only.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Kenton Rees Check in with Kenton"
+  },
+  {
+   "id": "sf-kenton-maritime-disputes",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Kenton Rees: Nautische Konflikte",
+   "name_en": "Kenton Rees: Maritime Disputes",
+   "text_de": "Mission 3 von 3 der Reihe. Nur mit Jason.",
+   "text_en": "Mission 3 of 3 in the chain. Jason only.",
+   "zusatz_de": "Belohnung der Reihe: Geld für die Fundstücke und die Trophäe „This Was No Boat Accident“.",
+   "zusatz_en": "Reward of the chain: Cash for the finds and the trophy “This Was No Boat Accident”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Kenton Rees Maritime Disputes"
+  },
+  {
+   "id": "sf-cal-catch-a-bigger-fish",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Cal Hampton: Fange einen größeren Fisch",
+   "name_en": "Cal Hampton: Catch a Bigger Fish",
+   "text_de": "Einzelne Mission. Nur mit Jason. SMS von Cal nach „Feng Shui“.",
+   "text_en": "Single mission. Jason only. Text from Cal after “Feng Shui”.",
+   "zusatz_de": "Belohnung der Reihe: Trophäe „Baited My Tackle“ nach dem ersten Duell.",
+   "zusatz_en": "Reward of the chain: Trophy “Baited My Tackle” after the first duel.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Cal Hampton Catch a Bigger Fish",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite2.html",
+    "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/"
+   ]
+  },
+  {
+   "id": "sf-donnie-find-the-lost-drugs",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Donnie Carter: Finde die verlorenen Drogen",
+   "name_en": "Donnie Carter: Find the Lost Drugs",
+   "text_de": "Mission 1 von 2 der Reihe. Nur mit Jason. Nach „Verwische Donnies Spuren“, die Suchgebiete stehen auf der Karte. Der zweite Auftrag kommt nach „Don ist weg“. KeenGamer nennt die Suche zeitlich begrenzt, GIGA rät, sie gleich abzuschließen.",
+   "text_en": "Mission 1 of 2 in the chain. Jason only. After “Clean Up After Donnie”, the search areas are on the map. The second errand comes after “Don Gone”. KeenGamer calls the search time-limited, GIGA advises finishing it right away.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Donnie Carter (verlorene Drogen) Find the Lost Drugs",
+   "quellen": [
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://allthings.how/gta-6-optional-missions"
+   ]
+  },
+  {
+   "id": "sf-donnie-donnies-lost-drugs",
+   "bereich": "strangers",
+   "gruppe": "sf-k1",
+   "name": "Donnie Carter: Donnies verlorene Drogen",
+   "name_en": "Donnie Carter: Donnie’s Lost Drugs",
+   "text_de": "Mission 2 von 2 der Reihe. Nur mit Jason.",
+   "text_en": "Mission 2 of 2 in the chain. Jason only.",
+   "zusatz_de": "Belohnung der Reihe: Die gefundenen Drogen zum Verkaufen.",
+   "zusatz_en": "Reward of the chain: The drugs you find, to sell.",
+   "ab_kapitel": 1,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Donnie Carter (verlorene Drogen) Donnie’s Lost Drugs"
+  },
+  {
+   "id": "sf-kyle-aerial-application",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Kyle McKittrick: Aerial Application",
+   "name_en": "Kyle McKittrick: Aerial Application",
+   "text_de": "Mission 1 von 3 der Reihe. Mit Jason oder Lucia. Flyer „Pilot Wanted“ außen neben der Tür zur Rezeption des Starlet Motel lesen, dann steht die McKittrick Farm auf der Karte. Zwischen den Aufträgen vergehen Tage. Die Reihe zählt für die Trophäe „Fremde & Freaks“. Im Aufgabenmenü: „Begib dich zur McKittrick Farm“.",
+   "text_en": "Mission 1 of 3 in the chain. As Jason or Lucia. Read the “Pilot Wanted” flyer outside next to the reception door of the Starlet Motel, then McKittrick Farm is on the map. Days pass between the jobs. The chain counts for the “Strangers & Freaks” trophy. In the task menu: “Check Out McKittrick Farm”.",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Kyle McKittrick Aerial Application Check Out McKittrick Farm",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Kyle_McKittrick",
+    "https://gta.wiki/w/Buddy%3F",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ"
+   ]
+  },
+  {
+   "id": "sf-kyle-hazardous-materials",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Kyle McKittrick: Hazardous Materials",
+   "name_en": "Kyle McKittrick: Hazardous Materials",
+   "text_de": "Mission 2 von 3 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Beschaffe Chemikalien für Kyle“.",
+   "text_en": "Mission 2 of 3 in the chain. As Jason or Lucia. In the task menu: “Collect Chemicals for Kyle”.",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Kyle McKittrick Hazardous Materials Collect Chemicals for Kyle"
+  },
+  {
+   "id": "sf-kyle-buddy",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Kyle McKittrick: Buddy...?",
+   "name_en": "Kyle McKittrick: Buddy?",
+   "text_de": "Mission 3 von 3 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 3 of 3 in the chain. As Jason or Lucia.",
+   "zusatz_de": "Belohnung der Reihe: Dauerhaft mehr Ausdauer durch die Erdbeere im zweiten Auftrag, am Ende je nach Entscheidung bis zu 5.000 $.",
+   "zusatz_en": "Reward of the chain: Permanently more stamina from the strawberry in the second job, and up to $5,000 at the end depending on your choice.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Kyle McKittrick Buddy?"
+  },
+  {
+   "id": "sf-alvan-gellhorns-missing-tourists",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Alvan West: Gellhorns vermisste Touristen",
+   "name_en": "Alvan West: Gellhorn’s Missing Tourists",
+   "text_de": "Mission 1 von 2 der Reihe. Mit Jason oder Lucia. Vermisstenplakate in Port Gellhorn ansehen (etwa an der Rezeption des Starlet Motel) oder direkt in die verlassene Halle gegenüber von Moses’ Werkstatt. Kein Marker. Die Reihe zählt für die Trophäe „Fremde & Freaks“. Ob das Spiel sie unter „Optionale Aufgaben“ zählt, ist nicht belegt; der Haken zählt hier darum nicht mit.",
+   "text_en": "Mission 1 of 2 in the chain. As Jason or Lucia. Look at the missing person posters in Port Gellhorn (for example at the Starlet Motel reception) or go straight to the abandoned hall across from Moses’ garage. No marker. The chain counts for the “Strangers & Freaks” trophy. Whether the game counts it under “Optional tasks” is not documented, so this check does not count here.",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Alvan West Gellhorn’s Missing Tourists",
+   "zaehlt": false,
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Alvan_West",
+    "https://gta.wiki/w/Missing_Person",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ"
+   ]
+  },
+  {
+   "id": "sf-alvan-missing-person",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Alvan West: Missing Person",
+   "name_en": "Alvan West: Missing Person",
+   "text_de": "Mission 2 von 2 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Kehre zum Trophäenraum zurück“.",
+   "text_en": "Mission 2 of 2 in the chain. As Jason or Lucia. In the task menu: “Return to the Trophy Room”.",
+   "zusatz_de": "Belohnung der Reihe: Kein Geld, aber einzigartige Beute zum Mitnehmen.",
+   "zusatz_en": "Reward of the chain: No cash, but unique loot to pick up.",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Alvan West Missing Person Return to the Trophy Room"
+  },
+  {
+   "id": "sf-moses-steal-vehicles-for-moses",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Moses Watkins: Stiehl Fahrzeuge für Moses",
+   "name_en": "Moses Watkins: Steal Vehicles for Moses",
+   "text_de": "Mission 1 von 2 der Reihe. Mit Jason oder Lucia. Nach „Alltagsfahrer“, weitere Wagen kommen nach und nach auf die Karte.",
+   "text_en": "Mission 1 of 2 in the chain. As Jason or Lucia. After “Daily Driver”, more cars appear on the map over time.",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Moses Watkins Steal Vehicles for Moses",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Moses_Watkins",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite3.html"
+   ]
+  },
+  {
+   "id": "sf-moses-collect-moses-gift",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Moses Watkins: Hole Moses’ Geschenk ab",
+   "name_en": "Moses Watkins: Collect Moses’ Gift",
+   "text_de": "Mission 2 von 2 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 2 of 2 in the chain. As Jason or Lucia.",
+   "zusatz_de": "Belohnung der Reihe: Geld je Wagen und am Ende Moses’ Sultan.",
+   "zusatz_en": "Reward of the chain: Cash per car and Moses’ Sultan at the end.",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Moses Watkins Collect Moses’ Gift"
+  },
+  {
+   "id": "sf-bret-veteran-hunted",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Bret Vogel: Von Veteranen gejagt",
+   "name_en": "Bret Vogel: Veteran Hunted",
+   "text_de": "Mission 1 von 2 der Reihe. Nur mit Jason. SMS von Bret nach „Kaffeepause“. Allein hinfahren. Im Aufgabenmenü: „Meet Bret“.",
+   "text_en": "Mission 1 of 2 in the chain. Jason only. Text from Bret after “Coffee Break”. Go there alone. In the task menu: “Meet Bret”.",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Bret Vogel Veteran Hunted Meet Bret",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Veteran_Hunted",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite3.html"
+   ]
+  },
+  {
+   "id": "sf-bret-brets-hunting-decks",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Bret Vogel: Bret’s Hunting Decks",
+   "name_en": "Bret Vogel: Bret’s Hunting Decks",
+   "text_de": "Mission 2 von 2 der Reihe. Nur mit Jason. Ob das Spiel sie unter „Optionale Aufgaben“ zählt, ist nicht belegt; der Haken zählt hier darum nicht mit.",
+   "text_en": "Mission 2 of 2 in the chain. Jason only. Whether the game counts it under “Optional tasks” is not documented, so this check does not count here.",
+   "zusatz_de": "Belohnung der Reihe: 500 $ und das Gewehr Killtelligence SM-69 nach dem ersten Auftrag, Trophäe „Fair Game“ für ein besonderes Tier.",
+   "zusatz_en": "Reward of the chain: $500 and the Killtelligence SM-69 rifle after the first job, trophy “Fair Game” for a unique animal.",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Bret Vogel Bret’s Hunting Decks",
+   "zaehlt": false
+  },
+  {
+   "id": "sf-billy-thrillbillies",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Billy: Thrillbillys",
+   "name_en": "Billy: Thrillbillies",
+   "text_de": "Mission 1 von 5 der Reihe. Mit Jason oder Lucia. „Thrillbillys“ kommt nach „Kaffeepause“ auf die Karte (Thrillbilly Mud Club), danach meldet sich Billy selbst. Abhaken im Reiter Missionen (Kapitel 2).",
+   "text_en": "Mission 1 of 5 in the chain. As Jason or Lucia. “Thrillbillies” appears on the map after “Coffee Break” (Thrillbilly Mud Club), after that Billy contacts you. Check it off in the Missions tab (chapter 2).",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Billy Thrillbillies",
+   "abhaken": false,
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Billy",
+    "https://gta.wiki/w/Twist_Wrist%2C_Smash%2C_Grab",
+    "https://gta.wiki/w/Mall_Rats"
+   ]
+  },
+  {
+   "id": "sf-billy-twist-wrist-smash-grab",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Billy: Losbrettern, plattmachen, ausnehmen",
+   "name_en": "Billy: Twist Wrist, Smash, Grab",
+   "text_de": "Mission 2 von 5 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Join Billy on a Job“. Abhaken im Reiter Missionen (Kapitel 2).",
+   "text_en": "Mission 2 of 5 in the chain. As Jason or Lucia. In the task menu: “Join Billy on a Job”. Check it off in the Missions tab (chapter 2).",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Billy Twist Wrist, Smash, Grab Join Billy on a Job",
+   "abhaken": false
+  },
+  {
+   "id": "sf-billy-mall-rats",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Billy: Einkaufsbummel",
+   "name_en": "Billy: Mall Rats",
+   "text_de": "Mission 3 von 5 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Join Billy on a Job“.",
+   "text_en": "Mission 3 of 5 in the chain. As Jason or Lucia. In the task menu: “Join Billy on a Job”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Billy Mall Rats Join Billy on a Job"
+  },
+  {
+   "id": "sf-billy-the-impaler",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Billy: The Impaler",
+   "name_en": "Billy: The Impaler",
+   "text_de": "Mission 4 von 5 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Stiehl den Impaler“.",
+   "text_en": "Mission 4 of 5 in the chain. As Jason or Lucia. In the task menu: “Steal the Impaler”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Billy The Impaler Steal the Impaler"
+  },
+  {
+   "id": "sf-billy-hometown-heroes",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Billy: Helden der Heimat",
+   "name_en": "Billy: Hometown Heroes",
+   "text_de": "Mission 5 von 5 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 5 of 5 in the chain. As Jason or Lucia.",
+   "zusatz_de": "Belohnung der Reihe: 2.000 $ und die Highwayman Sanchez im zweiten, 12.000 $ im dritten Auftrag, am Ende die Trophäe „The Lone Rider“.",
+   "zusatz_en": "Reward of the chain: $2,000 and the Highwayman Sanchez in the second job, $12,000 in the third, and the trophy “The Lone Rider” at the end.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Billy Hometown Heroes"
+  },
+  {
+   "id": "sf-wyman-find-cars-for-wyman",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Wyman: Finde Autos für Wyman",
+   "name_en": "Wyman: Find Cars for Wyman",
+   "text_de": "Einzelne Mission. Mit Jason oder Lucia. Nur mit der Ultimate Edition: nach „Thrillbillys“ den Dominator Buggy abholen, dann schreibt Wyman.",
+   "text_en": "Single mission. As Jason or Lucia. Ultimate Edition only: after “Thrillbillies” collect the Dominator Buggy, then Wyman texts you.",
+   "zusatz_de": "Belohnung der Reihe: Vier restaurierte Wagen, danach der Born Free Deviant.",
+   "zusatz_en": "Reward of the chain: Four restored cars, then the Born Free Deviant.",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Wyman Find Cars for Wyman",
+   "quellen": [
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite3.html",
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
+   ]
+  },
+  {
+   "id": "sf-dunk-dunks-robbery-tips",
+   "bereich": "strangers",
+   "gruppe": "sf-k2",
+   "name": "Dunk Porter: Dunk’s Robbery Tips",
+   "name_en": "Dunk Porter: Dunk’s Robbery Tips",
+   "text_de": "Einzelne Mission. Mit Jason oder Lucia. Nach „Gott sei Dunk“ schickt Dunk nach und nach Tipps, die Orte stehen auf der Karte.",
+   "text_en": "Single mission. As Jason or Lucia. After “Slam Dunk” Dunk sends tips over time, the places are marked on the map.",
+   "zusatz_de": "Belohnung der Reihe: Drogen zum Verkaufen.",
+   "zusatz_en": "Reward of the chain: Drugs to sell.",
+   "ab_kapitel": 2,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Dunk Porter Dunk’s Robbery Tips",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Dunk_Porter",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite3.html"
+   ]
+  },
+  {
+   "id": "sf-yago-join-a-street-race",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Yago Jiménez: Nimm an einem Straßenrennen teil",
+   "name_en": "Yago Jiménez: Join a Street Race",
+   "text_de": "Mission 1 von 4 der Reihe. Nur mit Jason. Nachricht nach „Dealerempfehlung“, dann das Straßenrennen in Salton fahren. Die Reihe zählt für die Trophäe „Fremde & Freaks“. „Fahre ein Rennen gegen Yago“ ist zeitlich begrenzt. Für die Trophäe brauchst du das Rennen laut gta.wiki nicht, und GamePro berichtet, dass die letzte Mission auch ohne es kommt.",
+   "text_en": "Mission 1 of 4 in the chain. Jason only. Message after “Dealer’s Choice”, then drive the street race in Salton. The chain counts for the “Strangers & Freaks” trophy. “Race Against Yago” is time-limited. According to gta.wiki you do not need it for the trophy, and GamePro reports that the last mission also comes without it.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yago Jiménez Join a Street Race",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Join_a_Street_Race",
+    "https://gta.wiki/w/Bumper_to_Bumper",
+    "https://gta.wiki/w/Race_Against_Yago"
+   ]
+  },
+  {
+   "id": "sf-yago-bumper-to-bumper",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Yago Jiménez: Stoßstange an Stoßstange",
+   "name_en": "Yago Jiménez: Bumper to Bumper",
+   "text_de": "Mission 2 von 4 der Reihe. Nur mit Jason. Im Aufgabenmenü: „Sei Yagos Mentor“.",
+   "text_en": "Mission 2 of 4 in the chain. Jason only. In the task menu: “Mentor Yago”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yago Jiménez Bumper to Bumper Mentor Yago"
+  },
+  {
+   "id": "sf-yago-race-against-yago",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Yago Jiménez: Fahre ein Rennen gegen Yago",
+   "name_en": "Yago Jiménez: Race Against Yago",
+   "text_de": "Mission 3 von 4 der Reihe. Nur mit Jason.",
+   "text_en": "Mission 3 of 4 in the chain. Jason only.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yago Jiménez Race Against Yago"
+  },
+  {
+   "id": "sf-yago-brother-to-brother",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Yago Jiménez: Bruder zu Bruder",
+   "name_en": "Yago Jiménez: Brother to Brother",
+   "text_de": "Mission 4 von 4 der Reihe. Nur mit Jason. Im Aufgabenmenü: „Unterstütze Yago“.",
+   "text_en": "Mission 4 of 4 in the chain. Jason only. In the task menu: “Back Up Yago”.",
+   "zusatz_de": "Belohnung der Reihe: Preisgelder, laut Beebom bis zu 7.300 $, und am Ende Yagos Auto.",
+   "zusatz_en": "Reward of the chain: Prize money, up to $7,300 according to Beebom, and Yago’s car at the end.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yago Jiménez Brother to Brother Back Up Yago"
+  },
+  {
+   "id": "sf-papa-audacity-the-unknown-stuntman",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Papa AudaCity: Der unbekannte Stuntman",
+   "name_en": "Papa AudaCity: The Unknown Stuntman",
+   "text_de": "Mission 1 von 6 der Reihe. Mit Jason oder Lucia. Aushang am Schwarzen Brett in der Lobby der Bayside Apartments lesen oder direkt zum Park am Südende von Ocean Beach. Die Reihe zählt für die Trophäe „Fremde & Freaks“. Verkaufst du die DacityCoin zu spät, gehst du leer aus.",
+   "text_en": "Mission 1 of 6 in the chain. As Jason or Lucia. Read the notice on the bulletin board in the lobby of the Bayside apartments or go straight to the park at the south end of Ocean Beach. The chain counts for the “Strangers & Freaks” trophy. If you sell the DacityCoin too late you end up with nothing.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Papa AudaCity The Unknown Stuntman",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/AudaCity_Stunts",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite4.html"
+   ]
+  },
+  {
+   "id": "sf-papa-audacity-trial-by-tire",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Papa AudaCity: Reifenprobe",
+   "name_en": "Papa AudaCity: Trial by Tire",
+   "text_de": "Mission 2 von 6 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Triff dich mit dem Audacity-Entwickler“.",
+   "text_en": "Mission 2 of 6 in the chain. As Jason or Lucia. In the task menu: “Meet the AudaCity Engineer”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Papa AudaCity Trial by Tire Meet the AudaCity Engineer"
+  },
+  {
+   "id": "sf-papa-audacity-quit-your-job-sell-your-house",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Papa AudaCity: Schmeiß den Job, verkauf das Haus",
+   "name_en": "Papa AudaCity: Quit Your Job, Sell Your House",
+   "text_de": "Mission 3 von 6 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Hilf Papa Audacity“.",
+   "text_en": "Mission 3 of 6 in the chain. As Jason or Lucia. In the task menu: “Help Papa AudaCity”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Papa AudaCity Quit Your Job, Sell Your House Help Papa AudaCity"
+  },
+  {
+   "id": "sf-papa-audacity-audacity-stunts",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Papa AudaCity: Audacity-Stunts",
+   "name_en": "Papa AudaCity: AudaCity Stunts",
+   "text_de": "Mission 4 von 6 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 4 of 6 in the chain. As Jason or Lucia.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Papa AudaCity AudaCity Stunts"
+  },
+  {
+   "id": "sf-papa-audacity-catching-a-whale",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Papa AudaCity: Walfang",
+   "name_en": "Papa AudaCity: Catching a Whale",
+   "text_de": "Mission 5 von 6 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Hilf Papa Audacity“.",
+   "text_en": "Mission 5 of 6 in the chain. As Jason or Lucia. In the task menu: “Help Papa AudaCity”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Papa AudaCity Catching a Whale Help Papa AudaCity"
+  },
+  {
+   "id": "sf-papa-audacity-the-audacity",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Papa AudaCity: Audacity",
+   "name_en": "Papa AudaCity: The AudaCity",
+   "text_de": "Mission 6 von 6 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Besuche die Launch-Party“.",
+   "text_en": "Mission 6 of 6 in the chain. As Jason or Lucia. In the task menu: “Attend the Launch Party”.",
+   "zusatz_de": "Belohnung der Reihe: Rund 25.000 $, wenn du deine DacityCoin rechtzeitig verkaufst, dazu der AudaCity Sandking.",
+   "zusatz_en": "Reward of the chain: About $25,000 if you sell your DacityCoin in time, plus the AudaCity Sandking.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Papa AudaCity The AudaCity Attend the Launch Party"
+  },
+  {
+   "id": "sf-andy-climbing-the-cellerichain",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Andy Lee-Scott: Die Spitze der Celleri-Archie",
+   "name_en": "Andy Lee-Scott: Climbing the Cellerichain",
+   "text_de": "Mission 1 von 5 der Reihe. Nur mit Lucia. Anruf oder Nachricht nach „Mami weiß es am besten“ und „Fahrdienst“. Im Aufgabenmenü: „Besuche Andys neues Haus“.",
+   "text_en": "Mission 1 of 5 in the chain. Lucia only. Call or message after “Mami Knows Best” and “Car Services”. In the task menu: “Visit Andy’s New House”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Andy Lee-Scott Climbing the Cellerichain Visit Andy’s New House",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Climbing_the_Cellerichain",
+    "https://gta.wiki/w/Peach!",
+    "https://gta.wiki/w/Read_the_Label"
+   ]
+  },
+  {
+   "id": "sf-andy-pay-the-cellerica-fee",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Andy Lee-Scott: Bezahle die Cellerica-Gebühr",
+   "name_en": "Andy Lee-Scott: Pay the Cellerica Fee",
+   "text_de": "Mission 2 von 5 der Reihe. Nur mit Lucia.",
+   "text_en": "Mission 2 of 5 in the chain. Lucia only.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Andy Lee-Scott Pay the Cellerica Fee"
+  },
+  {
+   "id": "sf-andy-peach",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Andy Lee-Scott: Peach!",
+   "name_en": "Andy Lee-Scott: Peach!",
+   "text_de": "Mission 3 von 5 der Reihe. Nur mit Lucia. Im Aufgabenmenü: „Nimm an der Cellerica-Initiation teil“.",
+   "text_en": "Mission 3 of 5 in the chain. Lucia only. In the task menu: “Join the Cellerica Initiation”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Andy Lee-Scott Peach! Join the Cellerica Initiation"
+  },
+  {
+   "id": "sf-andy-read-the-label",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Andy Lee-Scott: Lesen Sie die Packungsbeilage",
+   "name_en": "Andy Lee-Scott: Read the Label",
+   "text_de": "Mission 4 von 5 der Reihe. Nur mit Lucia. Im Aufgabenmenü: „Hole den Cellerica-Van“.",
+   "text_en": "Mission 4 of 5 in the chain. Lucia only. In the task menu: “Retrieve the Cellerica Van”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Andy Lee-Scott Read the Label Retrieve the Cellerica Van"
+  },
+  {
+   "id": "sf-andy-puff-puff-pass",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Andy Lee-Scott: Verdampft",
+   "name_en": "Andy Lee-Scott: Puff Puff Pass",
+   "text_de": "Mission 5 von 5 der Reihe. Nur mit Lucia. Im Aufgabenmenü: „Begib dich zum Lagerhaus“.",
+   "text_en": "Mission 5 of 5 in the chain. Lucia only. In the task menu: “Meet at the Warehouse”.",
+   "zusatz_de": "Belohnung der Reihe: 1.800 $ und am Ende 10.000 $, danach steht die Cellerica Shamal bereit. Trophäe „Road to Rehabilitation“. Die Aufnahme kostet dich vorher 5.000 $.",
+   "zusatz_en": "Reward of the chain: $1,800 and $10,000 at the end, then the Cellerica Shamal is available. Trophy “Road to Rehabilitation”. Joining costs you $5,000 first.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Andy Lee-Scott Puff Puff Pass Meet at the Warehouse"
+  },
+  {
+   "id": "sf-tyrone-take-out-kitty-litter",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Tyrone Russo: Take Out Kitty Litter",
+   "name_en": "Tyrone Russo: Take Out Kitty Litter",
+   "text_de": "Mission 1 von 3 der Reihe. Nur mit Jason. Nach „Hier, Katzi, Katzi!“. Die letzte Mission kommt, wenn 14 Labore zerstört sind. Abhaken im Reiter Missionen (Kapitel 3).",
+   "text_en": "Mission 1 of 3 in the chain. Jason only. After “Here, Kitty Kitty”. The last mission appears once 14 labs are destroyed. Check it off in the Missions tab (chapter 3).",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Tyrone Russo Take Out Kitty Litter",
+   "abhaken": false,
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Take_Out_Kitty_Litter",
+    "https://gta.wiki/w/Spin_On_This",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ"
+   ]
+  },
+  {
+   "id": "sf-tyrone-spin-on-this",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Tyrone Russo: Spin on This",
+   "name_en": "Tyrone Russo: Spin On This",
+   "text_de": "Mission 2 von 3 der Reihe. Nur mit Jason. Abhaken im Reiter Missionen (Kapitel 3).",
+   "text_en": "Mission 2 of 3 in the chain. Jason only. Check it off in the Missions tab (chapter 3).",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Tyrone Russo Spin On This",
+   "abhaken": false
+  },
+  {
+   "id": "sf-tyrone-tyrones-robbery-tips",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Tyrone Russo: Tyrone’s Robbery Tips",
+   "name_en": "Tyrone Russo: Tyrone’s Robbery Tips",
+   "text_de": "Mission 3 von 3 der Reihe. Nur mit Jason.",
+   "text_en": "Mission 3 of 3 in the chain. Jason only.",
+   "zusatz_de": "Belohnung der Reihe: 10.000 $ und die Trophäe „Spin On This!“.",
+   "zusatz_en": "Reward of the chain: $10,000 and the trophy “Spin On This!”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Tyrone Russo Tyrone’s Robbery Tips"
+  },
+  {
+   "id": "sf-yasmani-yasmanis-jewelry-jobs",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Yasmani Cabrera: Schmuckraub für Yasmani",
+   "name_en": "Yasmani Cabrera: Yasmani’s Jewelry Jobs",
+   "text_de": "Mission 1 von 7 der Reihe. Mit Jason oder Lucia. Nach „Boobie Time“, weitere Jobs nach „Kreditwürdigkeit“ per Nachricht oder auf Nachfrage. Die drei Geldautomaten sind laut GIGA zeitlich begrenzt. Ob das Spiel sie unter „Optionale Aufgaben“ zählt, ist nicht belegt; der Haken zählt hier darum nicht mit.",
+   "text_en": "Mission 1 of 7 in the chain. As Jason or Lucia. After “Boobie Time”, more jobs after “Credit Check” by message or when you ask him. According to GIGA the three ATMs are time-limited. Whether the game counts it under “Optional tasks” is not documented, so this check does not count here.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yasmani Cabrera Yasmani’s Jewelry Jobs",
+   "zaehlt": false,
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Yasmani_Cabrera",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite4.html"
+   ]
+  },
+  {
+   "id": "sf-yasmani-yasmanis-atm-jobs",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Yasmani Cabrera: Yasmanis Geldautomatenjobs",
+   "name_en": "Yasmani Cabrera: Yasmani’s ATM Jobs",
+   "text_de": "Mission 2 von 7 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 2 of 7 in the chain. As Jason or Lucia.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yasmani Cabrera Yasmani’s ATM Jobs"
+  },
+  {
+   "id": "sf-yasmani-yasmanis-payday-loans-jobs",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Yasmani Cabrera: Payday-Loans-Jobs von Yasmani",
+   "name_en": "Yasmani Cabrera: Yasmani’s Payday Loans Jobs",
+   "text_de": "Mission 3 von 7 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 3 of 7 in the chain. As Jason or Lucia.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yasmani Cabrera Yasmani’s Payday Loans Jobs"
+  },
+  {
+   "id": "sf-yasmani-steal-the-gold-blammer",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Yasmani Cabrera: Stiehl die goldene Wumme",
+   "name_en": "Yasmani Cabrera: Steal the Gold Blammer",
+   "text_de": "Mission 4 von 7 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 4 of 7 in the chain. As Jason or Lucia.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yasmani Cabrera Steal the Gold Blammer"
+  },
+  {
+   "id": "sf-yasmani-yasmanis-bank-jobs",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Yasmani Cabrera: Bankjobs von Yasmani",
+   "name_en": "Yasmani Cabrera: Yasmani’s Bank Jobs",
+   "text_de": "Mission 5 von 7 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 5 of 7 in the chain. As Jason or Lucia.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yasmani Cabrera Yasmani’s Bank Jobs"
+  },
+  {
+   "id": "sf-yasmani-thats-where-the-money-is",
+   "bereich": "strangers",
+   "gruppe": "sf-k4",
+   "name": "Yasmani Cabrera: That’s Where the Money Is…",
+   "name_en": "Yasmani Cabrera: That’s Where the Money Is…",
+   "text_de": "Mission 6 von 7 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Wait at the Cafe“. Abhaken im Reiter Missionen (Kapitel 4).",
+   "text_en": "Mission 6 of 7 in the chain. As Jason or Lucia. In the task menu: “Wait at the Cafe”. Check it off in the Missions tab (chapter 4).",
+   "ab_kapitel": 4,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yasmani Cabrera That’s Where the Money Is… Wait at the Cafe",
+   "abhaken": false
+  },
+  {
+   "id": "sf-yasmani-tail-the-security-van",
+   "bereich": "strangers",
+   "gruppe": "sf-k4",
+   "name": "Yasmani Cabrera: Tail the Security Van",
+   "name_en": "Yasmani Cabrera: Tail the Security Van",
+   "text_de": "Mission 7 von 7 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 7 of 7 in the chain. As Jason or Lucia.",
+   "zusatz_de": "Belohnung der Reihe: Beute aus den Überfällen, dazu Ausrüstung wie die Snap Gun.",
+   "zusatz_en": "Reward of the chain: Loot from the robberies, plus gear such as the Snap Gun.",
+   "ab_kapitel": 4,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Yasmani Cabrera Tail the Security Van"
+  },
+  {
+   "id": "sf-randy-randys-wish-list",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Randy Kozlov: Randys Wunschliste",
+   "name_en": "Randy Kozlov: Randy’s Wish List",
+   "text_de": "Mission 1 von 6 der Reihe. Mit Jason oder Lucia. Nach „Stiehl den Zorrusso für Randy“.",
+   "text_en": "Mission 1 of 6 in the chain. As Jason or Lucia. After “Clonin’ Keys, Makin’ GS”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Randy Kozlov Randy’s Wish List",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Randy%27s_Wish_List",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite4.html"
+   ]
+  },
+  {
+   "id": "sf-randy-steal-the-coquette-d10",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Randy Kozlov: Steal the Coquette D10",
+   "name_en": "Randy Kozlov: Steal the Coquette D10",
+   "text_de": "Mission 2 von 6 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 2 of 6 in the chain. As Jason or Lucia.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Randy Kozlov Steal the Coquette D10"
+  },
+  {
+   "id": "sf-randy-dale-mamba",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Randy Kozlov: ¡Dale Mamba!",
+   "name_en": "Randy Kozlov: ¡Dale Mamba!",
+   "text_de": "Mission 3 von 6 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 3 of 6 in the chain. As Jason or Lucia.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Randy Kozlov ¡Dale Mamba!"
+  },
+  {
+   "id": "sf-randy-mansion-thrax",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Randy Kozlov: Mansion Thrax",
+   "name_en": "Randy Kozlov: Mansion Thrax",
+   "text_de": "Mission 4 von 6 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 4 of 6 in the chain. As Jason or Lucia.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Randy Kozlov Mansion Thrax"
+  },
+  {
+   "id": "sf-randy-delivery-day",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Randy Kozlov: Delivery Day",
+   "name_en": "Randy Kozlov: Delivery Day",
+   "text_de": "Mission 5 von 6 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 5 of 6 in the chain. As Jason or Lucia.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Randy Kozlov Delivery Day"
+  },
+  {
+   "id": "sf-randy-collect-the-tempesta",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Randy Kozlov: Collect the Tempesta",
+   "name_en": "Randy Kozlov: Collect the Tempesta",
+   "text_de": "Mission 6 von 6 der Reihe. Mit Jason oder Lucia.",
+   "text_en": "Mission 6 of 6 in the chain. As Jason or Lucia.",
+   "zusatz_de": "Belohnung der Reihe: Geld je Wagen, am Ende der Pegassi Tempesta und die Trophäe „Supply & Demand“.",
+   "zusatz_en": "Reward of the chain: Cash per car, and at the end the Pegassi Tempesta and the trophy “Supply & Demand”.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Randy Kozlov Collect the Tempesta"
+  },
+  {
+   "id": "sf-jose-bermudez-president-russos-bunkers",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "José Bermúdez: President Russo’s Bunkers",
+   "name_en": "José Bermúdez: President Russo’s Bunkers",
+   "text_de": "Mission 1 von 2 der Reihe. Mit Jason oder Lucia. Versteckt: den Mann an der Gedenkwand Friends of Freedom im Osten von Downtown ansprechen. Ob das Spiel sie unter „Optionale Aufgaben“ zählt, ist nicht belegt; der Haken zählt hier darum nicht mit.",
+   "text_en": "Mission 1 of 2 in the chain. As Jason or Lucia. Hidden: talk to the man at the Friends of Freedom memorial in eastern Downtown. Whether the game counts it under “Optional tasks” is not documented, so this check does not count here.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional José Bermúdez President Russo’s Bunkers",
+   "zaehlt": false,
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Jos%C3%A9_Berm%C3%BAdez",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
+   ]
+  },
+  {
+   "id": "sf-jose-bermudez-brainwashing",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "José Bermúdez: Brainwashing",
+   "name_en": "José Bermúdez: Brainwashing",
+   "text_de": "Mission 2 von 2 der Reihe. Mit Jason oder Lucia. Im Aufgabenmenü: „Project Rumba“. Ob das Spiel sie unter „Optionale Aufgaben“ zählt, ist nicht belegt; der Haken zählt hier darum nicht mit.",
+   "text_en": "Mission 2 of 2 in the chain. As Jason or Lucia. In the task menu: “Project Rumba”. Whether the game counts it under “Optional tasks” is not documented, so this check does not count here.",
+   "zusatz_de": "Belohnung der Reihe: Legendäre Waffen in den Bunkern.",
+   "zusatz_en": "Reward of the chain: Legendary weapons in the bunkers.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional José Bermúdez Brainwashing Project Rumba",
+   "zaehlt": false
+  },
+  {
+   "id": "sf-chase-no-paws-clause",
+   "bereich": "strangers",
+   "gruppe": "sf-k3",
+   "name": "Chase: No Paws Clause",
+   "name_en": "Chase: No Paws Clause",
+   "text_de": "Einzelne Mission. Mit Jason oder Lucia. Zufallsbegegnung nachts in Vice City: Die Polizei kesselt einen Mann im Fuchskostüm ein, biete ihm eine Mitfahrt an. Zögerst du zu lange, ist die Begegnung vorbei; die Waffe gilt als verpassbar. Ob das Spiel sie unter „Optionale Aufgaben“ zählt, ist nicht belegt; der Haken zählt hier darum nicht mit.",
+   "text_en": "Single mission. As Jason or Lucia. Random encounter at night in Vice City: police corner a man in a fox costume, offer him a ride. If you hesitate too long the encounter is over; the weapon is considered missable. Whether the game counts it under “Optional tasks” is not documented, so this check does not count here.",
+   "zusatz_de": "Belohnung der Reihe: 15.000 $ oder die Furry DW-9, laut anderen Videos 12.500 $.",
+   "zusatz_en": "Reward of the chain: $15,000 or the Furry DW-9; other videos show $12,500.",
+   "ab_kapitel": 3,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Chase (No Paws Clause) No Paws Clause",
+   "zaehlt": false,
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Chase",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/"
+   ]
+  },
+  {
+   "id": "sf-pilot-pete-the-last-mile-passing-the-torch",
+   "bereich": "strangers",
+   "gruppe": "sf-k4",
+   "name": "Pilot Pete: Die letzte Meile: Die Fackel weiterreichen",
+   "name_en": "Pilot Pete: The Last Mile: Passing the Torch",
+   "text_de": "Mission 1 von 5 der Reihe. Nur mit Jason. Anruf oder SMS von Pete, nach den meisten Quellen in Kapitel 4 nach der Poolszene im Anschluss an „Ein anderes Leben“. Die Reihe zählt für die Trophäe „Fremde & Freaks“. Im Aufgabenmenü: „Beschaffe Petes Flugzeug wieder“. Pete’s KZ-59 liegt nur in der ersten Mission im Büro des Hangars.",
+   "text_en": "Mission 1 of 5 in the chain. Jason only. Call or text from Pete, according to most sources in Chapter 4 after the pool scene that follows “Another Life”. The chain counts for the “Strangers & Freaks” trophy. In the task menu: “Recover Pete’s Plane”. Pete’s KZ-59 is only in the hangar office during the first mission.",
+   "ab_kapitel": 4,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Pilot Pete The Last Mile: Passing the Torch Recover Pete’s Plane",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/The_Last_Mile%3A_Passing_the_Torch",
+    "https://gta.wiki/w/The_Last_Mile%3A_Over_and_Out",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ"
+   ]
+  },
+  {
+   "id": "sf-pilot-pete-the-last-mile-backseat-pilot",
+   "bereich": "strangers",
+   "gruppe": "sf-k4",
+   "name": "Pilot Pete: The Last Mile: Backseat Pilot",
+   "name_en": "Pilot Pete: The Last Mile: Backseat Pilot",
+   "text_de": "Mission 2 von 5 der Reihe. Nur mit Jason. Im Aufgabenmenü: „Liefere Pakete aus“.",
+   "text_en": "Mission 2 of 5 in the chain. Jason only. In the task menu: “Deliver Packages”.",
+   "ab_kapitel": 4,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Pilot Pete The Last Mile: Backseat Pilot Deliver Packages"
+  },
+  {
+   "id": "sf-pilot-pete-the-last-mile-hostile-takeover",
+   "bereich": "strangers",
+   "gruppe": "sf-k4",
+   "name": "Pilot Pete: The Last Mile: Hostile Takeover",
+   "name_en": "Pilot Pete: The Last Mile: Hostile Takeover",
+   "text_de": "Mission 3 von 5 der Reihe. Nur mit Jason. Im Aufgabenmenü: „Pete’s Deliveries: Southpoint Airfield“.",
+   "text_en": "Mission 3 of 5 in the chain. Jason only. In the task menu: “Pete’s Deliveries: Southpoint Airfield”.",
+   "ab_kapitel": 4,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Pilot Pete The Last Mile: Hostile Takeover Pete’s Deliveries: Southpoint Airfield"
+  },
+  {
+   "id": "sf-pilot-pete-the-last-mile-stormy-weather",
+   "bereich": "strangers",
+   "gruppe": "sf-k4",
+   "name": "Pilot Pete: The Last Mile: Stormy Weather",
+   "name_en": "Pilot Pete: The Last Mile: Stormy Weather",
+   "text_de": "Mission 4 von 5 der Reihe. Nur mit Jason. Im Aufgabenmenü: „Pete’s Deliveries: Avery Allen & Co.“.",
+   "text_en": "Mission 4 of 5 in the chain. Jason only. In the task menu: “Pete’s Deliveries: Avery Allen & Co.”.",
+   "ab_kapitel": 4,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Pilot Pete The Last Mile: Stormy Weather Pete’s Deliveries: Avery Allen & Co."
+  },
+  {
+   "id": "sf-pilot-pete-the-last-mile-over-and-out",
+   "bereich": "strangers",
+   "gruppe": "sf-k4",
+   "name": "Pilot Pete: Die letzte Meile: Ende und aus",
+   "name_en": "Pilot Pete: The Last Mile: Over and Out",
+   "text_de": "Mission 5 von 5 der Reihe. Nur mit Jason. Im Aufgabenmenü: „Liefere Pakete aus“.",
+   "text_en": "Mission 5 of 5 in the chain. Jason only. In the task menu: “Deliver Packages”.",
+   "zusatz_de": "Belohnung der Reihe: Zusammen 92.000 $ (12.000 $, dann viermal 20.000 $), Pete’s KZ-59 und am Ende Petes Dodo.",
+   "zusatz_en": "Reward of the chain: $92,000 in total ($12,000, then four times $20,000), Pete’s KZ-59 and Pete’s Dodo at the end.",
+   "ab_kapitel": 4,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Pilot Pete The Last Mile: Over and Out Deliver Packages"
+  },
+  {
+   "id": "sf-eddie-acosta-attend-eddie-acostas-party",
+   "bereich": "strangers",
+   "gruppe": "sf-k4",
+   "name": "Eddie Acosta: Attend Eddie Acosta’s Party",
+   "name_en": "Eddie Acosta: Attend Eddie Acosta’s Party",
+   "text_de": "Einzelne Mission. Mit Jason oder Lucia. Du triffst Eddie in der Poolszene von Kapitel 4, ein paar Tage später kommt die Einladung per SMS. Allein hingehen. gta.wiki und GameRant nennen die Party verpassbar, sagen aber nicht, wann sie wegfällt.",
+   "text_en": "Single mission. As Jason or Lucia. You meet Eddie in the pool scene of Chapter 4, a few days later the invitation arrives by text. Go alone. gta.wiki and GameRant call the party missable but do not say when it goes away.",
+   "zusatz_de": "Belohnung der Reihe: Keine, Eddie will Geld von dir.",
+   "zusatz_en": "Reward of the chain: None, Eddie wants money from you.",
+   "ab_kapitel": 4,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Eddie Acosta Attend Eddie Acosta’s Party",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Eddie_Acosta",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite5.html",
+    "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/"
+   ]
+  },
+  {
+   "id": "sf-shayna-this-is-a-free-call-from",
+   "bereich": "strangers",
+   "gruppe": "sf-k4",
+   "name": "Shayna: This is a Free Call From...",
+   "name_en": "Shayna: This is a Free Call From...",
+   "text_de": "Einzelne Mission. Nur mit Lucia. Nach „Ein Anwalt muss her“ allein mit Lucia in der Gegend um Hamlet fahren, dann ruft Shayna an. Im Aufgabenmenü: „Hole Shayna ab“. Zeitlich begrenzt: Nach dem Anruf gleich hinfahren.",
+   "text_en": "Single mission. Lucia only. After “Lawyer Up” drive around Hamlet alone as Lucia, then Shayna calls. In the task menu: “Pick Up Shayna”. Time-limited: go there right after the call.",
+   "zusatz_de": "Belohnung der Reihe: Bis zu 6.500 $, je nach Verlauf auch ein Teil der Drogen.",
+   "zusatz_en": "Reward of the chain: Up to $6,500, and depending on the outcome a share of the drugs.",
+   "ab_kapitel": 4,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Shayna This is a Free Call From... Pick Up Shayna",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Shayna",
+    "https://www.giga.de/games/gta-6-alle-nebenmissionen-verpassbare-quests-fremde-freaks--01M825M3PA6008M6MM6Y1TM1SQ",
+    "https://www.gamepro.de/artikel/gta-6-fremde-und-freaks-missionen,3464417,seite5.html"
+   ]
+  },
+  {
+   "id": "sf-felipe-bad-driver",
+   "bereich": "strangers",
+   "gruppe": "sf-k4",
+   "name": "Felipe: Bad Driver!",
+   "name_en": "Felipe: Bad Driver!",
+   "text_de": "Einzelne Mission. Mit Jason oder Lucia. Nur wenn Felipe beim Kartellüberfall abgesprungen ist: Andrea ruft in Kapitel 4 nach „Wilde Party“ an. Im Aufgabenmenü: „Find Felipe“. Muss vor „Machtspiel“ in Kapitel 4 erledigt sein.",
+   "text_en": "Single mission. As Jason or Lucia. Only if Felipe bailed on the cartel heist: Andrea calls in Chapter 4 after “Party Hard”. In the task menu: “Find Felipe”. Has to be done before “Power Play” in Chapter 4.",
+   "zusatz_de": "Belohnung der Reihe: Je nach Entscheidung 20.000 $ oder ein Declasse ’80 Impaler.",
+   "zusatz_en": "Reward of the chain: $20,000 or a Declasse ’80 Impaler, depending on your choice.",
+   "ab_kapitel": 4,
+   "stichworte": "strangers freaks fremde nebenmission nebenmissionen side mission optional Felipe Bad Driver! Find Felipe",
+   "quellen": [
+    "https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI",
+    "https://gta.wiki/w/Bad_Driver!",
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
+   ]
   }
  ],
  "ladenstufen": {

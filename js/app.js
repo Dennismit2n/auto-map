@@ -108,12 +108,12 @@ const nachArtSortiert = (liste) => {
 // Haken aus Listen ohne Kartenpunkt zählen ebenfalls in ihre Zeile: Fahrzeuge (gescannt) und Nachschlage-Gruppen mit zaehlt (Waffen, Tier-Journal)
 const listenHaken = (zid) => {
   const p = aktiv(); const n = zustand.daten.nachschlagen; const gr = new Set(n.gruppen.filter((g) => g.zaehlt && g.zeile === zid).map((g) => g.id));
-  return (gr.size ? n.eintraege.filter((e) => gr.has(e.gruppe) && e.abhaken !== false && istGefunden(p, e.id)).length : 0)
+  return (gr.size ? n.eintraege.filter((e) => gr.has(e.gruppe) && e.abhaken !== false && e.zaehlt !== false && istGefunden(p, e.id)).length : 0)
     + (zid === 'fahrzeuge-gescannt' ? zustand.daten.fahrzeuge.fahrzeuge.filter((f) => fzZaehlt(f) && istGefunden(p, f.id)).length : 0);
 };
 const ausHaken = (zid) => hakenZaehler(zustand.daten.fundorte, zid, aktiv()) + listenHaken(zid);
 // Bereich unter Nachschlagen, dessen Liste in die Zeile zählt
-const LISTE_ZU = { standardwaffen: 'waffen', 'tiere-studiert': 'tierjournal', 'fahrzeuge-gescannt': 'fahrzeuge' };
+const LISTE_ZU = { standardwaffen: 'waffen', 'tiere-studiert': 'tierjournal', 'fahrzeuge-gescannt': 'fahrzeuge', 'optionale-aufgaben': 'strangers' };
 async function listeZeigen(bereich) { zustand.tab = 'nachschlagen'; await speicher.einstellungSchreiben('tab', 'nachschlagen'); await bereichZeigen(bereich); }
 // Was Spoilerfrei von einer Liste verbirgt: Zahl und frühestes Kapitel
 // Arten, deren Name selbst etwas verrät (jede Gang ist eine Art): unter Spoilerfrei erst zeigen, wenn einer ihrer Fundorte zu sehen ist
@@ -760,6 +760,8 @@ function nachschlagenZeichnen() {
       el('p', { class: 'leise-text einzug', text: feld(e, 'text') }),
       zusatz ? el('p', { class: 'leise-text einzug' }, zusatzKopf ? el('strong', { text: `${zusatzKopf}: ` }) : null, zusatz) : null,
       !zustand.spoilerfrei && feld(e, 'spoiler') ? el('p', { class: 'leise-text einzug', text: feld(e, 'spoiler') }) : null,
+      // Quellen tragen nur Einträge ab dem 23.12.2026 (Feld quellen); gezeigt wird der Name der Seite
+      e.quellen?.length ? el('p', { class: 'leise-text einzug quelle' }, `${t('eintragQuellen')}: `, e.quellen.flatMap((u, i) => [i ? ', ' : null, quellenLink(seitenName(u), u)])) : null,
       e.zeile && !n.gruppen.find((g) => g.id === e.gruppe)?.zeile ? el('div', { class: 'einzug' }, zeilenKnopf(e.zeile)) : null,
       ARTEN_ZU[e.id] ? el('div', { class: 'einzug' }, aufKarteKnopf(ARTEN_ZU[e.id])) : null,
       fundListe(liste, `e-${e.id}`, null, verborgen, name) ?? (fundZu(e.id) ? el('div', { class: 'einzug' }, fundKnopf(fundZu(e.id))) : null));
@@ -1454,6 +1456,7 @@ function lageText(o) { return (sprache === 'en' && o.lage_en) ? o.lage_en : (o.l
 const datum = (iso) => new Date(iso).toLocaleDateString(sprache === 'de' ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const datumKurz = (iso) => new Date(iso).toLocaleDateString(sprache === 'de' ? 'de-DE' : 'en-GB', { day: '2-digit', month: '2-digit', timeZone: 'UTC' });
 const quellenLink = (text, href) => el('a', { href, target: '_blank', rel: 'noopener', text });
+const seitenName = (adresse) => { try { return new URL(adresse).hostname.replace(/^www\./, ''); } catch { return adresse; } };
 
 // Freies Foto von Wikimedia Commons (data/fotos.json): immer das reale Vorbild, nie ein Bild aus dem Spiel. Urheber und
 // Lizenz stehen am Bild. Lädt es nicht (ohne Netz und noch nie angesehen), verschwindet die ganze Abbildung.

@@ -6,6 +6,17 @@
    "datum": "2026-12-23",
    "text_de": "Rundenplaner unter „Nächstes Ziel“, Notizen an Fundorten und festen Orten, mehrere gemerkte Auswahlen mit Namen (auch im Vollbild der Karte) und „Fortschritt teilen“ im Reiter Daten.",
    "text_en": "Route planner under “Next target”, notes on locations and fixed places, several saved selections with names (also in the full-screen map) and “Share progress” in the Data tab."
+  },
+  {
+   "nr": 2,
+   "datum": "2026-12-23",
+   "text_de": "Neue Arten auf der Karte: alle 45 Magazin-Styles, die Startpunkte der Strangers & Freaks und Safes mit festem Code. Die Gang Operations tragen jetzt ihre Safe-Codes (verborgen, solange Spoilerfrei an ist), unter Nachschlagen steht die Liste aller Strangers & Freaks zum Abhaken, dazu kommen zehn weitere Tattoostudios und die letzten Baumpuppen.",
+   "text_en": "New types on the map: all 45 magazine styles, the starting points of the Strangers & Freaks and safes with a fixed code. The gang operations now carry their safe codes (hidden while Spoiler free is on), Look up has the full list of Strangers & Freaks to check off, and there are ten more tattoo parlors and the last tree effigies.",
+   "arten": [
+    "styles",
+    "strangers",
+    "safes"
+   ]
   }
  ]
 }

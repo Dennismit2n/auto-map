@@ -166,6 +166,12 @@ export const FUND_ZEICHEN = {
   // Verkehrsflugzeug von oben mit zwei Triebwerken, Panzer von der Seite
   verkehrsflugzeug: { f: 'M12 1c1 0 1.6 1.3 1.6 3v5.1l8.9 6.6v2l-8.9-3v4.5l2.9 2.2V23L12 21.9 7.5 23v-1.6l2.9-2.2v-4.5l-8.9 3v-2l8.9-6.6V4c0-1.7.6-3 1.6-3z M5.6 10.4h1.9v3.4H5.6z M16.5 10.4h1.9v3.4h-1.9z' },
   panzer: { f: 'M8 5.6h7.4l1.3 2.2h6.3v1.6h-5.8l.6 1.4H6.2z M3.2 11.6h17.6l2.2 2.6H1z M4.4 15h15.2a2.9 2.9 0 0 1 0 5.8H4.4a2.9 2.9 0 0 1 0-5.8z', d: `${KREIS(5.2, 17.9, 1.5)} ${KREIS(9.7, 17.9, 1.5)} ${KREIS(14.3, 17.9, 1.5)} ${KREIS(18.8, 17.9, 1.5)}` },
+  // Strangers & Freaks: Kopf und Schultern mit Fragezeichen
+  fremder: { f: `${KREIS(12, 7.2, 5.2)} M3 22.5c0-5.2 3.9-8.3 9-8.3s9 3.1 9 8.3z`, d: 'M10.1 5.9c0-1.3.9-2.1 2-2.1 1.2 0 2 .8 2 1.8 0 1.6-1.6 1.5-1.6 3h-1.1c0-1.9 1.5-1.9 1.5-3 0-.5-.3-.8-.8-.8s-.9.4-.9 1.1z M11.3 9.6h1.3v1.3h-1.3z' },
+  // Safe: Kasten mit Drehknopf und Griff
+  safe: { f: 'M3 3.5h18v15.5H3z M5 19h3.4v2H5z M15.6 19H19v2h-3.4z', d: `${KREIS(10.5, 11.2, 3.4)} M16.6 7h1.6v8.4h-1.6z` },
+  // Magazin-Style: Handspiegel mit Glanzpunkt
+  style: { f: `${KREIS(12, 8.6, 7)} M10.4 15h3.2v7.5h-3.2z`, d: 'M12 3.8l1.1 3.3 3.3 1.1-3.3 1.1L12 12.6l-1.1-3.3-3.3-1.1 3.3-1.1z' },
   // besondere Waffe: Pistole mit Stern darüber; Arcade-Automat von vorn
   sonderwaffe: { f: 'M2 10.5h16.5v3.8h-6c-.3 1.9-1.3 2.7-3.1 2.7h-.9l-.9 5.5H2.9l1.5-6H2z M19 1l1.1 2.9L23 5l-2.9 1.1L19 9l-1.1-2.9L15 5l2.9-1.1z', d: 'M13 11.6h4v.9h-4z' },
   automat: { f: 'M6.5 1.5h11l1.3 5.2v3.1l-1.3 1.2v11.5h-11V11L5.2 9.8V6.7z', d: `M8.3 3.6h7.4v4.4H8.3z ${KREIS(9.6, 12.4, 1.1)} ${KREIS(13.2, 12.4, 0.9)} ${KREIS(15.6, 12.4, 0.9)} M9 16.2h6v3.6H9z` },
