@@ -141,6 +141,33 @@ export function naechstesOffenes(pins, profil, filter, position) {
   return bestes ? { pin: bestes, abstand } : null;
 }
 
+// Die n nächsten offenen Ziele zur Position, das nächste zuerst; ohne Position die ersten n in Listenreihenfolge.
+export function naechsteOffene(pins, profil, filter, position, n = 10) {
+  const offen = pins.filter((p) => passtZumFilter(p, filter) && !istGefunden(profil, p.id));
+  if (!position) return offen.slice(0, n).map((pin) => ({ pin, abstand: null }));
+  return offen.map((pin) => ({ pin, abstand: Math.hypot(pin.x - position.x, pin.y - position.y) })).sort((a, b) => a.abstand - b.abstand).slice(0, n);
+}
+
+// Was zuletzt abgehakt wurde, das Jüngste zuerst (jeder Haken trägt seine Zeit, auch alte)
+export function zuletztAbgehakt(profil, n = 20) {
+  return Object.entries(profil?.punkte ?? {}).filter(([, e]) => e.an).map(([id, e]) => ({ id, zeit: e.zeit })).sort((a, b) => b.zeit - a.zeit).slice(0, n);
+}
+
+// ---- Sicherung ----
+// Wie viele Haken, Zähler und eigene Pins seit der letzten Sicherung (Export) neu oder geändert sind
+export function seitSicherung(profile, pins, gesichert = 0) {
+  let n = 0;
+  for (const p of profile) for (const e of [...Object.values(p.punkte ?? {}), ...Object.values(p.zaehler ?? {})]) if (e.zeit > gesichert) n++;
+  for (const p of pins) if ((p.zeit ?? 0) > gesichert) n++;
+  return n;
+}
+// Eine Sicherung ist fällig nach vielen Änderungen oder wenn die letzte Wochen her ist und es Neues gibt
+export const SICHERUNG_AB = 100;
+export const SICHERUNG_TAGE = 28;
+export function sicherungFaellig(aenderungen, gesichert = 0, jetzt = Date.now()) {
+  return aenderungen >= SICHERUNG_AB || (aenderungen > 0 && gesichert > 0 && jetzt - gesichert > SICHERUNG_TAGE * 86400000);
+}
+
 // ---- Eigene Pins ----
 // Farbiger Ring um einen eigenen Pin: Am Pin steht nur die Kennung, die Farbe dazu kennt die Oberfläche (RING_TOKEN in app.js).
 export const RING_FARBEN = ['rot', 'orange', 'gelb', 'gruen', 'blau', 'magenta', 'weiss'];
@@ -150,6 +177,12 @@ export function neuerPin({ x, y, art, name, notiz, county, ring }, zeit = Date.n
     notiz: String(notiz || '').trim().slice(0, 240), x: Math.round(x), y: Math.round(y), county: county || null, erstellt: zeit, zeit,
     ...(RING_FARBEN.includes(ring) ? { ring } : {})
   };
+}
+
+// Eigenen Pin ändern (verschieben, andere Art, Name, Notiz, Ring): ID und Entstehungszeit bleiben, die Zeit wird neu.
+// So gewinnt die Änderung beim Zusammenführen, in der Sicherung und im Link „Pins teilen“.
+export function pinGeaendert(pin, aenderung, zeit = Date.now()) {
+  return { ...neuerPin({ ...pin, ...aenderung }, pin.erstellt, pin.id), zeit };
 }
 
 // ---- Export, Import ----

@@ -34,6 +34,20 @@ export function fundorteAufKarte(sichtbar, { kats, countys, ohneGefundene, profi
   return zweit.size ? treffer.filter((f) => f.zweit || !zweit.has(f.id)) : treffer;
 }
 
+// Fortschritt der Fundorte je County: gesamt und fertig zählen alle (auch was Spoilerfrei verbirgt, damit die Summe stimmt),
+// die Aufteilung nach Art nennt nur Sichtbares. Zweitplätze zählen nicht doppelt.
+export function fundorteJeCounty(alle, sichtbar, profil) {
+  const sicht = new Set(sichtbar.map((f) => f.id)); const je = {};
+  for (const f of alle) {
+    if (f.zweit) continue;
+    const c = (je[f.county] ??= { gesamt: 0, fertig: 0, verborgen: 0, arten: {} }); const an = istGefunden(profil, f.id);
+    c.gesamt++; if (an) c.fertig++;
+    if (!sicht.has(f.id)) { c.verborgen++; continue; }
+    const a = (c.arten[f.kat] ??= { gesamt: 0, fertig: 0 }); a.gesamt++; if (an) a.fertig++;
+  }
+  return je;
+}
+
 // Stand je Kategorie: gesamt zählt alle Fundorte (auch verborgene, damit die Summe stimmt), sichtbar die gerade erlaubten
 export function fundortStand(fundorte, katId, profil, sichtbar) {
   const alle = fundorte.fundorte.filter((f) => f.kat === katId);

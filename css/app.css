@@ -641,3 +641,58 @@ textarea { width: 100%; resize: vertical; }
 .popup-offen .leaflet-control-attribution { pointer-events: none; }
 /* Touch: Aufklapper, Chips und kleine Knöpfe sind mindestens 40 Punkte hoch (Dennis am 30.11.2026 nach der Browser-Prüfung: „Ja, vergrößern“) */
 @media (pointer: coarse) { .unterliste > summary, .kapitel summary { padding-block: 9px; } .chip, .knopf.klein { min-height: 40px; } }
+
+/* ---- Ausbau vom 23.12.2026, Etappe A ---- */
+/* Zuletzt abgehakt und die nächsten Ziele: Zeilen wie in den Namenslisten; ohne Sprung zur Karte kein Zeiger */
+#zuletzt, #county-fund { margin-top: 10px; }
+.fund-name.ruhig { cursor: default; }
+.fund-name.ruhig:hover .eintrag-name { color: inherit; text-decoration: none; }
+.fund-reihe > .knopf.klein { flex: none; align-self: center; }
+.county-farbe { display: inline-block; width: 10px; height: 10px; margin-right: 7px; border-radius: 50%; background: var(--ort); }
+.county-tafel .kapitel .chips { margin-top: 8px; }
+/* Sicherung fällig: Punkt am Reiter Daten, Hinweis dort in Sonnengelb */
+.tabs [role="tab"].faellig::after { content: ''; display: inline-block; width: 7px; height: 7px; margin-left: 5px; border-radius: 50%; background: var(--vc-akzent-sonne); vertical-align: middle; }
+#sicherung-hinweis.faellig { color: var(--vc-akzent-sonne); }
+#sicherung-hinweis:empty { display: none; }
+/* Meldung nach einem Haken, mit Rückgängig */
+.meldung { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 3000; display: flex; align-items: center; gap: 12px; width: max-content; max-width: calc(100vw - 24px); padding: 8px 10px 8px 14px; font-size: .92rem; background: rgba(28, 0, 44, .96); border: 1px solid var(--vc-glas-rand); border-radius: var(--vc-radius-knopf); box-shadow: var(--vc-schatten-klein); }
+.meldung[hidden] { display: none; }
+.meldung span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.meldung .knopf { flex: none; }
+/* Cheats abhaken */
+.cheat-haken { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.cheat-liste li.hat .treffer-name::after { content: ' ✓'; color: var(--vc-signal-gruen); }
+/* Eigener Pin, der gerade verschoben wird */
+.wird-verschoben { cursor: grab; }
+.wird-verschoben .pin { box-shadow: 0 0 0 3px var(--vc-akzent-sonne); }
+@media (pointer: coarse) { .nur-maus { display: none; } }
+/* Druckansicht: nur #druck, schwarz auf weiß (Papier), alles andere bleibt weg */
+#druck { display: none; }
+@media print {
+  html, body { height: auto !important; overflow: visible !important; background: #fff !important; color: #000 !important; }
+  body > :not(#druck) { display: none !important; }
+  #druck { display: block; font: 10.5pt/1.4 system-ui, sans-serif; color: #000; }
+  #druck h1 { margin: 0 0 8pt; font: 700 16pt/1.2 system-ui, sans-serif; }
+  #druck h2 { margin: 12pt 0 4pt; font: 700 12pt/1.2 system-ui, sans-serif; break-after: avoid; }
+  #druck ul { list-style: none; margin: 0; padding: 0; }
+  #druck li { position: relative; padding: 2pt 0 2pt 18pt; break-inside: avoid; border-bottom: .5pt solid #bbb; }
+  #druck li::before { content: ''; position: absolute; left: 0; top: 4pt; width: 9pt; height: 9pt; border: 1pt solid #000; }
+  #druck li.an::before { content: '✓'; font-size: 9pt; line-height: 9pt; text-align: center; }
+  #druck li strong { display: block; }
+  #druck li span { color: #333; }
+  #druck .druck-fuss { margin-top: 12pt; font-size: 8.5pt; color: #444; }
+}
+/* Kopf: Der Untertitel bleibt einzeilig. Mit „Installieren“ brach er am Rechner um und machte den Kopf höher. */
+.marke p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Installieren: mit Wort, am Handy als Symbol hinter Cheats; Durchgang und Darstellung rücken dafür zusammen (vorher eine fünfte Zeile) */
+#installieren svg { display: none; }
+@media (max-width: 699px) {
+  #installieren { flex: 0 0 44px; display: grid; place-items: center; padding: 0; }
+  .kopf-steuer:has(#installieren:not([hidden])) :is(#profil-wahl, #darstellung) { flex-basis: 22%; }
+  #installieren[hidden] { display: none; }
+  #installieren svg { display: block; }
+  #installieren span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+/* Schmale Handys (320): Die Kartenknöpfe lassen dem Vollbild-Knopf links Platz und brechen notfalls um; das Logo bleibt neben Sonne und Aktualisieren */
+.karte-knoepfe { max-width: calc(100% - 96px); }
+@media (max-width: 340px) { .logo { font-size: 1rem; letter-spacing: .05em; } #profil-wahl, #darstellung { flex-basis: 20%; } }
