@@ -2,13 +2,14 @@ import { ladeDaten, versteckVon } from './daten.js';
 import {
   neuesProfil, umschalten, istGefunden, setzeZaehler, zaehlerWert, zeileStand, checklisteStand, istVerborgen, missionsName, kapitelStand, sichtbareHinweise,
   passtZumFilter, zaehlen, zaehlenJeCounty, naechsteOffene, zuletztAbgehakt, seitSicherung, sicherungFaellig, neuerPin, pinGeaendert, exportieren, einlesen, importieren, pinsZusammenfuehren,
-  pinsNeuheiten, pinsVerpacken, pinsAuspacken, nachschlagenSicht, nachschlagenStand, RING_FARBEN
+  pinsNeuheiten, pinsVerpacken, pinsAuspacken, nachschlagenSicht, nachschlagenStand, RING_FARBEN,
+  notizVon, setzeNotiz, NOTIZ_LAENGE, rundePlanen, rundeLaenge, RUNDE_HALTE, neuheiten, neuStand, standVerpacken, standAuspacken
 } from './fortschritt.js';
 import { planquadrat, entfernungText, countyVon, innerhalb } from './geo.js';
 import * as speicher from './speicher.js';
 import { alleProvider } from './provider.js';
 import { t, feld, zahl, sprache, setzeSprache, uebersetzeSeite, sprachen, pinArten, FEHLER_EN } from './i18n.js';
-import { karteAnlegen, strassenZeichnen, routenZeichnen, pinsZeichnen, punkteZeichnen, punktOeffnen, positionZeigen, popupZeigen, hinfliegen, ganzeKarte, pinOeffnen, stelleMarkieren, markierungWeg, ausschnittZeigen } from './karte.js';
+import { karteAnlegen, strassenZeichnen, routenZeichnen, pinsZeichnen, punkteZeichnen, punktOeffnen, positionZeigen, popupZeigen, hinfliegen, ganzeKarte, pinOeffnen, stelleMarkieren, markierungWeg, ausschnittZeigen, rundeZeichnen } from './karte.js';
 import { suchen, gruppieren } from './suche.js';
 import { FZ_BEREICHE, fahrzeugListe, fahrzeugKlassen, kapitelText, fzZaehlt } from './fahrzeuge.js';
 import { ERF_AUSWAHL, erfolgSicht, erfolgListe, erfolgStand, erfolgSuche } from './erfolge.js';
@@ -46,7 +47,10 @@ const popupKnopf = (text, onclick, klasse, attr) => knopf(text, () => setTimeout
 const standortKnopf = (o, klasse) => popupKnopf(t('hierBinIch'), () => positionSetzen(o), klasse, { title: t('hierBinIchTitel') });
 
 const zustand = {
-  daten: null, profile: [], aktivId: null, pins: [], position: null, spoilerfrei: true, tab: 'karte', gemerkt: null,
+  daten: null, profile: [], aktivId: null, pins: [], position: null, spoilerfrei: true, tab: 'karte',
+  auswahlen: [], gemerktId: null,   // gemerkte Auswahlen mit Namen ({ id, name, countys, … }) und welche davon gerade gilt
+  runde: null, rundeOffen: true,    // Rundenplaner: IDs der Halte in Reihenfolge
+  neuGesehen: 0,                    // höchste Nummer aus data/neu.json, die dieses Gerät schon gezeigt hat
   filter: { countys: new Set(), kategorien: new Set(), arten: new Set(), versteck: false, sammeln: new Set(), ohneGefundene: false, leer: false }, offeneKapitel: null, offeneZeile: null,
   sammelOffen: new Set(['sammeln']), fundOffen: new Set(), fundListeOffen: new Set(),   // fundListeOffen: aufgeklappte Namenslisten (Karte und Sammlung)
     // aufgeklappte Gruppen der Sammelobjekte (Karte) und Kategorien der Fundort-Liste (Nachschlagen)
@@ -163,6 +167,7 @@ async function start() {
   uebersetzeSeite();
   zustand.daten = await ladeDaten();
   zustand.profile = await speicher.alleProfile();
+  const frisch = !zustand.profile.length;   // allererster Start auf diesem Gerät
   if (!zustand.profile.length) {
     const p = neuesProfil(t('erster'));
     await speicher.profilSpeichern(p);
@@ -173,7 +178,19 @@ async function start() {
   zustand.pins = await speicher.allePins();
   const f = await speicher.einstellungLesen('filter');
   if (f) zustand.filter = filterAus(f);
-  zustand.gemerkt = (await speicher.einstellungLesen('gemerkt').catch(() => null)) || null;
+  // Gemerkte Auswahlen; bis 23.12.2026 gab es genau eine (Einstellung gemerkt), sie zieht als erste um
+  const aw = await speicher.einstellungLesen('auswahlen').catch(() => null);
+  if (Array.isArray(aw?.liste)) { zustand.auswahlen = aw.liste.filter((x) => x && typeof x.id === 'string').slice(0, AUSWAHLEN); zustand.gemerktId = aw.aktiv ?? null; }
+  else {
+    const alt = await speicher.einstellungLesen('gemerkt').catch(() => null);
+    if (alt) { zustand.auswahlen = [{ ...alt, id: 'a1', name: t('auswahlName', { n: 1 }) }]; await auswahlenSichern(); }
+  }
+  const runde = await speicher.einstellungLesen('runde').catch(() => null);
+  zustand.runde = Array.isArray(runde) && runde.length ? runde.filter((x) => typeof x === 'string') : null;
+  // Neu seit dem letzten Besuch: Beim ersten Start gilt alles als gesehen; wer die App schon hatte, sieht die Liste ab dem Anfang
+  const gesehen = await speicher.einstellungLesen('neuGesehen').catch(() => null);
+  zustand.neuGesehen = Number.isFinite(gesehen) ? gesehen : frisch ? neuStand(zustand.daten.neu.eintraege) : 0;
+  if (!Number.isFinite(gesehen)) await speicher.einstellungSchreiben('neuGesehen', zustand.neuGesehen);
   zustand.gesichert = Number(await speicher.einstellungLesen('gesichert').catch(() => 0)) || 0;
   zustand.artOffen = new Set(zustand.filter.arten.size ? [...zustand.filter.arten].map((a) => artMit(a)?.gruppe) : [ART_GRUPPEN[0].id]);
   const pos = await speicher.einstellungLesen('position');
@@ -196,8 +213,8 @@ async function start() {
   steuerungVerdrahten();
   allesZeichnen();
   speicherHinweis();
-  geteiltePinsPruefen();
-  addEventListener('hashchange', geteiltePinsPruefen);
+  geteiltePinsPruefen(); geteilterStandPruefen();
+  addEventListener('hashchange', () => { geteiltePinsPruefen(); geteilterStandPruefen(); });
 }
 
 // ---------- Zeichnen ----------
@@ -213,7 +230,12 @@ function allesZeichnen() {
   // Ist eine Sammel-Art an, ist das nächste Ziel der nächste offene Fundort dieser Arten (sonst wie bisher unter den Orten)
   // Woraus Nächstes Ziel, die Liste der nächsten und das Zufallsziel schöpfen
   zielQuelle = f.sammeln.size ? { pins: fundAuf.filter((x) => f.sammeln.has(x.kat)).map((x) => ({ ...x, name: fundName(x) })), filter: null } : { pins, filter: zustand.filter };
-  const ziele = naechsteOffene(zielQuelle.pins, p, zielQuelle.filter, zustand.position, ZIELE);
+  // Läuft eine Runde, sind ihre Halte die Ziele (Abstand: vom Standort zum ersten, dann von Halt zu Halt); ist sie abgefahren, endet sie
+  const runde = rundeHalte(p);
+  if (zustand.runde && !runde.length) { zustand.runde = null; speicher.einstellungSchreiben('runde', null); }
+  const ziele = runde.length
+    ? runde.map((pin, i) => { const von = i ? runde[i - 1] : zustand.position; return { pin, abstand: von ? Math.hypot(pin.x - von.x, pin.y - von.y) : null }; })
+    : naechsteOffene(zielQuelle.pins, p, zielQuelle.filter, zustand.position, ZIELE);
   const ziel = ziele[0] ?? null;
   // Was die Suche zuletzt gezeigt hat, bleibt auf der Karte, auch wenn der Filter es sonst ausblendet
   // nach „Alles leeren“ (filter.leer) stehen keine Orte auf der Karte, bis wieder ein County, eine Kategorie oder eine Art an ist
@@ -239,7 +261,8 @@ function allesZeichnen() {
   // Strecken der Geldtransporter gehören zur Art Vaults: an, wenn sie an ist und der Spoilerschutz sie zeigt
   routenZeichnen(k, zustand.daten.routen.routen.filter((r) => f.sammeln.has(r.kat) && fs.some((x) => x.kat === r.kat)), routePopup);
   positionZeigen(k, zustand.position, t('meinePosition'));
-  kopfZeichnen(); tabsZeichnen();
+  rundeZeichnen(k, runde.length ? [zustand.position, ...runde].filter(Boolean) : []);
+  kopfZeichnen(); tabsZeichnen(); neuZeichnen();
   verschiebeMarker();
   kartenTabZeichnen(pins, ziele, community, fs); listeZeichnen(); nachschlagenZeichnen(); missionenZeichnen(); updatesZeichnen(); datenZeichnen(); legendeZeichnen();
   if (fokus) (document.querySelector(`[data-fokus="${CSS.escape(fokus)}"]`) ?? (ersatz && document.querySelector(`[data-fokus="${CSS.escape(ersatz)}"]`)))?.focus();
@@ -319,28 +342,69 @@ function wahlNamen(f) {
     ...[...f.arten].map((id) => feld(artMit(id), 'name')), ...[...f.sammeln].map((id) => feld(fundKat(id), 'name'))].filter(Boolean);
   return namen.length > 8 ? t('auswahlUndWeitere', { namen: namen.slice(0, 6).join(', '), n: zahl(namen.length - 6) }) : namen.join(', ');
 }
-const gemerktSicht = () => (zustand.gemerkt ? bereinigt(filterAus(zustand.gemerkt)) : null);
-async function merkeJetzt() { const roh = filterRoh(zustand.filter); delete roh.ohneGefundene; zustand.gemerkt = roh; await speicher.einstellungSchreiben('gemerkt', roh); }
+// Bis zu fünf Auswahlen mit Namen. Eine davon gilt (gemerktId): Von ihr spricht der Text, sie ersetzt „Auswahl neu merken“ und holt „Gemerkte Auswahl zeigen“.
+const AUSWAHLEN = 5;
+const gemerktRoh = () => zustand.auswahlen.find((x) => x.id === zustand.gemerktId) ?? zustand.auswahlen[0] ?? null;
+const gemerktSicht = () => (gemerktRoh() ? bereinigt(filterAus(gemerktRoh())) : null);
+// Ist die jetzige Auswahl als irgendeine der gemerkten gesichert? Dann geht beim Leeren oder Wechseln nichts verloren.
+const istGemerkt = (f) => zustand.auswahlen.some((x) => wahlGleich(f, bereinigt(filterAus(x))));
+const auswahlenSichern = () => speicher.einstellungSchreiben('auswahlen', { liste: zustand.auswahlen, aktiv: gemerktRoh()?.id ?? null });
+const jetzigeRoh = () => { const roh = filterRoh(zustand.filter); delete roh.ohneGefundene; return roh; };
+// Die geltende Auswahl mit der jetzigen überschreiben; gibt es noch keine, entsteht die erste
+async function merkeJetzt() {
+  const alt = gemerktRoh(); const neu = { ...jetzigeRoh(), id: alt?.id ?? `a${Date.now().toString(36)}`, name: alt?.name ?? t('auswahlName', { n: 1 }) };
+  zustand.auswahlen = alt ? zustand.auswahlen.map((x) => (x.id === alt.id ? neu : x)) : [neu]; zustand.gemerktId = neu.id;
+  await auswahlenSichern();
+}
 async function auswahlMerken() {
-  if (zustand.gemerkt && !confirm(t('auswahlErsetzen'))) return;
+  if (gemerktRoh() && !confirm(t('auswahlErsetzen'))) return;
   await merkeJetzt(); allesZeichnen();
 }
+// Die jetzige Auswahl zusätzlich merken, mit eigenem Namen
+async function auswahlNeu() {
+  if (zustand.auswahlen.length >= AUSWAHLEN) return;
+  const name = prompt(t('auswahlNameFrage'), t('auswahlName', { n: zustand.auswahlen.length + 1 }))?.trim().slice(0, 30);
+  if (!name) return;
+  const neu = { ...jetzigeRoh(), id: `a${Date.now().toString(36)}`, name };
+  zustand.auswahlen = [...zustand.auswahlen, neu]; zustand.gemerktId = neu.id;
+  await auswahlenSichern(); allesZeichnen();
+}
+async function auswahlUmbenennen() {
+  const alt = gemerktRoh(); const name = alt && prompt(t('auswahlNameFrage'), alt.name)?.trim().slice(0, 30);
+  if (!name) return;
+  zustand.auswahlen = zustand.auswahlen.map((x) => (x.id === alt.id ? { ...x, name } : x));
+  await auswahlenSichern(); allesZeichnen();
+}
+async function auswahlLoeschen() {
+  const alt = gemerktRoh();
+  if (!alt || !confirm(t('auswahlLoeschenFrage', { name: alt.name }))) return;
+  zustand.auswahlen = zustand.auswahlen.filter((x) => x.id !== alt.id); zustand.gemerktId = zustand.auswahlen[0]?.id ?? null;
+  await auswahlenSichern(); allesZeichnen();
+}
+// Eine der gemerkten Auswahlen wählen (Knopf in der Platte, Liste im Vollbild der Karte): Sie gilt und kommt auf die Karte
+async function auswahlWaehlen(id) {
+  const vorher = gemerktRoh()?.id ?? null; zustand.gemerktId = id;
+  const gem = gemerktSicht();
+  if (gem && wahlZahl(gem) && !wahlGleich(zustand.filter, gem) && !(await auswahlZeigen())) zustand.gemerktId = vorher;
+  await auswahlenSichern(); allesZeichnen();
+}
 async function auswahlZeigen() {
-  const gem = gemerktSicht(); if (!gem) return;
+  const gem = gemerktSicht(); if (!gem) return false;
   // eine jetzige Auswahl, die nicht gemerkt ist, ginge verloren: vorher fragen
-  if (wahlZahl(zustand.filter) && !wahlGleich(zustand.filter, gem) && !confirm(t('auswahlZeigenFrage'))) return;
+  if (wahlZahl(zustand.filter) && !istGemerkt(zustand.filter) && !confirm(t('auswahlZeigenFrage'))) return false;
   gem.ohneGefundene = zustand.filter.ohneGefundene; zustand.filter = gem;
   for (const id of gem.arten) zustand.artOffen.add(artMit(id).gruppe);
   for (const id of gem.sammeln) zustand.sammelOffen.add(fundKat(id).gruppe);
   // Suchtreffer und Ausschnitt der Einzelsuche weg, damit man die Auswahl auch sieht
   zustand.gesucht.clear(); markierungWeg(k); k.karte.closePopup(); $('#suche').value = '';
   await filterGeaendert(); ganzeKarte(k);
+  return true;
 }
 async function auswahlLeeren() {
   const gem = gemerktSicht(); const an = wahlZahl(zustand.filter);
   // nichts gemerkt: die jetzige Auswahl vor dem Leeren von selbst merken; anderes gemerkt: fragen, weil die jetzige verloren ginge
-  if (an && !zustand.gemerkt) await merkeJetzt();
-  else if (an && gem && !wahlGleich(zustand.filter, gem) && !confirm(t('auswahlLeerenFrage'))) return;
+  if (an && !gemerktRoh()) await merkeJetzt();
+  else if (an && gem && !istGemerkt(zustand.filter) && !confirm(t('auswahlLeerenFrage'))) return;
   filterLeeren(); zustand.filter.sammeln.clear(); zustand.filter.leer = true; zustand.gesucht.clear(); markierungWeg(k); k.karte.closePopup(); $('#suche').value = '';
   await filterGeaendert();
 }
@@ -349,7 +413,7 @@ const wechsel = (menge, id) => { if (menge.has(id)) menge.delete(id); else menge
 const filterLeeren = () => { zustand.filter.countys.clear(); zustand.filter.kategorien.clear(); zustand.filter.arten.clear(); zustand.filter.versteck = false; zustand.filter.leer = false; };
 
 function kartenTabZeichnen(pins, ziele, community, fs) {
-  const ziel = ziele[0] ?? null;
+  const ziel = ziele[0] ?? null; const rundeAn = Boolean(zustand.runde);
   const p = aktiv(); const { karte, orte, checkliste, fundorte } = zustand.daten; const f = zustand.filter;
   const z = zaehlen(pins, p, f); const cl = checklisteStand(checkliste, p, ausHaken); const ms = missionsStand(p);
   const fundAlle = fundEigene(); const fundFertig = fundAlle.filter((x) => istGefunden(p, x.id)).length;
@@ -368,7 +432,16 @@ function kartenTabZeichnen(pins, ziele, community, fs) {
     el('div', { class: 'chips' },
       knopf(t(gem && !gleich ? 'auswahlNeuMerken' : 'auswahlMerken'), auswahlMerken, 'knopf leise klein', { 'data-fokus': 'auswahl-merken', disabled: !wahl || gleich }),
       knopf(t('auswahlZeigen'), auswahlZeigen, 'knopf klein', { 'data-fokus': 'auswahl-zeigen', disabled: !gemZahl || gleich }),
-      knopf(t('auswahlLeeren'), auswahlLeeren, 'knopf leise klein', { 'data-fokus': 'auswahl-leeren', disabled: f.leer && !wahl && !zustand.gesucht.size }))].filter(Boolean));   // replaceChildren schriebe null sonst als Text
+      knopf(t('auswahlLeeren'), auswahlLeeren, 'knopf leise klein', { 'data-fokus': 'auswahl-leeren', disabled: f.leer && !wahl && !zustand.gesucht.size })),
+    // Mehrere Auswahlen: ein Knopf je gemerkter (Tipp holt sie), darunter neu merken, umbenennen, löschen
+    gem ? el('div', { class: 'chips auswahlen', role: 'group', 'aria-label': t('auswahlenLabel') }, zustand.auswahlen.map((x) => chip({ text: x.name, an: x.id === gemerktRoh().id, fokus: `auswahl-slot-${x.id}`, onKlick: () => auswahlWaehlen(x.id) }))) : null,
+    gem ? el('div', { class: 'chips' },
+      knopf(t('auswahlNeu'), auswahlNeu, 'knopf leise klein', { 'data-fokus': 'auswahl-neu', disabled: !wahl || istGemerkt(f) || zustand.auswahlen.length >= AUSWAHLEN, title: zustand.auswahlen.length >= AUSWAHLEN ? t('auswahlVoll', { n: AUSWAHLEN }) : null }),
+      knopf(t('auswahlUmbenennen'), auswahlUmbenennen, 'knopf leise klein', { 'data-fokus': 'auswahl-name' }),
+      knopf(t('auswahlLoeschen'), auswahlLoeschen, 'knopf leise klein', { 'data-fokus': 'auswahl-weg' })) : null].filter(Boolean));   // replaceChildren schriebe null sonst als Text
+  // dieselben Auswahlen als Liste an der Karte (nur im Vollbild zu sehen, dort ist die Seitenleiste verdeckt)
+  const liste = $('#auswahl-karte'); liste.hidden = !zustand.auswahlen.length;
+  liste.replaceChildren(new Option(t('auswahlKarteWahl'), '', true, true), ...zustand.auswahlen.map((x) => new Option(x.name, x.id)));
   // Sammelobjekte: je Gruppe aufklappbar, jede Art mit Piktogramm und „abgehakt / alle“. Eine Art einschalten zeigt jeden ihrer Fundorte.
   $('#sammeln-chips').replaceChildren(...fundorte.gruppen.map((g) => {
     const alle = fundorte.kategorien.filter((x) => x.gruppe === g.id && fundorte.fundorte.some((y) => y.kat === x.id));
@@ -419,15 +492,53 @@ function kartenTabZeichnen(pins, ziele, community, fs) {
       ? el('p', { class: 'ziel-abstand', text: `${entfernungText(ziel.abstand, karte.meter_je_einheit, sprache)} (${t('luftlinie')})` })
       : el('p', { class: 'leise-text', text: t('zielOhnePosition') }),
     el('div', { class: 'reihe' }, knopf(t('zielZeigen'), () => hinfliegen(k, pin), 'knopf', { 'data-fokus': 'ziel-zeigen' }), knopf(t('abhaken'), () => abhaken(pin.id), 'knopf leise', { 'data-fokus': 'ziel-haken' }),
-      knopf(t('zufall'), zufallsziel, 'knopf leise', { 'data-fokus': 'ziel-zufall', title: t('zufallTitel') })),
-    // Die nächsten Ziele als Liste: abhaken oder antippen, die Karte öffnet den Punkt
-    ziele.length > 1 ? el('details', { class: 'unterliste fund-liste', open: zustand.zielListeOffen, ontoggle: (ev) => { zustand.zielListeOffen = ev.target.open; } },
-      el('summary', { 'data-fokus': 'ziel-liste', text: t('zielListe', { n: zahl(ziele.length) }) }),
+      knopf(t('zufall'), zufallsziel, 'knopf leise', { 'data-fokus': 'ziel-zufall', title: t('zufallTitel') }),
+      knopf(t(rundeAn ? 'rundeNeu' : 'rundePlanen'), rundeStarten, 'knopf leise', { 'data-fokus': 'runde-planen', title: t('rundeTitel', { n: RUNDE_HALTE }) }),
+      rundeAn ? knopf(t('rundeEnde'), rundeBeenden, 'knopf leise', { 'data-fokus': 'runde-ende' }) : null),
+    rundeAn ? el('p', { class: 'leise-text', 'data-fokus': 'runde-hinweis', text: t('rundeHinweis') }) : null,
+    // Die nächsten Ziele oder die Halte der Runde als Liste: abhaken oder antippen, die Karte öffnet den Punkt
+    ziele.length > 1 || rundeAn ? el('details', { class: 'unterliste fund-liste', open: rundeAn ? zustand.rundeOffen : zustand.zielListeOffen, ontoggle: (ev) => { if (rundeAn) zustand.rundeOffen = ev.target.open; else zustand.zielListeOffen = ev.target.open; } },
+      el('summary', { 'data-fokus': 'ziel-liste', text: rundeAn ? t('rundeListe', { n: zahl(ziele.length), weg: entfernungText(rundeLaenge(ziele.map((x) => x.pin), zustand.position), karte.meter_je_einheit, sprache) }) : t('zielListe', { n: zahl(ziele.length) }) }),
       el('ul', { class: 'missionen eintraege fund-reihen' }, ziele.map(({ pin: x, abstand }) => el('li', { class: 'fund-reihe' },
         el('input', { type: 'checkbox', 'aria-label': x.name, 'data-fokus': `zh-${x.id}`, onchange: () => abhaken(x.id) }),
         el('button', { type: 'button', class: 'fund-name', 'aria-label': t('fundNameKarte', { name: x.name }), 'data-fokus': `zk-${x.id}`, onclick: () => zielOeffnen(x) },
           el('span', { class: 'eintrag-name', text: x.name }),
-          el('span', { class: 'leise-text', text: [abstand != null ? entfernungText(abstand, karte.meter_je_einheit, sprache) : null, county(x.county)?.name ?? t('ohneCounty'), planquadrat(x.x, x.y, karte.gitter)].filter(Boolean).join(' · ') })))))) : null);
+          el('span', { class: 'leise-text', text: [abstand != null ? `${rundeAn ? '+ ' : ''}${entfernungText(abstand, karte.meter_je_einheit, sprache)}` : null, county(x.county)?.name ?? t('ohneCounty'), planquadrat(x.x, x.y, karte.gitter)].filter(Boolean).join(' · ') })))))) : null);
+}
+
+// ---------- Rundenplaner ----------
+// Die Halte der laufenden Runde in Reihenfolge: was noch offen und (mit dem jetzigen Filter und Spoilerschutz) zu sehen ist
+function rundeHalte(p) {
+  if (!zustand.runde) return [];
+  const nachId = new Map(zielQuelle.pins.filter((x) => passtZumFilter(x, zielQuelle.filter)).map((x) => [x.id, x]));
+  return zustand.runde.map((id) => nachId.get(id)).filter((x) => x && !istGefunden(p, x.id));
+}
+async function rundeStarten() {
+  const halte = rundePlanen(zielQuelle.pins, aktiv(), zielQuelle.filter, zustand.position);
+  zustand.runde = halte.length ? halte.map((x) => x.id) : null; zustand.rundeOffen = true;
+  await speicher.einstellungSchreiben('runde', zustand.runde); allesZeichnen();
+  if (halte.length) { k.karte.closePopup(); karteInsBild(); ausschnittZeigen(k, [zustand.position, ...halte].filter(Boolean)); }
+}
+async function rundeBeenden() { zustand.runde = null; await speicher.einstellungSchreiben('runde', null); allesZeichnen(); }
+
+// ---------- Neu seit dem letzten Besuch ----------
+// Platte ganz oben im Reiter Karte, nur wenn es etwas Neues gibt; „Gelesen“ räumt sie weg, bis der nächste Stand etwas bringt
+function neuZeichnen() {
+  const neu = neuheiten(zustand.daten.neu.eintraege, zustand.neuGesehen);
+  document.querySelector('#neu-platte')?.remove();
+  if (!neu.length) return;
+  const gelesen = async () => { zustand.neuGesehen = neuStand(zustand.daten.neu.eintraege); await speicher.einstellungSchreiben('neuGesehen', zustand.neuGesehen); allesZeichnen(); };
+  const arten = [...new Set(neu.flatMap((e) => e.arten ?? []))].filter((id) => fundSicht().some((x) => x.kat === id));
+  const zeigen = async () => {
+    for (const id of arten) { zustand.filter.sammeln.add(id); zustand.sammelOffen.add(fundKat(id).gruppe); }
+    await filterGeaendert(); k.karte.closePopup(); karteInsBild(); ausschnittZeigen(k, fundSicht().filter((x) => arten.includes(x.kat)));
+  };
+  $('#tab-karte').prepend(el('section', { class: 'platte neu-platte', id: 'neu-platte' },
+    el('h2', { text: t('neuKopf') }),
+    el('ul', { class: 'neu-liste' }, neu.map((e) => el('li', {}, el('span', { class: 'leise-text', text: `${datumKurz(e.datum)} ` }), feld(e, 'text')))),
+    el('div', { class: 'reihe' },
+      arten.length ? knopf(t('neuZeigen'), zeigen, 'knopf', { 'data-fokus': 'neu-zeigen' }) : null,
+      knopf(t('neuGelesen'), gelesen, 'knopf leise', { 'data-fokus': 'neu-gelesen' }))));
 }
 
 // Nächstes Ziel und seine Nachbarn: höchstens so viele stehen in der Liste
@@ -1013,6 +1124,16 @@ function routePopup(r) {
     el('p', { class: 'leise-text', text: feld(zustand.daten.routen, 'hinweis') }));
 }
 
+// Notiz zu einem Fundort oder festen Ort, je Durchgang: aufklappbar, damit das Fenster klein bleibt; mit Notiz steht sie offen da
+function notizTeil(id) {
+  const text = notizVon(aktiv(), id);
+  const eingabe = el('textarea', { class: 'notiz-feld', rows: '2', maxlength: String(NOTIZ_LAENGE), 'aria-label': t('notiz') }); eingabe.value = text;
+  return el('details', { class: 'unterliste notiz', open: Boolean(text) },
+    el('summary', { text: t(text ? 'notizDeine' : 'notizNeu') }), eingabe,
+    el('div', { class: 'reihe' }, popupKnopf(t('notizSpeichern'), async () => { await profilSichern(setzeNotiz(aktiv(), id, eingabe.value)); allesZeichnen(); pinOeffnen(k, id); }, 'knopf leise klein')),
+    el('p', { class: 'leise-text', text: t('notizHinweis') }));
+}
+
 function fundortPopup(f, schliessen) {
   const { karte } = zustand.daten; const kat = fundKat(f.kat); const ug = fundUnter(f);
   const an = istGefunden(aktiv(), f.id); const wieder = fundWieder(zustand.daten.fundorte, f);
@@ -1026,6 +1147,7 @@ function fundortPopup(f, schliessen) {
     // Lösungen (Codes, Passwörter) wie bei den Geheimnissen nur, wenn Spoilerfrei aus ist; sonst ein Satz, dass es eine gibt
     feld(f, 'loesung') ? el('p', {}, el('strong', { text: `${t('fundLoesung')}: ` }), zustand.spoilerfrei ? t('fundLoesungVerborgen') : feld(f, 'loesung')) : null,
     el('p', { class: 'leise-text', text: [f.ab_kapitel ? `${t('ab')} ${f.ab_kapitel}` : null, t('fundGenau_' + f.genau)].filter(Boolean).join(' · ') }),
+    notizTeil(f.id),
     el('div', { class: 'reihe' },
       popupKnopf(an ? t('zuruecknehmen') : t('abhaken'), () => { schliessen(); abhaken(f.id); }),
       standortKnopf(f, 'knopf leise'),
@@ -1312,6 +1434,7 @@ function pinPopup(pin, schliessen) {
     if (!zustand.spoilerfrei && feld(pin, 'geheim')) teile.push(el('p', { text: feld(pin, 'geheim') }));
     teile.push(el('p', { class: 'leise-text', text: [feld(pin, 'lage'), pin.ab_kapitel ? `${t('ab')} ${pin.ab_kapitel}` : null, t(pin.genau ? 'genau' : 'ungefaehr')].filter(Boolean).join(' · ') }));
     teile.push(versteckZeile(pin, schliessen));
+    teile.push(notizTeil(pin.id));
   }
   const reihe = el('div', { class: 'reihe' }, popupKnopf(istGefunden(aktiv(), pin.id) ? t('zuruecknehmen') : t('abhaken'), () => { schliessen(); abhaken(pin.id); }),
     standortKnopf(pin, 'knopf leise'));
@@ -1516,6 +1639,47 @@ async function geteiltePinsPruefen() {
   zeigen(text, el('div', { class: 'reihe' }, nehmen));
 }
 
+// ---------- Fortschritt teilen per Link ----------
+// Der gewählte Durchgang (Haken, Zähler, Kapitel) steckt im Anker des Links (#stand=…), wie bei den Pins sieht ihn kein Server.
+async function standTeilen() {
+  const p = aktiv(); const n = Object.values(p.punkte ?? {}).filter((e) => e.an).length;
+  if (!n) { fensterZeigen(el('h2', { id: 'fenster-titel', text: t('standTeilenKopf') }), el('p', { text: t('standTeilenLeer') })); return; }
+  const link = `${location.origin}${location.pathname}#stand=${await standVerpacken(p)}`;
+  const feldLink = el('textarea', { class: 'teilen-link', rows: '4', readonly: true, 'aria-label': t('standLink') }); feldLink.value = link;
+  const kopieren = knopf(t('teilenKopieren'), async () => {
+    try { await navigator.clipboard.writeText(link); } catch { feldLink.select(); document.execCommand('copy'); }
+    kopieren.textContent = `✓ ${t('teilenKopiert')}`;
+  });
+  const senden = navigator.share ? knopf(t('teilenSenden'), () => navigator.share({ title: document.title, url: link }).catch(() => {}), 'knopf leise') : null;
+  fensterZeigen(el('h2', { id: 'fenster-titel', text: t('standTeilenKopf') }), el('p', { text: t('standTeilenText', { name: p.name, n: zahl(n) }) }),
+    link.length > 4000 ? el('p', { class: 'leise-text', text: t('standLang', { n: zahl(link.length) }) }) : null, feldLink, el('div', { class: 'reihe' }, kopieren, senden));
+  feldLink.addEventListener('focus', () => feldLink.select());
+}
+
+// Ein geöffneter Link mit Durchgang: fragen, dann als Durchgang übernehmen (gibt es ihn hier schon, zusammenführen) und auf Wunsch gleich zeigen
+let standOffen = false;
+async function geteilterStandPruefen() {
+  const m = /^#stand=(.+)$/.exec(location.hash);
+  if (!m || standOffen) return;
+  standOffen = true;
+  const ankerWeg = () => { if (location.hash.startsWith('#stand=')) history.replaceState(null, '', location.pathname + location.search); };
+  const zeigen = (...inhalt) => fensterZeigen(el('h2', { id: 'fenster-titel', text: t('geteiltStandKopf') }), ...inhalt)
+    .addEventListener('close', () => { standOffen = false; ankerWeg(); }, { once: true });
+  let p;
+  try { p = await standAuspacken(decodeURIComponent(m[1])); } catch { zeigen(el('p', { text: t('geteiltStandFehler') })); return; }
+  const da = zustand.profile.find((x) => x.id === p.id); const n = Object.keys(p.punkte).length;
+  const neu = da ? Object.keys(p.punkte).filter((id) => !istGefunden(da, id) && !(da.punkte[id]?.zeit > p.punkte[id].zeit)).length : n;
+  const text = el('p', { text: da ? t('geteiltStandDa', { name: da.name, n: zahl(n), m: zahl(neu) }) : t('geteiltStandNeu', { name: p.name, n: zahl(n) }) });
+  const nehmen = async (ansehen) => {
+    zustand.profile = importieren(zustand.profile, [p]);
+    await speicher.profilSpeichern(zustand.profile.find((x) => x.id === p.id));
+    if (ansehen) { zustand.aktivId = p.id; zustand.offeneKapitel = null; await speicher.einstellungSchreiben('aktivesProfil', p.id); }
+    ankerWeg(); text.textContent = t('geteiltStandFertig', { name: zustand.profile.find((x) => x.id === p.id).name }); reihe.remove(); allesZeichnen();
+  };
+  const reihe = el('div', { class: 'reihe' }, knopf(t('geteiltStandAnsehen'), () => nehmen(true), 'knopf', { 'data-fokus': 'stand-ansehen' }), knopf(t('geteiltStandNehmen'), () => nehmen(false), 'knopf leise', { 'data-fokus': 'stand-nehmen' }));
+  zeigen(text, reihe);
+}
+
 // ---------- Suche ----------
 // Eine Suche für alles: Orte auf der Karte, Zeilen und Unterlisten der 100-%-Liste, Radiosender und Titel.
 // Der Index entsteht beim ersten Tippen und verfällt mit jedem Neuzeichnen (Sprache, Spoiler, Kapitel, Pins).
@@ -1532,7 +1696,7 @@ function suchEintraege() {
   }));
   const pins = sichtbarePins().map((x) => ({
     gruppe: 'karte', art: 'pin', id: x.id, kat: x.kat, name: x.name, x: x.x, y: x.y, county: x.county, gewicht: 2,
-    zusatz: `${x.kat === 'eigen' ? `${pinArt(x.art)[sprache]} ${x.notiz || ''} ${RING_TOKEN[x.ring] ? ringName(x.ring) : ''}` : `${feld(kategorie(x.kat), 'name')} ${feld(x, 'lage') ?? ''} ${feld(x, 'text') ?? ''} ${zustand.spoilerfrei ? '' : (feld(x, 'geheim') ?? '')} ${artWorte(x.arten)} ${artNamen(x.artIds)}`} ${KATWORTE[x.kat] ?? ''} ${x.versteck ? VERSTECKWORTE : ''} ${county(x.county)?.name ?? ''}`
+    zusatz: `${x.kat === 'eigen' ? `${pinArt(x.art)[sprache]} ${x.notiz || ''} ${RING_TOKEN[x.ring] ? ringName(x.ring) : ''}` : `${feld(kategorie(x.kat), 'name')} ${feld(x, 'lage') ?? ''} ${feld(x, 'text') ?? ''} ${zustand.spoilerfrei ? '' : (feld(x, 'geheim') ?? '')} ${artWorte(x.arten)} ${artNamen(x.artIds)} ${notizVon(p, x.id)}`} ${KATWORTE[x.kat] ?? ''} ${x.versteck ? VERSTECKWORTE : ''} ${county(x.county)?.name ?? ''}`
   }));
   const gtadb = sichtbareCommunity().map((o) => ({
     gruppe: 'karte', art: 'gtadb', id: o.id, kat: o.kat, name: o.name, suchname: o.namenlos ? '' : undefined, x: o.x, y: o.y, county: o.county, gewicht: o.namenlos ? 0 : 1,
@@ -1584,7 +1748,7 @@ function suchEintraege() {
     const kat = fundKat(x.kat); const ug = fundUnter(x);
     return {
       gruppe: 'fund', art: 'fund', id: x.id, name: fundName(x), x: x.x, y: x.y, county: x.county, gewicht: 1, fund: x,
-      zusatz: `${x.name} ${x.name_en ?? ''} ${kat.name_de} ${kat.name_en} ${ug ? `${ug.name_de} ${ug.name_en}` : ''} ${feld(x, 'lage')} ${feld(x, 'hinweis') ?? ''} ${kat.stichworte ?? ''} ${auch ? `${auch.name_de} ${auch.name_en} ${auch.stichworte ?? ''}` : ''} fundort fundorte sammelobjekt collectible ${county(x.county)?.name ?? ''}`
+      zusatz: `${x.name} ${x.name_en ?? ''} ${kat.name_de} ${kat.name_en} ${ug ? `${ug.name_de} ${ug.name_en}` : ''} ${feld(x, 'lage')} ${feld(x, 'hinweis') ?? ''} ${kat.stichworte ?? ''} ${auch ? `${auch.name_de} ${auch.name_en} ${auch.stichworte ?? ''}` : ''} fundort fundorte sammelobjekt collectible ${county(x.county)?.name ?? ''} ${notizVon(p, x.id)}`
     };
   });
   suchIndex = [...pins, ...fund, ...namen, ...wege, ...gtadb, ...zeilen, ...funk, ...wissen, ...nach, ...fahrzeuge, ...cheats, ...erfolge, ...updates];
@@ -1841,11 +2005,13 @@ function steuerungVerdrahten() {
     const voll = $('.karte-rahmen').classList.contains('voll'); const tab = tabs[Number(e.key) - 1]; const taste = e.key.toLowerCase();
     if (e.key === '/' && !voll) { e.preventDefault(); $('#suche').focus(); }
     else if (tab && !voll) zeigeTab(tab.dataset.tab, true);
-    else if (taste === 'n') { const ziel = naechsteOffene(zielQuelle.pins, aktiv(), zielQuelle.filter, zustand.position, 1)[0]; if (ziel) zielOeffnen(ziel.pin); }
+    else if (taste === 'n') { const ziel = rundeHalte(aktiv())[0] ?? naechsteOffene(zielQuelle.pins, aktiv(), zielQuelle.filter, zustand.position, 1)[0]?.pin; if (ziel) zielOeffnen(ziel); }
     else if (taste === 'f') $('#vollbild').click();
   });
   $('#pins-teilen').addEventListener('click', pinsTeilen);
   $('#pins-teilen-karte').addEventListener('click', pinsTeilen);
+  $('#stand-teilen').addEventListener('click', standTeilen);
+  $('#auswahl-karte').addEventListener('change', (e) => { if (e.target.value) auswahlWaehlen(e.target.value); });
   $('#profil-neu').addEventListener('click', async () => {
     const name = prompt(t('profilName'), `${t('profil')} ${zustand.profile.length + 1}`);
     if (!name) return;

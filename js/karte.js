@@ -285,6 +285,14 @@ export function routenZeichnen(k, routen, popup) {
   }
 }
 
+// Linie der geplanten Runde: vom Standort über die Halte in Reihenfolge, nur zum Ansehen
+export function rundeZeichnen(k, punkte) {
+  if (k.runde) k.karte.removeLayer(k.runde);
+  k.runde = null;
+  if (punkte.length < 2) return;
+  k.runde = L.polyline(punkte.map((p) => ll(p.x, p.y)), { className: 'runde-linie', interactive: false, weight: 3 }).addTo(k.karte);
+}
+
 export function positionZeigen(k, position, titel) {
   if (k.ich) k.karte.removeLayer(k.ich);
   k.ich = null;

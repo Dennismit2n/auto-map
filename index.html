@@ -70,6 +70,7 @@
       <button id="pin-modus" class="knopf leise" type="button" aria-pressed="false" data-t="pinSetzen" data-t-titel="pinModusTitel">Pin setzen</button>
       <button id="pins-teilen-karte" class="knopf leise" type="button" data-t="pinsTeilen">Pins teilen</button>
       <button id="ganze-karte" class="knopf leise" type="button" data-t="ganzeKarte">Ganze Karte</button>
+      <select id="auswahl-karte" class="knopf leise" hidden data-t-label="auswahlKarte" aria-label="Gemerkte Auswahl zeigen"></select>
     </div>
     <p id="karten-ladung" class="karten-ladung" role="status" hidden></p>
     <p id="setz-hinweis" class="setz-hinweis" role="status" hidden data-t="setzHinweis"></p>
@@ -178,8 +179,10 @@
         <p id="sicherung-hinweis" class="leise-text"></p>
         <div class="reihe">
           <button id="pins-teilen" class="knopf leise" type="button" data-t="pinsTeilen">Pins teilen</button>
+          <button id="stand-teilen" class="knopf leise" type="button" data-t="standTeilen">Fortschritt teilen</button>
         </div>
         <p class="leise-text" data-t="pinsTeilenHinweis"></p>
+        <p class="leise-text" data-t="standTeilenHinweis"></p>
         <p id="speicher-hinweis" class="leise-text"></p>
         <p class="leise-text nur-maus" data-t="tastenHinweis"></p>
       </section>

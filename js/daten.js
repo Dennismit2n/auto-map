@@ -132,9 +132,9 @@ export async function ladeDaten(basis = './data/') {
     if (!antwort.ok) throw new Error(`${pfad}: ${antwort.status}`);
     return antwort.json();
   };
-  const [karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates, fundorte, routen] = await Promise.all([holen('karte.json'), holen('orte.json'), holen('checkliste.json'), holen('missionen.json'), holen('gtadb.json'), holen('mapheist.json'), holen('strassen.json'), holen('radio.json'), holen('nachschlagen.json'), holen('fahrzeuge.json'), holen('cheats.json'), holen('erfolge.json'), holen('fotos.json'), holen('updates.json'), holen('fundorte.json'), holen('routen.json')]);
+  const [karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates, fundorte, routen, neu] = await Promise.all([holen('karte.json'), holen('orte.json'), holen('checkliste.json'), holen('missionen.json'), holen('gtadb.json'), holen('mapheist.json'), holen('strassen.json'), holen('radio.json'), holen('nachschlagen.json'), holen('fahrzeuge.json'), holen('cheats.json'), holen('erfolge.json'), holen('fotos.json'), holen('updates.json'), holen('fundorte.json'), holen('routen.json'), holen('neu.json')]);
   orte.kategorien = [...orte.kategorien.filter((k) => k.id !== 'eigen'), ...GTADB_KATEGORIEN, ...orte.kategorien.filter((k) => k.id === 'eigen')];
-  const daten = { karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates, fundorte, routen, community: [...ohneDoppelte(gtadb.orte, orte.orte).map((o) => ({ ...o, quelle: 'gtadb' })), ...ohneDoppelte(mapheist.orte, orte.orte)] };
+  const daten = { karte, orte, checkliste, missionen, gtadb, mapheist, strassen, radio, nachschlagen, fahrzeuge, cheats, erfolge, fotos, updates, fundorte, routen, neu, community: [...ohneDoppelte(gtadb.orte, orte.orte).map((o) => ({ ...o, quelle: 'gtadb' })), ...ohneDoppelte(mapheist.orte, orte.orte)] };
   const fehler = [...pruefeDaten(daten), ...pruefeUpdates(updates), ...pruefeFundorte(fundorte, karte)];
   if (fehler.length) console.warn('Datenfehler:', fehler);
   fundorte.fundorte = mitZweitplaetzen(fundorte.fundorte);

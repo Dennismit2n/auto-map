@@ -155,7 +155,20 @@ const texte = {
     ladefehler: 'Die App konnte nicht starten: {fehler}',
     provManuell: 'Von Hand', provManuellText: 'Du hakst selbst ab und setzt deine Position per Klick.',
     provTrophaeen: 'Trophäen und Erfolge', provTrophaeenText: 'Das Spiel hat 55 Trophäen. Du hakst sie im Reiter Nachschlagen unter Erfolge von Hand ab; ein automatischer Abgleich ist noch nicht gebaut.',
-    provPc: 'PC-Brücke (live)', provPcText: 'Nur mit einer PC-Version und einem Script Hook möglich. Beides ist nicht angekündigt.'
+    provPc: 'PC-Brücke (live)', provPcText: 'Nur mit einer PC-Version und einem Script Hook möglich. Beides ist nicht angekündigt.',
+    auswahlName: 'Auswahl {n}', auswahlenLabel: 'Gemerkte Auswahlen', auswahlNeu: 'Als neue Auswahl merken', auswahlNameFrage: 'Name für die Auswahl:', auswahlUmbenennen: 'Umbenennen', auswahlLoeschen: 'Löschen',
+    auswahlLoeschenFrage: 'Die gemerkte Auswahl „{name}“ löschen?', auswahlKarteWahl: 'Auswahl …', auswahlKarte: 'Gemerkte Auswahl zeigen', auswahlVoll: 'Mehr als {n} Auswahlen kannst du nicht merken. Lösch eine oder merk eine neu.',
+    notiz: 'Notiz', notizNeu: 'Notiz schreiben', notizDeine: 'Deine Notiz', notizSpeichern: 'Notiz speichern', notizHinweis: 'Gilt für diesen Durchgang und reist mit der Sicherung mit.',
+    rundePlanen: 'Runde planen', rundeNeu: 'Runde neu planen', rundeEnde: 'Runde beenden', rundeTitel: 'Legt die nächsten {n} offenen Punkte aus dem, was eingeschaltet ist, in eine Reihenfolge ohne Zickzack',
+    rundeListe: 'Deine Runde: {n} Halte, {weg}', rundeHinweis: 'Nur Luftlinie: Wasser, Brücken und Straßen kennt die Runde nicht. Hakst du einen Halt ab, rückt der nächste nach.',
+    neuKopf: 'Neu seit deinem letzten Besuch', neuZeigen: 'Auf der Karte zeigen', neuGelesen: 'Gelesen',
+    standTeilen: 'Fortschritt teilen', standTeilenKopf: 'Dein Durchgang als Link', standTeilenText: 'Der Link enthält den Durchgang „{name}“: {n} Haken, deine Zähler und das Kapitel. Notizen und eigene Pins sind nicht dabei. Wer ihn öffnet, kann ihn als Durchgang übernehmen.',
+    standTeilenLeer: 'In diesem Durchgang ist noch nichts abgehakt.', standLink: 'Link mit deinem Durchgang', standLang: 'Der Link hat {n} Zeichen. Manche Messenger kürzen so lange Links; dann nimm lieber „Exportieren“.',
+    standTeilenHinweis: '„Fortschritt teilen“ macht einen Link mit den Haken des gewählten Durchgangs, etwa für dein zweites Gerät oder einen Mitspieler. Auch er landet auf keinem Server.',
+    geteiltStandKopf: 'Geteilter Durchgang', geteiltStandNeu: 'Dieser Link enthält den Durchgang „{name}“ mit {n} Haken. Er kommt als eigener Durchgang dazu, deine Durchgänge bleiben, wie sie sind.',
+    geteiltStandDa: 'Dieser Link enthält den Durchgang „{name}“ mit {n} Haken. Du hast ihn schon auf diesem Gerät: Neu sind {m} Haken, je Punkt gewinnt der jüngere Stand.',
+    geteiltStandAnsehen: 'Übernehmen und ansehen', geteiltStandNehmen: 'Nur übernehmen', geteiltStandFertig: 'Übernommen: „{name}“.',
+    geteiltStandFehler: 'Der Link ließ sich nicht lesen. Er ist unvollständig oder beschädigt; lass ihn dir noch einmal schicken.'
   },
   en: {
     zielListe: 'The next {n}', zufall: 'Surprise me', zufallTitel: 'Shows a random open location from what is switched on right now',
@@ -312,7 +325,20 @@ const texte = {
     ladefehler: 'The app could not start: {fehler}',
     provManuell: 'By hand', provManuellText: 'You check things off yourself and set your position with a click.',
     provTrophaeen: 'Trophies and achievements', provTrophaeenText: 'The game has 55 trophies. You check them off by hand in the Look up tab under Achievements; an automatic sync is not built yet.',
-    provPc: 'PC bridge (live)', provPcText: 'Only possible with a PC version and a script hook. Neither has been announced.'
+    provPc: 'PC bridge (live)', provPcText: 'Only possible with a PC version and a script hook. Neither has been announced.',
+    auswahlName: 'Selection {n}', auswahlenLabel: 'Saved selections', auswahlNeu: 'Save as a new selection', auswahlNameFrage: 'Name for the selection:', auswahlUmbenennen: 'Rename', auswahlLoeschen: 'Delete',
+    auswahlLoeschenFrage: 'Delete the saved selection “{name}”?', auswahlKarteWahl: 'Selection …', auswahlKarte: 'Show saved selection', auswahlVoll: 'You cannot save more than {n} selections. Delete one or save one again.',
+    notiz: 'Note', notizNeu: 'Write a note', notizDeine: 'Your note', notizSpeichern: 'Save note', notizHinweis: 'Applies to this playthrough and travels with the backup.',
+    rundePlanen: 'Plan a round', rundeNeu: 'Plan the round again', rundeEnde: 'End round', rundeTitel: 'Puts the next {n} open locations from what is switched on into an order without zigzag',
+    rundeListe: 'Your round: {n} stops, {weg}', rundeHinweis: 'Straight lines only: the round knows nothing of water, bridges or roads. Check off a stop and the next one moves up.',
+    neuKopf: 'New since your last visit', neuZeigen: 'Show on the map', neuGelesen: 'Got it',
+    standTeilen: 'Share progress', standTeilenKopf: 'Your playthrough as a link', standTeilenText: 'The link contains the playthrough “{name}”: {n} checks, your counters and the chapter. Notes and your own pins are not included. Whoever opens it can take it as a playthrough.',
+    standTeilenLeer: 'Nothing is checked off in this playthrough yet.', standLink: 'Link with your playthrough', standLang: 'The link has {n} characters. Some messengers cut links that long; use “Export” instead then.',
+    standTeilenHinweis: '“Share progress” creates a link with the checks of the chosen playthrough, for your second device or a fellow player. It does not touch a server either.',
+    geteiltStandKopf: 'Shared playthrough', geteiltStandNeu: 'This link contains the playthrough “{name}” with {n} checks. It is added as a playthrough of its own, your playthroughs stay as they are.',
+    geteiltStandDa: 'This link contains the playthrough “{name}” with {n} checks. You already have it on this device: {m} checks are new, the newer version wins for each one.',
+    geteiltStandAnsehen: 'Take and view', geteiltStandNehmen: 'Take only', geteiltStandFertig: 'Taken: “{name}”.',
+    geteiltStandFehler: 'The link could not be read. It is incomplete or damaged; ask for it again.'
   }
 };
 

@@ -153,11 +153,60 @@ export function zuletztAbgehakt(profil, n = 20) {
   return Object.entries(profil?.punkte ?? {}).filter(([, e]) => e.an).map(([id, e]) => ({ id, zeit: e.zeit })).sort((a, b) => b.zeit - a.zeit).slice(0, n);
 }
 
+// ---- Notiz an einem Fundort oder festen Ort, je Durchgang ----
+// Eine geleerte Notiz bleibt als leerer Eintrag mit Zeit stehen: So gewinnt das Löschen beim Zusammenführen gegen einen älteren Text.
+export const NOTIZ_LAENGE = 240;
+export function notizVon(profil, id) { return profil?.notizen?.[id]?.text ?? ''; }
+export function setzeNotiz(profil, id, text, zeit = Date.now()) {
+  return { ...profil, notizen: { ...(profil.notizen || {}), [id]: { text: String(text ?? '').trim().slice(0, NOTIZ_LAENGE), zeit } } };
+}
+
+// ---- Rundenplaner ----
+// Eine Runde über die nächsten offenen Punkte: immer zum nächsten noch nicht besuchten (ab der Position, sonst ab dem ersten offenen),
+// danach Kreuzungen auflösen (2-opt bei festem Start). Nur Luftlinie: Wasser, Brücken und Straßen kennt die Rechnung nicht.
+export const RUNDE_HALTE = 25;
+const strecke = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+export function rundePlanen(pins, profil, filter, position, n = RUNDE_HALTE) {
+  const rest = pins.filter((p) => passtZumFilter(p, filter) && !istGefunden(profil, p.id));
+  const weg = []; let ort = position ?? null;
+  while (weg.length < n && rest.length) {
+    let i = 0;
+    if (ort) { let best = Infinity; rest.forEach((p, j) => { const d = strecke(ort, p); if (d < best) { best = d; i = j; } }); }
+    ort = rest.splice(i, 1)[0]; weg.push(ort);
+  }
+  const kette = position ? [position, ...weg] : weg;
+  for (let besser = true; besser;) {
+    besser = false;
+    for (let a = 1; a < kette.length - 1; a++) for (let b = a + 1; b < kette.length; b++) {
+      const ende = b + 1 < kette.length;
+      const vorher = strecke(kette[a - 1], kette[a]) + (ende ? strecke(kette[b], kette[b + 1]) : 0);
+      const nachher = strecke(kette[a - 1], kette[b]) + (ende ? strecke(kette[a], kette[b + 1]) : 0);
+      if (nachher < vorher - 1e-9) { kette.splice(a, b - a + 1, ...kette.slice(a, b + 1).reverse()); besser = true; }
+    }
+  }
+  return position ? kette.slice(1) : kette;
+}
+// Länge einer Runde in Karteneinheiten, ab der Position, wenn es eine gibt
+export function rundeLaenge(halte, position) {
+  let summe = 0; let ort = position ?? halte[0];
+  for (const h of halte) { if (ort) summe += strecke(ort, h); ort = h; }
+  return summe;
+}
+
+// ---- Neu seit dem letzten Besuch ----
+// data/neu.json führt je Stand der App, was dazukam (nr steigt). gesehen ist die höchste Nummer, die dieses Gerät schon gezeigt hat;
+// beim allerersten Start gibt es nichts zu melden (gesehen fehlt), dann gilt der jetzige Stand als gesehen.
+export function neuheiten(liste, gesehen) {
+  if (!Number.isFinite(gesehen)) return [];
+  return (liste ?? []).filter((e) => e.nr > gesehen).sort((a, b) => b.nr - a.nr);
+}
+export const neuStand = (liste) => Math.max(0, ...(liste ?? []).map((e) => e.nr));
+
 // ---- Sicherung ----
 // Wie viele Haken, Zähler und eigene Pins seit der letzten Sicherung (Export) neu oder geändert sind
 export function seitSicherung(profile, pins, gesichert = 0) {
   let n = 0;
-  for (const p of profile) for (const e of [...Object.values(p.punkte ?? {}), ...Object.values(p.zaehler ?? {})]) if (e.zeit > gesichert) n++;
+  for (const p of profile) for (const e of [...Object.values(p.punkte ?? {}), ...Object.values(p.zaehler ?? {}), ...Object.values(p.notizen ?? {})]) if (e.zeit > gesichert) n++;
   for (const p of pins) if ((p.zeit ?? 0) > gesichert) n++;
   return n;
 }
@@ -207,8 +256,13 @@ function pruefeProfil(p) {
     if (!ID.test(id) || !e || !Number.isFinite(e.wert) || !Number.isFinite(e.zeit) || e.wert < 0) continue;
     zaehler[id] = { wert: Math.round(e.wert), zeit: e.zeit };
   }
+  const notizen = {};
+  for (const [id, e] of Object.entries(p.notizen || {})) {
+    if (!ID.test(id) || !e || typeof e.text !== 'string' || !Number.isFinite(e.zeit)) continue;
+    notizen[id] = { text: e.text.trim().slice(0, NOTIZ_LAENGE), zeit: e.zeit };
+  }
   const kapitel = Number.isInteger(p.kapitel) && p.kapitel >= 1 && p.kapitel <= 5 ? { kapitel: p.kapitel } : {};
-  return { id: p.id, name: p.name.slice(0, 40), erstellt: Number(p.erstellt) || 0, ...kapitel, punkte, zaehler };
+  return { id: p.id, name: p.name.slice(0, 40), erstellt: Number(p.erstellt) || 0, ...kapitel, punkte, zaehler, ...(Object.keys(notizen).length ? { notizen } : {}) };
 }
 
 function pruefePin(p) {
@@ -249,7 +303,8 @@ export function zusammenfuehren(alt, neu) {
   // Fehlt das Kapitel auf einer Seite (alte Sicherung), sagt sie dazu nichts: Die eigene Angabe bleibt.
   const angaben = [alt.kapitel, neu.kapitel].filter(Number.isInteger);
   const kapitel = angaben.length ? { kapitel: Math.max(...angaben) } : {};
-  return { ...alt, name: neu.name || alt.name, ...kapitel, punkte: juenger(alt.punkte, neu.punkte), zaehler: juenger(alt.zaehler || {}, neu.zaehler || {}) };
+  const notizen = alt.notizen || neu.notizen ? { notizen: juenger(alt.notizen || {}, neu.notizen || {}) } : {};
+  return { ...alt, name: neu.name || alt.name, ...kapitel, punkte: juenger(alt.punkte, neu.punkte), zaehler: juenger(alt.zaehler || {}, neu.zaehler || {}), ...notizen };
 }
 
 export function importieren(vorhandene, eingelesene) {
@@ -319,4 +374,57 @@ export async function pinsAuspacken(text) {
   return zeilen.map((z) => (Array.isArray(z)
     ? pruefePin({ id: z[0], art: z[1], name: z[2], notiz: z[3], x: z[4], y: z[5], county: z[6], erstellt: z[7], zeit: z[8], geloescht: z[9] === 1, ring: z[10] })
     : null)).filter(Boolean);
+}
+
+// ---- Fortschritt teilen per Link ----
+// Ein Durchgang als kurzer Text für den Anker eines Links (#stand=…): Name, Kapitel, alle gesetzten Haken und die Zähler.
+// Notizen und zurückgenommene Haken reisen nicht mit (dafür gibt es die Sicherung als Datei). Haken stehen gebündelt drin:
+// IDs mit Nummer am Ende (f-karten-017) je Familie als Bereiche („1-16,18“), der Rest einzeln; alle tragen die Zeit des Links.
+const STAND_KENNUNG = 'ms1';
+export const STAND_HOECHSTENS = 20000;
+const bereiche = (zahlen) => {
+  const teile = []; const s = [...new Set(zahlen)].sort((a, b) => a - b);
+  for (let i = 0; i < s.length; i++) { let j = i; while (j + 1 < s.length && s[j + 1] === s[j] + 1) j++; teile.push(j > i ? `${s[i]}-${s[j]}` : String(s[i])); i = j; }
+  return teile.join(',');
+};
+export async function standVerpacken(profil, zeit = Date.now()) {
+  const h = {}; const x = [];
+  for (const [id, e] of Object.entries(profil.punkte ?? {})) {
+    if (!e.an) continue;
+    const m = /^(.+)-(\d{1,6})$/.exec(id);
+    if (m) (h[`${m[1]}-${'0'.repeat(m[2].length)}`] ??= []).push(Number(m[2])); else x.push(id);
+  }
+  for (const k of Object.keys(h)) h[k] = bereiche(h[k]);
+  const z = Object.entries(profil.zaehler ?? {}).filter(([, e]) => e.wert > 0).map(([id, e]) => [id, e.wert]);
+  const roh = { i: profil.id, n: profil.name, k: profil.kapitel ?? null, t: zeit, h, x, z };
+  const gepackt = await durchStrom(new TextEncoder().encode(JSON.stringify(roh)), new CompressionStream('deflate-raw'));
+  let s = ''; for (const b of gepackt) s += String.fromCharCode(b);
+  return `${STAND_KENNUNG}.${btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')}`;
+}
+
+// Liefert den Durchgang aus dem Link als geprüftes Profil; wirft bei kaputten oder übergroßen Links.
+export async function standAuspacken(text) {
+  const m = /^ms1\.([A-Za-z0-9_-]{1,400000})$/.exec(String(text ?? '').trim());
+  if (!m) throw new Error('Kein gültiger Link');
+  let roh;
+  try {
+    const bytes = Uint8Array.from(atob(m[1].replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
+    roh = JSON.parse(new TextDecoder().decode(await durchStrom(bytes, new DecompressionStream('deflate-raw'), ENTPACKT_HOECHSTENS)));
+  } catch { throw new Error('Link ist beschädigt'); }
+  if (!roh || typeof roh !== 'object' || !Number.isFinite(roh.t)) throw new Error('Link ist beschädigt');
+  const zeit = Math.min(roh.t, Date.now() + 86400000); const punkte = {}; let n = 0;
+  const setze = (id) => { if (++n > STAND_HOECHSTENS) throw new Error('Link ist beschädigt'); punkte[id] = { an: true, zeit }; };
+  for (const [k, liste] of Object.entries(roh.h && typeof roh.h === 'object' ? roh.h : {})) {
+    const f = /^(.+)-(0{1,6})$/.exec(k);
+    if (!f || typeof liste !== 'string') continue;
+    for (const teil of liste.split(',')) {
+      const b = /^(\d{1,6})(?:-(\d{1,6}))?$/.exec(teil);
+      if (!b) continue;
+      for (let i = Number(b[1]); i <= Number(b[2] ?? b[1]); i++) setze(`${f[1]}-${String(i).padStart(f[2].length, '0')}`);
+    }
+  }
+  for (const id of Array.isArray(roh.x) ? roh.x : []) if (typeof id === 'string') setze(id);
+  const zaehler = {};
+  for (const e of Array.isArray(roh.z) ? roh.z : []) if (Array.isArray(e) && typeof e[0] === 'string') zaehler[e[0]] = { wert: e[1], zeit };
+  return pruefeProfil({ id: roh.i, name: typeof roh.n === 'string' ? roh.n : '', erstellt: zeit, kapitel: roh.k, punkte, zaehler });
 }

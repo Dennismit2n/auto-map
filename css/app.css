@@ -699,3 +699,16 @@ textarea { width: 100%; resize: vertical; }
 /* Schmale Handys (320): Die Kartenknöpfe lassen dem Vollbild-Knopf links Platz und brechen notfalls um; das Logo bleibt neben Sonne und Aktualisieren */
 .karte-knoepfe { max-width: calc(100% - 96px); }
 @media (max-width: 340px) { .logo { font-size: 1rem; letter-spacing: .05em; } #profil-wahl, #darstellung { flex-basis: 20%; } }
+
+/* Etappe E (23.12.2026): Rundenplaner, Notizen, mehrere Auswahlen, Neu seit dem letzten Besuch */
+.runde-linie { stroke: var(--vc-akzent-himmel); stroke-opacity: .9; fill: none; stroke-dasharray: 1 9; stroke-linecap: round; stroke-linejoin: round; }
+.notiz { margin: 8px 0 0; }
+.notiz .notiz-feld { display: block; width: 100%; margin-top: 6px; font: inherit; font-size: .9rem; resize: vertical; }
+.notiz .reihe { margin-top: 6px; }
+.auswahlen { margin-top: 10px; }
+/* Die Liste der Auswahlen an der Karte gibt es nur im Vollbild: Dort ist die Seitenleiste verdeckt */
+.karte-rahmen:not(.voll) #auswahl-karte { display: none; }
+#auswahl-karte { max-width: 11rem; }
+.neu-platte { border-color: var(--vc-akzent-himmel); }
+.neu-liste { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+@media print { .neu-platte { display: none; } }

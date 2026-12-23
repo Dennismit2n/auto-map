@@ -3,7 +3,7 @@
 // (Bis 20.11.2026 lieferte er zuerst aus dem Speicher; dadurch sah man nach Änderungen die alte Karte.)
 // STAND bei jeder Änderung an der Liste hochzählen. Kartenkacheln (assets/karte/kacheln) packt js/kartenpaket.js beim ersten Start
 // aus den Paketen (assets/karte/pakete) in den Speicher; was dort fehlt, landet beim Ansehen darin.
-const STAND = 'mappp-2026-12-23c';
+const STAND = 'mappp-2026-12-23d';
 // Kartenkacheln liegen in einem eigenen Speicher, der neue App-Fassungen überlebt. Nur hochzählen, wenn die Kacheln neu gebaut wurden.
 const KACHELN = 'kacheln-2026-11-27b';
 // Ebenso die Fotos (assets/fotos): nicht in GERUEST, sie landen beim ersten Ansehen hier. Nur hochzählen, wenn Fotos ersetzt wurden.
@@ -15,7 +15,7 @@ const GERUEST = [
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
   'assets/fonts/fraunces-latin-wght-normal.woff2', 'assets/fonts/fraunces-latin-ext-wght-normal.woff2',
   'assets/icons/icon.svg', 'assets/icons/icon-192.png',
-  'data/karte.json', 'data/orte.json', 'data/checkliste.json', 'data/missionen.json', 'data/gtadb.json', 'data/mapheist.json', 'data/strassen.json', 'data/radio.json', 'data/nachschlagen.json', 'data/fahrzeuge.json', 'data/cheats.json', 'data/erfolge.json', 'data/fotos.json', 'data/updates.json', 'data/fundorte.json', 'data/routen.json'
+  'data/karte.json', 'data/orte.json', 'data/checkliste.json', 'data/missionen.json', 'data/gtadb.json', 'data/mapheist.json', 'data/strassen.json', 'data/radio.json', 'data/nachschlagen.json', 'data/fahrzeuge.json', 'data/cheats.json', 'data/erfolge.json', 'data/fotos.json', 'data/updates.json', 'data/fundorte.json', 'data/routen.json', 'data/neu.json'
 ];
 
 self.addEventListener('install', (e) => {
