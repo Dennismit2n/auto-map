@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12",
+ "stand": "2026-12-23",
  "release": "2026-11-19",
  "quellen": [
   {
@@ -311,6 +311,91 @@
    "id": "uq62",
    "titel": "Rockstar Games, GTA+",
    "url": "https://www.rockstargames.com/gta-plus"
+  },
+  {
+   "id": "uq63",
+   "titel": "VGC",
+   "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/"
+  },
+  {
+   "id": "uq64",
+   "titel": "TechSpot",
+   "url": "https://www.techspot.com/news/114951-xbox-suspended-players-unlocking-gta-vi-achievement-containing.html"
+  },
+  {
+   "id": "uq65",
+   "titel": "Vice",
+   "url": "https://www.vice.com/en/article/xbox-responds-grand-theft-auto-6-suspensions-achievement/"
+  },
+  {
+   "id": "uq66",
+   "titel": "Beebom",
+   "url": "https://beebom.com/gta-6-achievement-ban-returns-on-xbox/"
+  },
+  {
+   "id": "uq67",
+   "titel": "PowerUp Gaming",
+   "url": "https://powerupgaming.co.uk/2026/12/16/xbox-still-banning-players-for-gta-6-achievement/"
+  },
+  {
+   "id": "uq68",
+   "titel": "Xbox Support",
+   "url": "https://support.xbox.com/en-US/help/family-online-safety/enforcement/how-to-submit-a-case-review"
+  },
+  {
+   "id": "uq69",
+   "titel": "Xbox Wire",
+   "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+  },
+  {
+   "id": "uq70",
+   "titel": "Samsung Newsroom",
+   "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming"
+  },
+  {
+   "id": "uq71",
+   "titel": "Samsung Newsroom US",
+   "url": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/"
+  },
+  {
+   "id": "uq72",
+   "titel": "Rockstar Games, GTA+ in GTA VI",
+   "url": "https://www.rockstargames.com/VI/gta-plus"
+  },
+  {
+   "id": "uq73",
+   "titel": "TweakTown",
+   "url": "https://www.tweaktown.com/news/115042/digital-foundry-busts-myth-of-gta-6-graphics-downgrade-after-first-patch/index.html"
+  },
+  {
+   "id": "uq74",
+   "titel": "VGTimes",
+   "url": "https://vgtimes.com/gaming-news/176478-digital-foundry-finds-no-evidence-of-a-grand-theft-auto-6-graphics-downgrade.html"
+  },
+  {
+   "id": "uq75",
+   "titel": "GTA6BUGS",
+   "url": "https://gta6bugs.com/news/gta-6-heat-haze-worse-after-update-1-003-001-ps5"
+  },
+  {
+   "id": "uq76",
+   "titel": "GTA6BUGS",
+   "url": "https://gta6bugs.com/news/gta-6-ce-108255-1-still-crashing-after-update-1-003-001"
+  },
+  {
+   "id": "uq77",
+   "titel": "GTA6BUGS",
+   "url": "https://gta6bugs.com/bugs/gta-6-chapter-5-cant-get-dressed-wardrobe-softlock"
+  },
+  {
+   "id": "uq78",
+   "titel": "GTA6BUGS",
+   "url": "https://gta6bugs.com/news/gta-6-outfits-disappearing-after-update-1-003-001-player-data"
+  },
+  {
+   "id": "uq79",
+   "titel": "GTA6BUGS",
+   "url": "https://gta6bugs.com/news/gta-6-rain-chapter-4-players-get-it-chapters-1-3-still-dry"
   }
  ],
  "updates": [
@@ -714,6 +799,21 @@
    "quellen": [
     "uq58",
     "uq59"
+   ],
+   "sicher": "unbestaetigt"
+  },
+  {
+   "id": "up-1208-b05",
+   "update": "upd-1208",
+   "art": "schlechter",
+   "bereich": "grafik",
+   "text_de": "Unbestätigt: Rockstar hat laut Notes einen Grafikfehler beim Hitzeflimmern behoben, viele Spieler auf PS5 und PS5 Pro finden das Flimmern seit dem Update aber stärker, auch nachts. Ein Fan-Tracker zählte vom 8. bis 14.12. 41 Spieler auf Reddit, die darüber schrieben, in der Woche davor 10. Auf der Xbox war es laut Spielern schon vorher stark. Rockstar hat sich nicht geäußert, eine bestätigte Abhilfe gibt es nicht.",
+   "text_en": "Unconfirmed: according to its notes Rockstar fixed a graphics issue with the heat haze, but many players on PS5 and PS5 Pro find the haze stronger since the update, even at night. A fan tracker counted 41 Reddit players writing about it from 8 to 14 December, up from 10 the week before. On Xbox, players say it was already strong before. Rockstar has not commented and there is no confirmed remedy.",
+   "plattform": "ps5",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq75"
    ],
    "sicher": "unbestaetigt"
   },
@@ -2477,14 +2577,15 @@
    "update": "upd-1130",
    "art": "schlechter",
    "bereich": "grafik",
-   "text_de": "Nach dem Update greift die Presse erneut Spielerberichte von Reddit und X auf: weichere Hintergrundtexturen, stärkere Tiefenunschärfe, kürzere Sichtweite, mehr Aufploppen bei schneller Fahrt, weniger detailliertes Haar bei Jason und Lucia und flachere Übergänge von Dämmerung zu Nacht. Ob das wirklich dieses Update betrifft, ist offen, denn der zitierte Vergleich zeigt die Release-Fassung gegen das Update vom 23.11. Rockstar bestätigt nichts, ein unabhängiger Vorher-nachher-Vergleich fehlt.",
-   "text_en": "After the update the press again picked up player reports from Reddit and X: softer background textures, stronger depth-of-field blur, shorter draw distance, more pop-in at high speed, less detailed hair on Jason and Lucia and flatter dusk-to-night transitions. Whether this really concerns this update is unclear, since the cited comparison shows the launch version against the November 23 update. Rockstar has confirmed nothing, and no independent before-and-after comparison exists.",
+   "text_de": "Nach dem Update greift die Presse erneut Spielerberichte von Reddit und X auf: weichere Hintergrundtexturen, stärkere Tiefenunschärfe, kürzere Sichtweite, mehr Aufploppen bei schneller Fahrt, weniger detailliertes Haar bei Jason und Lucia und flachere Übergänge von Dämmerung zu Nacht. Ob das wirklich dieses Update betrifft, ist offen, denn der zitierte Vergleich zeigt die Release-Fassung gegen das Update vom 23.11. Genau diesen Fall hat Digital Foundry inzwischen geprüft und keine Verschlechterung gefunden. Für das Update vom 30.11. selbst ist kein Vorher-nachher-Vergleich bekannt, Rockstar bestätigt nichts.",
+   "text_en": "After the update the press again picked up player reports from Reddit and X: softer background textures, stronger depth-of-field blur, shorter draw distance, more pop-in at high speed, less detailed hair on Jason and Lucia and flatter dusk-to-night transitions. Whether this really concerns this update is unclear, since the cited comparison shows the launch version against the November 23 update. Digital Foundry has since checked exactly that case and found no downgrade. No before-and-after comparison is known for the 30 November update itself, and Rockstar has confirmed nothing.",
    "plattform": "alle",
    "offiziell": false,
    "ab_kapitel": 1,
    "quellen": [
     "uq18",
-    "uq7"
+    "uq7",
+    "uq73"
    ],
    "sicher": "unbestaetigt"
   },
@@ -2493,14 +2594,15 @@
    "update": "upd-1130",
    "art": "schlechter",
    "bereich": "welt",
-   "text_de": "Laut Presse berichten Spieler nach dem Update von weniger Passanten und weniger Verkehr in belebten Gegenden. Bestätigt ist das nicht, und ob es dieses Update oder schon das vom 23.11. betrifft, ist offen.",
-   "text_en": "According to the press, players report fewer pedestrians and less traffic in busy areas after the update. This has not been confirmed, and it is unclear whether it concerns this update or the November 23 one.",
+   "text_de": "Laut Presse berichten Spieler nach dem Update von weniger Passanten und weniger Verkehr in belebten Gegenden. Bestätigt ist das nicht, und ob es dieses Update oder schon das vom 23.11. betrifft, ist offen. Für das Update vom 23.11. fand Digital Foundry dieselbe Passantendichte wie zum Release.",
+   "text_en": "According to the press, players report fewer pedestrians and less traffic in busy areas after the update. This has not been confirmed, and it is unclear whether it concerns this update or the November 23 one. For the 23 November update Digital Foundry found the same crowd density as at launch.",
    "plattform": "alle",
    "offiziell": false,
    "ab_kapitel": 1,
    "quellen": [
     "uq18",
-    "uq19"
+    "uq19",
+    "uq74"
    ],
    "sicher": "unbestaetigt"
   },
@@ -2727,31 +2829,34 @@
    "update": "upd-1123",
    "art": "schlechter",
    "bereich": "grafik",
-   "text_de": "Spieler auf PS5 und PS5 Pro berichten seit dem Update von weicheren Texturen an Gebäuden und Straßen, früherem Aufploppen von Objekten beim Fahren und weniger Details bei Haaren und Gesichtern; auf der PS5 Pro sollen Sonnenauf- und untergänge blasser, Wolken pixeliger und Spiegelungen auf nasser Straße schwächer wirken. Rockstar bestätigt nichts, eine Messung gibt es nicht, und manche Spieler sehen keinen Unterschied.",
-   "text_en": "Players on PS5 and PS5 Pro report softer textures on buildings and roads, objects popping in sooner while driving and less detail in hair and faces since the update; on PS5 Pro sunrises and sunsets reportedly look duller, clouds more pixelated and wet road reflections weaker. Rockstar has confirmed nothing, no measurement exists, and some players see no difference.",
-   "plattform": "ps5",
+   "text_de": "Spieler auf PS5 und PS5 Pro berichteten nach dem Update von weicheren Texturen, früherem Aufploppen, blasseren Farben und weniger Passanten. Digital Foundry hat das nachgeprüft und keine Verschlechterung gefunden: Auf PS5 Pro, PS5 und Xbox Series X sind Texturen, Schatten, Passantendichte und Leistung gleich geblieben. Der Unterschied kommt vom Wetter, das seit dem Update wieder wechselt; mehr Wolken ändern Licht und Farben. Rockstar hat sich dazu nicht geäußert.",
+   "text_en": "After the update, players on PS5 and PS5 Pro reported softer textures, earlier pop-in, duller colors and fewer pedestrians. Digital Foundry checked this and found no downgrade: on PS5 Pro, PS5 and Xbox Series X, textures, shadows, crowd density and performance stayed the same. The difference comes from the weather, which changes again since the update; more clouds alter light and color. Rockstar has not commented.",
+   "plattform": "alle",
    "offiziell": false,
    "ab_kapitel": 1,
    "quellen": [
     "uq13",
     "uq14",
     "uq15",
-    "uq16"
+    "uq16",
+    "uq73",
+    "uq74"
    ],
-   "sicher": "unbestaetigt"
+   "sicher": "belegt"
   },
   {
    "id": "up-1123-b02",
    "update": "upd-1123",
    "art": "schlechter",
    "bereich": "welt",
-   "text_de": "Einige Spieler auf PS5 und PS5 Pro meinen, dass seit dem Update weniger Passanten und Autos auf den Straßen unterwegs sind. Belegt ist das nicht, Rockstar schweigt dazu.",
-   "text_en": "Some PS5 and PS5 Pro players believe there have been fewer pedestrians and cars on the streets since the update. This is not proven and Rockstar has not commented.",
+   "text_de": "Einige Spieler auf PS5 und PS5 Pro meinen, dass seit dem Update weniger Passanten und Autos auf den Straßen unterwegs sind. Belegt ist das nicht, Rockstar schweigt dazu. Digital Foundry fand in seinem Vergleich mit der Release-Fassung dieselbe Passantendichte; zum Autoverkehr sagt der Vergleich nichts.",
+   "text_en": "Some PS5 and PS5 Pro players believe there have been fewer pedestrians and cars on the streets since the update. This is not proven and Rockstar has not commented. In its comparison with the launch version Digital Foundry found the same crowd density; the comparison says nothing about car traffic.",
    "plattform": "ps5",
    "offiziell": false,
    "ab_kapitel": 1,
    "quellen": [
-    "uq14"
+    "uq14",
+    "uq74"
    ],
    "sicher": "unbestaetigt"
   },
@@ -2798,17 +2903,18 @@
   },
   {
    "id": "up-offen-03",
-   "text_de": "Der PS5-Absturz mit Fehlercode CE-108255-1 ist auch nach dem Update vom 30.11. nicht nachweislich behoben. Sony India hat den Fehler laut einer auf Reddit geteilten Antwort bestätigt und an die Technik weitergegeben; ein Datenbank-Neuaufbau oder Neuinstallieren hilft laut Presse nicht. Mindestens ein Spieler wurde auf eine Erstattung nach Sonys Regeln für fehlerhafte digitale Inhalte verwiesen, ein allgemeines Erstattungsprogramm gibt es nicht.",
-   "text_en": "The PS5 crash with error code CE-108255-1 is not shown to be fixed by the November 30 update either. According to a reply shared on Reddit, Sony India acknowledged the error and passed it to its technical team; rebuilding the database or reinstalling does not help according to the press. At least one player was pointed to a refund under Sony’s faulty digital content policy, but there is no general refund program.",
+   "text_de": "Der PS5-Absturz mit Fehlercode CE-108255-1 tritt laut Spielern auch nach dem Update vom 8.12. auf. Ein Fan-Tracker zählte vom 8. bis 13.12. 37 Betroffene auf Reddit, etwa so viele pro Tag wie davor. Eine sichere Abhilfe gibt es nicht; ein Datenbank-Neuaufbau oder Neuinstallieren hilft laut Presse nicht, am häufigsten half laut Spielern das Streamen des Spiels über PS Plus Premium. Rockstars Notes vom 8.12. nennen keine Abstürze. Sony India hat den Fehler laut einer auf Reddit geteilten Antwort bestätigt und an die Technik weitergegeben; mindestens ein Spieler wurde auf eine Erstattung nach Sonys Regeln für fehlerhafte digitale Inhalte verwiesen, ein allgemeines Erstattungsprogramm gibt es nicht.",
+   "text_en": "According to players, the PS5 crash with error code CE-108255-1 still occurs after the 8 December update. A fan tracker counted 37 affected players on Reddit from 8 to 13 December, about as many per day as before. There is no reliable fix; according to the press, rebuilding the database or reinstalling does not help, and what players say helped most often is streaming the game through PS Plus Premium. Rockstar’s 8 December notes do not mention crashes. According to a reply shared on Reddit, Sony India confirmed the error and passed it to its technical team; at least one player was pointed to a refund under Sony’s faulty digital content policy, but there is no general refund program.",
    "plattform": "ps5",
    "offiziell": false,
    "ab_kapitel": 1,
    "quellen": [
     "uq31",
     "uq32",
-    "uq33"
+    "uq33",
+    "uq76"
    ],
-   "sicher": "einzelquelle"
+   "sicher": "unbestaetigt"
   },
   {
    "id": "up-offen-04",
@@ -2828,14 +2934,15 @@
   },
   {
    "id": "up-offen-05",
-   "text_de": "In Kapitel 5 lässt sich nach dem Aufwachen am Kleiderschrank keine Kleidung anziehen, die Aufgabe hängt fest. Spieler melden, dass das Update daran nichts ändert; Neustart der Konsole, Figurenwechsel und Neuinstallation helfen nicht. Rat der Seite: den hängenden Spielstand in einem eigenen Platz sichern und nicht neu spielen.",
-   "text_en": "In Chapter 5, the wardrobe does not let you get dressed after waking up, so the objective is stuck. Players report that the update did not change this; a console restart, switching characters and reinstalling do not help. The site advises keeping the stuck save in a separate slot rather than replaying.",
+   "text_de": "In Kapitel 5 lässt sich nach dem Aufwachen am Kleiderschrank keine Kleidung anziehen, die Aufgabe hängt fest. Rockstars Notes vom 8.12. nennen den Fehler nicht; Neustart der Konsole und Neuinstallation helfen nicht. In einem Fan-Tracker melden 19 Spieler inzwischen einen Umweg: zwischen Jason und Lucia wechseln, bis eine Figur fehlerhaft der anderen folgt, mit ihr durch die Glastür und dann in die Aufzugtür laufen, bis sie abstürzt und stirbt, das Ganze einmal wiederholen und dann „Skip Checkpoint“ wählen. Sichere vorher von Hand in einem eigenen Platz, denn bei mindestens einem Spieler klappte es nicht.",
+   "text_en": "In Chapter 5, the wardrobe does not let you get dressed after waking up, so the objective is stuck. Rockstar’s 8 December notes do not mention the bug; restarting the console and reinstalling do not help. In a fan tracker, 19 players now report a workaround: switch between Jason and Lucia until one of them glitches and follows the other, walk that character through the glass door and then into the elevator door until they fall and die, repeat this once and then choose “Skip Checkpoint”. Make a manual save in a separate slot first, since it failed for at least one player.",
    "plattform": "alle",
    "offiziell": false,
    "ab_kapitel": 5,
    "quellen": [
     "uq35",
-    "uq27"
+    "uq27",
+    "uq77"
    ],
    "sicher": "unbestaetigt"
   },
@@ -2863,6 +2970,35 @@
     "uq12"
    ],
    "sicher": "einzelquelle"
+  },
+  {
+   "id": "up-offen-09",
+   "text_de": "Xbox hat Konten zu Unrecht für zwei Tage gesperrt, weil ein Erfolg aus der Hauptgeschichte von GTA VI ein Schimpfwort im Namen trägt. Die Konsole teilt ihn von selbst im Aktivitätsfeed, andere Spieler meldeten ihn, und die automatische Prüfung sperrte Chat, Mehrspieler und Uploads. Der Xbox Support nannte das am 14.12. einen Fehler, meldete eine Korrektur und begann, die Sperren aufzuheben. Am 15.12. berichteten Spieler von neuen Sperren, darunter der Journalist Tom Warren; seine wurde laut einem Bericht nach einem Einspruch aufgehoben. Eine weitere Stellungnahme von Xbox ist bis zum 23.12. nicht bekannt. Vorbeugen kannst du in den Einstellungen der Konsole unter „Profile & system“, „Settings“, „Preferences“, „Activity feed“: Schalte dort das automatische Teilen von Erfolgen aus. Bist du gesperrt, sieh auf der Enforcement-Seite von Xbox nach und leg Einspruch ein, falls er dir angeboten wird. Ob auch die Verwarnungen (Strikes) gelöscht werden, hat Xbox nicht gesagt.",
+   "text_en": "Xbox wrongly suspended accounts for two days because an achievement from the main story of GTA VI has profanity in its name. The console shares it to your activity feed by itself, other players reported it, and automated moderation blocked chat, multiplayer and uploads. On 14 December Xbox Support called this an error, said a fix was in place and began lifting the suspensions. On 15 December players reported new suspensions, among them journalist Tom Warren; according to one report his was lifted after an appeal. No further statement from Xbox is known as of 23 December. To avoid it, go to Profile & system, Settings, Preferences, Activity feed in the console settings and turn off automatic sharing of achievements. If you are suspended, check the Xbox enforcement page and submit an appeal if it is offered. Xbox has not said whether the strikes are removed as well.",
+   "plattform": "xbox",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq63",
+    "uq64",
+    "uq65",
+    "uq66",
+    "uq67",
+    "uq68"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-offen-10",
+   "text_de": "Unbestätigt: Kleidung aus der Ultimate Edition verschwindet laut Spielern auch nach dem Update vom 8.12., obwohl Rockstar am 30.11. eine Korrektur für verschwundene Kleidung gemeldet hatte. Ein Fan-Tracker zählte bis zum 12.12. 51 Betroffene, vier davon nach dem Update. Spieler raten, solche Teile vorerst nicht in gespeicherte Outfits zu packen. Rockstar hat sich nicht geäußert.",
+   "text_en": "Unconfirmed: according to players, Ultimate Edition clothing still disappears after the 8 December update, even though Rockstar listed a fix for vanishing clothes on 30 November. A fan tracker counted 51 affected players up to 12 December, four of them after the update. Players advise not putting such items into saved outfits for now. Rockstar has not commented.",
+   "plattform": "alle",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq78"
+   ],
+   "sicher": "unbestaetigt"
   }
  ],
  "unveraendert": [
@@ -2881,14 +3017,15 @@
   },
   {
    "id": "up-gleich-03",
-   "text_de": "Die Wetter-Korrektur vom 23.11. hat laut Berichten nicht gewirkt, das Wetter blieb weiter hängen. Das Update vom 30.11. geht die Wetterfehler deshalb erneut an. Auch nach dem Update vom 8.12. melden einzelne Spieler in einem Fan-Tracker, dass es in Kapitel 4 und 5 nie regnet; andere sagen, das Wetter laufe inzwischen. Die Stichprobe ist klein (neun Bewertungen), Rockstars Notes vom 8.12. nennen das Wetter nicht.",
-   "text_en": "According to reports, the weather fix of 23 November did not work and the weather kept getting stuck. The 30 November update therefore tackles the weather bugs again. Even after the 8 December update a few players report in a fan tracker that it never rains in Chapters 4 and 5; others say the weather now works. The sample is small (nine ratings), and Rockstar’s 8 December notes do not mention the weather.",
+   "text_de": "Die Wetter-Korrektur vom 23.11. hat laut Berichten nicht gewirkt, das Wetter blieb weiter hängen. Das Update vom 30.11. geht die Wetterfehler deshalb erneut an. Nach dem Update vom 8.12. zeigt ein Fan-Tracker (Stand 13.12.) ein gemischtes Bild: In Kapitel 4 hatten 10 von 11 Spielern Regen, Sturm oder Hagel, in den Kapiteln 1 bis 3 meldeten 7 Spieler Regen und 7 keinen. Die Stichprobe ist klein, und Rockstars Notes vom 8.12. nennen das Wetter nicht.",
+   "text_en": "According to reports, the weather fix of 23 November did not work and the weather kept getting stuck. The 30 November update therefore tackles the weather bugs again. After the 8 December update a fan tracker (as of 13 December) shows a mixed picture: in Chapter 4, 10 of 11 players had rain, storms or hail, while in Chapters 1 to 3, 7 players reported rain and 7 reported none. The sample is small, and Rockstar’s 8 December notes do not mention the weather.",
    "plattform": "alle",
    "offiziell": false,
    "ab_kapitel": 1,
    "quellen": [
     "uq40",
-    "uq60"
+    "uq60",
+    "uq79"
    ],
    "sicher": "einzelquelle"
   }
@@ -2896,8 +3033,8 @@
  "ohne_fund": [
   {
    "id": "up-leer-01",
-   "text_de": "Messungen zu Bildrate, Auflösung oder Bildqualität nach einem der drei Updates seit dem Release: keine. Es gibt weiter nur Digital Foundrys Test zum Release (alle Konsolen 30 Bilder pro Sekunde, kein Leistungsmodus) und keinen unabhängigen Vorher-nachher-Vergleich.",
-   "text_en": "Measurements of frame rate, resolution or image quality after any of the three updates since release: none. There is still only Digital Foundry’s launch test (30 frames per second on every console, no performance mode) and no independent before-and-after comparison."
+   "text_de": "Messungen zu Bildrate und Bildqualität gibt es nur für das Update vom 23.11.: Digital Foundry hat es auf PS5 Pro, PS5 und Xbox Series X mit der Release-Fassung verglichen und keine Verschlechterung gefunden. Für die Updates vom 30.11. und 8.12. ist kein solcher Vergleich bekannt.",
+   "text_en": "Measurements of frame rate and image quality exist only for the 23 November update: Digital Foundry compared it with the launch version on PS5 Pro, PS5 and Xbox Series X and found no downgrade. No such comparison is known for the 30 November and 8 December updates."
   },
   {
    "id": "up-leer-02",
@@ -2926,26 +3063,41 @@
   },
   {
    "id": "up-leer-07",
-   "text_de": "Weitere Fassungen oder Hotfixes nach dem Update vom 8. Dezember: keine. Rockstars Hilfeseite trug am 8. Dezember trotz des neuen Abschnitts weiter den Vermerk „Last Updated: November 30, 2026“. Am 12. Dezember erneut geprüft: Die Hilfeseite zeigt jetzt „Last Updated: December 8, 2026“, der neueste Abschnitt ist der vom 8.12., und die Übersichten von Push Square und Insider Gaming nennen weiter 01.003.001 als neueste Fassung.",
-   "text_en": "Further versions or hotfixes after the 8 December update: none. On 8 December Rockstar’s support page still read “Last Updated: November 30, 2026” despite the new section. Checked again on 12 December: the support page now reads “Last Updated: December 8, 2026”, the newest section is the one from 8 December, and the overviews at Push Square and Insider Gaming still list 01.003.001 as the latest version."
+   "text_de": "Weitere Fassungen oder Hotfixes nach dem Update vom 8. Dezember: keine. Am 23. Dezember erneut geprüft: Rockstars Hilfeseite zeigt weiter „Last Updated: December 8, 2026“, der neueste Abschnitt ist der vom 8.12., und auch Push Square und Insider Gaming führen kein neueres Update.",
+   "text_en": "Further versions or hotfixes after the 8 December update: none. Checked again on 23 December: Rockstar’s support page still reads “Last Updated: December 8, 2026”, the newest section is the one from 8 December, and neither Push Square nor Insider Gaming lists a newer update."
   },
   {
    "id": "up-leer-08",
-   "text_de": "Ankündigungen von Rockstar zu kommenden Updates, zu GTA Online für GTA VI, einer PC-Fassung oder Feiertags-Inhalten: keine (Newswire und Pressemitteilungen von Take-Two am 12. Dezember geprüft). Am 11.12. erschien nur das Album mit der Musik von Justice zum Spiel, das ändert am Spiel nichts. Eine Liste bekannter Probleme führt Rockstar für GTA VI nicht.",
-   "text_en": "Announcements from Rockstar about upcoming updates, GTA Online for GTA VI, a PC version or holiday content: none (Newswire and Take-Two press releases checked on 12 December). On 11 December only the album with Justice’s score for the game came out, which changes nothing in the game. Rockstar keeps no known issues list for GTA VI."
+   "text_de": "Ankündigungen von Rockstar zu kommenden Updates, zu GTA Online für GTA VI, einer PC-Fassung oder Feiertags-Inhalten: keine (Newswire am 23. Dezember geprüft). Der neueste Beitrag zu GTA VI ist weiter der vom 11.12. zum Album mit der Musik von Justice. Schnee und Geschenke zu den Feiertagen gelten für GTA Online, nicht für GTA VI. Berichte über neue Kapitel im Januar sind Gerüchte. Eine Liste bekannter Probleme führt Rockstar für GTA VI nicht.",
+   "text_en": "Announcements from Rockstar about upcoming updates, GTA Online for GTA VI, a PC version or holiday content: none (Newswire checked on 23 December). The newest GTA VI post is still the one of 11 December about the album with Justice’s score. The holiday snow and gifts are for GTA Online, not GTA VI. Reports of new chapters in January are rumors. Rockstar keeps no known issues list for GTA VI."
   }
  ],
  "angekuendigt": [
   {
    "id": "up-plan-01",
-   "text_de": "Rockstars Newswire-Beitrag vom 10.12. zu den GTA+-Vorteilen im Dezember erwähnt „besondere Boni in Grand Theft Auto VI“ für GTA+-Mitglieder, nennt aber keine Einzelheiten. Auf der GTA+-Seite stehen weiter nur die bekannten Vorteile: ein getunter Wagen und eine Garage im späteren Verlauf der Geschichte, dazu Rabatte und Boni bei Transport und Läden.",
-   "text_en": "Rockstar’s Newswire post of 10 December on the December GTA+ benefits mentions “special bonuses in Grand Theft Auto VI” for GTA+ Members but gives no details. The GTA+ page still lists only the known benefits: a tuned car and a garage later in the story, plus transit bonuses and store discounts.",
+   "text_de": "Rockstars Seite zu den GTA+-Vorteilen in GTA VI nennt Einzelheiten, nur für Konsolen und solange die Mitgliedschaft läuft: ein Sportwagen (’90 Annis Venturas BLVD Elegy) samt Garage im späteren Verlauf der Geschichte, 10 % mehr beim Verkauf eigener Fahrzeuge, 10 % Rabatt in ausgewählten Läden (etwa Waffen, Kleidung, Friseur, Tattoo, Werkstatt), dazu Premium bei Scooter Bros und RydeMe, kostenlose Leihroller und Leihräder und Vorteile bei der Metro. Welche „besonderen Boni“ der Newswire-Beitrag vom 10.12. meint, sagt Rockstar weiter nicht; eigene Dezember-Boni für GTA VI sind nicht aufgeführt.",
+   "text_en": "Rockstar’s page on the GTA+ benefits in GTA VI gives details, for consoles only and while the membership is active: a sports car (’90 Annis Venturas BLVD Elegy) with a garage later in the story, 10% more when you sell owned vehicles, a 10% discount at select stores (weapons, clothes, hairdressers, tattoos, mod shops and more), plus premium service at Scooter Bros and RydeMe, free scooter and bike rentals and metro benefits. Rockstar still does not say which “special bonuses” the Newswire post of 10 December refers to; no separate December bonuses for GTA VI are listed.",
    "plattform": "alle",
    "offiziell": true,
    "ab_kapitel": 1,
    "quellen": [
-    "uq61",
-    "uq62"
+    "uq72",
+    "uq62",
+    "uq61"
+   ],
+   "sicher": "belegt"
+  },
+  {
+   "id": "up-plan-02",
+   "text_de": "Kein Update des Spiels, aber neu: Seit dem 8.12. kannst du die Xbox-Fassung von GTA VI ohne Konsole auf ausgewählten Samsung-Fernsehern ab Baujahr 2021 streamen, über die Xbox-App und Xbox Cloud Gaming. Das Spiel musst du besitzen oder kaufen, ein Game-Pass-Abo ist nicht nötig: Du nutzt die Cloud-Spielzeit aus dem Game Pass, kaufst Spielzeit einzeln oder streamst kostenlos mit Werbung. Dazu brauchst du ein Xbox-Konto, einen passenden Bluetooth-Controller und möglichst 20 Mbit/s. Spielstände laufen über dein Xbox-Profil mit. Deutschland gehört laut Samsung zu den Ländern, in denen es geht.",
+   "text_en": "Not a game update, but new: since 8 December you can stream the Xbox version of GTA VI without a console on select Samsung TVs released from 2021 onward, using the Xbox app and Xbox Cloud Gaming. You must own or buy the game, but a Game Pass subscription is not required: use the cloud playtime included with Game Pass, buy playtime separately or stream free with ads. You also need an Xbox account, a compatible Bluetooth controller and ideally 20 Mbps. Saves carry over through your Xbox profile. Samsung lists Germany among the supported countries.",
+   "plattform": "xbox",
+   "offiziell": false,
+   "ab_kapitel": 1,
+   "quellen": [
+    "uq69",
+    "uq70",
+    "uq71"
    ],
    "sicher": "belegt"
   }
