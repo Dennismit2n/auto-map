@@ -16,6 +16,25 @@ export function umschalten(profil, id, zeit = Date.now()) {
   return { ...profil, punkte: { ...profil.punkte, [id]: { an: !istGefunden(profil, id), zeit } } };
 }
 
+// „Ich bin bei Mission X“: was dafür sicher schon gespielt ist und noch keinen Haken trägt. Das sind alle Pflichtmissionen
+// der Kapitel davor und im eigenen Kapitel nur, was das Spiel zwingend vorher verlangt (Feld `vor`: direkte Vorgänger, hier
+// über alle Stufen verfolgt). Die Kapitel sind nicht linear, die Liste folgt dem „Story Recap“ des Spiels: Was nur in der
+// Liste darüber steht, ist nicht sicher gespielt. Optionale Missionen zählen nur, wenn sie selbst ein Vorgänger sind.
+// (Dennis am 24.12.2026 im Dropdown: „Optionale auslassen“, „Nur sichere Vorgänger“.) Ohne `vor` gilt die Liste.
+export function missionenDavor(profil, missionen, id) {
+  const kapitel = missionen?.kapitel ?? []; const kap = kapitel.find((k) => k.missionen.some((m) => m.id === id));
+  if (!kap) return [];
+  const nachId = new Map(kap.missionen.map((m) => [m.id, m])); const i = kap.missionen.findIndex((m) => m.id === id);
+  const sicher = new Set(); const offen = [...(nachId.get(id).vor ?? kap.missionen.slice(0, i).filter((m) => !m.optional).map((m) => m.id))];
+  while (offen.length) { const v = offen.pop(); if (sicher.has(v) || v === id || !nachId.has(v)) continue; sicher.add(v); offen.push(...(nachId.get(v).vor ?? [])); }
+  const frueher = kapitel.filter((k) => k.nr < kap.nr).flatMap((k) => k.missionen).filter((m) => !m.optional);
+  return [...frueher, ...kap.missionen.filter((m) => sicher.has(m.id))].map((m) => m.id).filter((x) => !istGefunden(profil, x));
+}
+// Mehrere Haken auf einmal setzen oder nehmen, alle mit derselben Zeit
+export function setzeHaken(profil, ids, an, zeit = Date.now()) {
+  return { ...profil, punkte: { ...profil.punkte, ...Object.fromEntries(ids.map((id) => [id, { an, zeit }])) } };
+}
+
 // ---- Zähler der 100-%-Liste ----
 export function zaehlerWert(profil, id) { return profil?.zaehler?.[id]?.wert ?? 0; }
 

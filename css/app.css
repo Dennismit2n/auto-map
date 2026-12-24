@@ -397,6 +397,11 @@ textarea { width: 100%; resize: vertical; }
 .stern:focus-visible { outline: 2px solid var(--vc-akzent-neon); outline-offset: 1px; }
 .fund-reihe > .stern { float: none; flex: none; margin: 0 0 0 auto; align-self: center; }
 .merkliste .fund-name { flex: 1; }
+.bin-hier { float: right; margin: 0 0 0 6px; }
+.missionen li { display: flow-root; }
+.ablauf p { margin: 6px 0 0; }
+.ablauf-tipp strong { color: var(--vc-akzent-sonne); font-weight: 600; }
+.bin-zurueck { margin: 8px 0 0; }
 .missionen li.gefunden { background: var(--vc-glas-gurt); box-shadow: inset 3px 0 0 var(--vc-akzent-neon); }
 @media (pointer: coarse) { .stern { min-height: 40px; } }
 /* Bildknopf neben dem Stern, Bildplatz, eigenes Bild */

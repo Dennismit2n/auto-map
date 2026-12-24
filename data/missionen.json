@@ -1,6 +1,6 @@
 {
- "hinweis_de": "Missionsnamen laut VGC, die Zählweisen schwanken: 91 Pflichtmissionen, 93 mit den zwei optionalen aus Kapitel 2 oder 95 laut VGC.",
- "hinweis_en": "Mission names according to VGC, counts vary: 91 mandatory missions, 93 with the two optional ones from chapter 2, or 95 according to VGC.",
+ "hinweis_de": "Missionsnamen laut VGC, die Zählweisen schwanken: 91 Pflichtmissionen laut PC Gamer und KeenGamer, 95 laut VGC, das je zwei optionale aus Kapitel 2 und 3 mitzählt. Die App zählt 91 Pflichtmissionen und sechs optionale.",
+ "hinweis_en": "Mission names according to VGC, counts vary: 91 mandatory missions according to PC Gamer and KeenGamer, 95 according to VGC, which includes two optional ones each from chapters 2 and 3. The app counts 91 mandatory missions and six optional ones.",
  "kapitel": [
   {
    "id": "k1",
@@ -18,7 +18,12 @@
      "name_de": "Prolog",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [],
+     "ablauf_de": "Du spielst Lucia im Gefängnis, sprichst mit einer Zellengenossin und folgst dem Wärter ins Büro der Beraterin. In einer Rückblende überfällst du einen Laden für Kurzkredite: Du bedrohst den Kassierer, nimmst das Geld und wehrst einen Kunden ab. Danach fliehst du zu Fuß oder im Auto vor der Polizei.",
+     "ablauf_en": "You play Lucia in prison, talk to a cellmate and follow the guard to the counselor’s office. In a flashback you hold up a payday loan store: threaten the teller, take the cash and fight off a customer. Then you run or drive away from the police.",
+     "tipp_de": "Wirst du gefasst, scheitert die Mission nicht, du musst also nichts neu laden. Zu Fuß schüttelst du die Polizei am ehesten ab, wenn du die Straßen meidest und über Dächer und Zäune kletterst.",
+     "tipp_en": "Getting caught does not fail the mission, so there is no need to reload. On foot, your best chance to shake the police is to avoid the streets and climb over roofs and fences."
     },
     {
      "id": "k1-02",
@@ -26,7 +31,14 @@
      "name_de": "Angeltour",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-01"
+     ],
+     "ablauf_de": "Mit Cal im Boot folgst du Donnies Flugzeug durch Gambit Bay und sammelst abgeworfene Pakete ein. Am Sunrise RV Park beobachtest du ein Treffen mit den Kingfishers, schleichst dich ins Lager und befreist Donnie aus einem Schuppen. Mit ihm entkommst du im Wasserflugzeug zu Brians Marina. Danach setzt du Cal ab und fährst nach Hause.",
+     "ablauf_en": "With Cal in the boat, you follow Donnie’s plane across Gambit Bay and collect the packages he drops. At Sunrise RV Park you watch a meeting with the Kingfishers, sneak into the camp and free Donnie from a shack. You escape by seaplane to Brian’s marina, then drop Cal off and drive home.",
+     "tipp_de": "Brems vor jedem Paket ab, sonst erwischt Cal es nicht mit dem Haken. Im Lager kommst du geduckt und leise am leichtesten voran. Das Geld im Wohnwagen auf dem Rückweg ist freiwillig, dort greift dich aber jemand an.",
+     "tipp_en": "Slow down at every package or Cal cannot hook it. In the camp, crouching and staying quiet is the easiest way through. The cash in the trailer on the way out is optional, but someone in there will attack you."
     },
     {
      "id": "k1-03",
@@ -34,7 +46,14 @@
      "name_de": "Zu den Waffen",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-02"
+     ],
+     "ablauf_de": "Du fährst zu Chuck’s Tackle & Shot in Key Lento und sprichst mit Andrew hinter der Theke. Dort kaufst du eine Langwaffe und verlässt den Laden. Auf dem Parkplatz stellen dich einige Kingfishers zum Kampf.",
+     "ablauf_en": "You drive to Chuck’s Tackle & Shot in Key Lento and talk to Andrew behind the counter. You buy a longarm and leave the store. In the parking lot, a group of Kingfishers picks a fight with you.",
+     "tipp_de": "Schlag dich draußen mit den Fäusten: Schüsse holen schnell die Polizei. Gehst du im Kampf zu Boden, gilt die Mission trotzdem als geschafft, es kann dich aber dein Bargeld kosten.",
+     "tipp_en": "Use your fists outside: gunshots quickly bring the police. If you go down in the fight, the mission still counts as done, but it can cost you the cash you carry."
     },
     {
      "id": "k1-04",
@@ -42,7 +61,14 @@
      "name_de": "Nur ein Kratzer",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-02"
+     ],
+     "ablauf_de": "Du bringst Jasons Ganado zu Joey bei Coastal Auto Care in Key Lento. In der Werkstatt lässt du den Wagen reparieren, stellst den Motor wieder her und lackierst ihn neu. Danach fährst du einfach hinaus.",
+     "ablauf_en": "You take Jason’s Ganado to Joey at Coastal Auto Care in Key Lento. In the shop you have the car repaired, restore the engine and give it a respray. Then you simply drive out.",
+     "tipp_de": "Reparatur, Motor und die als gratis markierten Farben kosten bei diesem Besuch nichts, später zahlst du. Danach kannst du Joey über deine Kontakte anrufen, wenn der Ganado repariert oder gebracht werden soll.",
+     "tipp_en": "Repair, engine and the colors marked as free cost nothing on this visit, later you pay. Afterwards you can call Joey from your contacts when the Ganado needs to be repaired or delivered."
     },
     {
      "id": "k1-05",
@@ -50,7 +76,14 @@
      "name_de": "Laborgebühren",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-02"
+     ],
+     "ablauf_de": "Du sollst in der Moonstone Boutique in Key Lento Brians Miete eintreiben und rufst ihn vorher an. Du setzt den Verkäufer unter Druck oder redest mit ihm, bis du den Türcode hast. Im Labor hinter dem Laden packst du vier Päckchen Acid ein. Die Tasche bringst du in Brians Lager.",
+     "ablauf_en": "You are sent to collect Brian’s rent at the Moonstone Boutique in Key Lento and call him first. You pressure the clerk or talk to him until you have the door code. In the lab behind the shop you pack four lots of acid. Then you take the bag to Brian’s lockup.",
+     "tipp_de": "Die Labortür öffnet 0420, Brians Lager 7700. Drohst du dem Verkäufer, geht er mit einem Schläger auf dich los: Drück sofort die eingeblendete Taste, dann nimmst du ihm den Schläger ab.",
+     "tipp_en": "The lab door opens with 0420, Brian’s lockup with 7700. If you threaten the clerk, he comes at you with a bat: hit the prompt right away to take it off him."
     },
     {
      "id": "k1-06",
@@ -58,7 +91,14 @@
      "name_de": "Unerwünschte Aufmerksamkeit",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-02"
+     ],
+     "ablauf_de": "Du fährst mit Cal nach Hamlet zum Abschlepphof der Polizei. Dort suchst du den roten Imponte Phoenix, löst ihn vom Abschleppwagen, schließt ihn kurz und hängst die Polizei ab. Beim Pay ’n’ Spray lässt du ihn reparieren und umlackieren, dann bringst du ihn in Brians Garage. Zum Schluss kaufst du im Waffenladen neue Kleidung.",
+     "ablauf_en": "You drive with Cal to the police impound lot in Hamlet. There you find the red Imponte Phoenix, release it from the tow truck, hotwire it and lose the cops. You have it repaired and resprayed at the Pay ’n’ Spray and take it to Brian’s garage. Finally you buy a new outfit at the gun store.",
+     "tipp_de": "Brich das Maschendrahttor am Abschlepphof nicht auf, das löst Alarm aus. Unauffälliger kommst du über die Mauer oder mit der Hebebühne übers Dach hinein. Fahr den Phoenix nicht zu Schrott, sonst scheitert die Mission.",
+     "tipp_en": "Do not break open the chain-link gate at the impound, it sets off an alarm. Climbing the wall or taking the scissor lift to the roof is quieter. Do not wreck the Phoenix or the mission fails."
     },
     {
      "id": "k1-07",
@@ -66,7 +106,14 @@
      "name_de": "Rohre verlegen",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-02"
+     ],
+     "ablauf_de": "Du willst bei Mandy in Key Lento die Miete für Brian eintreiben, sie zahlt aber erst, wenn ihre Spüle läuft. Du folgst ihr ins Haus, holst den Pümpel aus dem Bad und machst den Abfluss frei. Danach reparierst du das Rohr mit dem Schraubenschlüssel. Zuletzt siehst du draußen nach, woher der Krach kommt.",
+     "ablauf_en": "You want to collect Brian’s rent from Mandy in Key Lento, but she will not pay until her sink works. You follow her inside, fetch the plunger from the bathroom and clear the drain. Then you fix the pipe with a wrench. Finally you check on a noise outside.",
+     "tipp_de": "Beim Pümpel musst du den rechten Stick schnell hintereinander eindrücken, Neigen bringt nichts. Nach dem Gespräch liegen vor dem Haus Macizo Cigars, die du mitnehmen kannst.",
+     "tipp_en": "For the plunger, press the right stick in quickly and repeatedly, tilting it does nothing. After the talk, a box of Macizo Cigars lies outside the house for you to take."
     },
     {
      "id": "k1-08",
@@ -74,7 +121,14 @@
      "name_de": "Hey, Arnold!",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-06"
+     ],
+     "ablauf_de": "Du triffst Brian an der Poolbar des Crastenburg Hotel und fährst seinen Vapid Caracara 4x4. Am Spirituosenladen steigt Cal zu, dann geht es zur Radarstation auf Maroon Key. Von dort jagst du Arnold im Wagen und wehrst seine bewaffneten Leute ab. Hast du ihn gestellt, entscheidest du, was mit ihm geschieht.",
+     "ablauf_en": "You meet Brian at the pool bar of the Crastenburg Hotel and drive his Vapid Caracara 4x4. Cal gets in at the liquor store, then you head for the radar station on Maroon Key. From there you chase Arnold by car and fend off his armed men. Once you corner him, you decide what happens to him.",
+     "tipp_de": "Ob du Arnold verschonst oder tötest, wirkt sich auf dein Kriminalprofil aus: Verschonen gilt als zurückhaltend, Töten als gewalttätig. Bleib bei der Verfolgung dran, entkommt er, scheitert die Mission.",
+     "tipp_en": "Sparing or killing Arnold affects your criminal profile: sparing him counts as restrained, killing him as violent. Stay close during the chase, because the mission fails if he gets away."
     },
     {
      "id": "k1-09",
@@ -82,7 +136,14 @@
      "name_de": "Island Dreams",
      "optional": false,
      "frei_de": "Kentons Tauch- und Schatzsuche",
-     "frei_en": "Kenton’s diving and treasure hunt"
+     "frei_en": "Kenton’s diving and treasure hunt",
+     "vor": [
+      "k1-08"
+     ],
+     "ablauf_de": "Du sprichst mit Kenton in seinem Tauchladen in Key Lento und fährst mit einem Junggesellenabschied hinaus aufs Meer. In Taucherausrüstung begleitest du die Gruppe durch den Graben zu einem Wrack und suchst dort mit dem Metalldetektor nach Dublonen. Dann befreist du Dobbs, wehrst einen Hai ab und bringst alle zum Boot zurück.",
+     "ablauf_en": "You talk to Kenton at his dive shop in Key Lento and head out to sea with a bachelor party. In scuba gear you escort the group through the trench to a wreck and search it for doubloons with the metal detector. Then you free Dobbs, fend off a shark and bring everyone back to the boat.",
+     "tipp_de": "Der Metalldetektor meldet sich in immer kürzeren Abständen, je näher du einem Fund kommst: Halt das Signal und schwimm darauf zu. Gegen den Hai rüstest du die Harpune aus, nach Treffern flieht er.",
+     "tipp_en": "The metal detector signals at ever shorter intervals the closer you get to a find: hold the signal and swim toward it. Against the shark, equip the spear gun; once hit, it flees."
     },
     {
      "id": "k1-10",
@@ -90,7 +151,14 @@
      "name_de": "Feng Shui",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-09"
+     ],
+     "ablauf_de": "Cal wartet bei Jason zu Hause. Du holst zwei Bier aus dem Kühlschrank, setzt dich zu ihm und stellst dann mit ihm das Wohnzimmer um: Fernseher, Couchtisch, Sofa und Sessel. Danach spielst du mit ihm an der Konsole erst Tenebrae Lux und dann Street Trash III: Dezombifier.",
+     "ablauf_en": "Cal is waiting at Jason’s house. You grab two beers from the fridge, sit down with him and then rearrange the living room together: TV, coffee table, couch and chair. After that you play Tenebrae Lux and then Street Trash III: Dezombifier on the console.",
+     "tipp_de": "Gewinnen musst du keins der beiden Spiele. In den Rätseln von Tenebrae Lux räumst du das ganze Brett leer, die Spitzen zerstören dabei flache Steine. Street Trash ist vorbei, sobald dich die Zombies erwischen.",
+     "tipp_en": "You do not have to win either game. In the Tenebrae Lux puzzles you clear the whole board, using the spikes to destroy flat pieces. Street Trash is over as soon as the zombies get you."
     },
     {
      "id": "k1-11",
@@ -98,7 +166,14 @@
      "name_de": "Heimkehr",
      "optional": false,
      "frei_de": "Laut Guide zehn Ultimate-Extras",
-     "frei_en": "Ten Ultimate extras, according to a guide"
+     "frei_en": "Ten Ultimate extras, according to a guide",
+     "vor": [
+      "k1-10"
+     ],
+     "ablauf_de": "Du holst Lucia am Gefängnis in Hamlet ab und fährst mit ihr zur Bar The Rusty Anchor in Key Lento. Dort bestellst du Getränke, redest mit Freunden, kannst mit Lucia tanzen und spielst mit Mattia Pool. Vor der Tür prügelst du dich mit D-Man und seinen Begleitern. Dann läufst du Lucia hinterher und entkommst der Polizei.",
+     "ablauf_en": "You pick Lucia up at the prison in Hamlet and drive her to The Rusty Anchor in Key Lento. There you order drinks, talk to friends, can dance with Lucia and play pool with Mattia. Outside you brawl with D-Man and his companions. Then you follow Lucia and get away from the police.",
+     "tipp_de": "Hol vor der Abfahrt Halskette, Blumen, Lebensmittel und Lucias Kleidung und geh zum Friseur: Das ist freiwillig, hilft aber der Beziehung zu ihr. Auch der Tanz in der Bar bringt Punkte.",
+     "tipp_en": "Before you set off, get the necklace, flowers, groceries and Lucia’s clothes and have a haircut: it is optional but helps your relationship. Dancing with her in the bar counts too."
     },
     {
      "id": "k1-12",
@@ -106,7 +181,14 @@
      "name_de": "Buck mich",
      "optional": false,
      "frei_de": "BuckMe-Bankkonto",
-     "frei_en": "BuckMe bank account"
+     "frei_en": "BuckMe bank account",
+     "vor": [
+      "k1-11"
+     ],
+     "ablauf_de": "Du gehst in die Fleeca in Key Lento, fragst am Schalter nach einem Konto und folgst dem Filialleiter in sein Büro. Lucia kommt zum Gespräch dazu. Zu Hause richtest du am Handy die App BuckMe ein und überweist Geld auf die Family Savings.",
+     "ablauf_en": "You go to the Fleeca in Key Lento, ask at the counter about an account and follow the manager to his office. Lucia joins you for the talk. Back home you set up the BuckMe app on your phone and move money into Family Savings.",
+     "tipp_de": "Fragt der Filialleiter nach einer Einlage, erwähne die Ersparnisse zu Hause: Das verbessert die Beziehung zu Lucia. Was du auf die Family Savings schiebst, kannst du nicht mehr abheben.",
+     "tipp_en": "When the manager asks about a deposit, mention the savings at home: it improves your relationship with Lucia. Money you move into Family Savings cannot be withdrawn again."
     },
     {
      "id": "k1-13",
@@ -114,7 +196,14 @@
      "name_de": "Verwische Donnies Spuren",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-11"
+     ],
+     "ablauf_de": "Donnie hat ein Paket verloren, das du im Sumpf bei Hamlet suchst. Am Ufer findest du es leer, ein Angler weiß, wer es hat. Mit dem Boot fährst du den Fluss hinunter zu einer Hütte, schaltest die Kingfishers aus und nimmst das Kokain mit. Dann lieferst du es an Donnies Wohnwagen in Key Lento ab.",
+     "ablauf_en": "Donnie has lost a package, and you search the swamp near Hamlet for it. You find it empty at the water’s edge, and a fisherman knows who took it. You take the boat downriver to a shack, take out the Kingfishers and grab the cocaine. Then you deliver it to Donnie’s trailer in Key Lento.",
+     "tipp_de": "Reden hilft an der Hütte nicht, eröffne also selbst das Feuer: Im Boot hast du kaum Deckung. Nimm drinnen das Scharfschützengewehr mit, denn danach kommen weitere Kingfishers übers Wasser.",
+     "tipp_en": "Talking gets you nowhere at the shack, so open fire first: the boat gives you hardly any cover. Take the sniper rifle inside, because more Kingfishers then arrive by water."
     },
     {
      "id": "k1-14",
@@ -122,7 +211,15 @@
      "name_de": "Boden der Tatsachen",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-12",
+      "k1-13"
+     ],
+     "ablauf_de": "In Brians Marina reinigst du ein Boot mit dem Hochdruckreiniger, dann fliegst du mit Lucia im Wasserflugzeug nach Bobcat Bay. Du landest neben einem Boot, nimmst das Kokain auf und überstehst eine Schießerei. Danach lieferst du die Pakete aus, das letzte im Flug. Zu Hause versteckst du die Tasche und stehst Lucia bei.",
+     "ablauf_en": "At Brian’s marina you clean a boat with the pressure washer, then fly to Bobcat Bay with Lucia in the seaplane. You land next to a boat, pick up the cocaine and survive a shootout. Then you deliver the packages, the last one in flight. Back home you hide the bag and support Lucia.",
+     "tipp_de": "Nimm vor jeder Landung mit L2 früh Tempo weg: Setzt du zu hart auf, explodiert das Flugzeug und die Mission scheitert. Zu kurz gelandet ist nicht schlimm, auf dem Wasser steuerst du es wie ein Boot.",
+     "tipp_en": "Slow down early with L2 before each landing: if you hit the water too hard, the plane explodes and the mission fails. Landing short is fine, on the water you can steer it like a boat."
     },
     {
      "id": "k1-15",
@@ -130,7 +227,14 @@
      "name_de": "Klarer Himmel",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-14"
+     ],
+     "ablauf_de": "In Southwind sprichst du mit Brian in der Bar und startest dann mit Donnie im Wasserflugzeug. Du begleitest Pilot Pete dicht bis zu seiner Landebahn und fliegst weiter zum Henry J Edwards Airport. Als ein Handel dort schiefgeht, kämpfst du dich durch die Biker und befreist Donnie. Mit einem Motorrad fährst du dem Flugzeug hinterher.",
+     "ablauf_en": "In Southwind you talk to Brian at the bar and take off with Donnie in the seaplane. You escort Pilot Pete closely to his landing strip and fly on to Henry J Edwards Airport. When a deal there goes wrong, you fight through the bikers and free Donnie. Then you chase the plane on a motorcycle.",
+     "tipp_de": "Flieg knapp über Pete und passe dein Tempo an. Holst du am Ende mit dem Motorrad das Flugzeug noch vor dem Abheben ein, springst du direkt auf und sparst dir die Verfolgung durch die Biker.",
+     "tipp_en": "Fly just above Pete and match his speed. If you catch the plane on the motorcycle before it takes off, you jump straight aboard and skip the chase with the bikers."
     },
     {
      "id": "k1-16",
@@ -138,7 +242,14 @@
      "name_de": "Freigang",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-14"
+     ],
+     "ablauf_de": "In der Bar The Rusty Anchor triffst du Lucia und Mattia und spielst danach Lucia. Du steuerst das Schnellboot zur Yacht, fährst Jetski, schießt auf Champagnerflaschen und suchst ein Kleid aus. Nachts folgst du Mattia im Granforma Zorrusso durch Vice City in den Club NINE1NINE. Nach dem Tanz suchst du auf einer Hotelparty nach Jason.",
+     "ablauf_en": "At The Rusty Anchor you meet Lucia and Mattia, then you play as Lucia. You steer the speedboat to the yacht, ride a jet ski, shoot at champagne bottles and pick a dress. At night you follow Mattia through Vice City in the Granforma Zorrusso to the NINE1NINE club. After a dance you look for Jason at a hotel party.",
+     "tipp_de": "Sprich auf dem mittleren Deck das Paar am Geländer an, bevor du zu Mattia gehst: Die Gratis-Sonnenbrille bekommst du danach nicht mehr. Mattia ist ganz unten auf der Yacht. Jetski mit Jason verbessert die Beziehung.",
+     "tipp_en": "Talk to the couple by the railing on the middle deck before you go to Mattia: you cannot get the free sunglasses afterwards. Mattia is at the very bottom of the yacht. Riding the jet ski with Jason helps the relationship."
     },
     {
      "id": "k1-17",
@@ -146,7 +257,15 @@
      "name_de": "Unter aller Sau",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-15",
+      "k1-16"
+     ],
+     "ablauf_de": "Mit Brian und Lori fährst du zum Lager der Kingfishers in Big Pine. Als das Treffen kippt, kämpfst du dich mit Brian durch das Lager. Lori wird verschleppt, also verfolgst du die Entführer im Sea Sparrow und beschießt sie aus der Luft. Zuletzt holst du sie mit einem Sumpfboot ein und befreist Lori.",
+     "ablauf_en": "You drive with Brian and Lori to the Kingfishers’ camp in Big Pine. When the meeting turns sour, you fight through the camp with Brian. Lori is dragged off, so you pursue her captors in the Sea Sparrow and fire on them from the air. Finally you catch up in an airboat and free Lori.",
+     "tipp_de": "Triff auf keinen Fall Lori, sonst scheitert die Mission. Auf dem Wasser fährst du längsseits und gleichst das Tempo an, bis du springen kannst. Kannst du Lucia am Ende etwas erzählen, tu es: Das stärkt die Beziehung.",
+     "tipp_en": "Never hit Lori or the mission fails. On the water, pull alongside and match the speed until you can jump. If you get the option to tell Lucia something at the end, do it: it strengthens the relationship."
     },
     {
      "id": "k1-18",
@@ -154,7 +273,14 @@
      "name_de": "Don ist weg",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-17"
+     ],
+     "ablauf_de": "Brian schickt dich zu Donnies Wohnwagen in Key Lento. Du brichst die Tür auf und packst fünf Dinge in die Tasche: Foto, Kleidung, Flugplan, Karte und Ausweis. Draußen wehrst du drei Militärs ab. Dann verstaust du die Tasche im Kofferraum von Donnies Auto, fährst aus Key Lento hinaus und zerstörst den Wagen.",
+     "ablauf_en": "Brian sends you to Donnie’s trailer in Key Lento. You break in the door and pack five things into the bag: photo, clothes, flight schedule, map and ID. Outside you fend off three military men. Then you stow the bag in the trunk of Donnie’s car, drive out of Key Lento and destroy it.",
+     "tipp_de": "Zwei Dinge sind verpassbar: Donnies Sonnenbrille im Wohnwagen und sein H&L .38 Revolver im Kofferraum. Nimm beide, bevor du gehst und bevor du den Wagen zerstörst. Du kannst ihn anzünden oder im Wasser versenken.",
+     "tipp_en": "Two things are missable: Donnie’s sunglasses in the trailer and his H&L .38 revolver in the trunk. Take them before you leave and before you destroy the car. You can set it on fire or sink it in water."
     },
     {
      "id": "k1-19",
@@ -162,7 +288,14 @@
      "name_de": "Neujustierung",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-18"
+     ],
+     "ablauf_de": "Mit Lucia fährst du zum Spirituosenladen, kaufst einen Sechserpack Bier und besuchst Cal. Du steuerst sein Boot hinaus aufs Wasser und angelst, bis genug Fische an Bord sind. Zurück am Haus grillst du den Fang und servierst ihn. Danach gehst du Lucia nach und fährst mit ihr heim.",
+     "ablauf_en": "You ride with Lucia to the liquor store, buy a six-pack of beer and visit Cal. You take his boat out and fish until you have enough. Back at his house you grill the catch and serve it. Then you follow Lucia and take her home.",
+     "tipp_de": "Das Bier nimmst du selbst aus dem Kühlschrank, nicht beim Verkäufer. Beim Angeln hältst du mit dem linken Stick dagegen, solange der Fisch kämpft, und kurbelst rechts erst schnell, wenn er müde ist.",
+     "tipp_en": "Take the beer from the fridge yourself, not from the clerk. When fishing, counter with the left stick while the fish fights and only reel fast with the right one once it is tired."
     },
     {
      "id": "k1-20",
@@ -170,7 +303,14 @@
      "name_de": "Touristenfalle",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-19"
+     ],
+     "ablauf_de": "Verkleidet holst du mit Lucia im Grassrivers Visitor Center eine Tasche aus Schließfach 17. Die Polizei fängt dich ab, und nach einer Schießerei kriechst du als Jason zum Schlüssel für die Handschellen. Dann übernimmst du Lucia, schützt Jason, kämpfst dich ins Freie und fliehst zu Cals Haus, zum Beispiel mit dem Boot.",
+     "ablauf_en": "In disguise, you and Lucia collect a bag from locker 17 at the Grassrivers Visitor Center. The police intercept you, and after a shootout you crawl to the handcuff key as Jason. Then you take over as Lucia, protect Jason, fight your way outside and escape to Cal’s house, for example by boat.",
+     "tipp_de": "Speichere vorher von Hand und erledige offene Aufgaben in Key Lento: Danach gibt es länger kein freies Spiel. Zahl vorher auch Geld auf die Family Savings ein. Das Schließfach liegt oben, die Rampe hinauf.",
+     "tipp_en": "Make a manual save first and finish open tasks in Key Lento: there is no free roam for a while afterwards. Also move money into Family Savings beforehand. The locker is upstairs, up the ramp."
     },
     {
      "id": "k1-21",
@@ -178,7 +318,14 @@
      "name_de": "Trautes Heim",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-20"
+     ],
+     "ablauf_de": "Als Lucia willst du in Jasons Haus sein Geldversteck holen und wirst von Maskierten angegriffen. Du schlägst sie nieder und entkommst dem brennenden Haus. Dann verlässt du das Suchgebiet der Polizei: zu Fuß zu Andys Auto, in einem anderen Wagen oder übers Wasser.",
+     "ablauf_en": "As Lucia you want to fetch Jason’s stash from his house and are attacked by masked men. You beat them and escape the burning house. Then you leave the police search area: on foot to Andy’s car, in another vehicle or across the water.",
+     "tipp_de": "Such im Feuer nicht nach dem Versteck, sondern lauf gleich zur Haustür. Ruf danach Andy an und schleich geduckt durch die Gärten: Erreichst du sie ungesehen, bekommst du ihre Jacke. Bleib in ihrem Auto an der Kontrolle unten.",
+     "tipp_en": "Do not look for the stash in the fire, run straight for the front door. Then call Andy and sneak through the back yards: reach her unseen and you get her jacket. In her car, stay down at the checkpoint."
     },
     {
      "id": "k1-22",
@@ -186,7 +333,14 @@
      "name_de": "Gegen ärztlichen Rat",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k1-21"
+     ],
+     "ablauf_de": "Als Lucia suchst du im Vice City Hospital Jasons Zimmer. Dann schießt du als Jason aus dem Rollstuhl, während Lucia dich durch die Flure schiebt, und verteidigst ihn zwischendurch als Lucia. Nach einem Sturz kriechst du zu einer Waffe. Zum Schluss feuerst du hinten aus einem Krankenwagen auf die Verfolger.",
+     "ablauf_en": "As Lucia you look for Jason’s room in Vice City Hospital. Then you shoot as Jason from a wheelchair while Lucia pushes you through the corridors, and defend him as Lucia in between. After a fall you crawl to a gun. Finally you fire at your pursuers from the back of an ambulance.",
+     "tipp_de": "Die offene Treppe links vom Empfang führt nach oben zu Zimmer 203. Nutze in den Fluren oft den Fokus, denn du hältst wenig aus, und ziele bei der Verfolgung auf die Reifen.",
+     "tipp_en": "The open stairs left of reception lead up to room 203. Use focus often in the corridors, because you cannot take much damage, and aim for the tires during the chase."
     }
    ]
   },
@@ -197,8 +351,8 @@
    "spoiler": false,
    "rahmen_de": "Kelly County rund um Port Gellhorn.",
    "rahmen_en": "Kelly County around Port Gellhorn.",
-   "notiz_de": "Die Kapiteltabelle nennt 11 bis 13 Missionen. Zwei der 13 sind optional, die Quelle sagt aber nicht, welche.",
-   "notiz_en": "The chapter table lists 11 to 13 missions. Two of the 13 are optional, but the source does not say which ones.",
+   "notiz_de": "11 Pflichtmissionen und zwei optionale: „Thrillbillys“ und „Losbrettern, plattmachen, ausnehmen“ sperren den Abschluss des Kapitels laut KeenGamer nicht. gta.wiki führt beide als Strangers and Freaks, GIGA und VGC zählen sie als Hauptmissionen.",
+   "notiz_en": "11 mandatory missions and two optional ones: according to KeenGamer, “Thrillbillies” and “Twist Wrist, Smash, Grab” do not block the end of the chapter. gta.wiki lists both as Strangers and Freaks, GIGA and VGC count them as main missions.",
    "missionen": [
     {
      "id": "k2-01",
@@ -206,7 +360,12 @@
      "name_de": "Was ist in der Tasche?",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [],
+     "ablauf_de": "Du bist mit Lucia im Starlet Motel, Jason liegt verletzt im Zimmer. Dort untersuchst du den Inhalt der Tasche, die die beiden aus dem Visitor Center mitgenommen haben: eine kleine Statue und eine Festplatte. Der Rest läuft als Zwischensequenz, zu kämpfen oder zu fahren gibt es nichts.",
+     "ablauf_en": "You are at the Starlet Motel as Lucia, with Jason lying injured in the room. There you go through the bag the two took from the Visitor Center: a small statue and a hard drive. The rest plays out as a cutscene, with no fighting or driving.",
+     "tipp_de": "Schau dir die Statue von allen Seiten an und lies die Notiz auf der Unterseite. Mehr gibt es hier nicht zu tun.",
+     "tipp_en": "Look at the statue from every side and read the note on its base. There is nothing else to do here."
     },
     {
      "id": "k2-02",
@@ -214,7 +373,14 @@
      "name_de": "Kranke Jagd",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k2-01"
+     ],
+     "ablauf_de": "Du suchst als Lucia die Scheune östlich vom Starlet Motel auf, in der der Krankenwagen aus der Flucht steht. Junkies fahren dir damit davon, also nimmst du ein Quad aus der Scheune und bleibst dran, bis der Wagen steht. Danach zerstörst du ihn, damit keine Spuren bleiben, und verschwindest.",
+     "ablauf_en": "As Lucia, you head for the barn east of the Starlet Motel where the ambulance from the escape is hidden. Addicts drive off in it, so you grab a quad bike from the barn and stay on them until the ambulance stops. Then you destroy it to get rid of the evidence and leave.",
+     "tipp_de": "Schießen ist nicht nötig, früher oder später landet der Wagen auch so an einem Baum. Zum Abfackeln findest du dort einen Benzinkanister. Halte dich danach nicht mehr auf, denn das Feuer ruft die Polizei auf den Plan.",
+     "tipp_en": "There is no need to shoot, sooner or later the ambulance ends up against a tree anyway. You will find a gas can there to torch it. Don’t hang around afterwards, because the fire brings in the police."
     },
     {
      "id": "k2-03",
@@ -222,7 +388,14 @@
      "name_de": "Frisch eingezogen",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k2-01"
+     ],
+     "ablauf_de": "Mit Lucia besorgst du im Alpha-Laden an der Tankstelle gegenüber dem Starlet Motel acht Dinge für Jason, darunter Verbandszeug, Essen, Bandanas und einen Haarschneider. Mit den Einkäufen kehrst du ins Motelzimmer zurück und siehst nach ihm.",
+     "ablauf_en": "As Lucia, you pick up eight items for Jason at the Alpha store at the gas station opposite the Starlet Motel, including gauze, food, bandanas and hair clippers. Then you take the supplies back to the motel room and check on him.",
+     "tipp_de": "Sprich vor dem Einkauf mit Linda an der Rezeption. Dann startet die Miete bei 900 Dollar, sonst bei 1.080. Im Laden zeigt die Minimap alles Nötige, an die Kasse musst du nicht.",
+     "tipp_en": "Talk to Linda at reception before you go shopping. The rent then starts at $900 instead of $1,080. In the store, the minimap marks everything you need, and you can skip the checkout."
     },
     {
      "id": "k2-04",
@@ -230,7 +403,14 @@
      "name_de": "Girls-Trip",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k2-03"
+     ],
+     "ablauf_de": "Du klopfst im Starlet Motel bei Vicki in Zimmer 10 an, weil Jason Schmerzmittel braucht. Nach einem Handgemenge fährst du mit ihr nach Port Gellhorn zum Delights und suchst dann Dunk: am Trailer, an der Bootswerft, in einer Autowaschanlage. Dort triffst du auf die Kolts, verfolgst Dunks Truck bis zur Rodgers Ranch & Shooting Range und bringst ihn nach Hause.",
+     "ablauf_en": "You knock on Vicki’s door, room 10 at the Starlet Motel, because Jason needs painkillers. After a scuffle you drive with her to Delights in Port Gellhorn, then look for Dunk at his trailer, the boatyard and a car wash. There you run into the Kolts, chase Dunk’s truck to Rodgers Ranch & Shooting Range and take him home.",
+     "tipp_de": "Den Kampf in der Waschanlage kannst du vermeiden, wenn du die Kolts jedes Mal beschwichtigst. Zerstör bei der Verfolgung Dunks Truck nicht, sonst scheitert die Mission. Er baut von selbst einen Unfall.",
+     "tipp_en": "You can avoid the fight at the car wash by picking the defuse option every time. Don’t wreck Dunk’s truck during the chase or the mission fails. He crashes on his own."
     },
     {
      "id": "k2-05",
@@ -238,7 +418,14 @@
      "name_de": "Moses",
      "optional": false,
      "frei_de": "Fahrzeug-Registrierung, Slim Jim, Scooter-Bros-App, Autoverkauf an Moses",
-     "frei_en": "Vehicle registration, Slim Jim, Scooter Bros app, selling cars to Moses"
+     "frei_en": "Vehicle registration, Slim Jim, Scooter Bros app, selling cars to Moses",
+     "vor": [
+      "k2-04"
+     ],
+     "ablauf_de": "Du bringst als Lucia ein gestohlenes Auto zu Moses Watkins in die Werkstatt Watkins Auto Parts in Port Gellhorn. Hinter dem Haus scannst du mit der WAiNK-App drei Wagen und knackst mit dem Slim Jim einen Montagne XL. Zurück in der Werkstatt lackierst du dein Auto um und lässt es auf Lucia registrieren.",
+     "ablauf_en": "As Lucia, you bring a stolen car to Moses Watkins at Watkins Auto Parts in Port Gellhorn. Out back you scan three cars with the WAiNK app and open a Montagne XL with the Slim Jim. Back in the shop you respray your car and have it registered to Lucia.",
+     "tipp_de": "Bring ein Auto ohne Peilsender mit, andere nimmt Moses nicht an. Die Registrierung wird erst angeboten, wenn du den Wagen umlackiert hast.",
+     "tipp_en": "Bring a car without a tracker, because Moses turns the others away. The registration option only shows up once you have resprayed the car."
     },
     {
      "id": "k2-06",
@@ -246,7 +433,14 @@
      "name_de": "Alltagsfahrer",
      "optional": false,
      "frei_de": "Port-Gellhorn-Garage und die 8 kaufbaren Garagen (Vice City Real Estate App)",
-     "frei_en": "Port Gellhorn garage and the 8 purchasable garages (Vice City Real Estate app)"
+     "frei_en": "Port Gellhorn garage and the 8 purchasable garages (Vice City Real Estate app)",
+     "vor": [
+      "k2-05"
+     ],
+     "ablauf_de": "Moses schickt Lucia zum alten Trader’s Union in Port Gellhorn, einem bewachten Gelände. Dort holst du einen weißen Canis Crawler heraus, schleichend oder mit Waffengewalt. Dann schüttelst du mögliche Verfolger ab und lieferst den Wagen bei Watkins Auto Parts ab.",
+     "ablauf_en": "Moses sends Lucia to the old Trader’s Union in Port Gellhorn, a guarded yard. There you take a white Canis Crawler, either by sneaking in or by shooting your way through. Then you shake off anyone who follows and deliver the car to Watkins Auto Parts.",
+     "tipp_de": "Für einen unbeschädigten Crawler gibt es bis zu 500 Dollar extra, also fahr vorsichtig. Mit dem Slim Jim öffnest du die Tür, ohne den Alarm auszulösen.",
+     "tipp_en": "An undamaged Crawler earns you up to $500 extra, so drive carefully. The Slim Jim opens the door without setting off the alarm."
     },
     {
      "id": "k2-07",
@@ -254,7 +448,14 @@
      "name_de": "Gott sei Dunk",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k2-04"
+     ],
+     "ablauf_de": "Du triffst Dunk an seinem Trailer und wartest mit ihm hinter einem Müllcontainer auf Dr. Bill. Mit Bill im Auto fährst du zu den Docks, wo die Kolts das Feuer eröffnen. Du entkommst, holst Bill nach einem Fluchtversuch zurück und fährst zum Wild Hog Point. Dort überstehst du eine Schießerei, suchst Dunk im Gebäude und bringst ihn nach Hause.",
+     "ablauf_en": "You meet Dunk at his trailer and wait with him behind a dumpster for Dr. Bill. With Bill in the car you drive to the docks, where the Kolts open fire. You get away, bring Bill back after he makes a run for it and drive to Wild Hog Point. There you survive a shootout, find Dunk inside the building and take him home.",
+     "tipp_de": "Setz an den Docks sofort rückwärts aus dem Gelände zurück, der Weg nach vorn endet meist tödlich. Durchsuche nach der Schießerei am Treffpunkt alle am Boden, dort steckt viel Bargeld.",
+     "tipp_en": "At the docks, back out of the compound at once, since pushing forward is usually deadly. After the shootout at the meeting spot, search everyone on the ground, because there is a lot of cash to find."
     },
     {
      "id": "k2-08",
@@ -262,7 +463,14 @@
      "name_de": "Frühstück to go",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k2-07"
+     ],
+     "ablauf_de": "Du siehst im Starlet Motel nach Jason und fährst mit ihm zu Hank’s Waffles in Port Gellhorn. Mit ihm raubst du das Diner aus, danach einen Spirituosenladen, einen Secondhandladen in Hamlet und weitere kleine Läden, jeweils auf Zeit. Zum Schluss hängst du die Polizei ab, und es geht zurück ins Motel.",
+     "ablauf_en": "You check on Jason at the Starlet Motel and drive with him to Hank’s Waffles in Port Gellhorn. You rob the diner with him, then a liquor store, a thrift store in Hamlet and more small shops, each against the clock. At the end you lose the police and head back to the motel.",
+     "tipp_de": "Im Diner hast du rund eine Minute. Bedroh das Personal, damit es die Kassen leert, aber erschieß niemanden: Gibt es bei den Überfällen Tote, beginnt die Flucht am Ende mit drei statt zwei Fahndungssternen.",
+     "tipp_en": "You get about a minute in the diner. Threaten the staff so they empty the registers, but don’t shoot anyone: if people die during the robberies, the final getaway starts with three wanted stars instead of two."
     },
     {
      "id": "k2-09",
@@ -270,7 +478,14 @@
      "name_de": "Kaffeepause",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k2-08"
+     ],
+     "ablauf_de": "Du gehst als Jason mit Lucia über das Gelände des Starlet Motel zur Küche und triffst unterwegs Wyman. In der Küche holst du Lucia einen Kaffee aus dem Automaten. Danach planen die beiden, wie sie an Geld kommen, und du wählst einen von Lucias vier Vorschlägen aus.",
+     "ablauf_en": "As Jason, you walk with Lucia across the grounds of the Starlet Motel to the kitchen and meet Wyman on the way. In the kitchen you get Lucia a coffee from the machine. The two then plan how to raise money, and you pick one of Lucia’s four suggestions.",
+     "tipp_de": "Die Wahl legt nur fest, womit du anfängst, alle vier Vorschläge stehen danach auf der Karte. Heb dir die Bowlingbahn besser für später auf, denn sie ist stark bewacht.",
+     "tipp_en": "Your choice only decides where you start, as all four suggestions are on the map afterwards. Better save the bowling alley for later, because it is heavily guarded."
     },
     {
      "id": "k2-10",
@@ -278,23 +493,44 @@
      "name_de": "Afternoon Delight",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k2-09"
+     ],
+     "ablauf_de": "Vicki will mit Jason und Lucia ihren Boss im Delights in Port Gellhorn ausrauben. Lucia geht vorn hinein, Jason klettert hinten über den Zaun. Backstage entscheidest du, ob Jason bei der Show einspringt oder ablehnt, danach läuft der Überfall anders ab. Du räumst den Safe im Büro aus, fliehst vor den Bikern und übergibst Vicki die Beute.",
+     "ablauf_en": "Vicki wants Jason and Lucia to help rob her boss at Delights in Port Gellhorn. Lucia walks in the front while Jason climbs the fence at the back. Backstage you decide whether Jason fills in for the show or declines, which changes how the robbery plays out. You empty the safe in the office, escape the bikers and hand Vicki the loot.",
+     "tipp_de": "Der Safe-Code ist 2008. Fang vorher im Club keinen Streit an, sonst scheitert die Mission. Tanzen oder nicht ändert nichts am Anteil: Vicki schickt am nächsten Spieltag 10.000 Dollar über BuckMe.",
+     "tipp_en": "The safe code is 2008. Don’t start a fight at the club beforehand or the mission fails. Dancing or not doesn’t change your cut: Vicki sends $10,000 through BuckMe the next in-game day."
     },
     {
      "id": "k2-11",
      "name": "Thrillbillies",
      "name_de": "Thrillbillys",
-     "optional": false,
+     "optional": true,
      "frei_de": "Mud Club, kurz danach Marker für den Dominator Buggy",
-     "frei_en": "Mud Club, shortly afterwards a marker for the Dominator Buggy"
+     "frei_en": "Mud Club, shortly afterwards a marker for the Dominator Buggy",
+     "vor": [
+      "k2-09"
+     ],
+     "ablauf_de": "Du fährst zum Thrillbilly Mud Club in Kelly County und kaufst am Merch-Stand Kleidung für Jason und Lucia. Über Wyman lernst du Billy und seine Crew kennen. Du leihst dir ein Dirtbike, meldest dich beim Rennleiter und fährst ein Rennen gegen 13 andere, bei dem du mindestens ein Mitglied der Crew schlagen musst.",
+     "ablauf_en": "You drive to the Thrillbilly Mud Club in Kelly County and buy clothes for Jason and Lucia at the merch stand. Through Wyman you get to know Billy and his crew. You rent a dirt bike, sign up with the race organizer and race against 13 others, where you have to beat at least one member of the crew.",
+     "tipp_de": "Nimm die Sanchez, sie kostet etwas mehr Miete als die Manchez, ist aber schneller. Halte Abstand zum Pulk, dort gibt es leicht Massenstürze. Siegen musst du nicht, Platz 1 bringt aber 2.500 Dollar.",
+     "tipp_en": "Take the Sanchez, it costs a little more to rent than the Manchez but is faster. Keep clear of the pack, where pileups happen easily. You don’t have to win, but first place pays $2,500."
     },
     {
      "id": "k2-12",
      "name": "Twist Wrist, Smash, Grab",
      "name_de": "Losbrettern, plattmachen, ausnehmen",
-     "optional": false,
+     "optional": true,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k2-11"
+     ],
+     "ablauf_de": "Du triffst Billy in Port Gellhorn, steigst auf eine Highwayman Sanchez und folgst ihm zum Hinterhalt. Mit seiner Crew verfolgst du einen Geldtransporter, bis er von der Straße abkommt. Du sprengst mit einer Haftbombe die Hecktüren auf, nimmst die Tasche und fliehst mit Billy durchs Gelände vor der Polizei.",
+     "ablauf_en": "You meet Billy in Port Gellhorn, get on a Highwayman Sanchez and follow him to the ambush spot. With his crew you chase an armored van until it leaves the road. You blow open the rear doors with a sticky bomb, take the bag and escape the police off-road with Billy.",
+     "tipp_de": "Geh vor dem Zünden auf Abstand und warte, bis niemand aus der Crew am Heck steht: Trifft die Explosion einen von ihnen, kann die Mission scheitern. Stell die Sanchez hinterher in deine Garage, dann bleibt sie dir.",
+     "tipp_en": "Back off before you detonate and wait until nobody from the crew is near the rear doors: if the blast hits one of them, the mission can fail. Park the Sanchez in your garage afterwards to keep it."
     },
     {
      "id": "k2-13",
@@ -302,7 +538,14 @@
      "name_de": "Check-out",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k2-10"
+     ],
+     "ablauf_de": "Beim Packen im Starlet Motel greifen Bewaffnete an. Du kämpfst dich als Jason über den Parkplatz zur Kantine und verteidigst sie dann als Lucia. Danach schnappst du dir eine Sanchez, fährst dem Fluchtwagen hinterher, springst während der Fahrt hinüber und wehrst die Verfolger ab, bis die beiden entkommen sind.",
+     "ablauf_en": "Armed men attack while you are packing at the Starlet Motel. As Jason, you fight your way across the parking lot to the cafeteria, then defend it as Lucia. After that you grab a Sanchez, ride after the getaway car, jump across to it while moving and hold off the pursuers until the two get away.",
+     "tipp_de": "Die Badezimmertür startet die Mission, danach ist das Motel als Unterkunft weg. Speichere vorher von Hand und hol dir dort noch die drei Sammelkarten und zwei Magazine. Die Schrotflinte liegt auf dem Bett.",
+     "tipp_en": "The bathroom door starts the mission, and after that the motel is gone as your home. Make a manual save first and grab the three collectible cards and two magazines there. The shotgun is on the bed."
     }
    ]
   },
@@ -314,8 +557,8 @@
    "spoiler": false,
    "rahmen_de": "Rückkehr nach Vice City.",
    "rahmen_en": "Return to Vice City.",
-   "notiz_de": "Die Kapiteltabelle nennt 26 bis 31 Missionen. Andere Guides führen zusätzlich kurze Aufgaben wie „Send Money to Lorena“ und „Encrypted Hard Drive“.",
-   "notiz_en": "The chapter table lists 26 to 31 missions. Other guides also list short tasks such as “Send Money to Lorena” and “Encrypted Hard Drive”.",
+   "notiz_de": "26 Pflichtmissionen und zwei optionale aus Tyrones Reihe: „Katzenstreulabore“ und „Spin on This“. Die Liste folgt der Übersicht „Story Recap“ im Spiel. Gespielt wird nicht streng in dieser Reihenfolge, mehrere Auftraggeber laufen nebeneinander. Andere Guides führen zusätzlich kurze Aufgaben wie „Send Money to Lorena“ und „Encrypted Hard Drive“.",
+   "notiz_en": "26 mandatory missions and two optional ones from Tyrone’s line: “Kitty Litter Labs” and “Spin on This”. The list follows the “Story Recap” overview in the game. You do not play strictly in this order, as several contacts run side by side. Other guides also list short tasks such as “Send Money to Lorena” and “Encrypted Hard Drive”.",
    "missionen": [
     {
      "id": "k3-01",
@@ -323,7 +566,12 @@
      "name_de": "Welcome to Vice City",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [],
+     "ablauf_de": "Mit Jason und Lucia fährst du zum Stripclub Jack of Hearts in Crosstown. Dre’Quan nimmt die beiden am Hintereingang in Empfang, führt sie durch den Laden und stellt ihnen oben seinen Chef Boobie Ike vor. Danach steuerst du das Apartment in Bayside an, stellst den Wagen auf dem überdachten Parkplatz ab und gehst hinauf in die neue Wohnung.",
+     "ablauf_en": "You drive Jason and Lucia to the Jack of Hearts strip club in Crosstown. Dre’Quan lets the two in through the back, shows them around and introduces them to his boss Boobie Ike upstairs. After that you head for the apartment in Bayside, leave the car in the covered parking area and walk up to the new place.",
+     "tipp_de": "Vorn wirst du abgewiesen, der Weg hinein führt über die Rückseite. Ob du Dre’Quans Spielgeld nimmst oder nicht, ist egal: Damit dauert nur die Szene im Club etwas länger.",
+     "tipp_en": "The front door is a dead end, so walk around to the back. Whether you take Dre’Quan’s play money makes no real difference, it only extends the scene in the club."
     },
     {
      "id": "k3-02",
@@ -331,7 +579,14 @@
      "name_de": "Dealerempfehlung",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-01"
+     ],
+     "ablauf_de": "Als Jason triffst du Dre’Quan im Tonstudio des Jack of Hearts und bekommst von Boobie Ike einen Drogendeal aufgetragen. In La Perle suchst du dir bei Tyrone Russo eine von zwei Sorten aus. Mit der Ware geht es zurück nach Crosstown zur Übergabe, danach fährst du Dre’Quan weg.",
+     "ablauf_en": "As Jason, you meet Dre’Quan in the recording studio at the Jack of Hearts, and Boobie Ike puts you on a drug deal. In La Perle you pick one of two products at Tyrone Russo’s place. Then you take it back to Crosstown for the handover and drive Dre’Quan away afterwards.",
+     "tipp_de": "Mit „Pur“ geht der Verkauf ruhig über die Bühne. Beim Babypuder merken die Käufer den Schwindel: Dann gibst du es zum halben Preis her oder kämpfst und musst dir das Geld selbst aus dem Auto holen.",
+     "tipp_en": "Pick the pure product and the sale stays calm. With the cut one, the buyers notice: you either let it go at half price or fight, and then you have to grab the money from the car yourself."
     },
     {
      "id": "k3-03",
@@ -339,7 +594,14 @@
      "name_de": "Triff die Heders",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-02"
+     ],
+     "ablauf_de": "Jason und Lucia essen mit Brian und Lori in einer Dachbar in Ocean Beach. Als Lucia holst du danach einen weißen Van samt Verkleidung und fährst damit in den Hafen. Dort brichst du einen gelben SCOOP-Container auf und jagst auf dem Motorrad dem Truck hinterher, der das gesuchte Auto wegbringt. Du stiehlst den Pegassi Tempesta von der Ladefläche, hängst die Polizei ab und lieferst ihn ab.",
+     "ablauf_en": "Jason and Lucia have dinner with Brian and Lori at a rooftop bar in Ocean Beach. As Lucia, you then collect a white van with a disguise and take it into the docks. There you cut open a yellow SCOOP container and go after the truck carrying off the car you came for on a motorcycle. You steal the Pegassi Tempesta off the back, shake the police and deliver it.",
+     "tipp_de": "Bestell als Jason „Surf and Turf“, das bringt Pluspunkte bei Lucia. Im Hafen steht der gesuchte Container ganz oben auf dem Stapel, und mit dem Trennschleifer geht es schneller, wenn du im markierten Bereich bleibst.",
+     "tipp_en": "Order the surf and turf as Jason to earn some goodwill with Lucia. At the docks, the container you want sits at the very top of the stack, and the Cut-Off Tool works faster if you stay inside the marked zone."
     },
     {
      "id": "k3-04",
@@ -347,7 +609,14 @@
      "name_de": "Dubiose Herkunft",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-02"
+     ],
+     "ablauf_de": "Mit Jason und Lucia bringst du die Statue zu Evelyn Andrews Antiques in Capri, wo der Händler Benedict Halifax seine Hilfe anbietet. Die Mission läuft in Etappen mit Wartezeit dazwischen: Beim nächsten Mal durchsuchst du den Laden nach Hinweisen und fragst im Motel nebenan nach. Zum Schluss führt eine Verfolgungsjagd durch Capri, auf dem Wasser, zu Fuß und per Rad.",
+     "ablauf_en": "You take the statue to Evelyn Andrews Antiques in Capri with Jason and Lucia, where the dealer Benedict Halifax offers to help. The mission comes in stages with waiting time in between: next time around you search the store for clues and ask around at the motel next door. It ends with a chase through Capri on water, on foot and by bicycle.",
+     "tipp_de": "Überlass Halifax beim ersten Angebot die Statue, denn als Pfand gibt es eine Luxusuhr. Bring alle Etappen vor dem Ende des Kapitels hinter dich, danach sind sie weg.",
+     "tipp_en": "Hand Halifax the statue at his first offer, because he leaves a luxury watch as a deposit. Finish every stage before the chapter ends, after that they are gone."
     },
     {
      "id": "k3-05",
@@ -355,7 +624,14 @@
      "name_de": "Mami weiß es am besten",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-02"
+     ],
+     "ablauf_de": "Als Lucia triffst du deine Mutter Mia im Los Bollos in Peacock Bay und fährst mit ihr zu einem Haus in Hamlet, das sie verkaufen will. Du siehst dich darin um, räumst den Müll im Vorgarten in den Container und ziehst eine Matratze aus dem Pool. Nach Ärger mit der Gang M7 verwüstest du mit dem Bagger deren Grundstück und bringst Mia in ihr Büro.",
+     "ablauf_en": "As Lucia, you meet your mother Mia at Los Bollos in Peacock Bay and drive with her to a house in Hamlet she wants to sell. You look around inside, throw the junk from the front lawn into the dumpster and drag a mattress out of the pool. After trouble with the M7 gang, you wreck their property with an excavator and take Mia to her office.",
+     "tipp_de": "Sobald die Matratze draußen ist, greift ein Alligator Mia an. Ziel sofort auf die rot markierten Stellen: Bist du zu langsam, ist die Mission gescheitert.",
+     "tipp_en": "Once the mattress is out, an alligator goes for Mia. Aim for the spots marked in red right away: if you are too slow, the mission fails."
     },
     {
      "id": "k3-06",
@@ -363,7 +639,14 @@
      "name_de": "South Leonida Real Estate",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-05"
+     ],
+     "ablauf_de": "Lucia findet am Büro ihrer Mutter nur einen Zettel und fährt zum Haus in Hamlet, wo M7 Mia gerade verschleppt. Du folgst dem Wagen bis zu einem Gebäude und suchst dort nach ihr. Danach chauffierst du den Boss der Gang von Immobilie zu Immobilie. Beim letzten Haus fallen Schüsse: Du räumst Garten und Vorderseite und gehst zu Mia zurück.",
+     "ablauf_en": "Lucia finds nothing but a note at her mother’s office and drives to the house in Hamlet, where M7 is just taking Mia away. You follow the car to a building and look for her there. Then you chauffeur the gang’s boss from one property to the next. Shots are fired at the last house: you clear the backyard and the front, then get back to Mia.",
+     "tipp_de": "Fahr dem Wagen nicht zu dicht auf: Füllt sich der Pfeil über ihm gelb, lass dich zurückfallen. In den Kampf am letzten Haus gehst du nur mit einer Pistole, nimm also die Waffe eines besiegten Gegners an dich.",
+     "tipp_en": "Don’t crowd the car you are tailing: if the arrow above it starts to fill with yellow, drop back. You go into the fight at the last house with just a pistol, so pick up a weapon from an enemy you have beaten."
     },
     {
      "id": "k3-07",
@@ -371,7 +654,14 @@
      "name_de": "Tyrone",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-02"
+     ],
+     "ablauf_de": "Als Jason gehst du in La Perle zur Wohnung des Dealers, klopfst an und wirst hereingelassen. Im Gespräch geht es um die neue Droge Kitty Litter und einen Mann namens Charles, der mehr darüber wissen könnte. Es bleibt bei dieser Unterhaltung, am Ende kommt Charles’ Adresse aufs Handy.",
+     "ablauf_en": "As Jason, you go to the dealer’s apartment in La Perle, knock and get let in. The talk is about a new drug called Kitty Litter and a man named Charles who might know more. The conversation is all there is, and it ends with Charles’s address arriving on your phone.",
+     "tipp_de": "Nur Jason kann hier anklopfen. Nach dem Gespräch läuft ohne Pause der nächste Auftrag an.",
+     "tipp_en": "Only Jason can start this one. The next job kicks in straight after the conversation."
     },
     {
      "id": "k3-08",
@@ -379,22 +669,43 @@
      "name_de": "Hier, Katzi, Katzi!",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-07"
+     ],
+     "ablauf_de": "Jason sucht Charles zuerst in dessen Apartment in Rockridge. Der Hinweis von dort führt dich zu einem Camp am Nordwestrand von La Perle. Du brichst die Tür im Erdgeschoss auf und rennst Charles über mehrere Stockwerke nach oben hinterher, während sich dir Bewohner in den Weg stellen. Am Ende hältst du eine Tüte Kitty Litter in der Hand.",
+     "ablauf_en": "Jason first looks for Charles at his apartment in Rockridge. The clue from there leads you to a camp on the northwestern edge of La Perle. You break open the ground-floor door and run after Charles up several floors while people living there get in your way. By the end you have a bag of Kitty Litter in your hands.",
+     "tipp_de": "Die 20 Dollar für den Mann an der Tür kannst du sparen: Die Quittung im Schlafzimmer bringt dich genauso weiter. Stellt sich dir im Camp jemand in den Weg, reichen die Fäuste, eine Schusswaffe brauchst du nicht.",
+     "tipp_en": "You can save the $20 for the man at the door: the receipt in the bedroom gets you just as far. If someone blocks your way in the camp, your fists will do, there is no need for a gun."
     },
     {
      "id": "k3-09",
      "name": "Kitty Litter Labs",
      "name_de": "Katzenstreulabore",
-     "optional": false,
+     "optional": true,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-08"
+     ],
+     "ablauf_de": "Für Tyrone spürst du die versteckten Drogenküchen in und um Vice City auf, die erste als Jason, die übrigen auch als Lucia. Sie stecken in Trailern, Wohnungen und Garagen. Du wirst mit den Leuten dort fertig, setzt die Anlage mit Benzin, Gasflaschen oder Schüssen in Brand und verschwindest. Hast du genug davon zerstört, meldet sich Tyrone mit einem neuen Auftrag.",
+     "ablauf_en": "You track down the hidden drug kitchens in and around Vice City for Tyrone, the first one as Jason, the others as Lucia too if you like. They are tucked away in trailers, apartments and garages. You deal with the people there, set the equipment on fire with gasoline, propane tanks or gunshots and get out. Once you have destroyed enough of them, Tyrone gets in touch with a new job.",
+     "tipp_de": "Farbiger Rauch und ein Wäschereiwagen in der Nähe verraten ein Labor. In Balsero öffnet der Code 1999 das Tor mit dem Tastenfeld. Sieh dich drinnen nach Bargeld um, bevor du alles in Brand setzt.",
+     "tipp_en": "Colored smoke and a laundry van nearby give a lab away. In Balsero, the code 1999 opens the shutter with the keypad. Look around for cash inside before you set everything on fire."
     },
     {
      "id": "k3-10",
      "name": "Spin on This",
-     "optional": false,
+     "optional": true,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-09"
+     ],
+     "ablauf_de": "Jason trifft Tyrone und Dook an einem Diner bei Grayson und fährt mit ihnen zu einem Motel. Während Tyrone den Mann am Empfang ablenkt, suchst du unten den Zugang zum Labor und besorgst dann den Schlüssel dafür. Drinnen kämpfst du dich vor, bringst an zwei großen Tanks Sprengsätze an und nimmst durch ein Rohr die Verfolgung des Drahtziehers auf.",
+     "ablauf_en": "Jason meets Tyrone and Dook at a diner near Grayson and rides with them to a motel. While Tyrone keeps the clerk busy, you look for the way into the lab downstairs and then get the key for it. Inside you fight your way through, place explosives on two large vats and go after the man behind the operation through a pipe.",
+     "tipp_de": "Leg Schutzweste und Langwaffe schon an, bevor du dich dem Diner näherst, denn dort steigst du sofort mit ins Auto. Schalt am Motel die Wache unten bei der grünen Tür leise aus, sonst beginnt das Gefecht schon draußen.",
+     "tipp_en": "Put on body armor and pick your long gun before you get near the diner, because you climb into the car as soon as you arrive. At the motel, take out the guard down by the green door quietly or the shooting starts outside."
     },
     {
      "id": "k3-11",
@@ -402,7 +713,14 @@
      "name_de": "Fahrdienst",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-03"
+     ],
+     "ablauf_de": "Raul verlangt einen weiteren Test von Lucia: Aus der Werkstatt einer Gang in Salton sollst du einen Benefactor Schafter V12 stehlen. Du kommst über Mauer oder Dach auf das Gelände, umgehst oder überwältigst die Leute dort und fährst mit dem Wagen davon. Bei Randy Kozlov in Leonida Auto World in Balsero gibst du ihn ab.",
+     "ablauf_en": "Raul wants another test from Lucia: you are to steal a Benefactor Schafter V12 from a gang’s chop shop in Salton. You get onto the grounds over the wall or the roof, avoid or overpower the people there and drive off in the car. You hand it over to Randy Kozlov at Leonida Auto World in Balsero.",
+     "tipp_de": "Im Kofferraum eines Autos nördlich der Werkstatt liegen eine schallgedämpfte Klose K17 und Blendgranaten bereit. Vom Dach aus siehst du, wo die Wachen stehen, und den Hund lässt du besser in Ruhe.",
+     "tipp_en": "A silenced Klose K17 and flash grenades are waiting in the trunk of a car north of the chop shop. The roof gives you a view of where the guards are, and it is better to leave the dog alone."
     },
     {
      "id": "k3-12",
@@ -410,7 +728,14 @@
      "name_de": "Headliner",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-03"
+     ],
+     "ablauf_de": "Du besuchst mit Jason und Lucia Dre’Quans Künstlerinnen Real Dimez hinter der Bühne des Jack of Hearts. Nach einem Streit rast Roxy davon. Du nimmst in Bae-Luxe’ Wagen die Verfolgung auf und hältst zwischendurch bei Peewees. Auf einer Hausparty in Salton suchst du Roxy als Lucia, als Jason drehst du draußen den Strom ab.",
+     "ablauf_en": "You visit Dre’Quan’s artists, the Real Dimez, backstage at the Jack of Hearts with Jason and Lucia. After an argument Roxy speeds off, and you go after her in Bae-Luxe’s car, with a stop at Peewees on the way. At a house party in Salton you look for Roxy as Lucia, and as Jason you cut the power from outside.",
+     "tipp_de": "Einholen lässt sich Roxy nicht, ein Zug beendet die Fahrt auf jeden Fall. Auf der Party weicht Jacki nicht von der Tür, bis du in der Küche ihren Hund nach draußen lässt.",
+     "tipp_en": "You can’t catch up with Roxy, a train always ends the drive. At the party, Jacki won’t budge from the door until you let her dog out through the kitchen."
     },
     {
      "id": "k3-13",
@@ -418,7 +743,14 @@
      "name_de": "Boobie Time",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-02"
+     ],
+     "ablauf_de": "Als Jason fährst du Boobie Ike in seinem Albany Emperor durch die Stadt, während er in Crosstown und Rockridge Geld einsammelt. In Salton zeigt ihm Big Mike seinen neuen Club, dabei wird die Tasche mit den Einnahmen gestohlen. Du jagst die Diebe auf einem Seashark, bringst das Geld zurück und lernst in Little Cuba Yasmani kennen.",
+     "ablauf_en": "As Jason, you drive Boobie Ike around town in his Albany Emperor while he collects money in Crosstown and Rockridge. In Salton, Big Mike shows him his new club, and meanwhile the bag with the takings is stolen. You chase the thieves on a Seashark, bring the money back and meet Yasmani in Little Cuba.",
+     "tipp_de": "Triffst du die Diebe in voller Fahrt nicht, bleib einfach dran: In einer Sackgasse drehen sie um und sind dann ein leichteres Ziel. Die Tasche treibt danach im Wasser, im Fokus-Modus findest du sie schneller.",
+     "tipp_en": "If you can’t hit the thieves at full speed, just stay on them: at a dead end they turn around and make an easier target. The bag then floats in the water, and Focus Mode helps you spot it."
     },
     {
      "id": "k3-14",
@@ -426,7 +758,14 @@
      "name_de": "Erste Eindrücke",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-11"
+     ],
+     "ablauf_de": "Jason und Lucia holen den Schafter V12 aus einer Garage auf Waxman Island und fahren zum Treffen mit Raul nach Ocean Beach. Kaum sitzt er im Auto, ist die Polizei da. Als Jason schießt du auf die Verfolger, als Lucia fährst du über die Brücke zu den Rialto Islands. In einem Parkhaus verbrennst du den Wagen und bringst Raul im Van nach Bayside.",
+     "ablauf_en": "Jason and Lucia collect the Schafter V12 from a garage on Waxman Island and drive to Ocean Beach to meet Raul. The moment he is in the car, the police show up. As Jason you shoot at the pursuers, as Lucia you drive across the bridge to the Rialto Islands. In a parking garage you burn the car, then take Raul to Bayside in a van.",
+     "tipp_de": "Das Garagentor öffnet der Code 2404, und für das Feuer am Ende liegen Molotowcocktails im Kofferraum. Schieß auf Reifen und Motoren der Streifenwagen, das hält sie auf, ohne jemanden zu töten.",
+     "tipp_en": "The garage opens with the code 2404, and there are Molotov cocktails in the trunk for the fire at the end. Shoot at the tires and engines of the police cars, which stops them without killing anyone."
     },
     {
      "id": "k3-15",
@@ -434,7 +773,15 @@
      "name_de": "Falsche Adresse",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-13",
+      "k3-14"
+     ],
+     "ablauf_de": "Zurück am Apartment in Bayside überraschen Jason und Lucia zwei Einbrecher, die sofort wegrennen. Du verfolgst nacheinander mit beiden je einen Dieb zu Fuß, einen davon quer über die Baustelle nebenan, und durchsuchst die Taschen. Danach fahren die zwei zu Big House Storage in Crosstown und schließen ihre Wertsachen dort ein.",
+     "ablauf_en": "Back at the apartment in Bayside, Jason and Lucia surprise two burglars who run off at once. You chase one thief with each of them in turn, one of them across the construction site next door, and search the bags. After that the pair drive to Big House Storage in Crosstown and lock their valuables away there.",
+     "tipp_de": "Schießen musst du nicht, Dranbleiben genügt. Willst du es abkürzen, ziel im Fokus-Modus auf die Beine. Tödliche Treffer verschlechtern dein Verbrecherprofil.",
+     "tipp_en": "You don’t have to shoot, staying on their heels is enough. If you want to cut it short, use Focus Mode and aim for the legs. Killing them hurts your criminal profile."
     },
     {
      "id": "k3-16",
@@ -442,7 +789,14 @@
      "name_de": "Quer durch die Stadt",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-14"
+     ],
+     "ablauf_de": "Raul will eine Lieferung der Guardia Brothers. Als Jason folgst du deren Booten mit dem Motorrad am Vice River entlang, als Lucia holst du die Metro ein und zwingst einen ihrer Männer zu einem Anruf. Dann kapert Jason das Boot mit der Ladung, Lucia kämpft im Zug und zieht die Notbremse. Zu zweit auf dem Wasser wehrst du Gang und Küstenwache ab.",
+     "ablauf_en": "Raul wants a shipment that belongs to the Guardia Brothers. As Jason, you follow their boats along the Vice River on a motorcycle, as Lucia you catch up with the metro and force one of their men to make a call. Then Jason hijacks the boat with the cargo while Lucia fights on the train and hits the emergency stop. Together on the water, you hold off the gang and the Coast Guard.",
+     "tipp_de": "Klapp für das Gefecht auf dem Boot zuerst die hinteren Sitze auf, darunter liegen Sturmgewehre und Körperschutz. Ziel auf die Fahrer statt auf die Boote, beim Hubschrauber durch die Frontscheibe auf den Piloten.",
+     "tipp_en": "Before the fight on the boat, check the rear seats for assault rifles and body armor. Aim at the drivers instead of their boats, and at the helicopter pilot through the front windshield."
     },
     {
      "id": "k3-17",
@@ -450,7 +804,14 @@
      "name_de": "Kreditwürdigkeit",
      "optional": false,
      "frei_de": "Bank Jobs, Payday-Loan-Jobs und der Dye Pack Jammer (schützt die Beute vor der Farbpatrone)",
-     "frei_en": "Bank Jobs, Payday Loan Jobs and the Dye Pack Jammer (keeps the dye pack from ruining the loot)"
+     "frei_en": "Bank Jobs, Payday Loan Jobs and the Dye Pack Jammer (keeps the dye pack from ruining the loot)",
+     "vor": [
+      "k3-16"
+     ],
+     "ablauf_de": "In Rauls Lagerhaus in Stockyard lernst du seine Crew kennen, suchst dir bei Andrea Masken aus und bekommst von Karim den Dye Pack Jammer. Danach überfällst du mit Jason und Lucia drei Fleeca-Filialen: eine in Washington Beach, zwei in Ocean Beach. Nach der letzten musst du die Polizei loswerden und ins Apartment zurück.",
+     "ablauf_en": "At Raul’s warehouse in Stockyard you meet his crew, choose masks from Andrea and get the Dye Pack Jammer from Karim. Then you rob three Fleeca branches with Jason and Lucia: one in Washington Beach and two in Ocean Beach. After the last one you have to lose the police and return to the apartment.",
+     "tipp_de": "Nimm bei Karim Haftbomben mit, denn die innere Tür in der zweiten Bank musst du aufsprengen. In der dritten geht der Alarm zu früh los: Leer die Kassen, verschwinde und teil Jason und Lucia auf der Flucht auf.",
+     "tipp_en": "Take Sticky Bombs from Karim, because you have to blow open the inner door at the second bank. At the third, the alarm goes off early: empty the drawers, get out and split Jason and Lucia up during the escape."
     },
     {
      "id": "k3-18",
@@ -458,7 +819,14 @@
      "name_de": "Stiehl den Zorrusso für Randy",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-03"
+     ],
+     "ablauf_de": "Randy schickt Jason und Lucia zu einer Garage in Ocean Beach und spielt ihnen den Key Cloner aufs Handy. Du suchst ganz unten auf der Ostseite den Sportwagen, kopierst an der Fahrertür den Schlüssel und fährst los. Ohne Trödeln bringst du ihn zu Leonida Auto World in Balsero und siehst dir dort Randys Liste mit weiteren Autos an.",
+     "ablauf_en": "Randy sends Jason and Lucia to a garage in Ocean Beach and puts the Key Cloner on their phones. You find the sports car at the very bottom on the east side, copy the key at the driver’s door and drive off. Without dawdling, you take it to Leonida Auto World in Balsero, where Randy shows you his list of other cars.",
+     "tipp_de": "Bleib in Bewegung: Wer zu langsam fährt, verrät der Polizei über den Peilsender seine Position. Fahr aber ohne Rempler, denn für einen unbeschädigten Wagen gibt es 10.000 Dollar extra.",
+     "tipp_en": "Keep moving: if you drive too slowly, the tracker gives your position to the police. Avoid bumps along the way though, because an undamaged car earns you an extra $10,000."
     },
     {
      "id": "k3-19",
@@ -466,7 +834,14 @@
      "name_de": "Sinfrontera National Bank",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-17"
+     ],
+     "ablauf_de": "Jason und Lucia sehen sich für Raul eine Bank in Tequesta von innen an. Du folgst deinem Partner an einen Tisch in der Lobby, tust unauffällig und untersuchst im Fokus-Modus die Sicherheitsvorkehrungen. Hast du alle gefunden, gehst du nach oben und setzt dich zu Raul und Andrea.",
+     "ablauf_en": "Jason and Lucia take a look inside a bank in Tequesta for Raul. You follow your partner to a table in the lobby, act natural and examine the security measures in Focus Mode. Once you have found them all, you go upstairs and sit down with Raul and Andrea.",
+     "tipp_de": "Achte auf die Kameras über den Schaltern, die Wachen an den Aufzügen, das Bedienfeld dazwischen und den Mann im pinken Anzug. Alles geht vom Tisch aus, komm den Aufzügen nicht zu nah.",
+     "tipp_en": "Look for the cameras above the counter, the guards at the elevators, the panel between them and the man in the pink suit. You can do it all from the table, so don’t get too close to the elevators."
     },
     {
      "id": "k3-20",
@@ -474,7 +849,14 @@
      "name_de": "Sicherheitsexpertin",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-19"
+     ],
+     "ablauf_de": "Jason und Lucia sollen Nicole Park aus ihrem bewachten Haus in Waning Sands holen. Du parkst ein Stück entfernt, schleichst zur Rückseite und wartest, bis der Weg durch die Hintertür frei ist. Du findest Nicole in einem hinteren Zimmer, trägst sie an den Wachen vorbei zum Auto und fährst sie zu Raul nach Stockyard.",
+     "ablauf_en": "Jason and Lucia are to get Nicole Park out of her guarded house in Waning Sands. You park a little way off, sneak around to the rear and wait until the back door is clear. You find Nicole in a room at the back, carry her past the guards to the car and drive her to Raul in Stockyard.",
+     "tipp_de": "Bleib dicht bei deinem Partner, dann kommst du leichter ungesehen hinein und hinaus. Hol dir die Luxusuhr aus dem Schlafzimmer gegenüber, bevor du die Tür zu Nicoles Zimmer öffnest.",
+     "tipp_en": "Stay close to your partner, which makes it easier to get in and out unseen. Grab the luxury watch from the bedroom across the hall before you open the door to Nicole’s room."
     },
     {
      "id": "k3-21",
@@ -482,7 +864,15 @@
      "name_de": "Ride or Die",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-12",
+      "k3-17"
+     ],
+     "ablauf_de": "Jason hilft Dre’Quan, dem Rapper DWNPLY das Auto zu stehlen. Im Eris-Laden besorgst du ein Paar von dessen Sneakern und kommst damit in die VIP-Lounge. Während DWNPLY sie signiert, nimmst du seine Schlüssel. Im Parkhaus suchst du den Benefactor Schutzen, hängst die Verfolger ab und fährst zum Stockyard Speedshop.",
+     "ablauf_en": "Jason helps Dre’Quan steal the rapper DWNPLY’s car. At the Eris store you get hold of a pair of his sneakers, which gets you into the VIP lounge. While DWNPLY signs them, you take his keys. In the parking garage you find the Benefactor Schutzen, shake off the pursuers and drive to the Stockyard Speedshop.",
+     "tipp_de": "Gratis stehen die Sneaker im Personalraum bei den Umkleiden, geh hinein, wenn kein Mitarbeiter hinsieht. Auf die Frage nach dem Namen fürs Autogramm kommst du mit „Für meinen Neffen“ am schnellsten an die Schlüssel.",
+     "tipp_en": "There is a free pair in the staff room by the changing rooms, so slip in while no employee is around. When asked who the autograph is for, “For My Nephew” gives you the quickest shot at the keys."
     },
     {
      "id": "k3-22",
@@ -490,7 +880,14 @@
      "name_de": "Firmeneigentum",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-20"
+     ],
+     "ablauf_de": "Mit Jason und Lucia begleitest du Brian vom Skeeter’s in Hamlet zu einem Flugplatz, wo Pilot Pete Waffen für Raul anliefert. Beim Verladen der Kisten schlägt die IAA zu. Jason schießt sich mit Pete bis zu einem Flugzeug durch und hebt ab, Lucia verteidigt die Ladung auf Brians Truck. Zuletzt setzt du als Jason die beschädigte Maschine auf ein Feld.",
+     "ablauf_en": "With Jason and Lucia, you go with Brian from Skeeter’s in Hamlet to an airfield, where Pilot Pete is bringing in weapons for Raul. While you load the crates, the IAA strikes. Jason shoots his way to a plane with Pete and takes off, Lucia defends the cargo on Brian’s truck. Finally, as Jason, you put the damaged plane down in a field.",
+     "tipp_de": "Rammt ein Verfolger den Truck, kann eine Kiste herunterfallen. Nimm mit dem LMG immer den nächsten Wagen ins Visier und lade in den Pausen nach. Bringst du alle Kisten durch, gibt es einen Bonus für professionelles Vorgehen.",
+     "tipp_en": "If a pursuer rams the truck, a crate can fall off. Always target the closest vehicle with the LMG and reload during the gaps. Get every crate through and you earn a bonus for acting professionally."
     },
     {
      "id": "k3-23",
@@ -498,7 +895,14 @@
      "name_de": "Das fehlende Puzzleteil",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-22"
+     ],
+     "ablauf_de": "Lucia trifft Andrea im Sloppy Molly’s in Watson Bay und schleicht sich mit ihr auf eine Party des Kartells ein. In einem Hinterzimmer posieren die beiden für einen Mann namens Monty vor der Kamera, danach überwältigst du ihn und kämpfst dich mit ihm als Geisel zum Auto. In Vice City übernimmst du Jason und hilfst Raul beim Verhör am Pool.",
+     "ablauf_en": "Lucia meets Andrea at Sloppy Molly’s in Watson Bay and slips into a cartel party with her. In a back room the two pose on camera for a man called Monty, then you overpower him and fight your way to the car with him as a hostage. In Vice City you take over as Jason and help Raul question him by the pool.",
+     "tipp_de": "Geh nach dem Kampf gegen Monty noch einmal ins Fotozimmer zurück, dort liegt eine Pistole auf dem Boden. Lass ihn beim Verhör nicht ins Wasser, solange Raul noch fragt, dann gibt es den Bonus für professionelles Vorgehen.",
+     "tipp_en": "After the fight with Monty, go back into the photo room, where a pistol is lying on the floor. Keep him out of the water while Raul is still asking questions to earn the bonus for acting professionally."
     },
     {
      "id": "k3-24",
@@ -506,7 +910,14 @@
      "name_de": "Safeword",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-22"
+     ],
+     "ablauf_de": "Für Nicole holst du einen Tresor zum Üben aus einer Villa in den Peacock Estates. Als Jason landest du dort mitten in Dreharbeiten am Pool und spielst mit, bis du ins Haus kommst. Im Büro findest du die Fernbedienung für das Versteck und hängst den Tresor an die Winde. Als Lucia reißt du ihn mit dem Truck heraus und schleppst ihn zu Raul.",
+     "ablauf_en": "For Nicole, you get a safe to practice on from a mansion in the Peacock Estates. As Jason, you end up in the middle of a film shoot by the pool and play along until you can get into the house. In the office you find the remote for the hiding place and hook the safe to the winch. As Lucia, you rip it out with the truck and drag it to Raul.",
+     "tipp_de": "Lehn das Weitermachen beim Dreh ab, sonst verschlechtert sich Jasons Beziehung zu Lucia. Schwenk den Tresor in die Verfolger, aber nicht in Radfahrer oder Grabsteine, das schadet deinem Verbrecherprofil.",
+     "tipp_en": "Turn down the offer to carry on with the shoot, or Jason’s relationship with Lucia suffers. Swing the safe into the pursuers, but not into cyclists or gravestones, because that hurts your criminal profile."
     },
     {
      "id": "k3-25",
@@ -514,7 +925,14 @@
      "name_de": "Cooties",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-21"
+     ],
+     "ablauf_de": "In Crosstown dreht Dre’Quan mit den Real Dimez ein Musikvideo. Als Lucia lässt du DWNPLYs Auto vor der Kamera driften, fährst über den Shore Drive, verscheuchst zwei aufdringliche Fans und hilfst, den Wagen zu demolieren und zu besprühen. Dann tauchen DWNPLYs Leute auf: Du hängst sie ab und machst dich mit dem Auto auf den Weg zu seinem Studio.",
+     "ablauf_en": "In Crosstown, Dre’Quan is shooting a music video with the Real Dimez. As Lucia, you drift DWNPLY’s car for the camera, drive along Shore Drive, see off two pushy fans and help to smash up and spray-paint the car. Then DWNPLY’s people turn up: you lose them and set off for his studio in the car.",
+     "tipp_de": "Schieß den Verfolgern in die Reifen und fahr dein Auto nicht zu Schrott, sonst scheitert die Mission. Abgehängt hast du sie erst, wenn du außerhalb des roten Bereichs bist.",
+     "tipp_en": "Shoot out your pursuers’ tires and don’t wreck your own car, or the mission fails. You have only lost them once you are outside the red area."
     },
     {
      "id": "k3-26",
@@ -522,7 +940,14 @@
      "name_de": "Ziegelhagel",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-02"
+     ],
+     "ablauf_de": "Boobie schickt Jason und Lucia in die Venture Apartments in Rockridge, um bei Raymond seine Drogen abzuholen. Mitten im Gespräch stürmt die Polizei das Haus. Du kämpfst dich durch dunkle Flure nach unten, lässt Lucia aus einem Fenster klettern und holst Jason mit einem Wagen ab. Ohne Verfolger geht es zum Jack of Hearts.",
+     "ablauf_en": "Boobie sends Jason and Lucia to the Venture Apartments in Rockridge to collect his drugs from Raymond. In the middle of the conversation, the police storm the building. You fight your way down through dark hallways, let Lucia climb out of a window and pick Jason up with a vehicle. Once nobody is following, you head to the Jack of Hearts.",
+     "tipp_de": "Greif dir die rote Tasche am Ende des Tisches, bevor du Raymonds Wohnung verlässt, nur damit zahlt Boobie 3.500 Dollar. Park vorher außerhalb der roten Zone, sonst wird dein Auto beschlagnahmt.",
+     "tipp_en": "Grab the red bag at the end of the table before you leave Raymond’s apartment, because Boobie only pays the $3,500 if you have it. Park outside the red zone beforehand or your car gets impounded."
     },
     {
      "id": "k3-27",
@@ -530,7 +955,15 @@
      "name_de": "Explosiver Empfang",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-22",
+      "k3-25"
+     ],
+     "ablauf_de": "Karim will für Rauls Plan die Notfallverbindung der Bank stören. Du fährst mit Jason und Lucia einen Van voller Sprengstoff in eine Garage in Downtown und befestigst die Ladungen an bis zu drei Funkmasten auf den Dächern. Zwischen den beiden kannst du dabei wechseln. Zum Schluss schüttelst du die Polizei ab, falls sie dich sucht.",
+     "ablauf_en": "Karim wants to disrupt the bank’s emergency communications for Raul’s plan. With Jason and Lucia, you drive a van full of explosives to a garage downtown and attach the charges to up to three cell towers on the rooftops. You can switch between the two along the way. At the end you shake off the police if they are looking for you.",
+     "tipp_de": "Bitte deinen Partner um Hilfe: Das spart Wege und tut der Beziehung gut. Heb dir den Mast auf der Baustelle bis zuletzt auf, denn die Arbeiter dort rufen schnell die Polizei.",
+     "tipp_en": "Ask your partner for help: it saves you some walking and is good for the relationship. Leave the tower at the construction site for last, because the workers there are quick to call the police."
     },
     {
      "id": "k3-28",
@@ -538,7 +971,15 @@
      "name_de": "Der Kartellüberfall",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k3-24",
+      "k3-27"
+     ],
+     "ablauf_de": "Mit Rauls Crew überfällst du die Sinfrontera National Bank. Du sprengst die Funkmasten, gehst als Kunde hinein und bringst nach Karims Signal die Halle unter Kontrolle. Als Jason räumst du die oberen Stockwerke und das Dach, als Lucia knackst du mit Nicole den Tresorraum und packst das Geld ein. Wie die Flucht verläuft, hängt davon ab, wie sauber der Überfall läuft.",
+     "ablauf_en": "With Raul’s crew, you rob the Sinfrontera National Bank. You blow up the cell towers, walk in as customers and take control of the hall on Karim’s signal. As Jason you clear the upper floors and the roof, as Lucia you crack the vault with Nicole and pack up the money. How the getaway plays out depends on how cleanly the robbery goes.",
+     "tipp_de": "Speichere vorher von Hand, wiederholen kannst du die Mission nicht. Schlag Lex erst nieder, wenn das Sicherheitssystem aus ist, und nimm im Tresorraum zuerst alle zehn großen Geldbündel, bevor der Alarm losgeht.",
+     "tipp_en": "Make a manual save first, because you can’t replay the mission. Don’t knock Lex out until the security system is off, and in the vault, take all ten large bundles of cash first, before the alarm sounds."
     }
    ]
   },
@@ -550,8 +991,8 @@
    "spoiler": true,
    "rahmen_de": "Laut VGC arbeiten Jason und Lucia verdeckt.",
    "rahmen_en": "According to VGC, Jason and Lucia work undercover.",
-   "notiz_de": "25 Missionen. Dazu kommen zwei optionale Missionen: „That’s Where The Money Is“ öffnet die Tresorräume, „It’s a Date!“ ist eine kurze Verabredung von Jason und Lucia, laut gta.wiki und Fan-Guides frühestens nach „Schwerstarbeit“; sie bringt nur eine bessere Beziehung der beiden, kein Geld und keine neue Funktion.",
-   "notiz_en": "25 missions. There are also two optional missions: “That’s Where The Money Is” opens the vaults, and “It’s a Date!” is a short date between Jason and Lucia, available after “Heavy Lifting” at the earliest according to gta.wiki and fan guides; it only improves their relationship, with no cash and no new feature.",
+   "notiz_de": "25 Missionen. Die Liste folgt der Übersicht „Story Recap“ im Spiel. Gespielt wird nicht streng in dieser Reihenfolge, mehrere Auftraggeber laufen nebeneinander. Dazu kommen zwei optionale Missionen: „That’s Where The Money Is“ öffnet die Tresorräume, „It’s a Date!“ ist eine kurze Verabredung von Jason und Lucia, laut gta.wiki und Fan-Guides frühestens nach „Schwerstarbeit“; sie bringt nur eine bessere Beziehung der beiden, kein Geld und keine neue Funktion.",
+   "notiz_en": "25 missions. The list follows the “Story Recap” overview in the game. You do not play strictly in this order, as several contacts run side by side. There are also two optional missions: “That’s Where The Money Is” opens the vaults, and “It’s a Date!” is a short date between Jason and Lucia, available after “Heavy Lifting” at the earliest according to gta.wiki and fan guides; it only improves their relationship, with no cash and no new feature.",
    "missionen": [
     {
      "id": "k4-01",
@@ -559,7 +1000,12 @@
      "name_de": "Ocean Beach",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [],
+     "ablauf_de": "Jason und Lucia räumen ihre Wohnung in Bayside. Du fährst mit ihnen zum Y Hotel, überlässt das Auto dem Parkservice und sprichst in der Lobby mit Valentina. Der Aufzug bringt dich in den siebten Stock zur Suite 701. Dort siehst du dich mit Lucia um, bis beide mit Champagner auf dem Balkon stehen.",
+     "ablauf_en": "Jason and Lucia clear out their apartment in Bayside. You drive them to the Y Hotel, leave the car with the valet and talk to Valentina in the lobby. The elevator takes you up to the seventh floor and suite 701. There you look around with Lucia until both are on the balcony with champagne.",
+     "tipp_de": "Hängt die Szene am Schluss, fehlt der Champagner: Die Gläser stehen drinnen auf der Küchentheke. Im Kleiderschrank warten neue Outfits, anziehen musst du keins davon.",
+     "tipp_en": "If the last scene does not start, you are missing the champagne: the glasses are inside on the kitchen counter. The wardrobe holds new outfits, but you do not have to wear one."
     },
     {
      "id": "k4-02",
@@ -567,7 +1013,14 @@
      "name_de": "Ein anderes Leben",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-01"
+     ],
+     "ablauf_de": "Als Lucia erlebst du eine Erinnerung an ihr altes Zuhause. Du gehst ans Telefon, hebst Tomás aus dem Kinderbett und tröstest ihn im Wohnzimmer mit Spielzeug. Dann machst du das Radio lauter und tanzt mit ihm. Den Rest erzählen Szenen aus Lucias Alltag als Fahrerin.",
+     "ablauf_en": "As Lucia, you relive a memory of her old home. You answer the phone, lift Tomás out of his crib and soothe him with toys in the living room. Then you turn the radio up and dance with him. Scenes from Lucia’s days as a driver tell the rest.",
+     "tipp_de": "Das Radio steht auf der Küchentheke, reagiert aber erst, wenn das Ziel es verlangt. Vorher beruhigst du Tomás mit der Rassel aus dem Wohnzimmer.",
+     "tipp_en": "You will find the radio on the kitchen counter, but it only responds once the objective asks for it. Until then, use the rattle to calm Tomás."
     },
     {
      "id": "k4-03",
@@ -575,7 +1028,14 @@
      "name_de": "Firmenwagen",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-02"
+     ],
+     "ablauf_de": "Im Y Hotel schickt dich Santino zum Autohaus Status Auto Imports in Bayside. Verkäufer Rob bietet dort fünf Wagen an: Pfister Comet S2, ’88 Pfister Comet, Canis Kamacho, Gallivanter Baller ST-D und Grotti Carbonizzare. Du suchst zuerst für Jason einen aus, danach für Lucia. Am Ende fährst du ihr nach und lieferst dir mit ihr ein Rennen zum Hotel.",
+     "ablauf_en": "At the Y Hotel, Santino sends you to the Status Auto Imports dealership in Bayside. Salesman Rob offers five cars there: Pfister Comet S2, ’88 Pfister Comet, Canis Kamacho, Gallivanter Baller ST-D and Grotti Carbonizzare. You pick one for Jason first, then one for Lucia. Finally you follow her and race her to the hotel.",
+     "tipp_de": "Du behältst beide Wagen, egal wie das Rennen ausgeht und wie viele Kratzer sie abbekommen. Der Comet S2 ist die Wahl für Tempo, der Kamacho die fürs Gelände.",
+     "tipp_en": "You keep both cars, no matter how the race ends or how many scratches they pick up. The Comet S2 is the pick for speed, the Kamacho the one for off-road."
     },
     {
      "id": "k4-04",
@@ -583,7 +1043,14 @@
      "name_de": "Ein Anwalt muss her",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-02"
+     ],
+     "ablauf_de": "Du fährst zur Kanzlei Lucretia Law Group in Downtown Vice City und meldest dich am Empfang. Im hinteren Teil des Büros sprichst du mit Sandy und nimmst dann die Treppe zu Abe Gonzalez. Das Gespräch ist eine Zwischensequenz: Der Anwalt nimmt den Fall an und will dafür einen Gefallen.",
+     "ablauf_en": "You drive to the Lucretia Law Group in Downtown Vice City and check in with the receptionist. Further back you talk to Sandy, then take the stairs up to Abe Gonzalez. The meeting is a cutscene: the lawyer accepts the case and wants a favor for it.",
+     "tipp_de": "Du brauchst weder Waffen noch Geld, und es ist egal, ob du als Jason oder Lucia kommst. Geht es oben nicht weiter, sprich erst mit Sandy hinten im Büro.",
+     "tipp_en": "You need neither weapons nor money, and it does not matter whether you arrive as Jason or Lucia. If you are stuck upstairs, talk to Sandy at the back of the office first."
     },
     {
      "id": "k4-05",
@@ -591,7 +1058,14 @@
      "name_de": "Wilde Party",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-04"
+     ],
+     "ablauf_de": "Am Privatterminal des Flughafens übernehmen Jason und Lucia den Schutz des Schauspielers Andrés de León. Du fährst ihn mit einem Getränkestopp in Little Cuba zu Megamundo. Als Bewaffnete die Feier überfallen, kämpfst du dich im Wechsel mit beiden durch das Hochhaus und befreist Gäste. Zuletzt springst du an einen Hubschrauber und holst Andrés zurück.",
+     "ablauf_en": "At the airport’s private terminal, Jason and Lucia sign on to protect the actor Andrés de León. You drive him to Megamundo with a drinks stop in Little Cuba. When gunmen storm the event, you fight through the tower, switching between the two, and free guests. At the end you leap onto a helicopter and get Andrés back.",
+     "tipp_de": "Auf der Etage der Feier hat Lucia eine schallgedämpfte Pistole, aber wenig Munition. Nimm dir die Bewaffneten leise einzeln vor. Bemerkt dich einer, scheitert nichts, es wird aber zum offenen Feuergefecht.",
+     "tipp_en": "On the event floor Lucia has a silenced pistol but little ammo. Take the gunmen out quietly, one at a time. Being noticed does not fail the mission, but it turns into an open firefight."
     },
     {
      "id": "k4-06",
@@ -599,7 +1073,14 @@
      "name_de": "Schwerstarbeit",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-02"
+     ],
+     "ablauf_de": "Du holst die Festplatte aus dem Lager in Crosstown und bringst sie auf Rauls Hausboot. Im Ajax Gym mischen sich Jason und Lucia unter die Bodybuilder: Du trainierst, durchsuchst Rainas Rucksack, sperrst Nate auf der Sonnenbank ein und liest sein Handy. Abends hängst du dich an den Wagen der Gruppe bis zum Grand Majestic Aparthotel und gehst ihr aufs Dach nach.",
+     "ablauf_en": "You collect the hard drive from storage in Crosstown and bring it to Raul’s houseboat. At Ajax Gym, Jason and Lucia mingle with the bodybuilders: you work out, search Raina’s backpack, trap Nate in a tanning bed and go through his phone. At night you tail the group’s car to the Grand Majestic Aparthotel and follow them to the roof.",
+     "tipp_de": "Achte bei der Fahrt am Abend auf die Anzeige über dem Wagen: Weiß ist gut, bei Gelb bist du zu dicht dran. Lies Nates Nachrichten zu Ende, bevor du ihn befreist. Der Gurt zum Einsperren liegt neben der Sonnenbank.",
+     "tipp_en": "On the drive at night, watch the marker above the car: white is fine, yellow means you are too close. Read all of Nate’s messages before you free him. The strap for trapping him lies next to the tanning bed."
     },
     {
      "id": "k4-07",
@@ -607,7 +1088,14 @@
      "name_de": "Photo/Shoot",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-05"
+     ],
+     "ablauf_de": "Auf dem Dach eines Hochhauses in Tequesta fotografierst du mit Lucias Handy die Real Dimez, die Jason im Hubschrauber vorbeifliegt. Dann verschleppt eine Gang Dre’Quan im Auto. Du verfolgst es erst als Jason aus der Luft, dann als Lucia auf dem Motorrad bis zu einem Schrottplatz. Dort schaltest du die Gang aus und befreist ihn.",
+     "ablauf_en": "On the roof of a tower in Tequesta, you use Lucia’s phone to photograph the Real Dimez as Jason flies them past in a helicopter. Then a gang drags Dre’Quan off in a car. You chase it as Jason from the air, then as Lucia on a motorcycle, all the way to a junkyard. There you take out the gang and free him.",
+     "tipp_de": "Spar dir Schüsse auf das Auto mit Dre’Quan und bleib einfach dran, nur auf die übrigen Wagen lohnt sich das Feuern. Beim Kampf unter der Autobahn rücken von rechts Autos an, links öffnen sich Garagentore.",
+     "tipp_en": "Save your bullets on the car carrying Dre’Quan and just stay with it, only the other cars are worth shooting. In the fight below the highway, cars roll in from the right and garage doors open on the left."
     },
     {
      "id": "k4-08",
@@ -615,7 +1103,14 @@
      "name_de": "Alles für die Gainz",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-06"
+     ],
+     "ablauf_de": "Raul will, dass Lucia im Ajax Gym Nates Vertrauen gewinnt. Du bringst ihn dazu, dich zu beachten, und trainierst mit ihm an der Hantelbank, bei Kniebeugen und beim Kreuzheben, danach allein auf dem Heimtrainer. Wochen später stellt er dich der Gruppe vor. Draußen triffst du Jason und fährst mit ihm zurück zu Raul.",
+     "ablauf_en": "Raul wants Lucia to win Nate’s trust at Ajax Gym. You get him to notice you, then train together: bench press, squats and deadlifts. After that you ride the exercise bike alone. Weeks later he introduces you to the group. Outside you meet Jason and drive back to Raul with him.",
+     "tipp_de": "Danach dürfen sich Jason und Lucia eine Zeit lang nicht zusammen in der Öffentlichkeit zeigen, plane Ausflüge zu zweit also vorher ein. Beachtet Nate dich nicht, mühe dich am Kabelzug neben ihm ab.",
+     "tipp_en": "Afterwards Jason and Lucia cannot be seen together in public for a while, so fit in any outings as a couple first. If Nate ignores you, struggle on the cable machine next to him."
     },
     {
      "id": "k4-09",
@@ -623,7 +1118,15 @@
      "name_de": "Die Uhr tickt",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-07",
+      "k4-08"
+     ],
+     "ablauf_de": "Beim Juwelier Caliber triffst du als Jason auf Dre’Quan, dem eine falsche Uhr verkauft wurde. Du fährst mit ihm auf das Dach eines Parkhauses, prügelst dich mit dem Händler, wehrst Bewaffnete ab und verschwindest. Danach suchst du dir bei Nola ein Outfit aus und begleitest Dre’Quan ins Hotel Doigt d’Or zu Royce Jones.",
+     "ablauf_en": "At the Caliber jewelry store, you meet Dre’Quan as Jason, who has been sold a fake timepiece. You drive him to the roof of a parking garage, brawl with the dealer, hold off gunmen and get away. Then you pick an outfit at Nola and go with Dre’Quan to the Doigt d’Or hotel to meet Royce Jones.",
+     "tipp_de": "Bei Nola stehen zwei Outfits bereit und du bekommst nur das, was du auswählst, das andere trägt Dre’Quan. Der Händler wartet ganz oben im Parkhaus, folge den Rampen bis zum Ende.",
+     "tipp_en": "Nola has two outfits ready and you only get the one you choose, Dre’Quan wears the other. The dealer is waiting at the very top of the garage, so follow the ramps to the end."
     },
     {
      "id": "k4-10",
@@ -631,7 +1134,14 @@
      "name_de": "Geldspritzen",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-11"
+     ],
+     "ablauf_de": "Nate nimmt Lucia vom Freiluftgym in Ocean Beach zu einem Verkauf von Synthol mit. In einer Gasse geht der Handel schief: Du wehrst die Käufer ab, einer flieht mit Nates Coquette. Du fährst ihm nach, kämpfst den Wagen frei und schüttelst die Polizei ab. Zum Ausklang geht es in eine Eisdiele.",
+     "ablauf_en": "Nate takes Lucia from the outdoor gym in Ocean Beach to a Synthol sale. The deal goes wrong in an alley: you fight off the buyers, and one of them flees in Nate’s Coquette. You drive after him, win the car back in a shootout and shake off the police. An ice cream parlor rounds things off.",
+     "tipp_de": "Ruf Nate selbst an, sonst wartest du etwa einen Spieltag auf seinen Anruf. Bei der Verfolgung reicht es, dranzubleiben, die Munition brauchst du erst am Ziel, wo auch von oben geschossen wird.",
+     "tipp_en": "Call Nate yourself, or you will wait about one in-game day for his call. During the chase it is enough to keep up. You need your ammo at the end of it, where shots also come from above."
     },
     {
      "id": "k4-11",
@@ -639,7 +1149,14 @@
      "name_de": "Schäferstündchen",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-08"
+     ],
+     "ablauf_de": "Francisco wartet auf eine Gage, und Lucia hilft ihm, sie einzutreiben. Im Ajax Gym schreibst du den Filmleuten, ziehst dich um und fährst mit Franciscos Auto zum Treffpunkt. Du setzt dich auf eine Bank, bis der Coochie Camper kommt, und verfolgst ihn mit dem Auto. Ist das Geld da, bringst du Francisco zurück zum Gym.",
+     "ablauf_en": "Francisco is owed a fee, and Lucia helps him collect it. At Ajax Gym you message the film people, get changed and take Francisco’s car to the meeting point. You sit on a bench until the Coochie Camper shows up, then hunt it across the city. Once the money is there, you bring Francisco back to the gym.",
+     "tipp_de": "Triffst du die Reifen des Campers, ist die Jagd früher vorbei, sonst endet sie an einer Zugbrücke. Zum Abschluss muss Franciscos Auto auf seinen markierten Platz hinter dem Gym, nicht vor den Haupteingang.",
+     "tipp_en": "Hit the camper’s tires and the hunt is over sooner, otherwise it ends at a drawbridge. To finish, Francisco’s car has to go in his marked spot behind the gym, not at the main entrance."
     },
     {
      "id": "k4-12",
@@ -647,7 +1164,15 @@
      "name_de": "Schmutzige Spielchen",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-10",
+      "k4-13"
+     ],
+     "ablauf_de": "Andrea braucht Fotos, die Raina in Kordells Gruppe verdächtig machen. Am Velvet Palm Motel in Tequesta suchst du mit Lucia einen erhöhten Platz gegenüber, während sich Jason im Zimmer mit Raina trifft. Du wehrst sie per Tastendruck ab, bis der Vorhang offen ist, und fotografierst dann als Lucia. Am Tag danach sprichst du am Pool des Gyms mit Nate.",
+     "ablauf_en": "Andrea needs photos that make Raina look suspicious to Kordell’s group. In Tequesta, at the Velvet Palm Motel, you find a high spot across the way with Lucia while Jason meets Raina in the room. You resist her with button prompts until the curtain is open, then take pictures as Lucia. The day after, you talk to Nate by the gym pool.",
+     "tipp_de": "Die Container gegenüber bieten freie Sicht ins Zimmer. Ein paar Bilder genügen: Sobald das Spiel dir die Wahl lässt, weiter zu fotografieren oder zu gehen, kannst du aufhören.",
+     "tipp_en": "Climb the containers across from the motel to look straight into the room. A few pictures are enough: as soon as the game lets you choose between more photos and leaving, you can stop."
     },
     {
      "id": "k4-13",
@@ -655,7 +1180,14 @@
      "name_de": "Übergepäck",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-08"
+     ],
+     "ablauf_de": "Jason fängt zum Schein in der Gepäckabfertigung am Vice City International Airport an. Du fährst mit Omar übers Gelände und erfasst mit einer Kamerabrille die Sicherheitspunkte. Dann kuppelst du zwei Anhänger an den Schlepper und wirfst Omar Koffer zu. Unter einem Vorwand gehst du zur Toilette beim Sicherheitsbüro und versteckst dort ein Gerät für Karim.",
+     "ablauf_en": "Jason takes a cover job in baggage handling at Vice City International Airport. You ride across the grounds with Omar and capture the security points with camera glasses. Then you hitch two trailers to the tug and throw suitcases to Omar. On a pretext, you go to the restroom by the security office and hide a device for Karim there.",
+     "tipp_de": "Lass beim Werfen der Koffer die Taste etwas zu früh los, die Anzeige läuft noch ein Stück weiter. Zum Ankuppeln stellst du den Schlepper gerade vor den Anhänger und setzt zurück.",
+     "tipp_en": "When throwing suitcases, let go of the button slightly early, because the meter runs on a little. To hitch a trailer, line the tug up straight in front of it and back up."
     },
     {
      "id": "k4-14",
@@ -663,7 +1195,14 @@
      "name_de": "Nanny für eine Nacht",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-08"
+     ],
+     "ablauf_de": "Als Leibwächter bringst du Andrés de León in den Nachtclub The Vault, holst Getränke, machst Fotos und erledigst Botengänge. Dann greifen Bewaffnete an: Du schießt dich mit ihm durch den Club, hältst im Fluchtwagen Verfolger ab und folgst Paulo durchs Vice Civic Center aufs Dach. Im Hubschrauber wehrst du die letzten Angreifer ab.",
+     "ablauf_en": "As a bodyguard, you take Andrés de León to The Vault nightclub, fetch drinks, take photos and run errands. Then gunmen attack: you shoot your way through the club with him, hold off pursuers from the getaway car and follow Paulo through the Vice Civic Center to the roof. In the helicopter you fight off the last attackers.",
+     "tipp_de": "Findest du Andrés im Club nicht mehr, sieh in der hintersten Toilettenkabine nach. Im Hubschrauber feuerst du den Raketenwerfer erst ab, wenn die Zielmarke rot wird.",
+     "tipp_en": "Has Andrés gone missing in the club? Check the very last restroom stall. In the helicopter, only fire the rocket launcher once the target marker turns red."
     },
     {
      "id": "k4-15",
@@ -671,7 +1210,15 @@
      "name_de": "Beweissicherung",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-09",
+      "k4-14"
+     ],
+     "ablauf_de": "Mit Dre’Quan steigst du nachts in die Villa von Dante Fresh auf Starfish Island ein. Du überwältigst einen Wachmann, nimmst die Schlüsselkarte aus dem Schlafzimmer und lockst einen Tiger vom Aufzug weg. Im Keller öffnest du die versteckte Tür zum Überwachungsraum. Mit den Aufnahmen kämpfst du dich zum Steg durch und entkommst im Schnellboot der Polizei.",
+     "ablauf_en": "With Dre’Quan, you break into Dante Fresh’s mansion on Starfish Island at night. You overpower a guard, take the key card from the bedroom and lure a tiger away from the elevator. In the basement you open the hidden door to the surveillance room. With the recordings, you fight your way to the dock and escape the police in a speedboat.",
+     "tipp_de": "Wirf das rohe Fleisch aus dem Kühlschrank weit weg vom Aufzug. Ins goldene Wandbild passt das blaue Stück mit einer Hand am Mikrofon. Nimm vor dem Rückweg Waffen von der Wand mit.",
+     "tipp_en": "Throw the raw meat from the fridge far away from the elevator. The golden mural takes the blue piece marked with a hand and a microphone. Take weapons off the wall before you head back."
     },
     {
      "id": "k4-16",
@@ -679,7 +1226,14 @@
      "name_de": "Machtspiel",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-17"
+     ],
+     "ablauf_de": "Lucia rückt mit Kordells Leuten aus, während du als Jason in ihren Stützpunkt in Salton eindringst und die Pläne im Planungsraum fotografierst. Als Lucia sperrst du dann eine Straße und gibst beim Überfall auf einen Geldtransporter Feuerschutz. Durch einen Rohbau geht es auf die Autobahn, wo du ein Auto nimmst und die Polizei abhängst.",
+     "ablauf_en": "Lucia heads out with Kordell’s people while you, as Jason, get into their base in Salton and photograph the plans in the planning room. As Lucia you then block a road and give covering fire during the robbery of an armored truck. You escape through a construction site onto the highway, take a car there and lose the police.",
+     "tipp_de": "Die gesuchten Pläne stehen auf der Rückseite des Whiteboards, also dreh es um. Nimm auf der Autobahn nur ein Auto, das schon nach vorn zeigt: Hinter dir ist alles gesperrt.",
+     "tipp_en": "The plans you are after are hidden on the whiteboard’s reverse, so flip it over. On the highway, only take a car that already points forward: everything behind you is blocked."
     },
     {
      "id": "k4-17",
@@ -687,7 +1241,14 @@
      "name_de": "Kinderspiel",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-15"
+     ],
+     "ablauf_de": "Jason und Lucia helfen Andrés, seinen entführten Sohn Rafa zurückzuholen. An einem Zementwerk südlich des Flughafens begleitet Jason die Übergabe. Als Lucia suchst du Rafa mit dem Fernglas, schleichst zu ihm und trägst ihn unter Beschuss hinaus. Es folgt eine Jagd mit Auto und Motorrad, an deren Ende du ihn aus einem Wagen auf den Gleisen ziehst.",
+     "ablauf_en": "Andrés needs Jason and Lucia to get his kidnapped son Rafa back. At a cement plant south of the airport, Jason goes along to the exchange. As Lucia, you search for Rafa with binoculars, sneak up to him and carry him out under fire. A chase by car and motorcycle follows, and at its end you pull him from a vehicle on the train tracks.",
+     "tipp_de": "Such mit dem Fernglas den Steg unter der Reihe roter Lichter ab, dort findest du Rafa. Markiere dabei gleich die Wachen, dann siehst du sie auf dem Weg zu ihm.",
+     "tipp_en": "Scan the walkway below the row of red lights with the binoculars, that is where you will find Rafa. Tag the guards while you are at it, so you can see them on the way to him."
     },
     {
      "id": "k4-18",
@@ -695,7 +1256,17 @@
      "name_de": "Headliners",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-19",
+      "k4-20",
+      "k4-21",
+      "k4-22"
+     ],
+     "ablauf_de": "Jason und Lucia helfen Dre’Quan bei der Eröffnungsfeier im Club VYB. Als Lucia probierst du am DJ-Pult die Lichteffekte aus, als Jason vergibst du drei VIP-Tische und führst Gäste hinein. Als eine Gang die Show stört, holst du ihren Anführer von der Bühne und bestehst mit beiden mehrere Faustkämpfe. Danach siehst du den Real Dimez zu.",
+     "ablauf_en": "Jason and Lucia help Dre’Quan with the launch event at Club VYB. As Lucia you try out the lighting effects at the DJ booth, as Jason you hand out three VIP tables and escort guests inside. When a gang disrupts the show, you pull its leader off the stage and get through several fistfights with both. Then you watch the Real Dimez perform.",
+     "tipp_de": "Geh nach dem letzten Kampf noch einmal in den Green Room: Dort liegt DWNPLY’s K17 auf dem Boden. Hol sie, bevor du den Club verlässt. Wird ein Tisch gebraucht, versetz die Spieleentwickler, ihr Geld hast du dann schon.",
+     "tipp_en": "Go back to the green room after the last fight: DWNPLY’s K17 is on the floor there. Get it before you leave the club. If a table is needed, move the game developers, you already have their money by then."
     },
     {
      "id": "k4-19",
@@ -703,7 +1274,14 @@
      "name_de": "Unter Beobachtung",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-16"
+     ],
+     "ablauf_de": "In Karims Van auf einem Parkhaus in Ocean Beach übernimmst du als Jason eine Drohne. Du belauschst Nate und Francisco auf der Dachterrasse The Calique und folgst ihrem Auto zu einer Wohnung. Dort verteilst du Kameras, hörst mit und fliegst zurück zum Van. Danach bringst du Lucia in die Gasse am Ajax Gym.",
+     "ablauf_en": "In Karim’s van on a parking garage in Ocean Beach, you take over a drone as Jason. You listen in on Nate and Francisco at The Calique’s rooftop bar and follow their car to an apartment. There you place cameras, listen and fly back to the van. Then you take Lucia to the alley by Ajax Gym.",
+     "tipp_de": "Wird die Drohne gesehen oder zerstört, scheitert die Mission. Meide in der Wohnung immer den Raum, in dem der Bewohner gerade ist. Im Schlafzimmer gehört die Kamera ins Regal rechts vom Bett.",
+     "tipp_en": "If the drone is seen or destroyed, the mission fails. In the apartment, always stay out of the room the resident is in. The bedroom camera goes on the shelf beside the bed, on the right."
     },
     {
      "id": "k4-20",
@@ -711,7 +1289,14 @@
      "name_de": "Projekt Lieferung",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-16"
+     ],
+     "ablauf_de": "Andrea schickt Jason als Essenslieferant mit dem Fahrrad zum Büro der Transport Security Services am Flughafen. Du steckst einen USB-Stick in den Computer am Empfang, ziehst ihn wieder ab und löst den Feueralarm aus. Ist das Gebäude leer, wiederholst du das oben am Computer im Büro der Flughafensicherheit. Dann machst du dich aus dem Staub.",
+     "ablauf_en": "Andrea sends Jason by bicycle, dressed as a food courier, to the Transport Security Services office at the airport. You plug a flash drive into the reception computer, pull it out again and set off the fire alarm. Once the building is empty, you repeat this upstairs at the computer in the airport security office. Then you clear out.",
+     "tipp_de": "Nach dem Alarm hast du nur gut eine Minute. Lauf oben direkt in das Büro hinten links, die Rechner im großen Raum nützen nichts. Kommst du unerkannt davon, gibt es einen Professional-Bonus.",
+     "tipp_en": "After the alarm you only have a little over a minute. Upstairs, run straight to the rear office on the left, the computers in the main room are no use. Get away undetected and you earn a Professional bonus."
     },
     {
      "id": "k4-21",
@@ -719,7 +1304,14 @@
      "name_de": "Teambuilding",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-16"
+     ],
+     "ablauf_de": "Kordell holt Lucia am Ajax Gym ab und lässt sich zu einem Lagerhaus fahren, wo er Helfer anwerben will. Dort landest du im Käfig und schlägst mehrere Gegner, zuerst allein, dann mit Kordell. Anschließend fährst du ihn zur Bar Riverbank in Little Cuba und folgst ihm hinein.",
+     "ablauf_en": "Kordell meets Lucia at Ajax Gym and has her drive him to a warehouse where he wants to recruit helpers. There you end up in a cage and beat several opponents, first alone, then with Kordell. Afterwards you drive him to the Riverbank bar in Little Cuba and follow him inside.",
+     "tipp_de": "Blocke im Käfig und kontere erst, wenn der Gegner zuschlägt, wildes Prügeln bringt weniger. Die Tür zum Lagerhaus findest du links um die Ecke, nicht an der Straßenseite.",
+     "tipp_en": "In the cage, block and only counter when the opponent swings, wild punching gets you less. The warehouse door is around the left side, not on the street front."
     },
     {
      "id": "k4-22",
@@ -727,7 +1319,14 @@
      "name_de": "Cateringservice",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-16"
+     ],
+     "ablauf_de": "Raul braucht einen Lieferwagen von Plane & Simple Catering. Du stiehlst ihn vom abgesperrten Hof am Vice City International Airport und bringst ihn zum Übergabepunkt in Rockridge. Danach geht es in Rauls Planungsraum weiter, wo du bündelweise Falschgeld in Taschen packst.",
+     "ablauf_en": "Raul needs a Plane & Simple Catering truck. You steal it from the restricted yard at Vice City International Airport and bring it to the drop-off in Rockridge. The mission continues in Raul’s planning room, where you pack bundles of fake cash into bags.",
+     "tipp_de": "Pack den Slim Jim ein und nimm den Weg übers Dach, denn die Arbeiter melden Eindringlinge. Rechts am Gebäude kommst du hinauf, dann springst du links vom mittleren der drei Wagen hinunter.",
+     "tipp_en": "Bring the Slim Jim and go over the roof, because the workers report intruders. The building’s right side is the place to climb up. Then drop down to the left of the middle one of the three trucks."
     },
     {
      "id": "k4-23",
@@ -735,7 +1334,14 @@
      "name_de": "VCIA-Showdown",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-18"
+     ],
+     "ablauf_de": "Der Coup am Flughafen wechselt ständig zwischen beiden. Als Lucia überwältigst du im Waschraum eine Weinprüferin, trittst an ihre Stelle und gelangst so in den Tresorraum. Als Jason schleichst du über die Dächer zum Netzwerkterminal und hilfst beim Gepäck. Dann folgen Schießereien auf dem Rollfeld, eine Jagd auf Flugzeug und Lastwagen und Kämpfe an Bord.",
+     "ablauf_en": "The airport heist keeps switching between the two. As Lucia, you overpower a wine authenticator in the restroom, take her place and get into the vault that way. As Jason, you sneak across the roofs to the network terminal and help with the baggage. Then come shootouts on the tarmac, a chase after plane and truck, and fights on board.",
+     "tipp_de": "Über die Dächer hast du fünf Minuten, das reicht auch geduckt. Gibst du am Ende Andrea Deckung, heb das LMG 6 neben dem umgekippten Lastwagen auf, bevor du in den Van steigst, sonst ist die Variante weg.",
+     "tipp_en": "You have five minutes for the rooftops, enough even if you stay crouched. While covering Andrea at the end, grab the LMG 6 next to the tipped-over truck before entering the van, or that variant is gone."
     },
     {
      "id": "k4-24",
@@ -743,7 +1349,14 @@
      "name_de": "Sonnenuntergang",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-23"
+     ],
+     "ablauf_de": "An der Rezeption des Y Hotel wartet eine Nachricht, die Jason und Lucia zur Ocean Beach Marina führt. Du durchsuchst Rauls Hausboot, bis die Polizei anrückt. Mit beiden kämpfst du dich den Steg entlang zu einem Boot und verteidigst es auf dem Wasser gegen Polizeiboote und Hubschrauber, bis du die Verfolger abschütteln kannst.",
+     "ablauf_en": "A message at the Y Hotel’s front desk leads Jason and Lucia to Ocean Beach Marina. You search Raul’s houseboat until the police move in. With both of them you fight along the pier to a boat and defend it on the water against police boats and helicopters until you can shake off your pursuers.",
+     "tipp_de": "Speichere von Hand und erledige offene Nebenaufgaben, bevor du die Nachricht abholst: Danach gibt es länger kein freies Spiel. Hol auf der Flucht den Hubschrauber früh vom Himmel, er setzt dir mehr zu als die Boote.",
+     "tipp_en": "Save manually and finish open side jobs before you collect the message: after that there is no free roam for a while. Bring the helicopter down early during the escape, it hurts you more than the boats do."
     },
     {
      "id": "k4-25",
@@ -751,21 +1364,42 @@
      "name_de": "Alles auf Null",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-24"
+     ],
+     "ablauf_de": "Mit der Polizei im Nacken fährst du zum Aqua Stadium und holst dir von Andrea die Festplatte. Danach besorgst du bei Big House Storage Inc. in Crosstown die Statue. In einem Hotel gehst du zuerst als Lucia, dann als Jason zu einem Treffen auf der Dachterrasse. Zum Schluss folgst du deinen Begleitern durch ein Penthouse bis ins Schlafzimmer.",
+     "ablauf_en": "With the police on your back, you drive to the Aqua Stadium and get the hard drive from Andrea. Next you pick up the statue in Crosstown, at Big House Storage Inc. At a hotel, you go to a meeting on the roof terrace, first as Lucia, then as Jason. Finally you follow your escorts through a penthouse to the bedroom.",
+     "tipp_de": "Die Fahndung lässt sich hier nicht abschütteln, halte dich also an die Ziele. Vom Stadion kommst du übers Wasser leichter weg als auf der Straße: Am Ufer liegt ein Jetski.",
+     "tipp_en": "You cannot shake the wanted level here, so stick to the objectives. Leaving the stadium by water is easier than by road: there is a jet ski by the shore."
     },
     {
      "id": "k4-26",
      "name": "That’s Where The Money Is",
      "optional": true,
      "frei_de": "Die 8 großen Tresorräume (Vaults)",
-     "frei_en": "The 8 large vaults"
+     "frei_en": "The 8 large vaults",
+     "vor": [
+      "k4-23"
+     ],
+     "ablauf_de": "Yasmani schickt dich ins Cafe Orquidea in Ocean Beach. Dort setzt du dich ans Fenster, bis ein Geldtransporter vorbeifährt, und folgst ihm zur Bank. Hinter dem Wachmann gehst du hinein, arbeitest dich zum Tresorraum vor und packst markierte Scheine ein. Dann schüttelst du die Polizei ab und bringst die Beute zu Yasmani.",
+     "ablauf_en": "Yasmani’s job starts at Cafe Orquidea in Ocean Beach. You take a seat by the window until an armored van passes, then follow it to the bank. You go in behind the guard, work your way to the vault and pack up marked bills. Then you shake off the police and take the haul to Yasmani.",
+     "tipp_de": "Yasmani meldet sich erst nach „VCIA-Showdown“. Fahr dem Transporter nicht zu dicht auf, sonst bricht er die Lieferung ab. Ist die Tasche voll, gib sie deiner Begleitung, dann passt mehr hinein.",
+     "tipp_en": "Yasmani only gets in touch after “VCIA Takedown”. Keep your distance from the van, or the delivery is called off. When your bag is full, pass it to your partner to make room for more."
     },
     {
      "id": "k4-27",
      "name": "It’s a Date!",
      "optional": true,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k4-06"
+     ],
+     "ablauf_de": "Du gehst mit Jason und Lucia in die Courtyard Bar in Stockyard. Dort bestellst du ihnen etwas zu trinken und kannst noch tanzen. Sobald du die Bar mit beiden verlässt und auf der Straße stehst, ist die Mission geschafft.",
+     "ablauf_en": "You go to the Courtyard Bar in Stockyard with Jason and Lucia. You order them a drink there and can stay for a dance. As soon as you leave the bar with both of them and reach the street, the mission is done.",
+     "tipp_de": "Bring beide mit, allein löst du die Mission nicht aus. Das Tanzen ist freiwillig, das Getränk und der Weg zurück auf die Straße sind es nicht. Lohn ist eine bessere Beziehung, kein Geld.",
+     "tipp_en": "Bring both of them, you cannot trigger the mission alone. Dancing is optional, the drink and the walk back to the street are not. The reward is a better relationship, not money."
     }
    ]
   },
@@ -786,7 +1420,12 @@
      "name_de": "Ausgeflogen",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [],
+     "ablauf_de": "Im Penthouse ziehst du dich um und triffst Giorgio und sein Team im Fitnessraum. Als Jason fliegst du zur Basis der Küstenwache, die Lucia mit dem Fernglas auskundschaftet, danach springst du mit dem Fallschirm zu Kevins Boot ab. Nachts schleichst du durch einen Tunnel in die Mile Zero Air Station, öffnest dort einen Hangar und verteidigst den Hubschrauber, mit dem die Crew entkommt.",
+     "ablauf_en": "At the penthouse you change clothes and meet Giorgio and his team in the gym. As Jason, you pilot the helicopter over the Coast Guard base while Lucia scouts it with binoculars, then you parachute down to Kevin’s boat. At night a tunnel gets you onto the grounds of Mile Zero Air Station, where you open a hangar and defend the helicopter the crew escapes in.",
+     "tipp_de": "Zoom beim Auskundschaften ganz heran und halte jedes Ziel im Bild, bis es zählt. Auf dem Stützpunkt bringt dich der Lastwagen, auf den Vinny hinweist, näher an den Hangar.",
+     "tipp_en": "Scout at full zoom and keep each target in view until it counts. On the base, you can cover part of the way to the hangar in the back of the truck Vinny spots."
     },
     {
      "id": "k5-02",
@@ -794,7 +1433,14 @@
      "name_de": "Ein schmutziges Geschäft",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k5-01"
+     ],
+     "ablauf_de": "Am nächsten Tag will Giorgio mit Jason und Lucia reden. Du suchst ihn im Spa seines Penthouses in Tequesta Retreat auf, hörst dir sein Angebot an und folgst ihm ins Büro. Der Rest ist eine längere Zwischensequenz, zu kämpfen oder zu entscheiden gibt es nichts.",
+     "ablauf_en": "The next day, Giorgio asks for Jason and Lucia. You find him in the spa of his penthouse in Tequesta Retreat, hear his offer and go with him to his office. The rest is a longer cutscene, with nothing to fight and nothing to decide.",
+     "tipp_de": "Bleib auf der Etage des Fitnessraums, der Spa liegt gleich nebenan. Du erreichst ihn außen über den Balkon; den Whirlpool siehst du schon durch die Glaswand.",
+     "tipp_en": "Stay on the gym’s floor, the spa is right next door. You get there along the balcony outside, and you can already spot the hot tub through the glass."
     },
     {
      "id": "k5-03",
@@ -802,7 +1448,14 @@
      "name_de": "VC Baby",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k5-02"
+     ],
+     "ablauf_de": "Im Penthouse sprichst du Mattia und Kat auf dem Sofa an und folgst ihnen zum Aufzug, wo Mattia um Hilfe bittet. Sagst du zu, lenkt Lucia Dardan ab, während du als Jason dessen Funkschlüssel nimmst. In der Garage suchst du dir eines von Giorgios Autos aus, fährst Mattia auf Zeit zum Krankenhaus und begleitest ihn hinein.",
+     "ablauf_en": "At the penthouse you walk up to Mattia and Kat on the couch and follow them to the elevator, where Mattia asks for help. If you agree, Lucia distracts Dardan while you take his key fob as Jason. In the garage you choose a car from Giorgio’s collection, drive Mattia to the hospital against the clock and go inside with him.",
+     "tipp_de": "Den Funkschlüssel findest du am Sofa, auf dem Dardan saß. Für die Fahrt bleiben knapp vier Minuten, das reicht ohne Raserei. Lehnst du die Bitte ab, endet die Mission an dieser Stelle und die Fahrt entfällt.",
+     "tipp_en": "Look for the key fob by the couch Dardan got up from. The drive has a limit of just under four minutes, so there is no need to race. If you turn the request down, the mission ends right there and you skip the drive."
     },
     {
      "id": "k5-04",
@@ -810,7 +1463,14 @@
      "name_de": "Auf den Hund gekommen",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k5-02"
+     ],
+     "ablauf_de": "Vinny erklärt dir auf dem Balkon am Pool des Penthouses seinen Plan. Als Lucia schleichst du dich am Hafen durch ein Lager auf ein Kreuzfahrtschiff und fährst mit dem Aufzug zum Oberdeck. Dort suchst du beim Pool nach Rocco, dem Spürhund der Küstenwache, betäubst ihn mit einem präparierten Keks und trägst ihn zum Hubschrauber am Heck.",
+     "ablauf_en": "Vinny lays out his plan out on the penthouse balcony. As Lucia, you sneak through a warehouse at the port onto a cruise ship and ride the elevator up to the open deck. Around the pool you look for Rocco, a sniffer dog working for the Coast Guard, put him to sleep with a laced biscuit and carry him to the helicopter at the stern.",
+     "tipp_de": "Geh erst zu Rocco, wenn sein Hundeführer Pause macht. Visiere den Hund an und lobe ihn zuerst, dann geh näher heran und gib ihm den Keks.",
+     "tipp_en": "Only approach Rocco once his handler takes a break. Target the dog and praise him first, then step closer and give him the biscuit."
     },
     {
      "id": "k5-05",
@@ -818,7 +1478,15 @@
      "name_de": "Operation: Savage Glory",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k5-03",
+      "k5-04"
+     ],
+     "ablauf_de": "Der Einsatz läuft in zwei Teams. Als Lucia bringst du Sprengladungen an einem Brückenpfeiler an, hebst später die Zugbrücke und tauchst in den Stützpunkt der Küstenwache. Als Jason schaltest du aus dem Hubschrauber die Wachen eines Frachtschiffs aus und verminst mit Rocco die gesuchten Container. Zuletzt sicherst du mit beiden den Abtransport der Beute, Lucia hängt dabei im Netz unter dem Hubschrauber.",
+     "ablauf_en": "The job runs in two teams. As Lucia, you plant charges on a bridge pillar, later raise the drawbridge and dive into the base of the Coast Guard. As Jason, you take out a cargo ship’s guards from the helicopter and rig the right containers with explosives, led by Rocco. Finally you cover the haul’s way out with both of them, with Lucia hanging from the net under the helicopter.",
+     "tipp_de": "Versteck dich am Brückenpfeiler, bis die Küstenwache vorbeigefahren ist, und mach erst dann weiter. Im Netz wechselst du mit dem linken Stick die Seite und weichst so den Gebäuden aus, vor denen Kevin warnt.",
+     "tipp_en": "Hide by the bridge pillar until the patrol boat is gone before you carry on. On the net, switch sides with the left stick to dodge the buildings Kevin warns you about."
     },
     {
      "id": "k5-06",
@@ -826,7 +1494,14 @@
      "name_de": "Schutzhaft",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k5-05"
+     ],
+     "ablauf_de": "In Abes Kanzlei in Downtown unterschreiben Jason und Lucia ihre Papiere, dann geht es zum Penthouse. Als Lucia spielst du Billard, als Jason bringst du eine Tasche zur Panos Plaza. Danach wechselst du zwischen beiden: Als Lucia kämpfst du dich aus einem Hinterhalt frei und fährst mit dem Motorrad nach Hamlet, als Jason verteidigst du dort das Polizeirevier. Zum Schluss folgt ein großes Gefecht an einem Lagerhaus.",
+     "ablauf_en": "Jason and Lucia sign their papers at Abe’s law office downtown, then head to the penthouse. As Lucia you play pool, as Jason you take a bag to Panos Plaza. After that you switch between the two: as Lucia you fight your way out of an ambush and ride a motorcycle to Hamlet, as Jason you defend the police precinct there. It ends with a big firefight at a warehouse.",
+     "tipp_de": "Vorher verlangt Abe 150.000 Dollar über BuckMe. Speichere danach von Hand, bevor du an der Kanzlei zusagst: Ab da gibt es kein Zurück und kein freies Spiel bis zum Abspann. Verschieben kannst du nur an der Tür.",
+     "tipp_en": "Abe wants $150,000 through BuckMe first. After that, save manually before you say yes at his office: from then on there is no turning back and no free roam until the credits. You can only postpone at the door."
     },
     {
      "id": "k5-07",
@@ -834,7 +1509,14 @@
      "name_de": "Das Ende des Weges",
      "optional": false,
      "frei_de": null,
-     "frei_en": null
+     "frei_en": null,
+     "vor": [
+      "k5-06"
+     ],
+     "ablauf_de": "Zuerst suchst du dir in Ruhe deine Ausrüstung aus. Als Lucia räumst du dann vom Hubschrauber aus die Balkone eines Hochhauses, als Jason kämpfst du dich drinnen zu einem Büro mit einer Festplatte vor. Du wechselst mehrmals zwischen beiden, kletterst durch das beschädigte Gebäude und entkommst im Sportwagen einem Kampfhubschrauber. Wie es danach weitergeht, hängt von deinem Spielstand ab.",
+     "ablauf_en": "First you take your time to choose your equipment. Then, as Lucia, you clear a high-rise’s balconies from a helicopter, and as Jason you fight your way inside to an office with a hard drive. You switch between the two several times, climb through the damaged building and outrun an attack helicopter in a sports car. What happens after that depends on your save.",
+     "tipp_de": "Nimm vor dem Abflug Schutzweste, Gewehr und Sprengstoff mit. Zurück ins Büro kommst du nur auf einem Umweg: über den eingestürzten Boden nach oben und dann an den Aufzügen vorbei.",
+     "tipp_en": "Pack body armor, a rifle and explosives before you fly out. The only way back into the office is a detour: up over the collapsed floor, then past the elevators."
     }
    ]
   }

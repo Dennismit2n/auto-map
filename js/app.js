@@ -1,6 +1,6 @@
 import { ladeDaten, versteckVon } from './daten.js';
 import {
-  neuesProfil, umschalten, istGefunden, setzeZaehler, zaehlerWert, zeileStand, checklisteStand, istVerborgen, missionsName, kapitelStand, sichtbareHinweise,
+  neuesProfil, umschalten, missionenDavor, setzeHaken, istGefunden, setzeZaehler, zaehlerWert, zeileStand, checklisteStand, istVerborgen, missionsName, kapitelStand, sichtbareHinweise,
   passtZumFilter, zaehlen, zaehlenJeCounty, naechsteOffene, zuletztAbgehakt, seitSicherung, sicherungFaellig, neuerPin, pinGeaendert, exportieren, einlesen, importieren, pinsZusammenfuehren,
   pinsNeuheiten, pinsVerpacken, pinsAuspacken, nachschlagenSicht, nachschlagenStand, RING_FARBEN,
   notizVon, setzeNotiz, NOTIZ_LAENGE, hatStern, sternWechsel, mitStern, rundePlanen, rundeLaenge, RUNDE_HALTE, neuheiten, neuStand, standVerpacken, standAuspacken
@@ -54,6 +54,7 @@ const zustand = {
   runde: null, rundeOffen: true,    // Rundenplaner: IDs der Halte in Reihenfolge
   neuGesehen: 0,                    // höchste Nummer aus data/neu.json, die dieses Gerät schon gezeigt hat
   filter: { countys: new Set(), kategorien: new Set(), arten: new Set(), versteck: false, sammeln: new Set(), ohneGefundene: false, leer: false }, offeneKapitel: null, offeneZeile: null,
+  offeneAblaeufe: new Set(), binZurueck: null,   // aufgeklappte Abläufe der Missionen; der letzte Sammelhaken von „Ich bin hier“ ({ ids, name })
   sammelOffen: new Set(['sammeln']), fundOffen: new Set(), fundListeOffen: new Set(),   // fundListeOffen: aufgeklappte Namenslisten (Karte und Sammlung)
     // aufgeklappte Gruppen der Sammelobjekte (Karte) und Kategorien der Fundort-Liste (Nachschlagen)
   setzmodus: false, nachBereich: 'herausforderungen', nachOffen: new Set(), nachMarkiert: null,
@@ -321,7 +322,7 @@ function gurt(zahlText, anteil, unterText) {
 
 function missionsStand(p) {
   let gesamt = 0; let fertig = 0;
-  // optionale Missionen zählen nicht mit (95 Pflichtmissionen), abhaken lassen sie sich trotzdem
+  // optionale Missionen zählen nicht mit (91 Pflichtmissionen), abhaken lassen sie sich trotzdem
   for (const kap of zustand.daten.missionen.kapitel) for (const m of kap.missionen) { if (m.optional) continue; gesamt++; if (istGefunden(p, m.id)) fertig++; }
   return { gesamt, fertig };
 }
@@ -846,7 +847,7 @@ async function punkteZeigen(orte) {
 async function missionZeigen(id) {
   const kap = zustand.daten.missionen.kapitel.find((x) => x.missionen.some((m) => m.id === id));
   if (!kap) return;
-  fensterZu(); zustand.tab = 'missionen'; (zustand.offeneKapitel ??= new Set()).add(kap.id); zustand.missionMarkiert = id;
+  fensterZu(); zustand.tab = 'missionen'; (zustand.offeneKapitel ??= new Set()).add(kap.id); zustand.missionMarkiert = id; zustand.offeneAblaeufe.add(id);
   await speicher.einstellungSchreiben('tab', 'missionen'); k.karte.closePopup(); allesZeichnen();
   rollHin(document.querySelector(`[data-mission="${CSS.escape(id)}"]`));
 }
@@ -910,7 +911,7 @@ function nennungen() {
   for (const c of cheats.cheats) namen.push({ key: c.id, zitat: true, namen: [c.name] });
   // Texte
   for (const o of festeOrte) text(o.id, [beide(o, 'text'), sf ? [] : beide(o, 'geheim')]);
-  for (const kap of missionen.kapitel) if (!(sf && kap.nr > st)) for (const m of kap.missionen) text(m.id, beide(m, 'frei'));
+  for (const kap of missionen.kapitel) if (!(sf && kap.nr > st)) for (const m of kap.missionen) text(m.id, [beide(m, 'frei'), beide(m, 'ablauf'), beide(m, 'tipp')]);
   for (const c of cheats.cheats) text(c.id, [beide(c, 'wirkung'), jeKapitel(c, 'freischaltung')]);
   for (const e of erfolge.erfolge) for (const sp of ['de', 'en']) { const s = erfolgSicht(e, sp, sf, st); if (!s.zu) text(e.id, [s.bedingung, s.anleitung, s.schritte, s.voraussetzung, s.ort, s.aufwand, s.fallen, s.spoiler]); }
   for (const e of [...upd.eintraege, ...updAnhaenge().map(([, x]) => x)]) if (!updVerborgen(e, sf, st)) text(e.id, beide(e, 'text'));
@@ -1659,7 +1660,7 @@ function legendeZeichnen() {
 function missionenZeichnen() {
   const p = aktiv(); const { missionen } = zustand.daten; const ms = missionsStand(p);
   if (!zustand.offeneKapitel) {
-    const erstes = missionen.kapitel.find((kap) => kap.missionen.some((m) => !istGefunden(p, m.id)));
+    const erstes = missionen.kapitel.find((kap) => kap.missionen.some((m) => !m.optional && !istGefunden(p, m.id)));   // optionale halten kein Kapitel offen
     zustand.offeneKapitel = new Set(erstes ? [erstes.id] : []);
   }
   const texte = { mission: t('mission'), geschwaerzt: t('geschwaerzt'), sprache }; const st = stand();
@@ -1667,18 +1668,30 @@ function missionenZeichnen() {
   const kern = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
   const original = (x, zu) => (sprache === 'de' && !zu && x.name_de && x.name && kern(x.name_de) !== kern(x.name) && !x.name_de.includes('**') ? el('span', { class: 'name-original', lang: 'en', text: x.name }) : null);
   const teile = [gurt(`${ms.fertig} / ${ms.gesamt}`, ms.gesamt ? ms.fertig / ms.gesamt : 0, t('missionen'))];
+  // Der letzte Sammelhaken von „Ich bin hier“ bleibt zurücknehmbar, solange noch einer seiner Haken sitzt
+  const zurueck = zustand.binZurueck?.ids.filter((id) => istGefunden(p, id)) ?? [];
+  if (zurueck.length) teile.push(el('p', { class: 'leise-text bin-zurueck' }, t('binHierZurueck', { n: zahl(zustand.binZurueck.ids.length), name: zustand.binZurueck.name }), ' ',
+    knopf(t('rueckgaengig'), () => binZuruecknehmen(), 'knopf leise klein', { 'data-fokus': 'bin-zurueck' })));
   for (const kap of missionen.kapitel) {
     const verborgen = zustand.spoilerfrei && kap.nr > st;
     const fertig = kap.missionen.filter((m) => istGefunden(p, m.id)).length;
     const liste = el('ul', { class: 'missionen' }, kap.missionen.map((m) => {
       const an = istGefunden(p, m.id); const frei = verborgen ? null : feld(m, 'frei');
+      const ablauf = verborgen ? null : feld(m, 'ablauf'); const tipp = verborgen ? null : feld(m, 'tipp');
+      const davor = verborgen || an ? 0 : missionenDavor(p, missionen, m.id).length;   // sichere Vorgänger ohne Haken
+      const name = missionsName(m, kap, zustand.spoilerfrei, texte, st);
       return el('li', { class: zustand.missionMarkiert === m.id ? 'gefunden' : null, 'data-mission': m.id },
         verborgen ? null : sternKnopf(m.id),
+        davor ? knopf(t('binHier'), () => binBei(m.id, name), 'knopf leise klein bin-hier', { 'data-bin': m.id, 'data-fokus': `bin-${m.id}`, title: t('binHierBei', { name }), 'aria-label': t('binHierBei', { name }) }) : null,
         el('label', { class: an ? 'fertig' : null },
           el('input', { type: 'checkbox', checked: an, 'data-fokus': `m-${m.id}`, onchange: () => abhaken(m.id) }),
           el('span', {}, missionsName(m, kap, zustand.spoilerfrei, texte, st), original(m, verborgen)),
           m.optional && !verborgen ? el('span', { class: 'schildchen', text: t('optional') }) : null),
         frei ? el('p', { class: 'leise-text einzug', text: `${t('schaltetFrei')}: ${frei}` }) : null,
+        ablauf || tipp ? el('details', { class: 'unterliste einzug ablauf', 'data-ablauf': m.id, open: zustand.offeneAblaeufe.has(m.id), ontoggle: (e) => { if (e.target.open) zustand.offeneAblaeufe.add(m.id); else zustand.offeneAblaeufe.delete(m.id); } },
+          el('summary', { text: t(ablauf && tipp ? 'ablaufTipp' : ablauf ? 'ablauf' : 'tipp') }),
+          ablauf ? el('p', { class: 'ablauf-text', text: ablauf }) : null,
+          tipp ? el('p', { class: 'ablauf-tipp' }, el('strong', { text: `${t('tipp')}: ` }), tipp) : null) : null,
         verborgen ? null : bezugReihe(m.id));
     }));
     const kopf = el('summary', {}, el('span', { class: 'schild', text: `${t('kapitel')} ${kap.nr}` }),
@@ -1847,6 +1860,21 @@ async function abhaken(id, still = false) {
   if (still || $('#fenster').open) return;
   const name = hakenVerzeichnis().get(id)?.name; if (!name) return;
   meldung(t(istGefunden(aktiv(), id) ? 'meldungAn' : 'meldungAus', { name }), () => abhaken(id, true));
+}
+
+// „Ich bin hier“ an einer Mission: hakt nach Rückfrage ab, was dafür sicher schon gespielt ist (missionenDavor in js/fortschritt.js).
+// Zurück geht es über die Meldung und, solange die Seite offen ist, über die Zeile oben im Reiter Missionen.
+async function binBei(id, name) {
+  const ids = missionenDavor(aktiv(), zustand.daten.missionen, id);
+  if (!ids.length || !confirm(t(ids.length === 1 ? 'binHierFrage1' : 'binHierFrage', { name, n: zahl(ids.length) }))) return;
+  await profilSichern(setzeHaken(aktiv(), ids, true));
+  zustand.binZurueck = { ids, name }; zustand.missionMarkiert = id; allesZeichnen();
+  meldung(t(ids.length === 1 ? 'binHierMeldung1' : 'binHierMeldung', { n: zahl(ids.length) }), binZuruecknehmen);
+}
+async function binZuruecknehmen() {
+  const ids = (zustand.binZurueck?.ids ?? []).filter((id) => istGefunden(aktiv(), id)); zustand.binZurueck = null;
+  if (ids.length) await profilSichern(setzeHaken(aktiv(), ids, false));
+  $('#meldung').hidden = true; allesZeichnen();
 }
 
 function pinPopup(pin, schliessen) {
