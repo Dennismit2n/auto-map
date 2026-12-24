@@ -193,6 +193,16 @@ export function rundeLaenge(halte, position) {
   return summe;
 }
 
+// ---- Merkliste, je Durchgang ----
+// Ein Stern an allem, was eine ID hat (Fundort, Ort, Fahrzeug, Eintrag, Mission, Erfolg, Cheat, Sender). Wie bei den Haken
+// bleibt ein zurückgenommener Stern mit Zeit stehen, damit das Entfernen beim Zusammenführen gegen einen älteren Stand gewinnt.
+export const hatStern = (profil, id) => profil?.merk?.[id]?.an === true;
+export function sternWechsel(profil, id, zeit = Date.now()) {
+  return { ...profil, merk: { ...(profil.merk || {}), [id]: { an: !hatStern(profil, id), zeit } } };
+}
+// IDs mit Stern, zuletzt gemerkte zuerst
+export const mitStern = (profil) => Object.entries(profil?.merk ?? {}).filter(([, e]) => e.an).sort((a, b) => b[1].zeit - a[1].zeit).map(([id]) => id);
+
 // ---- Neu seit dem letzten Besuch ----
 // data/neu.json führt je Stand der App, was dazukam (nr steigt). gesehen ist die höchste Nummer, die dieses Gerät schon gezeigt hat;
 // beim allerersten Start gibt es nichts zu melden (gesehen fehlt), dann gilt der jetzige Stand als gesehen.
@@ -206,7 +216,7 @@ export const neuStand = (liste) => Math.max(0, ...(liste ?? []).map((e) => e.nr)
 // Wie viele Haken, Zähler und eigene Pins seit der letzten Sicherung (Export) neu oder geändert sind
 export function seitSicherung(profile, pins, gesichert = 0) {
   let n = 0;
-  for (const p of profile) for (const e of [...Object.values(p.punkte ?? {}), ...Object.values(p.zaehler ?? {}), ...Object.values(p.notizen ?? {})]) if (e.zeit > gesichert) n++;
+  for (const p of profile) for (const e of [...Object.values(p.punkte ?? {}), ...Object.values(p.zaehler ?? {}), ...Object.values(p.notizen ?? {}), ...Object.values(p.merk ?? {})]) if (e.zeit > gesichert) n++;
   for (const p of pins) if ((p.zeit ?? 0) > gesichert) n++;
   return n;
 }
@@ -261,8 +271,13 @@ function pruefeProfil(p) {
     if (!ID.test(id) || !e || typeof e.text !== 'string' || !Number.isFinite(e.zeit)) continue;
     notizen[id] = { text: e.text.trim().slice(0, NOTIZ_LAENGE), zeit: e.zeit };
   }
+  const merk = {};
+  for (const [id, e] of Object.entries(p.merk || {})) {
+    if (!ID.test(id) || !e || typeof e.an !== 'boolean' || !Number.isFinite(e.zeit)) continue;
+    merk[id] = { an: e.an, zeit: e.zeit };
+  }
   const kapitel = Number.isInteger(p.kapitel) && p.kapitel >= 1 && p.kapitel <= 5 ? { kapitel: p.kapitel } : {};
-  return { id: p.id, name: p.name.slice(0, 40), erstellt: Number(p.erstellt) || 0, ...kapitel, punkte, zaehler, ...(Object.keys(notizen).length ? { notizen } : {}) };
+  return { id: p.id, name: p.name.slice(0, 40), erstellt: Number(p.erstellt) || 0, ...kapitel, punkte, zaehler, ...(Object.keys(notizen).length ? { notizen } : {}), ...(Object.keys(merk).length ? { merk } : {}) };
 }
 
 function pruefePin(p) {
@@ -304,7 +319,8 @@ export function zusammenfuehren(alt, neu) {
   const angaben = [alt.kapitel, neu.kapitel].filter(Number.isInteger);
   const kapitel = angaben.length ? { kapitel: Math.max(...angaben) } : {};
   const notizen = alt.notizen || neu.notizen ? { notizen: juenger(alt.notizen || {}, neu.notizen || {}) } : {};
-  return { ...alt, name: neu.name || alt.name, ...kapitel, punkte: juenger(alt.punkte, neu.punkte), zaehler: juenger(alt.zaehler || {}, neu.zaehler || {}), ...notizen };
+  const merk = alt.merk || neu.merk ? { merk: juenger(alt.merk || {}, neu.merk || {}) } : {};
+  return { ...alt, name: neu.name || alt.name, ...kapitel, punkte: juenger(alt.punkte, neu.punkte), zaehler: juenger(alt.zaehler || {}, neu.zaehler || {}), ...notizen, ...merk };
 }
 
 export function importieren(vorhandene, eingelesene) {

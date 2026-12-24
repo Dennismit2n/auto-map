@@ -10,7 +10,7 @@ const FZ_ARTEN = new Set(['wyman', 'moses', 'marthalyle', 'randy']);
 // Arten, deren Punkte Tiere sind
 const TIER_ARTEN = new Set(['tiere', 'angeln', 'bret']);
 
-const ohneJahr = (n) => String(n ?? '').replace(/^['’]\d{2} /, '');
+export const ohneJahr = (n) => String(n ?? '').replace(/^['’]\d{2} /, '');
 const hat = (text, wort) => (' ' + text + ' ').includes(' ' + wort + ' ');
 
 // Fahrzeuge zu einem Fundort, sicherste Zuordnung zuerst:
@@ -97,4 +97,51 @@ export function bezuegeBauen({ fahrzeuge, fundorte, kategorien, eintraege }) {
     }
   }
   return { fund, fahrzeug, eintrag };
+}
+
+// Nennungen: wer wen beim Namen nennt. dinge: [{ key, namen: [..], zitat }] sind alles, was einen Namen hat (Fahrzeuge,
+// Waffen, feste Orte, Missionen, Sender, Erfolge); texte: [{ key, text }] ist alles, was einen Text hat. Wo ein Text den
+// Namen eines Dings als ganze Wörter nennt, gehören beide zusammen (in beide Richtungen). Dinge mit zitat: true zählen
+// nur in Anführungszeichen (Missionen und Erfolge heißen oft wie gewöhnliche Wörter). Bei Dingen mit lose: true zählt ein
+// Name aus nur einem Wort nicht in Texten mit streng: true (Fundorte: dort ist „Dorado“ ein Pfandhaus, kein Auto). Der längste Name an einer Stelle
+// gewinnt („Journey II“ schlägt „Journey“). Liefert Map key -> Set von keys.
+const ZITAT = /[„“"«]([^„“”"«»]{2,70})[“”"»]/g;
+export function nennungenBauen(dinge, texte) {
+  const erst = new Map(); const zitate = new Map();
+  for (const d of dinge) {
+    for (const n of d.namen) {
+      const worte = normal(n).split(' ').filter(Boolean);
+      if (!worte.length) continue;
+      if (d.zitat) { const k = worte.join(' '); zitate.set(k, [...(zitate.get(k) ?? []), d.key]); continue; }
+      if (!erst.has(worte[0])) erst.set(worte[0], []);
+      erst.get(worte[0]).push({ key: d.key, worte, lose: worte.length === 1 && Boolean(d.lose) });
+    }
+  }
+  const zu = new Map();
+  const paar = (a, b) => { if (a === b) return; for (const [x, y] of [[a, b], [b, a]]) { if (!zu.has(x)) zu.set(x, new Set()); zu.get(x).add(y); } };
+  const gleich = (wort, soll) => wort === soll || wort === soll + '\'s' || wort === soll + 's';
+  for (const tx of texte) {
+    if (!tx.text) continue;
+    if (zitate.size) for (const m of tx.text.matchAll(ZITAT)) for (const key of zitate.get(normal(m[1])) ?? []) paar(tx.key, key);
+    const w = normal(tx.text).split(' ');
+    for (let i = 0; i < w.length; i++) {
+      // Namen aus einem Wort auch mit Besitz-s oder Mehrzahl-s („Journeys“, „Yasmani's“)
+      const stamm = w[i].endsWith('\'s') ? w[i].slice(0, -2) : w[i].endsWith('s') ? w[i].slice(0, -1) : null;
+      const kand = [...(erst.get(w[i]) ?? []), ...(stamm ? (erst.get(stamm) ?? []).filter((c) => c.worte.length === 1) : [])];
+      if (!kand.length) continue;
+      let laenge = 0; let treffer = [];
+      for (const c of kand) {
+        const n = c.worte.length;
+        if (n < laenge || i + n > w.length || (c.lose && tx.streng)) continue;
+        let passt = true;
+        for (let j = 1; j < n && passt; j++) passt = j === n - 1 ? gleich(w[i + j], c.worte[j]) : w[i + j] === c.worte[j];
+        if (!passt) continue;
+        if (n > laenge) { laenge = n; treffer = []; }
+        treffer.push(c.key);
+      }
+      for (const key of treffer) paar(tx.key, key);
+      if (laenge > 1) i += laenge - 1;
+    }
+  }
+  return zu;
 }

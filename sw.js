@@ -3,7 +3,7 @@
 // (Bis 20.11.2026 lieferte er zuerst aus dem Speicher; dadurch sah man nach Änderungen die alte Karte.)
 // STAND bei jeder Änderung an der Liste hochzählen. Kartenkacheln (assets/karte/kacheln) packt js/kartenpaket.js beim ersten Start
 // aus den Paketen (assets/karte/pakete) in den Speicher; was dort fehlt, landet beim Ansehen darin.
-const STAND = 'mappp-2026-12-23f';
+const STAND = 'mappp-2026-12-24a';
 // Kartenkacheln liegen in einem eigenen Speicher, der neue App-Fassungen überlebt. Nur hochzählen, wenn die Kacheln neu gebaut wurden.
 const KACHELN = 'kacheln-2026-11-27b';
 // Ebenso die Fotos (assets/fotos): nicht in GERUEST, sie landen beim ersten Ansehen hier. Nur hochzählen, wenn Fotos ersetzt wurden.
@@ -11,7 +11,7 @@ const FOTOS = 'mappp-fotos-2026-11-30a';
 const GERUEST = [
   './', 'index.html', 'manifest.webmanifest',
   'css/app.css', 'css/beschlag.css', 'css/sehhilfen.css', 'tokens/tokens.css',
-  'js/app.js', 'js/arten.js', 'js/daten.js', 'js/fortschritt.js', 'js/geo.js', 'js/i18n.js', 'js/karte.js', 'js/kartenpaket.js', 'js/provider.js', 'js/sehhilfe.js', 'js/speicher.js', 'js/suche.js', 'js/suchworte.js', 'js/fahrzeuge.js', 'js/erfolge.js', 'js/updates.js', 'js/fundorte.js', 'js/bezuege.js',
+  'js/app.js', 'js/arten.js', 'js/daten.js', 'js/fortschritt.js', 'js/geo.js', 'js/i18n.js', 'js/karte.js', 'js/kartenpaket.js', 'js/provider.js', 'js/sehhilfe.js', 'js/speicher.js', 'js/suche.js', 'js/suchworte.js', 'js/fahrzeuge.js', 'js/vergleich.js', 'js/erfolge.js', 'js/updates.js', 'js/fundorte.js', 'js/bezuege.js',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
   'assets/fonts/fraunces-latin-wght-normal.woff2', 'assets/fonts/fraunces-latin-ext-wght-normal.woff2',
   'assets/icons/icon.svg', 'assets/icons/icon-192.png',

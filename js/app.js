@@ -3,21 +3,22 @@ import {
   neuesProfil, umschalten, istGefunden, setzeZaehler, zaehlerWert, zeileStand, checklisteStand, istVerborgen, missionsName, kapitelStand, sichtbareHinweise,
   passtZumFilter, zaehlen, zaehlenJeCounty, naechsteOffene, zuletztAbgehakt, seitSicherung, sicherungFaellig, neuerPin, pinGeaendert, exportieren, einlesen, importieren, pinsZusammenfuehren,
   pinsNeuheiten, pinsVerpacken, pinsAuspacken, nachschlagenSicht, nachschlagenStand, RING_FARBEN,
-  notizVon, setzeNotiz, NOTIZ_LAENGE, rundePlanen, rundeLaenge, RUNDE_HALTE, neuheiten, neuStand, standVerpacken, standAuspacken
+  notizVon, setzeNotiz, NOTIZ_LAENGE, hatStern, sternWechsel, mitStern, rundePlanen, rundeLaenge, RUNDE_HALTE, neuheiten, neuStand, standVerpacken, standAuspacken
 } from './fortschritt.js';
 import { planquadrat, entfernungText, countyVon, innerhalb } from './geo.js';
 import * as speicher from './speicher.js';
 import { alleProvider } from './provider.js';
 import { t, feld, zahl, sprache, setzeSprache, uebersetzeSeite, sprachen, pinArten, FEHLER_EN } from './i18n.js';
 import { karteAnlegen, strassenZeichnen, routenZeichnen, pinsZeichnen, punkteZeichnen, punktOeffnen, positionZeigen, popupZeigen, hinfliegen, ganzeKarte, pinOeffnen, stelleMarkieren, markierungWeg, ausschnittZeigen, rundeZeichnen } from './karte.js';
-import { suchen, gruppieren } from './suche.js';
+import { suchen, gruppieren, normal } from './suche.js';
 import { FZ_BEREICHE, fahrzeugListe, fahrzeugKlassen, kapitelText, fzZaehlt } from './fahrzeuge.js';
 import { ERF_AUSWAHL, erfolgSicht, erfolgListe, erfolgStand, erfolgSuche } from './erfolge.js';
 import { UPD_ARTEN, UPD_BEREICHE, UPD_HERKUNFT, updVerborgen, updPasst, updSicht, updZahlen, updSuche } from './updates.js';
 import { ARTWORTE, KATWORTE, BEREICHWORTE, VERSTECKWORTE } from './suchworte.js';
 import { ARTEN, ART_GRUPPEN, ARTEN_ZU, artenVon, artenAus, artMit, artFarbe, zeichenSvg } from './arten.js';
 import { fundWieder, fundZeichen, ZEILE_ZAEHLT, fundorteZurZeile, hakenZaehler, sichtbareFundorte, fundorteAufKarte, fundortStand, fundorteSortiert, fundorteJeCounty } from './fundorte.js';
-import { bezuegeBauen } from './bezuege.js';
+import { bezuegeBauen, nennungenBauen, ohneJahr } from './bezuege.js';
+import { VERGLEICH_MAX, vergleichWechsel, vorn, waffenAngaben } from './vergleich.js';
 import * as sehhilfe from './sehhilfe.js';
 import { kartenpaketLaden } from './kartenpaket.js';
 
@@ -60,6 +61,8 @@ const zustand = {
   fz: { bereich: 'alle', klasse: '', sortierung: 'name', fehlt: false },   // Bereich Fahrzeuge in Nachschlagen
   erf: { auswahl: 'alle', sortierung: 'stufe' }, erfOffen: new Set(),   // Bereich Erfolge: Auswahl und was aufgeklappt ist
   radioOffen: new Set(),
+  vergleich: { fz: [], wf: [] },   // was nebeneinander verglichen wird: IDs von Fahrzeugen und Standardwaffen, je höchstens drei
+  bilder: new Set(),               // IDs mit eigenem Bild auf diesem Gerät
   upd: { arten: new Set(), herkunft: 'alle', bereich: '', plattform: '' }, updOffen: null, updMarkiert: null,   // Reiter Updates: Auswahl, aufgeklappte Updates, Treffer der Suche
   zielListeOffen: false, zuletztOffen: false, countyTafel: false, countyOffen: new Set(),   // aufgeklappt: die nächsten Ziele, zuletzt abgehakt, Fundorte je County
   cheatsFehlt: false,   // Cheats-Fenster: nur zeigen, was noch nicht freigeschaltet ist
@@ -202,6 +205,9 @@ async function start() {
   if (nachBereiche().some((b) => b.id === nb)) zustand.nachBereich = nb;
   const fz = await speicher.einstellungLesen('fz');
   if (fz) zustand.fz = { ...zustand.fz, ...fz };
+  const vgl = await speicher.einstellungLesen('vergleich');
+  if (vgl) zustand.vergleich = { fz: (vgl.fz || []).slice(0, VERGLEICH_MAX), wf: (vgl.wf || []).slice(0, VERGLEICH_MAX) };
+  zustand.bilder = new Set((await speicher.einstellungLesen('bilder')) || []);
   const erf = await speicher.einstellungLesen('erf');
   if (erf) zustand.erf = { ...zustand.erf, ...erf };
   const upd = await speicher.einstellungLesen('upd');
@@ -223,7 +229,7 @@ function allesZeichnen() {
   const fokus = document.activeElement?.dataset?.fokus;
   // Unter „Offen“ verschwindet ein abgehakter Erfolg: der Fokus geht dann zum nächsten Kästchen statt verloren
   let ersatz; for (let li = document.activeElement?.closest?.('.erfolg')?.nextElementSibling; li && !ersatz; li = li.nextElementSibling) ersatz = li.querySelector('input[data-fokus]')?.dataset.fokus;
-  suchIndex = null; bezugTafel = null;
+  suchIndex = null; bezugTafel = null; dingTafel = null;
   filterBereinigen();
   const p = aktiv(); const pins = sichtbarePins(); const community = sichtbareCommunity();
   const fs = fundSicht(); const f = zustand.filter;
@@ -664,6 +670,7 @@ function zeileZeichnen(z, p) {
   return el('div', { class: `zeile${s.erfuellt ? ' erfuellt' : ''}`, 'data-zeile': z.id },
     el('div', { class: 'zeile-kopf' }, el('span', { class: 'zeile-name', text: `${s.erfuellt ? '✓ ' : ''}${feld(z, 'name')}` }), el('span', { class: 'zeile-zahl', text: ziel + zusatz })),
     hinweis ? el('p', { class: 'leise-text', text: hinweis }) : null, unter, aufKarteKnopf(ARTEN_ZU[z.id]), fundAlle.length ? null : fundKnopf(fundZu(null, z.id)),
+    bezugReihe(z.id, { ohne: new Set(fundAlle.map((x) => x.id)) }),
     LISTE_ZU[z.id] ? el('div', { class: 'reihe' }, el('p', { class: 'leise-text', text: t('zaehltHaken', { n: zahl(listenHaken(z.id)) }) }), knopf(t('zurListe'), () => listeZeigen(LISTE_ZU[z.id]), 'knopf leise klein', { 'data-fokus': `z-${z.id}-liste` })) : null,
     bedienung);
 }
@@ -699,7 +706,7 @@ function fundDrucken(kat) {
 // Abhaken je Durchgang; Spoilerfrei verbirgt Einträge, die erst nach dem eigenen Kapitel kommen.
 // Fahrzeuge und Radio sind eigene Bereiche ohne Haken; ihre Daten stehen in data/fahrzeuge.json und data/radio.json.
 // Erfolge (data/erfolge.json) haben Haken je Durchgang wie die Einträge hier.
-const ZUSATZ_BEREICHE = [{ id: 'fahrzeuge', name_de: 'Fahrzeuge', name_en: 'Vehicles' }, { id: 'radio', name_de: 'Radio', name_en: 'Radio' }, { id: 'erfolge', name_de: 'Erfolge', name_en: 'Achievements' }];
+const ZUSATZ_BEREICHE = [{ id: 'fahrzeuge', name_de: 'Fahrzeuge', name_en: 'Vehicles' }, { id: 'radio', name_de: 'Radio', name_en: 'Radio' }, { id: 'erfolge', name_de: 'Erfolge', name_en: 'Achievements' }, { id: 'merkliste', name_de: '★ Merkliste', name_en: '★ Watchlist' }];
 const FUND_BEREICH = { id: 'fundorte', name_de: 'Fundorte', name_en: 'Locations' };
 const nachBereiche = () => {
   const b = zustand.daten.nachschlagen.bereiche; const i = b.findIndex((x) => x.id === 'sammlung') + 1;
@@ -748,8 +755,7 @@ const fundeZeigen = async (funde) => {
 };
 // Knöpfe an einem Fundort: zum Datenblatt des Fahrzeugs, zum Eintrag der Waffe oder des Tiers
 function fundBezuege(f, machKnopf = knopf, klasse = 'knopf leise klein', vorher) {
-  const b = bezuege().fund.get(f.id);
-  if (!b) return [];
+  const b = bezuege().fund.get(f.id) ?? { fahrzeuge: [], eintraege: [] };
   const wagen = b.fahrzeuge.slice(0, 3).map((w) => {
     const v = zustand.daten.fahrzeuge.fahrzeuge.find((x) => x.id === w.id);
     return machKnopf(t(w.sicher ? 'bezugDatenblatt' : 'bezugReihe', { name: fzNameKurz(v) }), () => { vorher?.(); fahrzeugZeigen(v); }, klasse);
@@ -758,7 +764,7 @@ function fundBezuege(f, machKnopf = knopf, klasse = 'knopf leise klein', vorher)
     const e = zustand.daten.nachschlagen.eintraege.find((x) => x.id === id);
     return machKnopf(t('bezugEintrag', { name: unterName(e) }), () => { vorher?.(); eintragZeigen(id); }, klasse);
   });
-  return [...wagen, ...eintraege];
+  return [...wagen, ...eintraege, ...bezugKnoepfe(f.id, { mach: machKnopf, klasse, vorher, ohne: new Set([...b.fahrzeuge.map((w) => w.id), ...b.eintraege]), max: 4 })];
 }
 // Im Fenster eines Fahrzeugs: seine Plätze auf der Karte, die Zeile in der Fahrzeugliste, die Zeile der 100-%-Liste, Varianten
 function fahrzeugBezuege(f) {
@@ -778,7 +784,10 @@ function fahrzeugBezuege(f) {
       funde.length > 1 ? knopf(t('bezugAlleKarte', { n: zahl(funde.length) }), () => { zu(); fundeZeigen(funde); }, 'knopf leise klein') : null,
       knopf(t('bezugFzListe'), () => { zu(); fahrzeugInListe(f); }, 'knopf leise klein'),
       fzZaehlt(f) ? knopf(t('nachZeile', { name: zeileName('fahrzeuge-gescannt') }), () => { zu(); zeileZeigen('fahrzeuge-gescannt'); }, 'knopf leise klein') : null,
-      varianten.map((v) => knopf(t(v.standout ? 'bezugVariante' : 'bezugBasis', { name: fzNameKurz(v) }), () => fahrzeugZeigen(v), 'knopf leise klein'))));
+      varianten.map((v) => knopf(t(v.standout ? 'bezugVariante' : 'bezugBasis', { name: fzNameKurz(v) }), () => fahrzeugZeigen(v), 'knopf leise klein')),
+      // alles Übrige, das dieses Fahrzeug beim Namen nennt: Missionen, Cheats, Erfolge, Orte, Einträge
+      bezugKnoepfe(f.id, { ohne: new Set([...(b?.funde ?? []), ...(b?.reihe ?? []), ...(b?.varianten ?? [])]) }),
+      merkKnopf(f.id), vergleichKnopf('fz', f.id)));
 }
 // Ein Fahrzeug in der Liste unter Nachschlagen aufschlagen: Auswahl der Liste zurück auf alle, damit die Zeile sicher da ist
 async function fahrzeugInListe(f) {
@@ -789,7 +798,16 @@ async function fahrzeugInListe(f) {
   rollHin(document.querySelector(`[data-eintrag="${CSS.escape(f.id)}"]`));
 }
 // Verknüpfungen an einem Suchtreffer: [Text, Handlung]. Der Tipp auf den Treffer selbst bleibt, was er war.
+const TREFFER_LINKS = 5;
 function trefferLinks(e) {
+  const eigene = trefferLinksEigene(e);
+  // Dinge mit ID tragen dazu alles, was sonst noch dazugehört; was die eigenen Knöpfe schon zeigen, fehlt hier
+  const ding = e.id && e.art !== 'strasse' && !(e.art === 'zeile' && e.in) && !(e.art === 'pin' && e.kat === 'eigen') ? e.id : null;
+  if (!ding) return eigene;
+  const b = bezuege(); const schon = new Set([...(b.fahrzeug.get(ding)?.funde ?? []), ...(b.fund.get(ding)?.fahrzeuge.map((w) => w.id) ?? []), ...(b.fund.get(ding)?.eintraege ?? []), ...(b.eintrag.get(ding) ?? []), ...(e.erfolg?.zeile ? [e.erfolg.zeile] : [])]);
+  return [...eigene, ...bezugPaare(ding, schon)].slice(0, TREFFER_LINKS);
+}
+function trefferLinksEigene(e) {
   const karte = (funde) => (funde.length ? [[t('bezugKarte', { n: zahl(funde.length) }), () => fundeZeigen(funde)]] : []);
   if (e.art === 'fahrzeug') return [...karte(bezugOrte(bezuege().fahrzeug.get(e.id)?.funde)), [t('fundInListe'), () => fahrzeugInListe(e.fahrzeug)]];
   if (e.art === 'fund') {
@@ -804,10 +822,326 @@ function trefferLinks(e) {
   return [];
 }
 
+// ---------- Gehört dazu, überall ----------
+// Alles, was die App beim Namen kennt, ist ein „Ding“ mit Art, Namen und dem Weg dorthin (dinge). Was zusammengehört, kommt
+// aus drei Quellen: den Tafeln oben (Fahrzeug, Waffe, Tier und ihre Fundorte), den Nennungen (ein Text nennt ein anderes
+// Ding beim Namen, js/bezuege.js) und festen Feldern (Zeile eines Erfolgs, Sortiment eines Waffenladens). Dinge und Texte
+// entstehen aus dem, was Spoilerfrei zeigt; darum verrät keine Verknüpfung etwas aus einem späteren Kapitel.
+const BEZUG_ARTEN = ['fund', 'ort', 'laden', 'fahrzeug', 'eintrag', 'mission', 'erfolg', 'cheat', 'radio', 'zeile', 'wissen', 'update'];
+// Namen aus einem Wort, die auch gewöhnliche Wörter sind („Knife Flights“ sind Messerflüge, kein Messer)
+const BEZUG_STOPP = new Set(['knife', 'taxi', 'bus', 'shuttle', 'dump', 'ambulance', 'neon']);
+let dingTafel = null; let nennTafel = null; let nennStand = '';
+const fensterZu = () => { if ($('#fenster').open) $('#fenster').close(); };
+// Einen festen Ort oder Laden auf der Karte zeigen, auch wenn ein Filter ihn gerade ausblendet (wie ein Suchtreffer)
+async function ortZeigen(o, oeffnen) {
+  fensterZu(); zustand.gesucht = new Set([o.id]); zustand.tab = 'karte'; await speicher.einstellungSchreiben('tab', 'karte');
+  k.karte.closePopup(); allesZeichnen(); karteInsBild(); stelleMarkieren(k, [o]); oeffnen(k, o.id);
+}
+// Mehrere Punkte verschiedener Art auf einmal (Fundorte, feste Orte, Läden): mit Ring und im Ausschnitt, die Filter bleiben
+async function punkteZeigen(orte) {
+  fensterZu(); zustand.gesucht = new Set(orte.map((o) => o.id)); zustand.tab = 'karte'; await speicher.einstellungSchreiben('tab', 'karte');
+  k.karte.closePopup(); allesZeichnen(); karteInsBild(); stelleMarkieren(k, orte); ausschnittZeigen(k, orte);
+}
+// Eine Mission im Reiter Missionen aufschlagen
+async function missionZeigen(id) {
+  const kap = zustand.daten.missionen.kapitel.find((x) => x.missionen.some((m) => m.id === id));
+  if (!kap) return;
+  fensterZu(); zustand.tab = 'missionen'; (zustand.offeneKapitel ??= new Set()).add(kap.id); zustand.missionMarkiert = id;
+  await speicher.einstellungSchreiben('tab', 'missionen'); k.karte.closePopup(); allesZeichnen();
+  rollHin(document.querySelector(`[data-mission="${CSS.escape(id)}"]`));
+}
+const updAnhaenge = () => Object.keys(UPD_ANHANG).flatMap((liste) => (zustand.daten.updates[liste] ?? []).map((e) => [liste, e]));
+function dinge() {
+  if (dingTafel) return dingTafel;
+  const d = new Map(); const st = stand(); const sf = zustand.spoilerfrei; const { nachschlagen: ns, updates: upd } = zustand.daten;
+  const neu = (id, art, name, oeffnen, wo) => d.set(id, { id, art, name, oeffnen, wo });
+  for (const f of fundSicht()) if (!f.zweit) neu(f.id, 'fund', fundName(f), () => { fensterZu(); fundZeigen([f.kat], f.id); }, f);
+  for (const o of sichtbarePins()) if (o.kat !== 'eigen') neu(o.id, 'ort', o.name, () => ortZeigen(o, pinOeffnen), o);
+  for (const o of sichtbareCommunity()) if (!o.namenlos) neu(o.id, 'laden', o.name, () => ortZeigen(o, punktOeffnen), o);
+  for (const f of sichtbareFahrzeuge()) neu(f.id, 'fahrzeug', fzName(f), () => fahrzeugZeigen(f));
+  for (const b of ns.bereiche) for (const e of nachschlagenSicht(ns, b.id, sf, st).sichtbar) neu(e.id, 'eintrag', unterName(e), () => { fensterZu(); eintragZeigen(e.id); });
+  for (const kap of zustand.daten.missionen.kapitel) if (!(sf && kap.nr > st)) for (const m of kap.missionen) if (m.name) neu(m.id, 'mission', (sprache === 'de' && m.name_de) || m.name, () => missionZeigen(m.id));
+  for (const s of zustand.daten.erfolge.erfolge.map((e) => erfolgSicht(e, sprache, sf, st))) if (!s.zu) neu(s.id, 'erfolg', s.name, () => { fensterZu(); erfolgZeigen(s.id); });
+  for (const c of zustand.daten.cheats.cheats) neu(c.id, 'cheat', c.name, () => cheatsZeigen(c.id));
+  for (const s of zustand.daten.radio.sender) neu(s.id, 'radio', s.name, () => radioZeigen(s));
+  for (const z of zustand.daten.checkliste.gruppen.flatMap((g) => g.zeilen)) neu(z.id, 'zeile', feld(z, 'name'), () => { fensterZu(); zeileZeigen(z.id); });
+  for (const w of zustand.daten.orte.ketten ?? []) if (!istVerborgen(w, null, sf, st)) neu(w.id, 'wissen', feld(w, 'name'), () => wissenZeigen(w));
+  for (const e of upd.eintraege) if (!updVerborgen(e, sf, st)) neu(e.id, 'update', feld(e, 'text'), () => { fensterZu(); updateZeigen(e.update, e.id); });
+  for (const [liste, e] of updAnhaenge()) if (!updVerborgen(e, sf, st)) neu(e.id, 'update', feld(e, 'text'), () => { fensterZu(); updateZeigen(liste, e.id); });
+  dingTafel = d;
+  return d;
+}
+// Wer wen beim Namen nennt. Hängt nur an Spoilerfrei und dem Kapitel, nicht an der Sprache (beide Sprachen werden gelesen),
+// und bleibt darum über das Neuzeichnen hinweg stehen.
+function nennungen() {
+  const st = stand(); const sf = zustand.spoilerfrei; const schluessel = `${sf}|${st}`;
+  if (nennTafel && nennStand === schluessel) return nennTafel;
+  const { nachschlagen: ns, updates: upd, missionen, cheats, erfolge, radio, checkliste, orte } = zustand.daten;
+  const beide = (o, f) => [o[`${f}_de`], o[`${f}_en`]];
+  const jeKapitel = (o, f) => ['de', 'en'].map((s) => kapitelText(o, f, s, sf, st).text);
+  const taugt = (n) => { const w = normal(n).split(' '); return w.length > 1 || (w[0].length >= 5 && !/^\d+$/.test(w[0]) && !BEZUG_STOPP.has(w[0])); };
+  const ohneKlammer = (n) => String(n ?? '').replace(/\s*\(.*?\)/g, '').trim();
+  const namen = []; const texte = [];
+  const text = (key, teile, streng = false) => { const s = teile.flat().filter(Boolean).join(' | '); if (s) texte.push({ key, text: s, streng }); };
+  const festeOrte = orte.orte.filter((o) => !istVerborgen(o, kategorie(o.kat), sf, st));
+  const sichtbareEintraege = ns.bereiche.flatMap((b) => nachschlagenSicht(ns, b.id, sf, st).sichtbar);
+  // Dinge mit Namen
+  for (const f of sichtbareFahrzeuge()) namen.push({ key: f.id, lose: true, namen: [f.hersteller ? `${f.hersteller} ${ohneJahr(f.name)}` : null, ohneJahr(f.name)].filter(Boolean).filter(taugt) });
+  for (const e of sichtbareEintraege) {
+    if (e.id.startsWith('wf-')) namen.push({ key: e.id, lose: true, namen: [e.name_en ?? e.name].filter(taugt) });
+    else if (e.bereich === 'strangers') namen.push({ key: e.id, zitat: true, namen: [e.name, e.name_en].filter(Boolean) });
+  }
+  // feste Orte: ein Name aus einem Wort zählt nur außerhalb der Fundorte, ein Kürzel in Großbuchstaben („VCIA“) überall
+  for (const o of festeOrte) {
+    const eigene = [...new Set([o.name, o.name_en].filter(Boolean).map(ohneKlammer))]; const kuerzel = eigene.filter((n) => /^[A-Z0-9]{3,}$/.test(n));
+    if (kuerzel.length) namen.push({ key: o.id, namen: kuerzel });
+    namen.push({ key: o.id, lose: true, namen: eigene.filter((n) => !kuerzel.includes(n) && taugt(n)) });
+  }
+  // Läden und Orte der Community: nur Namen aus mehreren Wörtern, die es genau einmal gibt („Parking Lot“ heißen viele)
+  const fest = new Set(festeOrte.flatMap((o) => [o.name, o.name_en]).filter(Boolean).map(normal)); const oft = new Map();
+  // was ein fester Ort schon ist (Feld gtadb), zählt nur dort
+  const doppel = new Set(festeOrte.map((o) => o.gtadb).filter(Boolean));
+  const laeden = sichtbareCommunity().filter((o) => !o.namenlos && !doppel.has(o.id));
+  for (const o of laeden) oft.set(normal(o.name), (oft.get(normal(o.name)) ?? 0) + 1);
+  for (const o of laeden) { const n = normal(o.name); if (n.includes(' ') && oft.get(n) === 1 && !fest.has(n)) namen.push({ key: o.id, namen: [o.name] }); }
+  for (const kap of missionen.kapitel) if (!(sf && kap.nr > st)) for (const m of kap.missionen) namen.push({ key: m.id, zitat: true, namen: [m.name, m.name_de].filter(Boolean) });
+  for (const s of radio.sender) namen.push({ key: s.id, namen: [s.name].filter(taugt) });
+  for (const e of erfolge.erfolge) if (!erfolgSicht(e, 'de', sf, st).zu) namen.push({ key: e.id, zitat: true, namen: [e.name, e.name_de].filter(Boolean) });
+  for (const c of cheats.cheats) namen.push({ key: c.id, zitat: true, namen: [c.name] });
+  // Texte
+  for (const o of festeOrte) text(o.id, [beide(o, 'text'), sf ? [] : beide(o, 'geheim')]);
+  for (const kap of missionen.kapitel) if (!(sf && kap.nr > st)) for (const m of kap.missionen) text(m.id, beide(m, 'frei'));
+  for (const c of cheats.cheats) text(c.id, [beide(c, 'wirkung'), jeKapitel(c, 'freischaltung')]);
+  for (const e of erfolge.erfolge) for (const sp of ['de', 'en']) { const s = erfolgSicht(e, sp, sf, st); if (!s.zu) text(e.id, [s.bedingung, s.anleitung, s.schritte, s.voraussetzung, s.ort, s.aufwand, s.fallen, s.spoiler]); }
+  for (const e of [...upd.eintraege, ...updAnhaenge().map(([, x]) => x)]) if (!updVerborgen(e, sf, st)) text(e.id, beide(e, 'text'));
+  for (const e of sichtbareEintraege) text(e.id, [e.name, e.name_en, beide(e, 'text'), beide(e, 'zusatz'), sf ? [] : beide(e, 'spoiler')]);
+  for (const f of sichtbareFahrzeuge()) text(f.id, [jeKapitel(f, 'erhalt'), jeKapitel(f, 'besonderheit')]);
+  for (const f of fundSicht()) if (!f.zweit) text(f.id, [f.name, f.name_en, beide(f, 'lage'), beide(f, 'hinweis'), sf ? [] : beide(f, 'loesung')], true);
+  for (const z of checkliste.gruppen.flatMap((g) => g.zeilen)) text(z.id, sichtbareHinweise(z, sf, st).teile.flatMap((h) => [h.de, h.en]));
+  for (const s of radio.sender) text(s.id, [beide(s, 'beschreibung'), beide(s, 'hinweis')]);
+  for (const w of orte.ketten ?? []) if (!istVerborgen(w, null, sf, st)) text(w.id, beide(w, 'text'));
+  nennTafel = nennungenBauen(namen, texte); nennStand = schluessel;
+  return nennTafel;
+}
+// Alles, was zu einer ID gehört (IDs; ob es das Ding gerade gibt, entscheidet dinge())
+const ladenStufe = (id) => { const s = zustand.daten.nachschlagen.ladenstufen?.[id]; return s ? `wl-${s.toLowerCase()}` : null; };
+function verwandte(id) {
+  const aus = new Set(nennungen().get(id) ?? []); const b = bezuege();
+  for (const w of b.fund.get(id)?.fahrzeuge ?? []) if (w.sicher) aus.add(w.id);
+  for (const x of [...(b.fund.get(id)?.eintraege ?? []), ...(b.fahrzeug.get(id)?.funde ?? []), ...(b.fahrzeug.get(id)?.varianten ?? []), ...(b.eintrag.get(id) ?? [])]) aus.add(x);
+  // Erfolg und seine Zeile der 100-%-Liste, in beide Richtungen
+  for (const e of zustand.daten.erfolge.erfolge) { if (e.id === id && e.zeile) aus.add(e.zeile); if (e.zeile === id) aus.add(e.id); }
+  // Waffenladen und die Stufe seines Sortiments, in beide Richtungen
+  if (ladenStufe(id)) aus.add(ladenStufe(id));
+  if (id.startsWith('wl-')) for (const oid of Object.keys(zustand.daten.nachschlagen.ladenstufen ?? {})) if (ladenStufe(oid) === id) aus.add(oid);
+  aus.delete(id);
+  return aus;
+}
+const kurzText = (s, n = 42) => (s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + ' …' : s);
+// Verknüpfungen einer ID als [Text, Handlung]: nach Art geordnet; ab drei Punkten auf der Karte ein Knopf für alle zusammen
+function bezugPaare(id, ohne) {
+  const d = dinge();
+  const alle = [...verwandte(id)].filter((x) => !ohne?.has(x)).map((x) => d.get(x)).filter(Boolean)
+    .sort((x, y) => BEZUG_ARTEN.indexOf(x.art) - BEZUG_ARTEN.indexOf(y.art) || x.name.localeCompare(y.name, sprache));
+  const punkte = alle.filter((x) => x.wo); const sammeln = punkte.length > 2;
+  return [...(sammeln ? [[t('bezugKarte', { n: zahl(punkte.length) }), () => punkteZeigen(punkte.map((x) => x.wo))]] : []),
+    ...alle.filter((x) => !(sammeln && x.wo)).map((x) => [`${t('bezugArt_' + x.art)}: ${kurzText(x.name)}`, x.oeffnen])];
+}
+// Dieselben als Knöpfe; was über max hinausgeht, steckt aufklappbar hinter „n weitere“
+function bezugKnoepfe(id, { mach = knopf, klasse = 'knopf leise klein', vorher, ohne, max = 5 } = {}) {
+  const kn = bezugPaare(id, ohne).map(([text, handlung]) => mach(text, () => { vorher?.(); handlung(); }, klasse));
+  if (kn.length <= max) return kn;
+  return [...kn.slice(0, max - 1), el('details', { class: 'unterliste bezug-mehr' }, el('summary', { text: t('bezugMehr', { n: zahl(kn.length - max + 1) }) }), el('div', { class: 'bezug-reihe' }, kn.slice(max - 1)))];
+}
+// Mit Überschrift „Gehört dazu“ (Fenster) oder als eingerückte Knopfreihe (Listen); ohne Verknüpfung entsteht nichts
+const gehoertDazu = (id, opt) => { const kn = bezugKnoepfe(id, opt); return kn.length ? el('div', { class: 'bezuege', 'data-bezug': id }, el('h3', { class: 'unterkopf', text: t('bezugKopf') }), el('div', { class: 'bezug-reihe' }, kn)) : null; };
+const bezugReihe = (id, opt) => { const kn = bezugKnoepfe(id, opt); return kn.length ? el('div', { class: 'einzug bezug-reihe', 'data-bezug': id }, kn) : null; };
+
+// ---------- Vergleichen ----------
+// Zwei oder drei Fahrzeuge oder Standardwaffen nebeneinander (js/vergleich.js). Die Auswahl bleibt als Einstellung auf dem
+// Gerät. Vorn liegt, wer in einer Zeile den besten Wert hat: mit Zeichen und Wort, nicht nur mit Farbe.
+const VGL_ART = { fz: 'vglFahrzeuge', wf: 'vglWaffen' };
+const vglDing = (art, id) => (art === 'fz' ? sichtbareFahrzeuge().find((f) => f.id === id) : nachschlagenSicht(zustand.daten.nachschlagen, 'waffen', zustand.spoilerfrei, stand()).sichtbar.find((e) => e.id === id));
+const vglName = (art, x) => (art === 'fz' ? fzName(x) : unterName(x));
+const vglListe = (art) => zustand.vergleich[art].map((id) => vglDing(art, id)).filter(Boolean);
+async function vergleichSetzen(art, liste) {
+  zustand.vergleich = { ...zustand.vergleich, [art]: liste }; await speicher.einstellungSchreiben('vergleich', zustand.vergleich);
+  for (const b of document.querySelectorAll('[data-vergleich]')) b.vergleichSetzen?.();
+  for (const alt of document.querySelectorAll(`[data-vergleich-leiste="${art}"]`)) alt.replaceWith(vergleichLeiste(art));
+}
+// Knopf „Vergleichen“ an einem Fahrzeug oder einer Waffe: nimmt es in die Auswahl oder wieder heraus
+function vergleichKnopf(art, id) {
+  const b = el('button', { type: 'button', class: 'knopf leise klein vgl-knopf', 'data-vergleich': id, 'data-fokus': `vgl-${id}` });
+  b.vergleichSetzen = () => { const an = zustand.vergleich[art].includes(id); b.textContent = t(an ? 'vglDrin' : 'vglDazu'); b.setAttribute('aria-pressed', String(an)); };
+  b.onclick = () => vergleichSetzen(art, vergleichWechsel(zustand.vergleich[art], id));
+  b.vergleichSetzen();
+  return b;
+}
+// Leiste über der Liste: was gewählt ist, „Nebeneinander zeigen“ ab zwei, „Leeren“
+function vergleichLeiste(art) {
+  const liste = vglListe(art);
+  return el('div', { class: `vgl-leiste${liste.length ? ' an' : ''}`, 'data-vergleich-leiste': art },
+    el('p', { class: 'leise-text', text: liste.length ? `${t('vglKopf', { n: zahl(liste.length), m: VERGLEICH_MAX })}: ${liste.map((x) => vglName(art, x)).join(', ')}` : t(art === 'fz' ? 'vglLeerFz' : 'vglLeerWf') }),
+    liste.length ? el('div', { class: 'reihe' },
+      knopf(t('vglZeigen'), () => vergleichZeigen(art), 'knopf klein', { 'data-fokus': `vgl-zeigen-${art}`, disabled: liste.length < 2, title: liste.length < 2 ? t('vglZuWenig') : null }),
+      knopf(t('vglLeeren'), () => vergleichSetzen(art, []), 'knopf leise klein', { 'data-fokus': `vgl-leeren-${art}` })) : null);
+}
+function vergleichZeigen(art) {
+  const liste = vglListe(art);
+  if (liste.length < 2) return;
+  // Zeile: Name, Text je Spalte, Zahl je Spalte (für „vorn“) und ob hoch gewinnt
+  const zeilen = [];
+  const zeile = (name, texte, zahlen, hoch = true) => { if (texte.some((x) => x != null && x !== '')) zeilen.push({ name, texte, vorn: zahlen ? vorn(zahlen, hoch) : [] }); };
+  if (art === 'fz') {
+    const st = stand(); const plaetze = liste.map((f) => bezuege().fahrzeug.get(f.id)?.funde.length ?? 0);
+    zeile(t('fzBereich'), liste.map((f) => t('fz_' + f.bereich)));
+    zeile(t('fzKlasse'), liste.map((f) => klasseName(f.klasse)));
+    for (const w of ['tempo', 'beschleunigung', 'handling', 'offroad', 'staerke']) zeile(t('fzWert_' + w), liste.map((f) => (f.werte?.[w] != null ? wert1(f.werte[w]) : '?')), liste.map((f) => f.werte?.[w]));
+    zeile(t('vglStrasse'), liste.map((f) => (f.wertung?.strasse != null ? zahl(f.wertung.strasse) : '?')), liste.map((f) => f.wertung?.strasse));
+    zeile(t('vglOffroad'), liste.map((f) => (f.wertung?.offroad != null ? zahl(f.wertung.offroad) : '?')), liste.map((f) => f.wertung?.offroad));
+    if (liste.some((f) => f.vmax_kmh != null)) zeile(t('fzTempo'), liste.map((f) => (f.vmax_kmh != null ? tempoTeile(f).join(' · ') : t('fzNichtGemessen'))), liste.map((f) => f.vmax_kmh));
+    zeile(t('fzSitze'), liste.map((f) => (f.sitze != null ? zahl(f.sitze) : '?')), liste.map((f) => f.sitze));
+    zeile(t('fzAntrieb'), liste.map((f) => f.antrieb));
+    zeile(t('fzBewaffnet'), liste.map((f) => (f.bewaffnet == null ? null : t(f.bewaffnet ? 'ja' : 'nein'))));
+    zeile(t('fzVorbild'), liste.map((f) => fzVorbild(f)));
+    zeile(t('fzErhalt'), liste.map((f) => { const e = kapitelText(f, 'erhalt', sprache, zustand.spoilerfrei, st); return e.text ?? (e.ab ? t('fzErhaltSpaeter', { n: e.ab }) : null); }));
+    zeile(t('vglPlaetze'), plaetze.map((n) => zahl(n)));
+  } else {
+    const ns = zustand.daten.nachschlagen; const an = liste.map((e) => waffenAngaben(e, sprache));
+    zeile(t('fzKlasse'), liste.map((e) => { const g = ns.gruppen.find((x) => x.id === e.gruppe); return g ? feld(g, 'name') : null; }));
+    zeile(t('vglTyp'), an.map((x) => x.typ));
+    zeile(t('vglPreis'), an.map((x) => (x.preis != null ? `${zahl(x.preis)} $` : '?')), an.map((x) => x.preis), false);
+    zeile(t('vglWoher'), an.map((x) => x.rest));
+    zeile(t('vglStuecke'), liste.map((e) => zahl(bezugOrte(bezuege().eintrag.get(e.id)).length)));
+    zeile(t('vglAbKapitel'), liste.map((e) => (e.ab_kapitel ? `${t('ab')} ${e.ab_kapitel}` : null)));
+  }
+  const oeffnen = (x) => (art === 'fz' ? fahrzeugZeigen(x) : (fensterZu(), eintragZeigen(x.id)));
+  fensterZeigen(
+    el('h2', { id: 'fenster-titel', text: t(VGL_ART[art]) }),
+    el('p', { class: 'leise-text', text: t(art === 'fz' ? 'vglHinweisFz' : 'vglHinweisWf') }),
+    el('div', { class: 'fz-rahmen vgl-rahmen' }, el('table', { class: 'fz-tabelle vgl-tabelle' },
+      el('thead', {}, el('tr', {}, el('td', {}), liste.map((x) => el('th', { scope: 'col' },
+        el('button', { type: 'button', class: 'fz-name', 'data-fokus': `vgl-kopf-${x.id}`, onclick: () => oeffnen(x) }, el('span', { class: 'treffer-name', text: vglName(art, x) })),
+        knopf(t('vglRaus'), async () => { await vergleichSetzen(art, zustand.vergleich[art].filter((id) => id !== x.id)); if (vglListe(art).length >= 2) vergleichZeigen(art); else fensterZu(); }, 'knopf leise klein', { 'aria-label': `${vglName(art, x)}: ${t('vglRaus')}` }))))),
+      el('tbody', {}, zeilen.map((z) => el('tr', {}, el('th', { scope: 'row', text: z.name }),
+        z.texte.map((text, i) => el('td', { class: z.vorn.includes(i) ? 'vorn' : null }, text ?? '', z.vorn.includes(i) ? el('span', { class: 'vorn-zeichen', text: ` ▲ ${t('vglVorn')}` }) : null))))))));
+}
+
+// ---------- Eigenes Bild ----------
+// Zu allem, was eine ID hat, kann ein eigenes Bild liegen: verkleinert, nur in diesem Browser (Einstellungen: „bild:ID“ und
+// die Liste „bilder“), nicht in der Sicherung und nicht je Durchgang. Bilder aus dem Spiel liefert die App nicht mit; dafür
+// führt „Bild ansehen“ zur Seite oder zur Suche auf gta.wiki.
+const BILD_KANTE = 800;
+const bildAdressen = new Map();   // ID -> Objekt-URL des gespeicherten Bilds
+const wikiSuche = (name) => `https://gta.wiki/w/Special:Search?search=${encodeURIComponent(name)}`;
+async function bildAdresse(id) {
+  if (!zustand.bilder.has(id)) return null;
+  if (!bildAdressen.has(id)) { const blob = await speicher.einstellungLesen(`bild:${id}`); if (!blob) return null; bildAdressen.set(id, URL.createObjectURL(blob)); }
+  return bildAdressen.get(id);
+}
+async function bildSpeichern(id, datei) {
+  const bild = await createImageBitmap(datei); const faktor = Math.min(1, BILD_KANTE / Math.max(bild.width, bild.height));
+  const c = document.createElement('canvas'); c.width = Math.round(bild.width * faktor); c.height = Math.round(bild.height * faktor);
+  c.getContext('2d').drawImage(bild, 0, 0, c.width, c.height);
+  const blob = await new Promise((ja) => c.toBlob((b) => (b ? ja(b) : c.toBlob(ja, 'image/jpeg', 0.82)), 'image/webp', 0.82));
+  await speicher.einstellungSchreiben(`bild:${id}`, blob);
+  zustand.bilder.add(id); await speicher.einstellungSchreiben('bilder', [...zustand.bilder]);
+  if (bildAdressen.has(id)) { URL.revokeObjectURL(bildAdressen.get(id)); bildAdressen.delete(id); }
+}
+async function bildLoeschen(id) {
+  await speicher.einstellungSchreiben(`bild:${id}`, null);
+  zustand.bilder.delete(id); await speicher.einstellungSchreiben('bilder', [...zustand.bilder]);
+  if (bildAdressen.has(id)) { URL.revokeObjectURL(bildAdressen.get(id)); bildAdressen.delete(id); }
+}
+const bildZeichen = () => { const s = el('span', { 'aria-hidden': 'true' }); s.innerHTML = '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.5" y="4" width="15" height="12" rx="1.5"/><circle cx="7" cy="8.2" r="1.4"/><path d="M3 14.5l4.2-3.6 3 2.4 2.8-3 4 4.2"/></svg>'; return s; };
+const bildKnoepfeNeu = () => { for (const b of document.querySelectorAll('[data-bild]')) b.bildSetzen?.(); };
+// Der Bildplatz: eigenes Bild oder der Knopf zum Hinzufügen, dazu „Bild ansehen“. nachher: läuft nach dem Speichern oder Entfernen.
+function bildTeil(id, name, wiki, nachher) {
+  const rahmen = el('div', { class: 'bildplatz', 'data-bildplatz': id });
+  const zeichnen = async () => {
+    const adresse = await bildAdresse(id);
+    const wahl = el('input', { type: 'file', accept: 'image/*', class: 'visually-hidden', 'aria-label': t('bildDazu'), onchange: async (ev) => {
+      const datei = ev.target.files?.[0]; if (!datei) return;
+      try { await bildSpeichern(id, datei); } catch { alert(t('bildFehler')); return; }
+      bildKnoepfeNeu(); await zeichnen(); nachher?.();
+    } });
+    rahmen.replaceChildren(
+      adresse ? el('figure', { class: 'foto eigen' }, el('img', { src: adresse, alt: t('bildEigenAlt', { name }), loading: 'lazy', decoding: 'async' }), el('figcaption', { class: 'leise-text quelle', text: t('bildEigenUnter') })) : null,
+      el('div', { class: 'reihe' }, wahl,
+        knopf(t(adresse ? 'bildErsetzen' : 'bildDazu'), () => wahl.click(), 'knopf leise klein', { 'data-fokus': `bild-dazu-${id}` }),
+        adresse ? knopf(t('bildWeg'), async () => { await bildLoeschen(id); bildKnoepfeNeu(); await zeichnen(); nachher?.(); }, 'knopf leise klein', { 'data-fokus': `bild-weg-${id}` }) : null,
+        quellenLink(t('bildAnsehen'), wiki ?? wikiSuche(name))),
+      el('p', { class: 'leise-text', text: t(wiki ? 'bildHinweisSeite' : 'bildHinweisSuche') }));
+  };
+  zeichnen();
+  return rahmen;
+}
+// Fenster „Bild“ zu einem Eintrag, Fundort oder Ort
+function bildZeigen(id, name) {
+  fensterZeigen(el('h2', { id: 'fenster-titel', text: name }), bildTeil(id, name, zustand.daten.fotos.wiki[id]));
+}
+// In Listen: kleines Zeichen neben dem Stern, gefüllt, wenn ein eigenes Bild da ist
+function bildKnopf(id, name) {
+  const b = el('button', { type: 'button', class: 'stern bildknopf', 'data-bild': id, 'data-fokus': `bild-${id}`, onclick: (ev) => { ev.preventDefault(); ev.stopPropagation(); bildZeigen(id, name); } }, bildZeichen());
+  b.bildSetzen = () => { const an = zustand.bilder.has(id); b.classList.toggle('an', an); b.setAttribute('aria-label', `${t(an ? 'bildEigen' : 'bild')}: ${name}`); b.title = t(an ? 'bildEigen' : 'bild'); };
+  b.bildSetzen();
+  return b;
+}
+// In Fenstern der Karte: Knopf mit Wort; das eigene Bild steht, wenn es eines gibt, oben im Fenster (eigenesBild)
+const bildWortKnopf = (id, name, schliessen) => popupKnopf(t('bild'), () => { schliessen?.(); bildZeigen(id, name); }, 'knopf leise', { 'data-fokus': `bildwort-${id}` });
+function eigenesBild(id, name) {
+  if (!zustand.bilder.has(id)) return null;
+  const f = el('figure', { class: 'foto eigen' });
+  bildAdresse(id).then((adresse) => { if (adresse) f.append(el('img', { src: adresse, alt: t('bildEigenAlt', { name }), decoding: 'async' })); else f.remove(); });
+  return f;
+}
+
+// ---------- Merkliste ----------
+// Stern je Durchgang (Profilfeld merk, js/fortschritt.js): als Zeichen in Listen, als Knopf mit Wort in Fenstern. Ein Tipp
+// schaltet um, ohne die Seite neu zu zeichnen (ein offenes Fenster der Karte bliebe sonst nicht offen); alle Sterne
+// derselben ID auf der Seite ziehen mit, ebenso die Zahl am Bereich Merkliste.
+function sternBauen(id, klasse, text) {
+  const b = el('button', { type: 'button', class: klasse, 'data-stern': id, 'data-fokus': `stern-${id}` });
+  b.sternSetzen = () => {
+    const an = hatStern(aktiv(), id);
+    b.textContent = text(an); b.setAttribute('aria-pressed', String(an)); b.setAttribute('aria-label', t(an ? 'merkWeg' : 'merken')); b.title = t(an ? 'merkWeg' : 'merken');
+  };
+  b.onclick = async (ev) => {
+    ev.preventDefault(); ev.stopPropagation();
+    await profilSichern(sternWechsel(aktiv(), id));
+    for (const x of document.querySelectorAll('[data-stern]')) x.sternSetzen?.();
+    if (zustand.nachBereich === 'merkliste') { nachschlagenZeichnen(); return; }
+    const chipEl = document.querySelector('[data-fokus="nach-merkliste"]'); const n = mitStern(aktiv()).length;
+    if (chipEl) { chipEl.querySelector('.anzahl')?.remove(); if (n) chipEl.append(el('span', { class: 'anzahl', text: zahl(n) })); }
+  };
+  b.sternSetzen();
+  return b;
+}
+const sternKnopf = (id) => sternBauen(id, 'stern', (an) => (an ? '★' : '☆'));
+const merkKnopf = (id, klasse = 'knopf leise klein') => sternBauen(id, `${klasse} merk-knopf`, (an) => (an ? `★ ${t('gemerkt')}` : `☆ ${t('merken')}`));
+// Bereich Merkliste unter Nachschlagen: alles mit Stern, nach Art; ein Tipp auf den Namen führt hin
+function merklisteTeile() {
+  const p = aktiv(); const d = dinge(); const ids = mitStern(p); const da = ids.map((id) => d.get(id)).filter(Boolean);
+  const punkte = da.filter((x) => x.wo); const lage = (x) => (x.art === 'laden' ? lageText(x.wo) : feld(x.wo, 'lage')) || '';
+  const teile = [el('p', { class: 'leise-text', text: t(ids.length ? 'merkEinleitung' : 'merkLeer') })];
+  if (punkte.length > 1) teile.push(el('div', { class: 'reihe' }, knopf(t('bezugAlleKarte', { n: zahl(punkte.length) }), () => punkteZeigen(punkte.map((x) => x.wo)), 'knopf leise klein', { 'data-fokus': 'merk-karte' })));
+  for (const art of BEZUG_ARTEN) {
+    const liste = da.filter((x) => x.art === art);
+    if (!liste.length) continue;
+    teile.push(el('h3', { class: 'unterkopf', text: `${t('bezugArten_' + art)} (${zahl(liste.length)})` }),
+      el('ul', { class: 'missionen eintraege fund-reihen merkliste' }, liste.map((x) => el('li', { class: `fund-reihe${istGefunden(p, x.id) ? ' fertig' : ''}`, 'data-merk': x.id },
+        el('button', { type: 'button', class: 'fund-name', 'data-fokus': `merk-${x.id}`, onclick: x.oeffnen },
+          el('span', { class: 'eintrag-name', text: kurzText(x.name, 90) }), x.wo ? el('span', { class: 'leise-text', text: lage(x) }) : null),
+        sternKnopf(x.id)))));
+  }
+  if (ids.length > da.length) teile.push(el('p', { class: 'leise-text', text: t('merkVerborgen', { n: zahl(ids.length - da.length) }) }));
+  return teile;
+}
+
 function nachschlagenZeichnen() {
   const n = zustand.daten.nachschlagen; const p = aktiv(); const st = stand();
   const bereich = nachBereiche().find((b) => b.id === zustand.nachBereich) ?? n.bereiche[0];
-  const zusatzZahl = { fahrzeuge: sichtbareFahrzeuge().length, radio: zustand.daten.radio.sender.length };
+  const zusatzZahl = { fahrzeuge: sichtbareFahrzeuge().length, radio: zustand.daten.radio.sender.length, merkliste: mitStern(p).length };
   const erfolge = erfolgStand(zustand.daten.erfolge.erfolge, (id) => istGefunden(p, id));
   $('#nach-bereiche').replaceChildren(...nachBereiche().map((b) => {
     const s = b.id === 'erfolge' ? erfolge : b.id === 'fundorte' ? { gesamt: fundEigene().length, fertig: fundEigene().filter((x) => istGefunden(p, x.id)).length } : nachschlagenStand(n, b.id, p);
@@ -818,6 +1152,7 @@ function nachschlagenZeichnen() {
   if (bereich.id === 'radio') { $('#nach-inhalt').replaceChildren(...radioTeile()); return; }
   if (bereich.id === 'erfolge') { $('#nach-inhalt').replaceChildren(...erfolgeTeile()); return; }
   if (bereich.id === 'fundorte') { $('#nach-inhalt').replaceChildren(...fundorteTeile()); return; }
+  if (bereich.id === 'merkliste') { $('#nach-inhalt').replaceChildren(...merklisteTeile()); return; }
   const s = nachschlagenStand(n, bereich.id, p); const sicht = nachschlagenSicht(n, bereich.id, zustand.spoilerfrei, st);
   const ohneHaken = new Set(n.gruppen.filter((g) => g.abhaken === false).map((g) => g.id));
   const abhakbar = (e) => bereich.abhaken !== false && e.abhaken !== false && !ohneHaken.has(e.gruppe);
@@ -833,8 +1168,9 @@ function nachschlagenZeichnen() {
     const zusatz = feld(e, 'zusatz');
     // Fundorte des Eintrags mit Namen; was Spoilerfrei noch verbirgt, steht nur als Zahl da
     const liste = fundorteZuEintrag(e); const verborgen = verborgenVon(fundorteZuEintrag(e, zustand.daten.fundorte.fundorte));
+    const eigeneFunde = liste.length ? liste : bezugOrte(bezuege().eintrag.get(e.id));
     return el('li', { class: `eintrag${abhakbar(e) ? '' : ' ohne-haken'}${zustand.nachMarkiert === e.id ? ' gefunden' : ''}`, 'data-eintrag': e.id },
-      kopf,
+      sternKnopf(e.id), bildKnopf(e.id, name), kopf,
       el('p', { class: 'leise-text einzug', text: feld(e, 'text') }),
       zusatz ? el('p', { class: 'leise-text einzug' }, zusatzKopf ? el('strong', { text: `${zusatzKopf}: ` }) : null, zusatz) : null,
       !zustand.spoilerfrei && feld(e, 'spoiler') ? el('p', { class: 'leise-text einzug', text: feld(e, 'spoiler') }) : null,
@@ -844,11 +1180,15 @@ function nachschlagenZeichnen() {
       ARTEN_ZU[e.id] ? el('div', { class: 'einzug' }, aufKarteKnopf(ARTEN_ZU[e.id])) : null,
       fundListe(liste, `e-${e.id}`, null, verborgen, name) ?? (fundZu(e.id) ? el('div', { class: 'einzug' }, fundKnopf(fundZu(e.id))) : null),
       // Waffen und Tiere: die besonderen Stücke und Fangstellen, die nach diesem Eintrag heißen (js/bezuege.js)
-      liste.length ? null : fundListe(nachArtSortiert(bezugOrte(bezuege().eintrag.get(e.id))), `b-${e.id}`, t('bezugFundListe', { n: zahl(bezugOrte(bezuege().eintrag.get(e.id)).length) })));
+      liste.length ? null : fundListe(nachArtSortiert(bezugOrte(bezuege().eintrag.get(e.id))), `b-${e.id}`, t('bezugFundListe', { n: zahl(bezugOrte(bezuege().eintrag.get(e.id)).length) })),
+      // was den Eintrag sonst beim Namen nennt oder von ihm genannt wird (die Fundorte darüber stehen schon da)
+      bezugReihe(e.id, { ohne: new Set(eigeneFunde.map((x) => x.id)) }),
+      e.id.startsWith('wf-') ? el('div', { class: 'einzug bezug-reihe' }, vergleichKnopf('wf', e.id)) : null);
   };
   const teile = [];
   if (s.gesamt) teile.push(gurt(`${s.fertig} / ${s.gesamt}`, s.fertig / s.gesamt, bereich.noetig ? t('nachNoetig', { n: zahl(bereich.noetig) }) : null));
   teile.push(el('p', { class: 'leise-text', text: feld(bereich, 'text') }));
+  if (bereich.id === 'waffen') teile.push(vergleichLeiste('wf'));
   const gruppen = n.gruppen.filter((g) => g.bereich === bereich.id);
   for (const g of gruppen) {
     const eigene = sicht.sichtbar.filter((e) => e.gruppe === g.id);
@@ -951,6 +1291,7 @@ function fahrzeugeTeile() {
     el('p', { class: 'leise-text', text: t('fzOhneKmh') }),
     el('div', { class: 'reihe' }, el('p', { class: 'leise-text', text: t('fzStand', { a: zahl(gescannt), n: zahl(zeile.vorhanden), k: zahl(zeile.noetig) }) }), zeilenKnopf('fahrzeuge-gescannt')),
     bereiche, wahl,
+    vergleichLeiste('fz'),
     el('p', { class: 'leise-text', text: t('fzZahl', { n: zahl(liste.length) }) }),
     tabelle,
     feld(d, 'hinweise') ? el('p', { class: 'leise-text', text: feld(d, 'hinweise') }) : null,
@@ -974,7 +1315,7 @@ function fahrzeugZeigen(f) {
     el('h2', { id: 'fenster-titel', text: fzName(f) }),
     el('p', { class: 'leise-text', text: [t('fz_' + f.bereich), klasseName(f.klasse), f.standout ? t('fzStandout') : null].filter(Boolean).join(' · ') }),
     fotoTeil(fotos.fahrzeuge[f.id], fzVorbild(f), t('fotoVorbildFz')),
-    wiki ? el('p', {}, quellenLink(t('bildAnsehen'), wiki), ' ', el('span', { class: 'leise-text', text: t('bildAnsehenZusatz') })) : null,
+    bildTeil(f.id, fzName(f), wiki),
     el('dl', { class: 'fz-daten' },
       zeile(t('fzTempo'), f.vmax_kmh == null && f.vmax_mph == null ? t('fzNichtGemessen') : `${tHaupt} (${tNeben})${f.vmax_art ? ` · ${t('fzArt_' + f.vmax_art)}` : ''}`),
       f.bereich === 'luft' ? zeile(t('fzHoehe'), f.hoehe_max_m == null ? t('fzHoeheUnbekannt') : `${hHaupt} (${hNeben})`) : null,
@@ -1005,6 +1346,7 @@ function radioTeile() {
       feld(s, 'beschreibung') ? el('p', { text: feld(s, 'beschreibung') }) : null,
       el('p', { class: 'leise-text', text: `${t('radioHosts')}: ${feld(s, 'hosts')}` }),
       feld(s, 'hinweis') ? el('p', { class: 'leise-text', text: feld(s, 'hinweis') }) : null,
+      el('div', { class: 'bezug-reihe', 'data-bezug': s.id }, merkKnopf(s.id), bezugKnoepfe(s.id)),
       s.titel.length
         ? el('ol', { class: 'radio-titel' }, s.titel.map((ti) => el('li', {}, el('span', { class: 'treffer-name', text: ti[1] }), el('span', { class: 'treffer-zusatz', text: ti[0] }))))
         : el('p', { class: 'leise-text', text: t('radioOhneTitel') })))
@@ -1043,6 +1385,7 @@ function erfolgeTeile() {
         el('label', {}, el('input', { type: 'checkbox', checked: fertig, disabled: true }), el('span', { class: 'eintrag-name', text: t('erfZu') }), schilder));
     }
     return el('li', { class: `eintrag erfolg${fertig ? ' abgehakt' : ''}${zustand.nachMarkiert === s.id ? ' gefunden' : ''}`, 'data-erfolg': s.id },
+      sternKnopf(s.id),
       el('label', {},
         el('input', { type: 'checkbox', checked: fertig, 'data-fokus': `erf-${s.id}`, onchange: () => abhaken(s.id) }),
         el('span', { class: 'eintrag-name' }, s.name, de ? ' ' : null, de ? el('span', { class: 'erf-de', text: de }) : null),
@@ -1054,7 +1397,8 @@ function erfolgeTeile() {
         s.schritte.length ? el('ol', {}, s.schritte.map((x) => el('li', { text: x }))) : null,
         absatz('erfVoraussetzung', s.voraussetzung), absatz('erfOrt', s.ort), absatz('erfAufwand', s.aufwand), absatz('erfFallen', s.fallen),
         absatz('erfSpoiler', s.spoiler ?? (s.spoilerZu ? t('erfSpoilerZu') : null)),
-        s.zeile ? zeilenKnopf(s.zeile) : null));
+        s.zeile ? zeilenKnopf(s.zeile) : null,
+        bezugReihe(s.id, { ohne: new Set(s.zeile ? [s.zeile] : []) })));
   };
   const auswahlText = { alle: 'fzAlle', offen: 'offen', verpassbar: 'erfVerpassbar' };
   return [
@@ -1111,7 +1455,8 @@ function cheatsZeigen(markiert) {
             el('div', { class: 'cheat-kopf' }, el('label', { class: 'cheat-haken' }, el('input', { type: 'checkbox', checked: hat(x), 'aria-label': `${x.name}: ${t('cheatHat')}`, 'data-fokus': `cheat-${x.id}`, onchange: () => umschaltenCheat(x, li) }), el('span', { class: 'treffer-name', text: x.name })),
               x.code ? el('code', { class: 'cheat-code', text: x.code }) : el('span', { class: 'leise-text', text: t('cheatOhneCode') })),
             feld(x, 'wirkung') ? el('p', { text: feld(x, 'wirkung') }) : null,
-            frei.text || frei.ab ? el('p', { class: 'leise-text', text: frei.text ? `${t('cheatFrei')}: ${frei.text}` : t('cheatFreiSpaeter', { n: frei.ab }) }) : null);
+            frei.text || frei.ab ? el('p', { class: 'leise-text', text: frei.text ? `${t('cheatFrei')}: ${frei.text}` : t('cheatFreiSpaeter', { n: frei.ab }) }) : null,
+            el('div', { class: 'bezug-reihe', 'data-bezug': x.id }, merkKnopf(x.id), bezugKnoepfe(x.id)));
           return li;
         })));
     }),
@@ -1224,6 +1569,7 @@ function fundortPopup(f, schliessen) {
   return el('div', { class: 'popup' },
     el('strong', { class: 'schild popup-titel', text: fundName(f) }),
     el('p', { class: 'leise-text', text: [feld(kat, 'name'), ug ? feld(ug, 'name') : null, county(f.county)?.name ?? t('ohneCounty'), `${t('planquadrat')} ${planquadrat(f.x, f.y, karte.gitter)}`].filter(Boolean).join(' · ') }),
+    eigenesBild(f.id, fundName(f)),
     el('p', { text: feld(f, 'lage') }),
     feld(f, 'hinweis') ? el('p', {}, el('strong', { text: `${t('fundHinweis')}: ` }), feld(f, 'hinweis')) : null,
     // Fahrzeuge: kommt es nach dem Mitnehmen wieder oder ist es einmalig
@@ -1236,7 +1582,8 @@ function fundortPopup(f, schliessen) {
       popupKnopf(an ? t('zuruecknehmen') : t('abhaken'), () => { schliessen(); abhaken(f.id); }),
       standortKnopf(f, 'knopf leise'),
       popupKnopf(t('fundInListe'), () => { schliessen(); fundInListe(f); }, 'knopf leise'),
-      // Verknüpfungen: Datenblatt des Fahrzeugs, Eintrag der Waffe oder des Tiers, Zeile der 100-%-Liste
+      merkKnopf(f.id, 'knopf leise'), bildWortKnopf(f.id, fundName(f), schliessen),
+      // Verknüpfungen: Datenblatt des Fahrzeugs, Eintrag der Waffe oder des Tiers, alles Übrige, Zeile der 100-%-Liste
       fundBezuege(f, popupKnopf, 'knopf leise'),
       kat.zeile && zeileName(kat.zeile) ? popupKnopf(t('nachZeile', { name: zeileName(kat.zeile) }), () => { schliessen(); zeileZeigen(kat.zeile); }, 'knopf leise') : null));
 }
@@ -1263,6 +1610,7 @@ function fundorteTeile() {
       const zeile = (x) => {
         const an = istGefunden(p, x.id);
         return el('li', { class: `eintrag${zustand.nachMarkiert === x.id ? ' gefunden' : ''}`, 'data-eintrag': x.id },
+          sternKnopf(x.id), bildKnopf(x.id, fundName(x)),
           el('label', { class: an ? 'fertig' : null },
             el('input', { type: 'checkbox', checked: an, 'data-fokus': `n-${x.id}`, onchange: () => abhaken(x.id) }),
             el('span', { class: 'eintrag-name', text: fundName(x) }),
@@ -1324,12 +1672,14 @@ function missionenZeichnen() {
     const fertig = kap.missionen.filter((m) => istGefunden(p, m.id)).length;
     const liste = el('ul', { class: 'missionen' }, kap.missionen.map((m) => {
       const an = istGefunden(p, m.id); const frei = verborgen ? null : feld(m, 'frei');
-      return el('li', {},
+      return el('li', { class: zustand.missionMarkiert === m.id ? 'gefunden' : null, 'data-mission': m.id },
+        verborgen ? null : sternKnopf(m.id),
         el('label', { class: an ? 'fertig' : null },
           el('input', { type: 'checkbox', checked: an, 'data-fokus': `m-${m.id}`, onchange: () => abhaken(m.id) }),
           el('span', {}, missionsName(m, kap, zustand.spoilerfrei, texte, st), original(m, verborgen)),
           m.optional && !verborgen ? el('span', { class: 'schildchen', text: t('optional') }) : null),
-        frei ? el('p', { class: 'leise-text einzug', text: `${t('schaltetFrei')}: ${frei}` }) : null);
+        frei ? el('p', { class: 'leise-text einzug', text: `${t('schaltetFrei')}: ${frei}` }) : null,
+        verborgen ? null : bezugReihe(m.id));
     }));
     const kopf = el('summary', {}, el('span', { class: 'schild', text: `${t('kapitel')} ${kap.nr}` }),
       el('span', { class: 'kapitel-name' }, verborgen ? t('nameVerborgen') : (sprache === 'de' && kap.name_de) || kap.name, original(kap, verborgen)), el('span', { class: 'zahl', text: `${fertig} / ${kap.missionen.length}` }));
@@ -1379,7 +1729,8 @@ function updatesZeichnen() {
       e.plattform !== 'alle' ? el('span', { class: 'schildchen ruhig', text: t('updPs_' + e.plattform.replace('-', '')) }) : null,
       e.offiziell ? null : el('span', { class: 'schildchen ruhig', text: t('updBeobachtet') }),
       e.sicher !== 'belegt' ? el('span', { class: 'schildchen', text: t('updSicher_' + e.sicher) }) : null), ' ', feld(e, 'text')),
-    e.offiziell ? null : el('p', { class: 'leise-text quelle' }, `${t('quellenKurz')}: `, ...updQuellen(e.quellen)));
+    e.offiziell ? null : el('p', { class: 'leise-text quelle' }, `${t('quellenKurz')}: `, ...updQuellen(e.quellen)),
+    bezugReihe(e.id));
   const update = (u) => {
     const s = updSicht(d.eintraege, u.id, { spoilerfrei: zustand.spoilerfrei, stand: st, filter: f, immer: zustand.updMarkiert });
     const zahlen = updZahlen(offen.filter((e) => e.update === u.id));
@@ -1416,7 +1767,8 @@ function updatesZeichnen() {
       el('summary', { 'data-fokus': `upd-${schluessel}` }, el('span', { class: 'kapitel-name', text: t(kopf) }), el('span', { class: 'zahl', text: zahl(sichtbar.length) })),
       el('ul', { class: 'missionen eintraege updates' }, sichtbar.map((e) => el('li', { class: `eintrag upd${zustand.updMarkiert === e.id ? ' gefunden' : ''}`, 'data-upd': e.id },
         el('p', {}, schilder(e).length ? el('span', { class: 'upd-schilder' }, schilder(e)) : null, schilder(e).length ? ' ' : null, feld(e, 'text')),
-        e.quellen ? el('p', { class: 'leise-text quelle' }, `${t('quellenKurz')}: `, ...updQuellen(e.quellen)) : null))),
+        e.quellen ? el('p', { class: 'leise-text quelle' }, `${t('quellenKurz')}: `, ...updQuellen(e.quellen)) : null,
+        bezugReihe(e.id)))),
       offene.length > sichtbar.length ? el('p', { class: 'leise-text', text: t('updGefiltert', { n: zahl(offene.length - sichtbar.length) }) }) : null,
       zu.length ? el('p', { class: 'leise-text', text: t('nachSpaeter', { n: zahl(zu.length), k: Math.min(...zu.map((e) => e.ab_kapitel)) }) }) : null);
   };
@@ -1502,8 +1854,9 @@ function pinPopup(pin, schliessen) {
   const teile = [
     el('strong', { class: 'schild popup-titel', text: pin.name }),
     el('p', { class: 'leise-text', text: `${eigen ? pinArt(pin.art)[sprache] : feld(kategorie(pin.kat), 'name')} · ${county(pin.county)?.name ?? t('ohneCounty')} · ${t('planquadrat')} ${planquadrat(pin.x, pin.y, karte.gitter)}` }),
-    fotoTeil(zustand.daten.fotos.orte[pin.id], t('fotoAlt', { name: pin.name }), t('fotoVorbildOrt'))
-  ];
+    fotoTeil(zustand.daten.fotos.orte[pin.id], t('fotoAlt', { name: pin.name }), t('fotoVorbildOrt')),
+    eigen ? null : eigenesBild(pin.id, pin.name)
+  ].filter(Boolean);
   if (eigen) {
     if (pin.notiz) teile.push(el('p', { text: pin.notiz }));
     // Ringfarbe ändern: sofort speichern, neu zeichnen und das Fenster des Pins wieder öffnen
@@ -1522,9 +1875,10 @@ function pinPopup(pin, schliessen) {
     teile.push(el('p', { class: 'leise-text', text: [feld(pin, 'lage'), pin.ab_kapitel ? `${t('ab')} ${pin.ab_kapitel}` : null, t(pin.genau ? 'genau' : 'ungefaehr')].filter(Boolean).join(' · ') }));
     teile.push(versteckZeile(pin, schliessen));
     teile.push(notizTeil(pin.id));
+    teile.push(gehoertDazu(pin.id, { mach: popupKnopf, klasse: 'knopf leise klein', vorher: schliessen }));
   }
   const reihe = el('div', { class: 'reihe' }, popupKnopf(istGefunden(aktiv(), pin.id) ? t('zuruecknehmen') : t('abhaken'), () => { schliessen(); abhaken(pin.id); }),
-    standortKnopf(pin, 'knopf leise'));
+    standortKnopf(pin, 'knopf leise'), eigen ? null : merkKnopf(pin.id, 'knopf leise'), eigen ? null : bildWortKnopf(pin.id, pin.name, schliessen));
   if (eigen) reihe.append(popupKnopf(t('pinBearbeiten'), () => pinBearbeiten(pin.id), 'knopf leise'), popupKnopf(t('pinVerschieben'), () => verschieben(pin.id), 'knopf leise'));
   if (eigen) reihe.append(popupKnopf(t('pinLoeschen'), async () => {
     if (!confirm(t('pinLoeschenFrage'))) return;
@@ -1580,14 +1934,16 @@ function punktPopup(o, schliessen) {
     el('strong', { class: 'schild popup-titel', text: o.name }),
     el('p', { class: 'leise-text', text: `${feld(kategorie(o.kat), 'name')} · ${county(o.county)?.name ?? t('ohneCounty')} · ${t('planquadrat')} ${planquadrat(o.x, o.y, karte.gitter)}` }),
     fotoTeil(zustand.daten.fotos.orte[o.id], t('fotoAlt', { name: o.name }), t('fotoVorbildOrt')),
+    o.namenlos ? null : eigenesBild(o.id, o.name),
     lageText(o) ? el('p', { text: lageText(o) }) : null,
     o.art?.length ? el('p', { class: 'leise-text', text: artText(o.art) + (o.sicherheit ? ` · ${t('sicher_' + o.sicherheit)}` : '') }) : null,
     o.unsicher ? el('p', { class: 'leise-text', text: t('unsicher') }) : null,
     o.kat === 'g-parkhaus' ? el('p', { class: 'leise-text', text: t('parkhausText') }) : null,
     zustand.daten.nachschlagen.ladenstufen?.[o.id] ? el('p', { class: 'leise-text', text: t('ladenStufe', { s: zustand.daten.nachschlagen.ladenstufen[o.id] }) + ' ' + t('ladenStufe_' + zustand.daten.nachschlagen.ladenstufen[o.id]) }) : null,
     versteckZeile(o, schliessen),
+    o.namenlos ? null : gehoertDazu(o.id, { mach: popupKnopf, klasse: 'knopf leise klein', vorher: schliessen }),
     quelle,
-    el('div', { class: 'reihe' }, standortKnopf(o)));
+    el('div', { class: 'reihe' }, standortKnopf(o), o.namenlos ? null : merkKnopf(o.id, 'knopf leise'), o.namenlos ? null : bildWortKnopf(o.id, o.name, schliessen)));
 }
 
 // Zeile „Versteck auf der Flucht“ im Fenster eines Ortes: wogegen der Ort hilft, mit Sprung zum Fluchtwissen
@@ -1904,6 +2260,7 @@ function wissenZeigen(w) {
     el('p', { text: feld(w, 'text') }),
     el('p', { class: 'leise-text', text: t('wissenKarte', { n: zahl(n) }) }),
     aufKarteKnopf(artenAus(w.arten), () => $('#fenster').close()),
+    gehoertDazu(w.id),
     el('p', { class: 'leise-text', text: t('wissenStand', { stand: datum(zustand.daten.orte.stand) }) }));
 }
 
@@ -1916,6 +2273,7 @@ function radioZeigen(s, nr) {
     el('p', { text: feld(s, 'genre') }),
     el('p', { class: 'leise-text', text: `${t('radioHosts')}: ${feld(s, 'hosts')}` }),
     feld(s, 'hinweis') ? el('p', { class: 'leise-text', text: feld(s, 'hinweis') }) : null,
+    el('div', { class: 'bezug-reihe', 'data-bezug': s.id }, merkKnopf(s.id), bezugKnoepfe(s.id)),
     el('h3', { class: 'unterkopf', text: s.titel.length ? t('radioTitel', { n: zahl(s.titel.length) }) : t('radioOhneTitel') }),
     liste,
     el('p', { class: 'leise-text quelle' }, t('quelleGtadb') + ' ', quellenLink('rockstargames.com/VI/credits', radio.link), ', ' + t('radioAbgleich', { stand: datum(radio.stand) })));

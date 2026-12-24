@@ -387,6 +387,34 @@ textarea { width: 100%; resize: vertical; }
 .treffer-links, .bezug-reihe { display: flex; flex-wrap: wrap; gap: 6px; }
 .treffer-links { margin-top: 4px; }
 .bezuege { margin-top: 12px; padding-top: 4px; border-top: 1px dashed var(--vc-glas-rand); }
+.einzug.bezug-reihe { margin-top: 4px; }
+.bezug-mehr { flex-basis: 100%; }
+.bezug-mehr > .bezug-reihe { margin-top: 4px; }
+/* Stern der Merkliste: in Listen rechts oben am Eintrag, in Fenstern ein Knopf mit Wort */
+.stern { float: right; min-width: 40px; min-height: 32px; margin: -2px 0 0 6px; padding: 0 6px; border: 0; background: none; color: var(--vc-text-leise); font-size: 1.25rem; line-height: 1; cursor: pointer; border-radius: var(--vc-radius-schild); }
+.stern[aria-pressed="true"], .merk-knopf[aria-pressed="true"] { color: var(--vc-art-sammeln); }
+.stern:hover { color: var(--vc-text-haupt); }
+.stern:focus-visible { outline: 2px solid var(--vc-akzent-neon); outline-offset: 1px; }
+.fund-reihe > .stern { float: none; flex: none; margin: 0 0 0 auto; align-self: center; }
+.merkliste .fund-name { flex: 1; }
+.missionen li.gefunden { background: var(--vc-glas-gurt); box-shadow: inset 3px 0 0 var(--vc-akzent-neon); }
+@media (pointer: coarse) { .stern { min-height: 40px; } }
+/* Bildknopf neben dem Stern, Bildplatz, eigenes Bild */
+.bildknopf { font-size: 1rem; padding-top: 4px; }
+.bildknopf.an { color: var(--vc-akzent-tuerkis); }
+.bildplatz { margin: 8px 0; }
+.bildplatz .reihe { align-items: center; }
+.foto.eigen img { border-radius: var(--vc-radius-schild); }
+/* Vergleichen */
+.vgl-leiste { margin: 8px 0; }
+.vgl-leiste.an { padding: 8px 10px; border: 1px dashed var(--vc-glas-rand); border-radius: var(--vc-radius-schild); }
+.vgl-knopf[aria-pressed="true"] { color: var(--vc-akzent-tuerkis); border-color: var(--vc-akzent-tuerkis); }
+.vgl-tabelle th, .vgl-tabelle td { text-align: left; vertical-align: top; padding: 6px 8px; min-width: 120px; }
+.vgl-tabelle tbody th { min-width: 96px; color: var(--vc-text-leise); font-weight: 600; }
+.vgl-tabelle thead th .knopf { display: block; margin-top: 4px; }
+.vgl-tabelle td.vorn { color: var(--vc-akzent-tuerkis); font-weight: 600; }
+.vorn-zeichen { white-space: nowrap; font-size: .8rem; }
+@media (max-width: 500px) { .vgl-tabelle th, .vgl-tabelle td { min-width: 98px; padding: 6px 5px; } .vgl-tabelle tbody th { min-width: 78px; font-size: .78rem; } }
 .fz-tabelle tr.gefunden td { background: var(--vc-glas-gurt); }
 .fz-tabelle tr.gefunden td:first-child { box-shadow: inset 3px 0 0 var(--vc-akzent-neon); }
 @media (max-width: 860px) { .suche { max-width: none; } }
